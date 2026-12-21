@@ -241,8 +241,9 @@ export function PustakaClient() {
       {/* Header: title + counter left, offline status chip right */}
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
+          <p className="eyebrow mb-2">Pustaka // Belajar Mandiri</p>
           <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <h1 className="text-[28px] font-semibold leading-[1.15] tracking-[-0.025em]">Pustaka</h1>
+            <h1 className="font-display text-[32px] font-extrabold uppercase leading-[1.0] tracking-[-0.035em] md:text-[36px]">Pustaka</h1>
             {!showSkeleton && !error && items !== null ? (
               <span className="text-[13px] tabular-nums text-fg-muted" role="status" aria-live="polite">
                 {loading ? (
@@ -308,7 +309,7 @@ export function PustakaClient() {
                 searchRef.current?.focus();
               }}
               aria-label="Hapus saringan"
-              className="absolute right-1 top-1/2 inline-flex size-7 -translate-y-1/2 items-center justify-center rounded-md text-fg-muted hover:bg-surface-raised hover:text-fg-primary"
+              className="absolute right-1 top-1/2 inline-flex size-7 -translate-y-1/2 items-center justify-center rounded-full text-fg-muted hover:bg-surface-raised hover:text-fg-primary"
             >
               <X className="size-4" aria-hidden />
             </button>
@@ -327,7 +328,7 @@ export function PustakaClient() {
       </div>
 
       {error && (
-        <div className="mt-5 flex flex-col items-start gap-3 rounded-xl border border-hairline bg-surface p-5">
+        <div className="mt-5 flex flex-col items-start gap-3 glass-panel rounded-2xl p-5">
           <p role="alert" className="text-sm text-fg-primary">
             {error}
           </p>
@@ -339,7 +340,7 @@ export function PustakaClient() {
       )}
 
       {showSkeleton && (
-        <div className="mt-4 overflow-hidden rounded-xl border border-hairline bg-surface" aria-busy="true" aria-label="Memuat Pustaka">
+        <div className="mt-4 overflow-hidden glass-panel rounded-2xl" aria-busy="true" aria-label="Memuat Pustaka">
           {[0, 1, 2, 3, 4, 5].map((i) => (
             <div key={i} className="flex h-[96px] items-center gap-3.5 border-b border-hairline px-5 last:border-b-0">
               <SkeletonBox className="size-8 shrink-0 rounded-lg" />
@@ -354,7 +355,7 @@ export function PustakaClient() {
       )}
 
       {collectionEmpty && (
-        <div className="mt-6 rounded-xl border border-hairline bg-surface px-5 py-12 text-center">
+        <div className="mt-6 glass-panel rounded-2xl px-5 py-12 text-center">
           <div className="mx-auto mb-3 grid size-11 place-items-center rounded-xl bg-surface-raised text-fg-muted">
             <BookOpen className="size-5" aria-hidden />
           </div>
@@ -366,7 +367,7 @@ export function PustakaClient() {
       )}
 
       {!error && !showSkeleton && items !== null && items.length === 0 && !collectionEmpty && (
-        <div className="mt-6 rounded-xl border border-hairline bg-surface px-5 py-12 text-center">
+        <div className="mt-6 glass-panel rounded-2xl px-5 py-12 text-center">
           <div className="mx-auto mb-3 grid size-11 place-items-center rounded-xl bg-surface-raised text-fg-muted">
             <SearchX className="size-5" aria-hidden />
           </div>
@@ -389,7 +390,7 @@ export function PustakaClient() {
             role="list"
             aria-label="Daftar Pustaka"
             className={cn(
-              "mt-4 overflow-hidden rounded-xl border border-hairline bg-surface transition-opacity duration-150",
+              "mt-4 overflow-hidden glass-panel rounded-2xl transition-opacity duration-150",
               loading && "opacity-60",
             )}
           >

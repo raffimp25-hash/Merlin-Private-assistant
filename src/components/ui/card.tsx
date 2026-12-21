@@ -4,13 +4,13 @@ import { cn } from "@/lib/utils";
 export { Badge, badgeVariants, type BadgeProps, type BadgeVariant } from "./badge";
 
 export function Card({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
-  return <div className={cn("rounded-xl border border-hairline bg-surface text-fg-primary", className)} {...props} />;
+  return <div className={cn("glass-panel rounded-2xl text-fg-primary", className)} {...props} />;
 }
 export function CardHeader({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
   return <div className={cn("px-5 pt-5 pb-2", className)} {...props} />;
 }
 export function CardTitle({ className, ...props }: React.HTMLAttributes<HTMLHeadingElement>) {
-  return <h3 className={cn("text-[15px] font-semibold tracking-[-0.01em]", className)} {...props} />;
+  return <h3 className={cn("text-[17px] font-bold tracking-[-0.02em]", className)} {...props} />;
 }
 export function CardDescription({ className, ...props }: React.HTMLAttributes<HTMLParagraphElement>) {
   return <p className={cn("mt-1 text-sm text-fg-muted", className)} {...props} />;

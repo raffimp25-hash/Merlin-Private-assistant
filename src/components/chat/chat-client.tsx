@@ -136,6 +136,7 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
   // Keep pinned to the bottom while streaming unless the user scrolled up.
   React.useEffect(() => {
     if (!autoScrollRef.current) return;
+    if (messages.length === 0) return;
     const el = scrollRef.current;
     if (el) el.scrollTop = el.scrollHeight;
   }, [messages]);
@@ -618,25 +619,25 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
         <li
           key={t.id}
           className={cn(
-            "flex items-center gap-0.5 rounded-lg pr-1 transition-colors duration-120 motion-reduce:transition-none",
-            active ? "bg-nav-active-bg" : "hover:bg-surface-raised",
+            "flex items-center gap-0.5 rounded-2xl border-[1.5px] pr-1.5 transition-colors duration-120 motion-reduce:transition-none",
+            active ? "border-bold bg-accent shadow-pop-sm" : "border-transparent hover:bg-surface-raised",
           )}
         >
           <button
             type="button"
             onClick={() => openThread(t.id)}
             aria-current={active ? "true" : undefined}
-            className="min-w-0 flex-1 px-2.5 py-2 text-left outline-none focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring rounded-lg"
+            className="min-w-0 flex-1 rounded-2xl px-2.5 py-2 text-left outline-none focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring"
           >
             <span
               className={cn(
-                "block truncate text-[13px] font-medium",
-                active ? "text-nav-active-fg" : "text-fg-primary",
+                "block truncate text-[13px]",
+                active ? "font-bold text-accent-on" : "font-medium text-fg-primary",
               )}
             >
               {t.title || "Percakapan baru"}
             </span>
-            <span className={cn("block truncate text-[11px]", active ? "text-accent-link" : "text-fg-muted")}>
+            <span className={cn("block truncate text-[11px]", active ? "text-accent-on/75" : "text-fg-muted")}>
               {formatRelativeID(t.updated_at)}
             </span>
           </button>
@@ -645,7 +646,10 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
             onClick={() => openRename(t)}
             aria-label={`Ubah judul: ${t.title}`}
             title="Ubah judul"
-            className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-fg-muted outline-none transition-colors duration-120 hover:bg-surface hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+            className={cn(
+              "inline-flex size-8 shrink-0 items-center justify-center rounded-full outline-none transition-colors duration-120 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
+              active ? "text-accent-on/80 hover:bg-accent-on/15 hover:text-accent-on" : "text-fg-muted hover:bg-surface hover:text-fg-primary",
+            )}
           >
             <Pencil className="size-3.5" aria-hidden />
           </button>
@@ -654,7 +658,10 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
             onClick={() => askDelete(t)}
             aria-label={`Hapus: ${t.title}`}
             title="Hapus percakapan"
-            className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-fg-muted outline-none transition-colors duration-120 hover:bg-danger-bg hover:text-danger-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+            className={cn(
+              "inline-flex size-8 shrink-0 items-center justify-center rounded-full outline-none transition-colors duration-120 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
+              active ? "text-accent-on/80 hover:bg-accent-on/15 hover:text-accent-on" : "text-fg-muted hover:bg-danger-bg hover:text-danger-fg",
+            )}
           >
             <Trash2 className="size-3.5" aria-hidden />
           </button>
@@ -665,20 +672,20 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
       <li
         key={t.id}
         className={cn(
-          "flex items-center gap-0.5 rounded-xl border pr-1",
-          active ? "border-hairline-strong bg-nav-active-bg" : "border-hairline bg-surface",
+          "flex items-center gap-0.5 rounded-2xl border-[1.5px] pr-1 transition-colors",
+          active ? "border-bold bg-accent shadow-pop-sm" : "border-hairline bg-surface",
         )}
       >
-        <button type="button" onClick={() => openThread(t.id)} className="min-w-0 flex-1 px-3 py-2.5 text-left">
+        <button type="button" onClick={() => openThread(t.id)} className="min-w-0 flex-1 rounded-2xl px-3 py-2.5 text-left">
           <span
             className={cn(
-              "block truncate text-sm font-medium",
-              active ? "text-nav-active-fg" : "text-fg-primary",
+              "block truncate text-sm",
+              active ? "font-bold text-accent-on" : "font-medium text-fg-primary",
             )}
           >
             {t.title || "Percakapan baru"}
           </span>
-          <span className={cn("block text-[12px]", active ? "text-accent-link" : "text-fg-muted")}>
+          <span className={cn("block text-[12px]", active ? "text-accent-on/75" : "text-fg-muted")}>
             {formatRelativeID(t.updated_at)}
           </span>
         </button>
@@ -686,7 +693,10 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
           type="button"
           onClick={() => openRename(t)}
           aria-label={`Ubah judul: ${t.title}`}
-          className="inline-flex size-10 shrink-0 items-center justify-center rounded-lg text-fg-muted hover:bg-surface-raised hover:text-fg-primary"
+          className={cn(
+            "inline-flex size-10 shrink-0 items-center justify-center rounded-full",
+            active ? "text-accent-on/80 hover:bg-accent-on/15 hover:text-accent-on" : "text-fg-muted hover:bg-surface-raised hover:text-fg-primary",
+          )}
         >
           <Pencil className="size-4" aria-hidden />
         </button>
@@ -694,7 +704,10 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
           type="button"
           onClick={() => askDelete(t)}
           aria-label={`Hapus: ${t.title}`}
-          className="inline-flex size-10 shrink-0 items-center justify-center rounded-lg text-fg-muted hover:bg-danger-bg hover:text-danger-fg"
+          className={cn(
+            "inline-flex size-10 shrink-0 items-center justify-center rounded-full",
+            active ? "text-accent-on/80 hover:bg-accent-on/15 hover:text-accent-on" : "text-fg-muted hover:bg-danger-bg hover:text-danger-fg",
+          )}
         >
           <Trash2 className="size-4" aria-hidden />
         </button>
@@ -706,15 +719,15 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
     <div className="chat-viewport flex w-full overflow-hidden bg-canvas">
       {/* Thread sidebar (desktop ≥1024px, collapsible) */}
       {historyOpen && (
-        <aside className="hidden w-[260px] shrink-0 flex-col border-r border-hairline bg-chrome/60 lg:flex">
+        <aside className="glass-bar hidden w-[260px] shrink-0 flex-col border-r border-hairline lg:flex">
           <div className="flex h-12 shrink-0 items-center justify-between gap-2 border-b border-hairline px-3.5">
-            <span className="text-[12px] font-semibold uppercase tracking-wider text-fg-muted">Percakapan</span>
+            <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-fg-muted">Percakapan</span>
             <button
               type="button"
               onClick={newChat}
               aria-label="Percakapan baru"
               title="Percakapan baru"
-              className="inline-flex size-9 items-center justify-center rounded-lg text-fg-primary outline-none transition-colors duration-120 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+              className="inline-flex size-9 items-center justify-center rounded-full text-fg-primary outline-none transition-colors duration-120 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
             >
               <Plus className="size-[18px]" aria-hidden />
             </button>
@@ -738,7 +751,7 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
           <button
             type="button"
             onClick={() => setSheetOpen(true)}
-            className="inline-flex h-10 items-center gap-1.5 rounded-lg px-2.5 text-sm font-medium text-fg-primary outline-none transition-colors duration-120 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+            className="inline-flex h-10 items-center gap-1.5 rounded-full px-2.5 text-sm font-semibold text-fg-primary outline-none transition-colors duration-120 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
           >
             <History className="size-[18px]" aria-hidden />
             Riwayat
@@ -751,7 +764,7 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
             onClick={newChat}
             aria-label="Percakapan baru"
             title="Percakapan baru"
-            className="inline-flex size-10 items-center justify-center rounded-lg text-fg-primary outline-none transition-colors duration-120 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+            className="inline-flex size-10 items-center justify-center rounded-full text-fg-primary outline-none transition-colors duration-120 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
           >
             <Plus className="size-5" aria-hidden />
           </button>
@@ -765,7 +778,7 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
             aria-label={historyOpen ? "Sembunyikan riwayat" : "Tampilkan riwayat"}
             aria-pressed={historyOpen}
             title={historyOpen ? "Sembunyikan riwayat" : "Tampilkan riwayat"}
-            className="inline-flex size-9 shrink-0 items-center justify-center rounded-lg text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+            className="inline-flex size-9 shrink-0 items-center justify-center rounded-full text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
           >
             <PanelLeft className="size-4" aria-hidden />
           </button>
@@ -777,7 +790,7 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
                 onClick={() => openRename(activeThread)}
                 aria-label="Ubah judul percakapan"
                 title="Ubah judul"
-                className="inline-flex size-9 items-center justify-center rounded-lg text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+                className="inline-flex size-9 items-center justify-center rounded-full text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
               >
                 <Pencil className="size-4" aria-hidden />
               </button>
@@ -786,7 +799,7 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
                 onClick={() => askDelete(activeThread)}
                 aria-label="Hapus percakapan"
                 title="Hapus percakapan"
-                className="inline-flex size-9 items-center justify-center rounded-lg text-fg-muted outline-none transition-colors duration-120 hover:bg-danger-bg hover:text-danger-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+                className="inline-flex size-9 items-center justify-center rounded-full text-fg-muted outline-none transition-colors duration-120 hover:bg-danger-bg hover:text-danger-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
               >
                 <Trash2 className="size-4" aria-hidden />
               </button>
@@ -819,28 +832,29 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
                 </Button>
               </div>
             ) : messages.length === 0 ? (
-              <div className="mx-auto flex h-full w-full max-w-[620px] flex-col items-center justify-center py-8 text-center">
-                <span className="grid size-12 place-items-center rounded-xl bg-accent text-accent-foreground">
-                  <CompassMark className="size-6" />
+              <div className="mx-auto flex min-h-full w-full max-w-[640px] flex-col items-center justify-center py-3 text-center md:py-8">
+                <span className="grid size-12 -rotate-3 place-items-center rounded-2xl border-[1.5px] border-bold bg-accent text-accent-on shadow-pop md:size-14">
+                  <CompassMark className="size-6 md:size-7" />
                 </span>
-                <h1 className="mt-4 text-[22px] font-semibold leading-tight tracking-[-0.02em] md:text-[24px]">
+                <p className="eyebrow mt-3.5 md:mt-5">Pandu // Asisten Pribadi</p>
+                <h1 className="mt-2 text-balance text-[30px] font-extrabold leading-[1.0] tracking-[-0.035em] md:mt-2.5 md:text-[46px]">
                   Mulai belajar dari Pustaka atau catatanmu
                 </h1>
-                <p className="mt-2 max-w-[48ch] text-sm leading-relaxed text-fg-muted">
+                <p className="mt-2.5 max-w-[48ch] text-[14px] leading-relaxed text-fg-muted md:mt-3.5 md:text-[15px]">
                   Tanya konsep, minta rangkuman rumus, cari catatanmu, atau minta {APP_NAME} menyimpan catatan baru.
                   Jawaban dari Pustaka dan catatanmu akan disertai sumber.
                 </p>
 
-                <div className="mt-5 grid w-full gap-2 sm:grid-cols-2">
+                <div className="mt-4 grid w-full gap-2 md:mt-6 md:gap-2.5 sm:grid-cols-2">
                   <Link
                     href="/pustaka"
-                    className="group flex items-start gap-3 rounded-xl border border-hairline bg-surface px-3.5 py-3 text-left outline-none transition-colors duration-150 ease-out hover:border-hairline-strong hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+                    className="group flex items-start gap-3 glass-panel rounded-2xl px-4 py-3 text-left outline-none transition-[transform,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:shadow-float focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none motion-reduce:hover:translate-y-0 md:py-3.5"
                   >
-                    <span className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-lg bg-info-bg text-info-fg">
-                      <Library className="size-4" aria-hidden />
+                    <span className="mt-0.5 grid size-9 shrink-0 place-items-center rounded-xl bg-info-bg text-info-fg ring-1 ring-black/10 dark:ring-white/10">
+                      <Library className="size-[18px]" aria-hidden />
                     </span>
                     <span className="min-w-0">
-                      <span className="block text-sm font-medium text-fg-primary">Jelajahi Pustaka</span>
+                      <span className="block text-sm font-bold text-fg-primary">Jelajahi Pustaka</span>
                       <span className="mt-0.5 block text-[12px] leading-snug text-fg-muted">
                         Materi, rumus, dan bank soal terkurasi.
                       </span>
@@ -849,13 +863,13 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
 
                   <Link
                     href="/data/notes/new"
-                    className="group flex items-start gap-3 rounded-xl border border-hairline bg-surface px-3.5 py-3 text-left outline-none transition-colors duration-150 ease-out hover:border-hairline-strong hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+                    className="group flex items-start gap-3 glass-panel rounded-2xl px-4 py-3 text-left outline-none transition-[transform,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:shadow-float focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none motion-reduce:hover:translate-y-0 md:py-3.5"
                   >
-                    <span className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-lg bg-accent-soft text-accent-link">
-                      <NotebookPen className="size-4" aria-hidden />
+                    <span className="mt-0.5 grid size-9 shrink-0 place-items-center rounded-xl bg-accent text-accent-on ring-1 ring-black/10 dark:ring-white/10">
+                      <NotebookPen className="size-[18px]" aria-hidden />
                     </span>
                     <span className="min-w-0">
-                      <span className="block text-sm font-medium text-fg-primary">Buat Catatan Cepat</span>
+                      <span className="block text-sm font-bold text-fg-primary">Buat Catatan Cepat</span>
                       <span className="mt-0.5 block text-[12px] leading-snug text-fg-muted">
                         Tulis dan simpan catatan Markdown.
                       </span>
@@ -864,13 +878,13 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
 
                   <Link
                     href="/kuis"
-                    className="group flex items-start gap-3 rounded-xl border border-hairline bg-surface px-3.5 py-3 text-left outline-none transition-colors duration-150 ease-out hover:border-hairline-strong hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+                    className="group flex items-start gap-3 glass-panel rounded-2xl px-4 py-3 text-left outline-none transition-[transform,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:shadow-float focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none motion-reduce:hover:translate-y-0 md:py-3.5"
                   >
-                    <span className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-lg bg-mid-bg text-mid-fg">
-                      <ListChecks className="size-4" aria-hidden />
+                    <span className="mt-0.5 grid size-9 shrink-0 place-items-center rounded-xl bg-warn-bg text-warn-fg ring-1 ring-black/10 dark:ring-white/10">
+                      <ListChecks className="size-[18px]" aria-hidden />
                     </span>
                     <span className="min-w-0">
-                      <span className="block text-sm font-medium text-fg-primary">Uji Pemahaman</span>
+                      <span className="block text-sm font-bold text-fg-primary">Uji Pemahaman</span>
                       <span className="mt-0.5 block text-[12px] leading-snug text-fg-muted">
                         Latihan dan try-out berskor.
                       </span>
@@ -882,20 +896,20 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
                     onClick={() => sendMessage(SUGGESTIONS[0])}
                     disabled={!hasKey || streaming}
                     className={cn(
-                      "group flex items-start gap-3 rounded-xl border border-hairline bg-surface px-3.5 py-3 text-left outline-none transition-colors duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
+                      "group flex items-start gap-3 glass-panel rounded-2xl px-4 py-3 text-left outline-none transition-[transform,box-shadow] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none md:py-3.5",
                       hasKey
-                        ? "hover:border-hairline-strong hover:bg-surface-raised"
+                        ? "hover:-translate-y-0.5 hover:shadow-float motion-reduce:hover:translate-y-0"
                         : "cursor-not-allowed opacity-70",
                     )}
                   >
-                    <span className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-lg bg-surface-raised text-fg-muted">
-                      <Sparkles className="size-4" aria-hidden />
+                    <span className="mt-0.5 grid size-9 shrink-0 place-items-center rounded-xl bg-ok-bg text-ok-fg ring-1 ring-black/10 dark:ring-white/10">
+                      <Sparkles className="size-[18px]" aria-hidden />
                     </span>
                     <span className="min-w-0 flex-1">
                       <span className="flex items-center gap-2">
-                        <span className="text-sm font-medium text-fg-primary">Contoh prompt AI</span>
+                        <span className="text-sm font-bold text-fg-primary">Contoh prompt AI</span>
                         {!hasKey && (
-                          <span className="rounded-sm bg-surface-raised px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-fg-subtle">
+                          <span className="rounded-full bg-surface-raised px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-fg-subtle">
                             Nonaktif
                           </span>
                         )}
@@ -908,14 +922,14 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
                 </div>
 
                 {hasKey && (
-                  <div className="mt-3 flex w-full flex-wrap justify-center gap-1.5">
+                  <div className="mt-3 flex w-full flex-wrap justify-center gap-1.5 md:mt-3.5">
                     {SUGGESTIONS.slice(1).map((s) => (
                       <button
                         key={s}
                         type="button"
                         onClick={() => sendMessage(s)}
                         disabled={streaming}
-                        className="inline-flex items-center gap-1.5 rounded-lg border border-hairline bg-surface px-2.5 py-1.5 text-left text-[12px] leading-snug text-fg-secondary outline-none transition-colors duration-150 hover:border-hairline-strong hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring disabled:opacity-60 motion-reduce:transition-none"
+                        className="glass-chip inline-flex items-center gap-1.5 rounded-full border border-hairline px-3 py-1.5 text-left text-[12px] leading-snug text-fg-secondary outline-none transition-colors duration-150 hover:border-bold hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring disabled:opacity-60 motion-reduce:transition-none"
                       >
                         <MessageCircle className="size-3.5 shrink-0 text-fg-muted" aria-hidden />
                         <span>{s}</span>
@@ -930,7 +944,7 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
                   if (m.role === "user") {
                     return (
                       <div key={m.id} className="flex justify-end">
-                        <div className="max-w-[88%] whitespace-pre-wrap break-words rounded-2xl rounded-br-md bg-accent-soft px-3.5 py-2.5 text-[15px] leading-relaxed text-fg-primary">
+                        <div className="max-w-[88%] whitespace-pre-wrap break-words rounded-2xl rounded-br-md border-[1.5px] border-bold bg-accent px-3.5 py-2.5 text-[15px] font-medium leading-relaxed text-accent-on shadow-pop-sm">
                           {m.content}
                         </div>
                       </div>
@@ -960,7 +974,7 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
             <button
               type="button"
               onClick={() => scrollToBottom(true)}
-              className="absolute bottom-3 left-1/2 z-10 inline-flex h-9 -translate-x-1/2 items-center gap-1.5 rounded-full border border-hairline-strong bg-surface-overlay px-3.5 text-[13px] font-medium text-fg-primary shadow-md outline-none transition-colors duration-120 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+              className="glass-strong absolute bottom-3 left-1/2 z-10 inline-flex h-9 -translate-x-1/2 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-semibold text-fg-primary outline-none transition-colors duration-120 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
             >
               <ArrowDown className="size-4" aria-hidden />
               Pesan terbaru
@@ -969,7 +983,7 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
         </div>
 
         {/* Composer */}
-        <div className="shrink-0 border-t border-hairline bg-canvas px-3 pb-2.5 pt-2.5 md:px-6">
+        <div className="glass-bar shrink-0 border-t border-hairline px-3 pb-2.5 pt-2.5 md:px-6">
           <div className="mx-auto w-full max-w-[768px] space-y-2">
             {!hasKey && (
               <NoticeBar
@@ -986,7 +1000,7 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
             )}
             <div
               className={cn(
-                "flex items-end gap-2 rounded-xl border border-border-control bg-inset p-2 transition-colors duration-150 ease-out motion-reduce:transition-none",
+                "glass-panel flex items-end gap-2 rounded-3xl p-2 transition-[border-color,box-shadow] duration-150 ease-out motion-reduce:transition-none",
                 hasKey && "focus-within:border-accent focus-within:ring-2 focus-within:ring-accent/25",
               )}
             >
@@ -1154,7 +1168,7 @@ function AssistantMessage({
 
   return (
     <div className="flex gap-2.5 sm:gap-3">
-      <span className="mt-0.5 grid size-7 shrink-0 place-items-center rounded-lg bg-accent text-accent-foreground">
+      <span className="mt-0.5 grid size-7 shrink-0 place-items-center rounded-[10px] border-[1.5px] border-bold bg-accent text-accent-on shadow-pop-sm">
         <CompassMark className="size-4" />
       </span>
       <div className="min-w-0 flex-1 pt-0.5">
@@ -1208,12 +1222,12 @@ function AssistantMessage({
 
         {ordered.length > 0 && hasContent && (
           <div className="mt-3">
-            <p className="mb-1.5 text-[11px] font-semibold uppercase tracking-wider text-fg-muted">Sumber</p>
+            <p className="eyebrow mb-1.5">Sumber</p>
             <ol className="flex flex-wrap gap-1.5">
               {ordered.map(({ source, n }) => {
                 const external = source.t === "w" && typeof source.href === "string" && /^https?:\/\//i.test(source.href);
                 const chipClass =
-                  "inline-flex max-w-full items-center gap-1.5 rounded-full border border-hairline bg-surface px-2.5 py-1 text-[12px] font-medium text-fg-primary transition-colors duration-120 hover:border-hairline-strong hover:bg-surface-raised motion-reduce:transition-none";
+                  "glass-chip inline-flex max-w-full items-center gap-1.5 rounded-full border border-hairline px-2.5 py-1 text-[12px] font-medium text-fg-primary transition-colors duration-120 hover:border-bold hover:bg-surface-raised motion-reduce:transition-none";
                 const inner = (
                   <>
                     <span className="grid size-4 shrink-0 place-items-center rounded-full bg-accent-soft text-[10px] font-bold leading-none text-accent-link">
@@ -1249,7 +1263,7 @@ function AssistantMessage({
               type="button"
               onClick={onCopy}
               aria-label={copied ? "Jawaban tersalin" : "Salin jawaban"}
-              className="inline-flex h-8 items-center gap-1.5 rounded-lg px-2 text-[12px] font-medium text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+              className="inline-flex h-8 items-center gap-1.5 rounded-full px-2.5 text-[12px] font-semibold text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
             >
               {copied ? <Check className="size-3.5" aria-hidden /> : <Copy className="size-3.5" aria-hidden />}
               {copied ? "Tersalin" : "Salin"}
@@ -1259,7 +1273,7 @@ function AssistantMessage({
                 type="button"
                 onClick={onRegenerate}
                 disabled={busy}
-                className="inline-flex h-8 items-center gap-1.5 rounded-lg px-2 text-[12px] font-medium text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring disabled:opacity-50 motion-reduce:transition-none"
+                className="inline-flex h-8 items-center gap-1.5 rounded-full px-2.5 text-[12px] font-semibold text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring disabled:opacity-50 motion-reduce:transition-none"
               >
                 <RotateCcw className="size-3.5" aria-hidden />
                 Ulangi jawaban

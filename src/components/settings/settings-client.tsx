@@ -282,7 +282,8 @@ export function SettingsClient({
   return (
     <div className="mx-auto flex w-full max-w-[760px] flex-1 flex-col px-4 py-6 sm:px-6 lg:px-8">
       <div className="mb-6">
-        <h1 className="text-[28px] font-semibold leading-[1.15] tracking-[-0.025em]">Pengaturan</h1>
+        <p className="eyebrow mb-2">Pengaturan // Akun &amp; Tampilan</p>
+        <h1 className="font-display text-[32px] font-extrabold uppercase leading-[1.0] tracking-[-0.035em] md:text-[36px]">Pengaturan</h1>
         <p className="mt-1 text-sm text-fg-muted">Tampilan, akun, dan kendali atas datamu.</p>
       </div>
 
@@ -292,7 +293,7 @@ export function SettingsClient({
           <div id="grp-tampilan">
             <GroupLabel>Tampilan</GroupLabel>
           </div>
-          <div className="rounded-xl border border-hairline bg-surface">
+          <div className="glass-panel rounded-2xl">
             <SettingsRow
               title="Tema antarmuka"
               description="Pilih tema terang, gelap, atau ikuti pengaturan perangkat. Preferensi tersimpan di perangkat ini."
@@ -307,7 +308,7 @@ export function SettingsClient({
           <div id="grp-akun">
             <GroupLabel>Akun</GroupLabel>
           </div>
-          <div className="divide-y divide-hairline rounded-xl border border-hairline bg-surface">
+          <div className="divide-y divide-hairline glass-panel rounded-2xl">
             <div className="px-5 py-4">
               <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <div className="min-w-0">
@@ -418,7 +419,7 @@ export function SettingsClient({
           <div id="grp-data">
             <GroupLabel>Data &amp; privasi</GroupLabel>
           </div>
-          <div className="divide-y divide-hairline rounded-xl border border-hairline bg-surface">
+          <div className="divide-y divide-hairline glass-panel rounded-2xl">
             <div className="flex flex-col gap-4 px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
               <div className="min-w-0">
                 <p className="flex items-center gap-2 text-sm font-medium text-fg-primary">
@@ -491,7 +492,7 @@ export function SettingsClient({
           <div id="grp-aplikasi">
             <GroupLabel>Aplikasi</GroupLabel>
           </div>
-          <div className="divide-y divide-hairline rounded-xl border border-hairline bg-surface">
+          <div className="divide-y divide-hairline glass-panel rounded-2xl">
             <SettingsRow
               title={
                 <span className="inline-flex items-center gap-2">

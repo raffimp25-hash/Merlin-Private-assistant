@@ -183,7 +183,8 @@ export function SearchClient() {
   return (
     <div className="flex flex-1 flex-col">
       <div className="mb-4">
-        <h1 className="text-[28px] font-semibold leading-[1.15] tracking-[-0.025em]">Cari</h1>
+        <p className="eyebrow mb-2">Cari // Semua Sumber</p>
+        <h1 className="font-display text-[32px] font-extrabold uppercase leading-[1.0] tracking-[-0.035em] md:text-[36px]">Cari</h1>
         <p className="mt-1 text-sm text-fg-muted">Cari di catatan pribadimu dan Pustaka sekaligus.</p>
       </div>
 
@@ -210,7 +211,7 @@ export function SearchClient() {
                 inputRef.current?.focus();
               }}
               aria-label="Hapus pencarian"
-              className="absolute right-0.5 top-1/2 inline-flex size-10 -translate-y-1/2 items-center justify-center rounded-lg text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+              className="absolute right-0.5 top-1/2 inline-flex size-10 -translate-y-1/2 items-center justify-center rounded-full text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
             >
               <X className="size-4" aria-hidden />
             </button>
@@ -234,7 +235,7 @@ export function SearchClient() {
       </div>
 
       {!hasQuery && (
-        <div className="rounded-xl border border-hairline bg-surface p-6 sm:p-7">
+        <div className="glass-panel rounded-2xl p-6 sm:p-7">
           <h2 className="text-[16px] font-semibold tracking-[-0.01em]">Mulai mencari</h2>
           <p className="mt-1.5 max-w-prose text-sm leading-relaxed text-fg-muted">
             Pencarian menggabungkan kata kunci, kemiripan judul, dan makna kalimat, jadi kamu bisa
@@ -246,7 +247,7 @@ export function SearchClient() {
                 key={s}
                 type="button"
                 onClick={() => setQ(s)}
-                className="h-8 rounded-lg border border-hairline bg-surface px-3 text-[13px] text-fg-primary outline-none transition-colors duration-120 hover:border-hairline-strong hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+                className="h-8 rounded-full border border-hairline bg-surface px-3 text-[13px] font-medium text-fg-primary outline-none transition-colors duration-120 hover:border-bold hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
               >
                 {s}
               </button>
@@ -256,13 +257,13 @@ export function SearchClient() {
       )}
 
       {hasQuery && error && (
-        <div className="rounded-xl border border-hairline bg-surface p-5">
+        <div className="glass-panel rounded-2xl p-5">
           <p role="alert" className="text-sm text-fg-primary">{error}</p>
         </div>
       )}
 
       {hasQuery && !error && results === null && loading && (
-        <div className="overflow-hidden rounded-xl border border-hairline bg-surface" aria-busy="true">
+        <div className="overflow-hidden glass-panel rounded-2xl" aria-busy="true">
           {[0, 1, 2].map((i) => (
             <div key={i} className="border-b border-hairline px-5 py-4 last:border-b-0">
               <Skeleton className="mb-2 h-4 w-2/5" />
@@ -273,7 +274,7 @@ export function SearchClient() {
       )}
 
       {hasQuery && !error && results !== null && results.length === 0 && !loading && (
-        <div className="rounded-xl border border-hairline bg-surface px-5 py-12 text-center">
+        <div className="glass-panel rounded-2xl px-5 py-12 text-center">
           <div className="mx-auto mb-3 grid size-11 place-items-center rounded-xl bg-surface-raised text-fg-muted">
             <Search className="size-5" aria-hidden />
           </div>
@@ -299,7 +300,7 @@ export function SearchClient() {
                 Data pribadi
                 <span className="font-normal normal-case tracking-normal tabular-nums">({personal.length})</span>
               </h2>
-              <ul className="divide-y divide-hairline overflow-hidden rounded-xl border border-hairline bg-surface">{personal.map(renderItem)}</ul>
+              <ul className="divide-y divide-hairline overflow-hidden glass-panel rounded-2xl">{personal.map(renderItem)}</ul>
             </section>
           )}
           {library.length > 0 && (
@@ -309,7 +310,7 @@ export function SearchClient() {
                 Pustaka
                 <span className="font-normal normal-case tracking-normal tabular-nums">({library.length})</span>
               </h2>
-              <ul className="divide-y divide-hairline overflow-hidden rounded-xl border border-hairline bg-surface">{library.map(renderItem)}</ul>
+              <ul className="divide-y divide-hairline overflow-hidden glass-panel rounded-2xl">{library.map(renderItem)}</ul>
             </section>
           )}
           <p className="pb-2 text-center text-[12px] text-fg-subtle">

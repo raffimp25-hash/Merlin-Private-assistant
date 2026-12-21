@@ -153,14 +153,15 @@ export function KuisClient({
   return (
     <div className="mx-auto flex w-full max-w-[1120px] flex-1 flex-col px-4 py-6 sm:px-6 lg:px-8">
       <div>
-        <h1 className="text-[28px] font-semibold leading-[1.15] tracking-[-0.025em]">Kuis</h1>
+        <p className="eyebrow mb-2">Kuis // Latihan &amp; Try-out</p>
+        <h1 className="font-display text-[32px] font-extrabold uppercase leading-[1.0] tracking-[-0.035em] md:text-[36px]">Kuis</h1>
         <p className="mt-1 max-w-2xl text-sm text-fg-muted">
           Latihan dan try-out berskor dari bank soal Pustaka. Jawaban tersimpan otomatis, waktu dihitung server.
         </p>
       </div>
 
       {noBank ? (
-        <div className="mt-6 rounded-xl border border-hairline bg-surface px-5 py-12 text-center">
+        <div className="mt-6 glass-panel rounded-2xl px-5 py-12 text-center">
           <div className="mx-auto mb-3 grid size-11 place-items-center rounded-xl bg-surface-raised text-fg-muted">
             <ListChecks className="size-5" aria-hidden />
           </div>
@@ -295,7 +296,7 @@ export function KuisClient({
 
           {/* Right: stats strip + history */}
           <section aria-labelledby="riwayat-kuis" className="min-w-0 space-y-4 lg:col-span-5">
-            <div className="grid grid-cols-3 divide-x divide-hairline rounded-xl border border-hairline bg-surface">
+            <div className="grid grid-cols-3 divide-x divide-hairline glass-panel rounded-2xl">
               <StatCell label="Total Sesi" value={formatNumberId(stats.total)} />
               <StatCell label="Rata-rata" value={stats.avg == null ? "—" : formatNumberId(stats.avg)} />
               <StatCell label="Skor Terbaik" value={stats.best == null ? "—" : formatNumberId(stats.best)} />
@@ -307,7 +308,7 @@ export function KuisClient({
               </h2>
 
               {sortedAttempts.length === 0 ? (
-                <div className="rounded-xl border border-hairline bg-surface px-5 py-10 text-center">
+                <div className="glass-panel rounded-2xl px-5 py-10 text-center">
                   <div className="mx-auto mb-3 grid size-11 place-items-center rounded-xl bg-surface-raised text-fg-muted">
                     <ClipboardList className="size-5" aria-hidden />
                   </div>
@@ -317,7 +318,7 @@ export function KuisClient({
                   </p>
                 </div>
               ) : (
-                <div className="overflow-hidden rounded-xl border border-hairline bg-surface">
+                <div className="overflow-hidden glass-panel rounded-2xl">
                   {sortedAttempts.map((a, idx) => {
                     const inProgress = a.status === "in_progress";
                     const isLast = idx === sortedAttempts.length - 1;
@@ -390,7 +391,7 @@ export function KuisClient({
 function StatCell({ label, value }: { label: string; value: string }) {
   return (
     <div className="px-3 py-3.5 text-center sm:px-4">
-      <div className="text-[22px] font-semibold leading-tight tracking-[-0.02em] tabular-nums text-fg-primary">{value}</div>
+      <div className="font-display text-[22px] font-extrabold leading-[1.1] tracking-[-0.025em] tabular-nums text-fg-primary">{value}</div>
       <div className="mt-0.5 text-[12px] text-fg-muted">{label}</div>
     </div>
   );

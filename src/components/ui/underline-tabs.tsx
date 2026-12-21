@@ -41,16 +41,16 @@ export function UnderlineTabs<T extends string>({
             aria-selected={active}
             onClick={() => onChange(opt.value)}
             className={cn(
-              "relative inline-flex h-10 shrink-0 items-center gap-1.5 whitespace-nowrap px-3 text-sm font-medium outline-none transition-colors duration-150 ease-out hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring motion-reduce:transition-none",
+              "relative inline-flex h-10 shrink-0 items-center gap-1.5 whitespace-nowrap px-3 text-sm font-semibold outline-none transition-colors duration-150 ease-out hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring motion-reduce:transition-none",
               active ? "text-fg-primary" : "text-fg-muted",
             )}
           >
             {opt.label}
             {opt.count != null ? (
-              <span className="text-[12px] font-normal tabular-nums text-fg-subtle">{opt.count}</span>
+              <span className={cn("rounded-full px-1.5 text-[11px] font-semibold tabular-nums", active ? "bg-accent-soft text-accent-link" : "text-fg-subtle")}>{opt.count}</span>
             ) : null}
             {active ? (
-              <span aria-hidden className="absolute inset-x-2 -bottom-px h-0.5 rounded-full bg-accent" />
+              <span aria-hidden className="absolute inset-x-2 -bottom-px h-[3px] rounded-full bg-accent" />
             ) : null}
           </button>
         );

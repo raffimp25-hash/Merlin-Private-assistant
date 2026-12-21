@@ -13,7 +13,7 @@ export default function OfflinePage() {
             <span className="text-[15px] font-semibold tracking-[-0.02em]">{APP_NAME.slice(0, 1)}</span>
           </span>
           <div>
-            <h1 className="text-[22px] font-semibold leading-tight tracking-[-0.02em]">Kamu sedang offline</h1>
+            <h1 className="font-display text-[24px] font-extrabold leading-[1.1] tracking-[-0.025em]">Kamu sedang offline</h1>
             <p className="mt-1 text-sm leading-relaxed text-fg-muted">
               Halaman ini tidak bisa dimuat tanpa koneksi internet. Materi Pustaka yang sudah kamu simpan tetap
               tersedia di bawah ini; halaman lain akan terbuka lagi setelah koneksi kembali.

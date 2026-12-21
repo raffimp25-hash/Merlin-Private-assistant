@@ -167,14 +167,20 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
   }, [pathname]);
 
   return (
-    <div className="min-h-dvh bg-canvas text-fg-primary">
-      {/* Desktop sidebar ≥1024px — the single owner of the right hairline border */}
-      <aside className="fixed inset-y-0 left-0 z-30 hidden w-[248px] flex-col border-r border-hairline bg-chrome lg:flex">
+    <div className="relative min-h-dvh bg-transparent text-fg-primary">
+      {/* Signature rainbow rule (sky → yellow → pink → teal) pinned above the chrome */}
+      <div aria-hidden className="rainbow-line pointer-events-none fixed inset-x-0 top-0 z-[60] h-[3px]" />
+
+      {/* Desktop sidebar ≥1024px — frosted chrome bar, the single owner of the right hairline border */}
+      <aside className="glass-bar fixed inset-y-0 left-0 z-30 hidden w-[248px] flex-col border-r border-hairline lg:flex">
         <Link href="/" className="flex h-14 items-center gap-2.5 px-5 outline-none focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring">
-          <span className="grid size-7 place-items-center rounded-lg bg-accent text-accent-on">
-            <CompassMark className="size-4" />
+          <span className="grid size-8 place-items-center rounded-xl border-[1.5px] border-bold bg-accent text-accent-on shadow-pop-sm">
+            <CompassMark className="size-[18px]" />
           </span>
-          <span className="text-[16px] font-semibold tracking-[-0.02em]">{APP_NAME}</span>
+          <span className="font-display text-[19px] font-extrabold uppercase leading-none tracking-[-0.03em]">
+            {APP_NAME}
+            <span className="text-accent-link">_</span>
+          </span>
         </Link>
         <nav aria-label="Navigasi utama" className="flex-1 px-3 py-2">
           <div className="space-y-0.5">
@@ -196,7 +202,7 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
           <div className="flex items-center gap-2.5 px-1">
             <span
               aria-hidden
-              className="grid size-7 shrink-0 place-items-center rounded-full bg-surface-raised text-[11px] font-semibold text-fg-secondary"
+              className="grid size-7 shrink-0 place-items-center rounded-full border-[1.5px] border-bold bg-accent text-[11px] font-bold text-accent-on"
             >
               {initials}
             </span>
@@ -210,7 +216,7 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
               aria-label="Keluar"
               aria-busy={loggingOut}
               title="Keluar"
-              className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-fg-muted outline-none transition-colors duration-150 hover:bg-surface-raised hover:text-danger-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring disabled:opacity-55"
+              className="inline-flex size-8 shrink-0 items-center justify-center rounded-full text-fg-muted outline-none transition-colors duration-150 hover:bg-surface-raised hover:text-danger-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring disabled:opacity-55"
             >
               <LogOut className="size-4" aria-hidden />
             </button>
@@ -221,22 +227,22 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
       <div className="flex min-h-dvh flex-col lg:pl-[248px]">
         {/* Topbar: hamburger (<lg) + command trigger + offline status + quick theme */}
         {!(fullScreen && pathname !== "/") && (
-          <header className="sticky top-0 z-30 border-b border-hairline bg-chrome/85 pt-safe backdrop-blur-md lg:pt-0">
+          <header className="glass-bar sticky top-0 z-30 border-b border-hairline pt-safe lg:pt-0">
             <div className="flex h-14 items-center justify-between gap-2 px-4 lg:px-6">
               <div className="flex min-w-0 items-center gap-2">
                 <button
                   type="button"
                   onClick={() => setDrawerOpen(true)}
                   aria-label="Buka menu navigasi"
-                  className="inline-flex size-10 items-center justify-center rounded-lg text-fg-secondary outline-none hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring lg:hidden"
+                  className="inline-flex size-10 items-center justify-center rounded-full text-fg-secondary outline-none hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring lg:hidden"
                 >
                   <Menu className="size-5" aria-hidden />
                 </button>
                 <Link href="/" className="flex items-center gap-2 lg:hidden">
-                  <span className="grid size-7 place-items-center rounded-lg bg-accent text-accent-on">
+                  <span className="grid size-8 place-items-center rounded-xl border-[1.5px] border-bold bg-accent text-accent-on shadow-pop-sm">
                     <CompassMark className="size-4" />
                   </span>
-                  <span className="truncate text-[15px] font-semibold tracking-[-0.02em]">{title}</span>
+                  <span className="truncate font-display text-[17px] font-extrabold tracking-[-0.02em]">{title}</span>
                 </Link>
                 <div className="hidden lg:block">
                   <CommandTriggerButton onClick={() => setPaletteOpen(true)} />
@@ -245,14 +251,14 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
                   type="button"
                   onClick={() => setPaletteOpen(true)}
                   aria-label="Cari catatan, Pustaka, atau perintah"
-                  className="inline-flex size-10 items-center justify-center rounded-lg border border-border-control bg-inset text-fg-muted outline-none hover:border-border-control-strong hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring lg:hidden"
+                  className="glass-chip inline-flex size-10 items-center justify-center rounded-full border-[1.5px] border-hairline text-fg-muted outline-none hover:border-bold hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring lg:hidden"
                 >
                   <CommandIcon />
                 </button>
               </div>
               <div className="flex items-center gap-1">
                 {!online && (
-                  <span className="inline-flex h-8 items-center gap-1.5 rounded-lg bg-notice-bg px-2.5 text-[12px] font-medium text-notice-fg">
+                  <span className="inline-flex h-8 items-center gap-1.5 rounded-full bg-notice-bg px-2.5 text-[12px] font-semibold text-notice-fg">
                     <WifiOff className="size-3.5" aria-hidden />
                     Mode luring
                   </span>
@@ -287,7 +293,7 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
       {rootTab && (
         <nav
           aria-label="Navigasi bawah"
-          className="tabbar fixed inset-x-0 bottom-0 z-30 border-t border-hairline bg-chrome/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md lg:hidden"
+          className="tabbar glass-bar fixed inset-x-0 bottom-0 z-30 border-t border-hairline pb-[env(safe-area-inset-bottom)] lg:hidden"
         >
           <div className="flex h-16 items-stretch">
             {NAV.map((item) => {
@@ -299,12 +305,12 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
                   href={item.href}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "relative flex flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-medium outline-none transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring",
-                    active ? "text-nav-active-fg" : "text-fg-muted",
+                    "relative flex flex-1 flex-col items-center justify-center gap-0.5 text-[11px] outline-none transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring",
+                    active ? "font-semibold text-accent-link" : "font-medium text-fg-muted",
                   )}
                 >
-                  {active && <span className="absolute top-0 h-[2px] w-8 rounded-full bg-accent" aria-hidden />}
-                  <Icon className="size-[22px]" strokeWidth={active ? 2 : 1.75} aria-hidden />
+                  {active && <span className="absolute top-0 h-[3px] w-9 rounded-b-full bg-accent" aria-hidden />}
+                  <Icon className="size-[22px]" strokeWidth={active ? 2.25 : 1.75} aria-hidden />
                   <span>{item.label}</span>
                 </Link>
               );
@@ -317,16 +323,19 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
       <SideDrawer open={drawerOpen} onOpenChange={setDrawerOpen} title="Navigasi">
         <div className="flex h-14 items-center justify-between border-b border-hairline px-4">
           <Link href="/" className="flex items-center gap-2.5">
-            <span className="grid size-7 place-items-center rounded-lg bg-accent text-accent-on">
+            <span className="grid size-8 place-items-center rounded-xl border-[1.5px] border-bold bg-accent text-accent-on shadow-pop-sm">
               <CompassMark className="size-4" />
             </span>
-            <span className="text-[16px] font-semibold tracking-[-0.02em]">{APP_NAME}</span>
+            <span className="font-display text-[18px] font-extrabold uppercase leading-none tracking-[-0.03em]">
+              {APP_NAME}
+              <span className="text-accent-link">_</span>
+            </span>
           </Link>
           <button
             type="button"
             onClick={() => setDrawerOpen(false)}
             aria-label="Tutup menu"
-            className="inline-flex size-10 items-center justify-center rounded-lg text-fg-muted hover:bg-surface-raised hover:text-fg-primary"
+            className="inline-flex size-10 items-center justify-center rounded-full text-fg-muted hover:bg-surface-raised hover:text-fg-primary"
           >
             <X className="size-5" aria-hidden />
           </button>
@@ -355,7 +364,7 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
         </nav>
         <div className="border-t border-hairline p-4">
           <div className="mb-3 flex items-center gap-2.5">
-            <span className="grid size-8 shrink-0 place-items-center rounded-full bg-surface-raised text-[11px] font-semibold text-fg-secondary">
+            <span className="grid size-8 shrink-0 place-items-center rounded-full border-[1.5px] border-bold bg-accent text-[11px] font-bold text-accent-on">
               {initials}
             </span>
             <span className="min-w-0 flex-1 truncate text-[13px] text-fg-muted" title={userEmail}>
@@ -363,15 +372,15 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
             </span>
           </div>
           <div className="mb-3">
-            <p className="mb-1.5 px-1 text-[12px] font-medium text-fg-muted">Tema</p>
-            <ThemeSegmented />
+            <p className="eyebrow mb-1.5 px-1">Tema</p>
+            <ThemeSegmented compact />
           </div>
           <button
             type="button"
             onClick={logout}
             disabled={loggingOut}
             aria-busy={loggingOut}
-            className="flex h-11 w-full items-center gap-3 rounded-lg px-3 text-sm font-medium text-danger-fg hover:bg-danger-bg disabled:opacity-55"
+            className="flex h-11 w-full items-center gap-3 rounded-full px-3 text-sm font-semibold text-danger-fg hover:bg-danger-bg disabled:opacity-55"
           >
             <LogOut className="size-[18px]" aria-hidden />
             Keluar
@@ -385,19 +394,19 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
           <Link
             href="/pengaturan"
             onClick={() => setAccountOpen(false)}
-            className="flex h-12 items-center gap-3 rounded-lg px-3 text-sm font-medium hover:bg-surface-raised"
+            className="flex h-12 items-center gap-3 rounded-full px-3 text-sm font-semibold hover:bg-surface-raised"
           >
             <Settings className="size-[18px] text-fg-muted" aria-hidden />
             Pengaturan
           </Link>
-          <div className="rounded-xl border border-hairline p-3">
-            <p className="mb-2 text-[13px] font-medium text-fg-muted">Tema</p>
+          <div className="glass-panel rounded-2xl p-3">
+            <p className="eyebrow mb-2">Tema</p>
             <ThemeSegmented />
           </div>
           <button
             type="button"
             onClick={logout}
-            className="flex h-12 w-full items-center gap-3 rounded-lg px-3 text-sm font-medium text-danger-fg hover:bg-danger-bg"
+            className="flex h-12 w-full items-center gap-3 rounded-full px-3 text-sm font-semibold text-danger-fg hover:bg-danger-bg"
           >
             <LogOut className="size-[18px]" aria-hidden />
             Keluar
@@ -440,15 +449,14 @@ function SidebarLink({
       aria-current={active ? "page" : undefined}
       onClick={onNavigate}
       className={cn(
-        "relative flex items-center gap-2.5 rounded-lg px-3 text-[13.5px] font-medium outline-none transition-colors duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring motion-reduce:transition-none",
+        "relative flex items-center gap-2.5 rounded-full border-[1.5px] px-3 text-[13.5px] font-medium outline-none transition-[background-color,border-color,color,box-shadow] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring motion-reduce:transition-none",
         touch ? "h-11" : "h-9",
         active
-          ? "bg-nav-active-bg text-nav-active-fg"
-          : "text-fg-muted hover:bg-surface-raised hover:text-fg-primary",
+          ? "border-bold bg-accent font-semibold text-accent-on shadow-pop-sm"
+          : "border-transparent text-fg-muted hover:bg-surface-raised hover:text-fg-primary",
       )}
     >
-      {active && <span aria-hidden className="absolute inset-y-1.5 left-0 w-[3px] rounded-r-full bg-accent" />}
-      <Icon className="size-[18px] shrink-0" strokeWidth={active ? 2 : 1.75} aria-hidden />
+      <Icon className="size-[18px] shrink-0" strokeWidth={active ? 2.25 : 1.75} aria-hidden />
       {label}
     </Link>
   );
@@ -459,7 +467,7 @@ export function CompassMark({ className }: { className?: string }) {
     <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
       <path d="M12 2.5 15.2 12 12 21.5 8.8 12 12 2.5Z" fill="currentColor" />
       <path d="M21.5 12 12 15.2 2.5 12 12 8.8 21.5 12Z" fill="currentColor" opacity="0.55" />
-      <circle cx="12" cy="12" r="2" fill="var(--pandu-bg-chrome)" />
+      <circle cx="12" cy="12" r="2" fill="var(--pandu-bg-canvas)" />
     </svg>
   );
 }

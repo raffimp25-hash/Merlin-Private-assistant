@@ -127,11 +127,11 @@ export function CommandTriggerButton({ onClick }: { onClick: () => void }) {
     <button
       type="button"
       onClick={onClick}
-      className="inline-flex h-9 w-full max-w-[360px] items-center gap-2 rounded-lg border border-border-control bg-inset px-3 text-[13px] text-fg-placeholder outline-none transition-colors duration-150 ease-out hover:border-border-control-strong hover:text-fg-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+      className="glass-chip inline-flex h-9 w-full max-w-[360px] items-center gap-2 rounded-full border-[1.5px] border-hairline px-3.5 text-[13px] text-fg-placeholder outline-none transition-colors duration-150 ease-out hover:border-bold hover:text-fg-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
     >
       <Search className="size-4 shrink-0" aria-hidden />
       <span className="flex-1 truncate text-left">Cari catatan, Pustaka, atau perintah...</span>
-      <kbd className="inline-flex h-5 shrink-0 items-center rounded-sm border border-hairline-strong bg-surface-raised px-1.5 font-mono text-[11px] leading-none text-fg-muted">
+      <kbd className="inline-flex h-5 shrink-0 items-center rounded-full border border-hairline-strong bg-surface px-2 font-mono text-[10.5px] font-semibold leading-none text-fg-muted">
         {isMac ? "⌘K" : "Ctrl K"}
       </kbd>
     </button>
@@ -315,7 +315,7 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
         title="Command palette"
         hideTitle
         hideClose
-        className="top-[15vh] max-w-[600px] translate-y-0 gap-0 overflow-hidden rounded-2xl border-hairline-strong bg-surface-overlay p-0"
+        className="glass-strong top-[15vh] max-w-[600px] translate-y-0 gap-0 overflow-hidden rounded-3xl p-0"
       >
         <div className="flex items-center gap-2.5 border-b border-hairline px-4">
           <Search className="size-4 shrink-0 text-fg-muted" aria-hidden />

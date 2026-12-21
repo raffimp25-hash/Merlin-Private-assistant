@@ -5,13 +5,19 @@ import { Toaster } from "sonner";
 import { APP_DESCRIPTION, APP_NAME } from "@/lib/app-config";
 import { ClientEffects } from "@/components/client-effects";
 
-// Self-hosted variable fonts (latin subset): Inter Variable for UI, JetBrains Mono for keycaps/code.
+// Self-hosted variable fonts (latin subset):
+// Manrope for UI, Bricolage Grotesque for bold display headings, JetBrains Mono for keycaps/code.
 const sans = localFont({
-  src: [{ path: "./fonts/InterVariable-latin.woff2", weight: "100 900", style: "normal" }],
+  src: [{ path: "./fonts/Manrope-latin.woff2", weight: "200 800", style: "normal" }],
   variable: "--font-sans",
   display: "swap",
-  fallback: ["Inter Variable", "Inter", "ui-sans-serif", "system-ui", "sans-serif"],
-  declarations: [{ prop: "font-feature-settings", value: "'cv02', 'cv03', 'cv04'" }],
+  fallback: ["Manrope", "ui-sans-serif", "system-ui", "sans-serif"],
+});
+const display = localFont({
+  src: [{ path: "./fonts/BricolageGrotesque-latin.woff2", weight: "200 800", style: "normal" }],
+  variable: "--font-display",
+  display: "swap",
+  fallback: ["Bricolage Grotesque", "Manrope", "ui-sans-serif", "system-ui", "sans-serif"],
 });
 const mono = localFont({
   src: [{ path: "./fonts/JetBrainsMono-latin.woff2", weight: "100 800", style: "normal" }],
@@ -42,8 +48,8 @@ export const metadata: Metadata = {
   },
 };
 
-const LIGHT_BG = "#F7F8FA";
-const DARK_BG = "#090A0D";
+const LIGHT_BG = "#F4F1EA";
+const DARK_BG = "#0A0A0C";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -61,7 +67,7 @@ const themeScript = `(function(){try{var t=localStorage.getItem('pandu:theme');i
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" suppressHydrationWarning className={`${sans.variable} ${mono.variable}`}>
+    <html lang="id" suppressHydrationWarning className={`${sans.variable} ${display.variable} ${mono.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
@@ -72,10 +78,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           position="top-center"
           toastOptions={{
             style: {
-              background: "var(--pandu-bg-surface-overlay)",
+              background: "var(--pandu-glass-bg-strong)",
               color: "var(--pandu-text-primary)",
-              border: "1px solid var(--pandu-border-strong)",
-              borderRadius: "12px",
+              border: "1px solid var(--pandu-glass-border)",
+              borderRadius: "16px",
+              backdropFilter: "blur(18px) saturate(150%)",
+              boxShadow: "var(--pandu-glass-shadow)",
             },
           }}
         />

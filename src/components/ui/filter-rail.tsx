@@ -65,10 +65,10 @@ export function FilterRail({ options, value, onChange, ariaLabel, className }: F
               aria-pressed={active}
               onClick={() => onChange(opt.value)}
               className={cn(
-                "inline-flex h-8 shrink-0 items-center whitespace-nowrap rounded-full px-3 text-[13px] font-medium outline-none transition-colors duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
+                "inline-flex h-8 shrink-0 items-center whitespace-nowrap rounded-full border-[1.5px] px-3 text-[13px] font-medium outline-none transition-[background-color,border-color,color,box-shadow,transform] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
                 active
-                  ? "bg-accent-soft text-accent-link"
-                  : "text-fg-muted hover:bg-surface-raised hover:text-fg-primary",
+                  ? "border-bold bg-accent font-semibold text-accent-on shadow-pop-sm"
+                  : "border-hairline bg-surface text-fg-secondary backdrop-blur-sm hover:border-bold hover:text-fg-primary",
               )}
             >
               {opt.label}

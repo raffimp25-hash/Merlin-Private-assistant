@@ -312,8 +312,9 @@ export function DataClient() {
       {/* Header: title + counter left, single primary CTA right */}
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
+          <p className="eyebrow mb-2">Data // Catatan Pribadi</p>
           <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <h1 className="text-[28px] font-semibold leading-[1.15] tracking-[-0.025em]">Data</h1>
+            <h1 className="font-display text-[32px] font-extrabold uppercase leading-[1.0] tracking-[-0.035em] md:text-[36px]">Data</h1>
             {!loading && (
               <span className="text-[13px] tabular-nums text-fg-muted" role="status" aria-live="polite">
                 {formatNumberId(count)}
@@ -363,7 +364,7 @@ export function DataClient() {
                     searchRef.current?.focus();
                   }}
                   aria-label="Hapus saringan"
-                  className="absolute right-1 top-1/2 inline-flex size-7 -translate-y-1/2 items-center justify-center rounded-md text-fg-muted hover:bg-surface-raised hover:text-fg-primary"
+                  className="absolute right-1 top-1/2 inline-flex size-7 -translate-y-1/2 items-center justify-center rounded-full text-fg-muted hover:bg-surface-raised hover:text-fg-primary"
                 >
                   <X className="size-4" aria-hidden />
                 </button>
@@ -401,7 +402,7 @@ export function DataClient() {
 
       {/* Loading skeleton */}
       {loading && (
-        <div className="mt-4 overflow-hidden rounded-xl border border-hairline bg-surface" aria-busy="true" aria-label="Memuat data">
+        <div className="mt-4 overflow-hidden glass-panel rounded-2xl" aria-busy="true" aria-label="Memuat data">
           {[0, 1, 2, 3].map((i) => (
             <div key={i} className="flex items-start gap-3.5 border-b border-hairline px-5 py-4 last:border-b-0">
               <SkeletonBox className="size-8 shrink-0 rounded-lg" />
@@ -417,7 +418,7 @@ export function DataClient() {
       )}
 
       {!loading && error && items && items.length === 0 && (
-        <div className="mt-4 rounded-xl border border-hairline bg-surface p-6 text-center">
+        <div className="mt-4 glass-panel rounded-2xl p-6 text-center">
           <p className="text-sm text-fg-primary">{error}</p>
           <Button variant="outline" size="sm" className="mt-3" onClick={() => load()}>
             <RotateCcw aria-hidden />
@@ -428,7 +429,7 @@ export function DataClient() {
 
       {/* Empty states */}
       {!loading && isEmpty && !error && (
-        <div className="mt-4 flex flex-col items-center rounded-xl border border-hairline bg-surface px-5 py-14 text-center">
+        <div className="mt-4 flex flex-col items-center glass-panel rounded-2xl px-5 py-14 text-center">
           {noFilters ? (
             <>
               <div className="mb-3 grid size-11 place-items-center rounded-xl bg-surface-raised text-fg-muted">
@@ -485,7 +486,7 @@ export function DataClient() {
             role="list"
             aria-label={archived ? "Daftar arsip" : "Daftar data"}
             className={cn(
-              "mt-4 overflow-visible rounded-xl border border-hairline bg-surface", // groups rows; menu popover needs to escape overflow
+              "mt-4 overflow-visible glass-panel rounded-2xl", // groups rows; menu popover needs to escape overflow
             )}
           >
             {items.map((e, idx) => {
@@ -551,7 +552,7 @@ export function DataClient() {
                         onClick={() => void restoreFromArchive(e)}
                         aria-label={`Pulihkan ${displayTitle(e)}`}
                         title="Pulihkan"
-                        className="inline-flex size-11 items-center justify-center rounded-lg text-fg-muted outline-none transition-colors duration-150 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring md:size-9"
+                        className="inline-flex size-11 items-center justify-center rounded-full text-fg-muted outline-none transition-colors duration-150 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring md:size-9"
                       >
                         <RotateCcw className="size-4" aria-hidden />
                       </button>
@@ -561,7 +562,7 @@ export function DataClient() {
                         onClick={() => void softDelete(e)}
                         aria-label={`Arsipkan ${displayTitle(e)}`}
                         title="Arsipkan"
-                        className="inline-flex size-11 items-center justify-center rounded-lg text-fg-muted outline-none transition-[color,background-color,opacity] duration-150 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none md:size-9 md:opacity-0 md:group-hover:opacity-100 md:group-focus-within:opacity-100 md:focus-visible:opacity-100"
+                        className="inline-flex size-11 items-center justify-center rounded-full text-fg-muted outline-none transition-[color,background-color,opacity] duration-150 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none md:size-9 md:opacity-0 md:group-hover:opacity-100 md:group-focus-within:opacity-100 md:focus-visible:opacity-100"
                       >
                         <Archive className="size-4" aria-hidden />
                       </button>
@@ -579,7 +580,7 @@ export function DataClient() {
                         aria-haspopup="menu"
                         aria-expanded={menuOpen}
                         className={cn(
-                          "inline-flex size-11 items-center justify-center rounded-lg text-fg-muted outline-none transition-colors duration-150 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring md:size-9",
+                          "inline-flex size-11 items-center justify-center rounded-full text-fg-muted outline-none transition-colors duration-150 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring md:size-9",
                           menuOpen && "bg-surface-raised text-fg-primary",
                         )}
                       >
@@ -589,7 +590,7 @@ export function DataClient() {
                         <div
                           role="menu"
                           aria-label="Aksi catatan"
-                          className="absolute right-0 top-full z-30 mt-1 w-48 rounded-lg border border-hairline-strong bg-surface-overlay p-1 text-[13px] text-fg-primary shadow-lg shadow-black/10"
+                          className="absolute right-0 top-full z-30 mt-1 w-48 glass-strong rounded-2xl p-1 text-[13px] text-fg-primary shadow-lg shadow-black/10"
                         >
                           <button
                             type="button"
@@ -598,7 +599,7 @@ export function DataClient() {
                               setMenuId(null);
                               router.push(entryHref(e));
                             }}
-                            className="flex h-9 w-full items-center gap-2.5 rounded-md px-2.5 text-left hover:bg-surface-raised focus-visible:bg-surface-raised focus-visible:outline-none"
+                            className="flex h-9 w-full items-center gap-2.5 rounded-full px-2.5 text-left hover:bg-surface-raised focus-visible:bg-surface-raised focus-visible:outline-none"
                           >
                             <ExternalLink className="size-4 text-fg-muted" aria-hidden />
                             Buka
@@ -607,7 +608,7 @@ export function DataClient() {
                             type="button"
                             role="menuitem"
                             onClick={() => void copyContent(e)}
-                            className="flex h-9 w-full items-center gap-2.5 rounded-md px-2.5 text-left hover:bg-surface-raised focus-visible:bg-surface-raised focus-visible:outline-none"
+                            className="flex h-9 w-full items-center gap-2.5 rounded-full px-2.5 text-left hover:bg-surface-raised focus-visible:bg-surface-raised focus-visible:outline-none"
                           >
                             <Copy className="size-4 text-fg-muted" aria-hidden />
                             Salin isi
@@ -617,7 +618,7 @@ export function DataClient() {
                               type="button"
                               role="menuitem"
                               onClick={() => void restoreFromArchive(e)}
-                              className="flex h-9 w-full items-center gap-2.5 rounded-md px-2.5 text-left hover:bg-surface-raised focus-visible:bg-surface-raised focus-visible:outline-none"
+                              className="flex h-9 w-full items-center gap-2.5 rounded-full px-2.5 text-left hover:bg-surface-raised focus-visible:bg-surface-raised focus-visible:outline-none"
                             >
                               <RotateCcw className="size-4 text-fg-muted" aria-hidden />
                               Pulihkan
@@ -627,7 +628,7 @@ export function DataClient() {
                               type="button"
                               role="menuitem"
                               onClick={() => void softDelete(e)}
-                              className="flex h-9 w-full items-center gap-2.5 rounded-md px-2.5 text-left hover:bg-surface-raised focus-visible:bg-surface-raised focus-visible:outline-none"
+                              className="flex h-9 w-full items-center gap-2.5 rounded-full px-2.5 text-left hover:bg-surface-raised focus-visible:bg-surface-raised focus-visible:outline-none"
                             >
                               <Archive className="size-4 text-fg-muted" aria-hidden />
                               Arsipkan
@@ -642,7 +643,7 @@ export function DataClient() {
                                 setMenuId(null);
                                 setDeleteTarget(e);
                               }}
-                              className="flex h-9 w-full items-center gap-2.5 rounded-md px-2.5 text-left text-danger-fg hover:bg-danger-bg focus-visible:bg-danger-bg focus-visible:outline-none"
+                              className="flex h-9 w-full items-center gap-2.5 rounded-full px-2.5 text-left text-danger-fg hover:bg-danger-bg focus-visible:bg-danger-bg focus-visible:outline-none"
                             >
                               <Trash2 className="size-4" aria-hidden />
                               Hapus permanen
@@ -652,7 +653,7 @@ export function DataClient() {
                               type="button"
                               role="menuitem"
                               onClick={() => void softDelete(e)}
-                              className="flex h-9 w-full items-center gap-2.5 rounded-md px-2.5 text-left text-danger-fg hover:bg-danger-bg focus-visible:bg-danger-bg focus-visible:outline-none"
+                              className="flex h-9 w-full items-center gap-2.5 rounded-full px-2.5 text-left text-danger-fg hover:bg-danger-bg focus-visible:bg-danger-bg focus-visible:outline-none"
                             >
                               <Trash2 className="size-4" aria-hidden />
                               Hapus catatan

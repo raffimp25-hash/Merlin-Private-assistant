@@ -15,9 +15,9 @@ interface NoticeBarProps {
 }
 
 const TONE: Record<NonNullable<NoticeBarProps["tone"]>, string> = {
-  notice: "bg-notice-bg text-notice-fg border-amber-500/20",
-  info: "bg-info-bg text-info-fg border-sky-500/20",
-  danger: "bg-danger-bg text-danger-fg border-rose-500/20",
+  notice: "bg-notice-bg text-notice-fg border-notice-fg/30",
+  info: "bg-info-bg text-info-fg border-info-fg/30",
+  danger: "bg-danger-bg text-danger-fg border-danger-fg/30",
 };
 
 /** Compact inline notice (~40px) with an optional collapsible detail block. */
@@ -28,7 +28,7 @@ export function NoticeBar({ children, detail, tone = "notice", icon: Icon = Info
   return (
     <div
       role="status"
-      className={cn("rounded-lg border px-3 py-2 text-[13px] leading-snug", TONE[tone], className)}
+      className={cn("rounded-xl border px-3 py-2 text-[13px] leading-snug backdrop-blur-md", TONE[tone], className)}
     >
       <div className="flex items-start gap-2">
         <Icon className="mt-0.5 size-4 shrink-0" aria-hidden />

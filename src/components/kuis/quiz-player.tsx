@@ -599,7 +599,7 @@ function ActiveAttempt({
             })}
           </div>
           {optionCount === 0 && (
-            <p className="mt-4 rounded-xl border border-hairline bg-surface-raised px-3 py-2 text-[13px] text-fg-muted">
+            <p className="mt-4 rounded-2xl border border-hairline bg-surface-raised backdrop-blur-md px-3 py-2 text-[13px] text-fg-muted">
               Soal ini tidak memiliki pilihan jawaban. Lewati dan lanjut ke soal berikutnya.
             </p>
           )}
@@ -856,7 +856,7 @@ function ResultsView({
               {isPractice ? "Latihan" : "Try-out"} ·{" "}
               {attempt.category ? CATEGORY_LABEL[attempt.category] ?? attempt.category : "Semua kategori"}
             </p>
-            <h1 className="mt-1 text-[24px] font-semibold leading-tight tracking-[-0.02em] md:text-[28px]">
+            <h1 className="mt-1 font-display text-[26px] font-extrabold leading-[1.08] tracking-[-0.025em] md:text-[32px]">
               {scoreVerdictText}
             </h1>
             <dl className="mt-3 grid grid-cols-3 gap-3 text-sm">
@@ -1052,7 +1052,7 @@ function ReviewItem({
             </div>
 
             {question.explanation && question.explanation.trim() && (
-              <div className="mt-4 rounded-xl border border-hairline bg-surface-raised/50 p-3.5">
+              <div className="mt-4 rounded-2xl border border-hairline bg-surface-raised backdrop-blur-md/50 p-3.5">
                 <p className="mb-1.5 text-[12px] font-semibold uppercase tracking-wider text-fg-muted">Pembahasan</p>
                 <Markdown content={question.explanation} />
               </div>

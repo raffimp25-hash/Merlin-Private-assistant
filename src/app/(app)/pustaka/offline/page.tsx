@@ -17,7 +17,7 @@ export default function PustakaOfflinePage() {
           Pustaka
         </Link>
       </div>
-      <h1 className="text-[26px] font-semibold leading-[1.15] tracking-[-0.025em] md:text-[28px]">Pustaka offline</h1>
+      <h1 className="font-display text-[26px] font-extrabold leading-[1.05] tracking-[-0.03em] md:text-[30px]">Pustaka offline</h1>
       <p className="mb-5 mt-1 max-w-prose text-sm leading-relaxed text-fg-muted">
         Materi yang kamu simpan di perangkat ini. Tetap bisa dibaca tanpa koneksi internet, termasuk lewat
         halaman cadangan saat offline.

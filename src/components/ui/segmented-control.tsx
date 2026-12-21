@@ -58,7 +58,7 @@ export function SegmentedControl<T extends string>({
     <div
       role="radiogroup"
       aria-label={ariaLabel}
-      className={cn("grid gap-1 rounded-xl border border-hairline bg-inset p-1", className)}
+      className={cn("grid gap-1 rounded-full border-[1.5px] border-bold bg-inset p-1 backdrop-blur-md", className)}
       style={{ gridTemplateColumns: `repeat(${options.length}, minmax(0, 1fr))` }}
     >
       {options.map((opt, i) => {
@@ -77,14 +77,14 @@ export function SegmentedControl<T extends string>({
             onClick={() => onChange(opt.value)}
             onKeyDown={(e) => onKeyDown(e, i)}
             className={cn(
-              "inline-flex items-center justify-center rounded-lg border border-transparent font-medium text-fg-muted outline-none transition-[background-color,border-color,color] duration-150 ease-out hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
+              "inline-flex items-center justify-center rounded-full border-[1.5px] border-transparent font-medium text-fg-muted outline-none transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:bg-surface-raised/60 hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
               size === "sm" ? "min-h-8 px-2.5 text-[13px]" : "min-h-10 px-3 text-sm",
-              active && "border-hairline-strong bg-surface-raised text-fg-primary shadow-sm",
+              active && "border-bold bg-accent font-semibold text-accent-on shadow-pop-sm hover:bg-accent hover:text-accent-on",
               optionClassName,
             )}
           >
             {Icon && (showIconWhen === "always" || active) ? (
-              <Icon className={cn("mr-1.5 size-4 shrink-0", active && "text-accent-link")} aria-hidden />
+              <Icon className="mr-1.5 size-4 shrink-0" aria-hidden />
             ) : null}
             <span className="truncate">{opt.label}</span>
             {opt.description ? <span className="sr-only"> — {opt.description}</span> : null}

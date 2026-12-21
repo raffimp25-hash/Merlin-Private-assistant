@@ -655,7 +655,7 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
         )}
 
         {pendingDraft && (
-          <div role="status" className="flex flex-col gap-2 rounded-xl border border-hairline bg-surface-raised px-3.5 py-3 text-sm sm:flex-row sm:items-center sm:justify-between">
+          <div role="status" className="flex flex-col gap-2 rounded-2xl border border-hairline bg-surface-raised backdrop-blur-md px-3.5 py-3 text-sm sm:flex-row sm:items-center sm:justify-between">
             <p>Ada perubahan yang belum terkirim dari perangkat ini (draf lokal).</p>
             <div className="flex shrink-0 gap-2">
               <Button size="sm" variant="outline" onClick={discardPendingDraft}>
@@ -680,7 +680,11 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
             <Card className="p-4 sm:p-5">
               <div className="flex flex-col gap-4">
                 {!isBookmark && (
-                  <div role="radiogroup" aria-label="Jenis catatan" className="flex w-full max-w-xs gap-1 rounded-xl bg-surface-raised p-1">
+                  <div
+                    role="radiogroup"
+                    aria-label="Jenis catatan"
+                    className="flex w-full max-w-xs gap-1 rounded-full border-[1.5px] border-bold bg-inset p-1 backdrop-blur-md"
+                  >
                     {(["note", "journal"] as const).map((k) => (
                       <button
                         key={k}
@@ -689,8 +693,10 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
                         aria-checked={doc.kind === k}
                         onClick={() => markChanged({ kind: k })}
                         className={cn(
-                          "h-9 flex-1 rounded-[9px] text-sm font-medium transition-colors",
-                          doc.kind === k ? "bg-surface text-fg-primary shadow-sm" : "text-fg-muted hover:text-fg-primary",
+                          "h-9 flex-1 rounded-full border-[1.5px] text-sm transition-[background-color,border-color,color,box-shadow]",
+                          doc.kind === k
+                            ? "border-bold bg-accent font-semibold text-accent-on shadow-pop-sm"
+                            : "border-transparent font-medium text-fg-muted hover:text-fg-primary",
                         )}
                       >
                         {k === "note" ? "Catatan" : "Jurnal"}
@@ -777,15 +783,21 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
             {/* Content: write / preview */}
             <div className="flex min-h-0 flex-1 flex-col">
               <div className="mb-2 flex items-center justify-between gap-2">
-                <div className="inline-flex gap-1 rounded-xl bg-surface-raised p-1 lg:hidden" role="tablist" aria-label="Mode editor">
+                <div
+                  className="inline-flex gap-1 rounded-full border-[1.5px] border-bold bg-inset p-1 backdrop-blur-md lg:hidden"
+                  role="tablist"
+                  aria-label="Mode editor"
+                >
                   <button
                     type="button"
                     role="tab"
                     aria-selected={mobileView === "write"}
                     onClick={() => setMobileView("write")}
                     className={cn(
-                      "inline-flex h-9 items-center gap-1.5 rounded-[8px] px-3 text-sm font-medium",
-                      mobileView === "write" ? "bg-surface text-fg-primary shadow-sm" : "text-fg-muted",
+                      "inline-flex h-9 items-center gap-1.5 rounded-full border-[1.5px] px-3 text-sm transition-[background-color,border-color,color,box-shadow]",
+                      mobileView === "write"
+                        ? "border-bold bg-accent font-semibold text-accent-on shadow-pop-sm"
+                        : "border-transparent font-medium text-fg-muted",
                     )}
                   >
                     <PenLine className="size-4" aria-hidden />
@@ -797,8 +809,10 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
                     aria-selected={mobileView === "preview"}
                     onClick={() => setMobileView("preview")}
                     className={cn(
-                      "inline-flex h-9 items-center gap-1.5 rounded-[8px] px-3 text-sm font-medium",
-                      mobileView === "preview" ? "bg-surface text-fg-primary shadow-sm" : "text-fg-muted",
+                      "inline-flex h-9 items-center gap-1.5 rounded-full border-[1.5px] px-3 text-sm transition-[background-color,border-color,color,box-shadow]",
+                      mobileView === "preview"
+                        ? "border-bold bg-accent font-semibold text-accent-on shadow-pop-sm"
+                        : "border-transparent font-medium text-fg-muted",
                     )}
                   >
                     <Eye className="size-4" aria-hidden />
@@ -851,7 +865,7 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
 
                 {/* Preview pane */}
                 <div className={cn("min-w-0", mobileView === "preview" ? "block" : "hidden lg:block")}>
-                  <div className="min-h-[46dvh] rounded-xl border border-hairline bg-surface px-4 py-3.5 lg:min-h-[58dvh] lg:max-h-[70dvh] lg:overflow-y-auto">
+                  <div className="min-h-[46dvh] glass-panel rounded-2xl px-4 py-3.5 lg:min-h-[58dvh] lg:max-h-[70dvh] lg:overflow-y-auto">
                     {doc.title.trim() && (
                       <h2 className="mb-2 text-[20px] font-semibold tracking-[-0.02em] text-fg-primary">{doc.title.trim()}</h2>
                     )}

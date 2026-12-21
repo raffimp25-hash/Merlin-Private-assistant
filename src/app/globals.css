@@ -4,52 +4,71 @@
 
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
-/* Pandu Design System v2 — light */
+/* Pandu Design System v3 — Bold × Liquid Glass
+   Light: warm cream paper, black ink outlines, offset "pop" shadows, candy sky/yellow/pink/teal accents.
+   Dark: obsidian canvas, frosted liquid-glass panels, inner highlight borders, sky glow. */
 :root {
   color-scheme: light;
 
-  --pandu-bg-canvas: #f7f8fa;
-  --pandu-bg-chrome: #ffffff;
-  --pandu-bg-input: #ffffff;
-  --pandu-bg-surface: #ffffff;
-  --pandu-bg-surface-raised: #f1f3f7;
-  --pandu-bg-surface-overlay: #ffffff;
+  --pandu-bg-canvas: #f4f1ea;
+  --pandu-bg-chrome: rgba(244, 241, 234, 0.78);
+  --pandu-bg-input: rgba(255, 253, 248, 0.78);
+  --pandu-bg-surface: rgba(255, 253, 248, 0.66);
+  --pandu-bg-surface-raised: #eae5d9;
+  --pandu-bg-surface-overlay: rgba(255, 253, 248, 0.94);
 
-  --pandu-text-primary: #0f172a;
-  --pandu-text-secondary: #334155;
-  --pandu-text-muted: #4b5563;
-  --pandu-text-subtle: #525b6b;
-  --pandu-text-placeholder: #525b6b;
+  --pandu-text-primary: #0a0a0c;
+  --pandu-text-secondary: #27272a;
+  --pandu-text-muted: #4a4a55;
+  --pandu-text-subtle: #5b5b66;
+  --pandu-text-placeholder: #666672;
 
-  --pandu-border-hairline: rgba(15, 23, 42, 0.08);
-  --pandu-border-strong: rgba(15, 23, 42, 0.14);
-  --pandu-border-control: #858d9d;
-  --pandu-border-control-strong: #647084;
+  --pandu-border-hairline: rgba(10, 10, 12, 0.14);
+  --pandu-border-strong: rgba(10, 10, 12, 0.28);
+  --pandu-border-control: #1c1c22;
+  --pandu-border-control-strong: #0a0a0c;
+  --pandu-border-bold: #0a0a0c;
 
-  --pandu-accent: #4f46e5;
-  --pandu-accent-hover: #4338ca;
-  --pandu-accent-on: #ffffff;
-  --pandu-accent-link: #4338ca;
-  --pandu-accent-soft: rgba(79, 70, 229, 0.1);
-  --pandu-focus-ring: #4f46e5;
+  --pandu-accent: #38bdf8;
+  --pandu-accent-hover: #0ea5e9;
+  --pandu-accent-on: #06121c;
+  --pandu-accent-link: #1d4ed8;
+  --pandu-accent-soft: rgba(56, 189, 248, 0.2);
+  --pandu-focus-ring: #1d4ed8;
 
-  --pandu-nav-active-bg: rgba(79, 70, 229, 0.1);
-  --pandu-nav-active-fg: #4338ca;
+  --pandu-nav-active-bg: #38bdf8;
+  --pandu-nav-active-fg: #06121c;
 
-  --pandu-ok-bg: #d1fae5;
-  --pandu-ok-fg: #065f46;
-  --pandu-mid-bg: #dbeafe;
-  --pandu-mid-fg: #1e40af;
-  --pandu-warn-bg: #fef3c7;
-  --pandu-warn-fg: #92400e;
-  --pandu-notice-bg: #fffbeb;
-  --pandu-notice-fg: #92400e;
-  --pandu-danger-bg: #fee2e2;
-  --pandu-danger-fg: #991b1b;
-  --pandu-info-bg: #e0f2fe;
-  --pandu-info-fg: #075985;
+  --pandu-ok-bg: #a7f3d0;
+  --pandu-ok-fg: #064e3b;
+  --pandu-mid-bg: #bae6fd;
+  --pandu-mid-fg: #075985;
+  --pandu-warn-bg: #fde68a;
+  --pandu-warn-fg: #713f12;
+  --pandu-notice-bg: #fef3c7;
+  --pandu-notice-fg: #78350f;
+  --pandu-danger-bg: #ffe4e6;
+  --pandu-danger-fg: #9f1239;
+  --pandu-danger-solid: #e11d48;
+  --pandu-danger-on: #ffffff;
+  --pandu-info-bg: #bae6fd;
+  --pandu-info-fg: #0c4a6e;
 
-  /* Legacy semantic aliases mapped onto v2 tokens */
+  /* Liquid glass & bold elevation */
+  --pandu-glass-bg: rgba(255, 253, 248, 0.72);
+  --pandu-glass-bg-strong: rgba(255, 253, 248, 0.93);
+  --pandu-glass-border: #0a0a0c;
+  --pandu-glass-shadow: 4px 4px 0 0 rgba(10, 10, 12, 0.9);
+  --pandu-glass-blur: 18px;
+
+  --pandu-shadow-pop: 3px 3px 0 0 #0a0a0c;
+  --pandu-shadow-pop-sm: 2px 2px 0 0 #0a0a0c;
+  --pandu-shadow-float: 0 18px 40px -20px rgba(10, 10, 12, 0.35);
+
+  --pandu-selection-bg: #fde047;
+  --pandu-selection-fg: #0a0a0c;
+
+  /* Legacy semantic aliases mapped onto design tokens */
   --bg: var(--pandu-bg-canvas);
   --surface: var(--pandu-bg-surface);
   --surface-2: var(--pandu-bg-surface-raised);
@@ -68,66 +87,88 @@
   --warning-soft: var(--pandu-warn-bg);
   --danger: var(--pandu-danger-fg);
   --danger-soft: var(--pandu-danger-bg);
-  --scrim: rgba(0, 0, 0, 0.45);
+  --scrim: rgba(10, 10, 12, 0.5);
   --popover: var(--pandu-bg-surface-overlay);
   --popover-line: var(--pandu-border-strong);
 
   --cat-mtk: #5b21b6;
-  --cat-mtk-soft: #eee7fc;
+  --cat-mtk-soft: #e9d5ff;
   --cat-fisika: #9d174d;
-  --cat-fisika-soft: #fce4ef;
-  --cat-elektronika: #0f5f5c;
-  --cat-elektronika-soft: #d9f3f1;
+  --cat-fisika-soft: #fbcfe8;
+  --cat-elektronika: #115e59;
+  --cat-elektronika-soft: #99f6e4;
   --cat-komputer: #075985;
-  --cat-komputer-soft: #ddeffa;
+  --cat-komputer-soft: #bae6fd;
   --cat-jaringan: #3f6212;
-  --cat-jaringan-soft: #eaf3d5;
+  --cat-jaringan-soft: #d9f99d;
 }
 
-/* Pandu Design System v2 — dark elevation ladder */
+/* Pandu Design System v3 — dark obsidian + liquid glass */
 [data-theme="dark"] {
   color-scheme: dark;
 
-  --pandu-bg-canvas: #090a0d;
-  --pandu-bg-chrome: #0d0e12;
-  --pandu-bg-input: #0e1015;
-  --pandu-bg-surface: #12141a;
-  --pandu-bg-surface-raised: #181b22;
-  --pandu-bg-surface-overlay: #1e222b;
+  --pandu-bg-canvas: #0a0a0c;
+  --pandu-bg-chrome: rgba(10, 10, 12, 0.72);
+  --pandu-bg-input: rgba(255, 255, 255, 0.045);
+  --pandu-bg-surface: rgba(255, 255, 255, 0.045);
+  --pandu-bg-surface-raised: rgba(255, 255, 255, 0.08);
+  --pandu-bg-surface-overlay: rgba(20, 21, 27, 0.92);
 
-  --pandu-text-primary: #f4f5f8;
-  --pandu-text-secondary: #c8cdd8;
-  --pandu-text-muted: #949bae;
-  --pandu-text-subtle: #8a93a6;
-  --pandu-text-placeholder: #7e879c;
+  --pandu-text-primary: #f4f7fb;
+  --pandu-text-secondary: #cfd6e1;
+  --pandu-text-muted: #9aa4b5;
+  --pandu-text-subtle: #8a94a6;
+  --pandu-text-placeholder: #7e889b;
 
-  --pandu-border-hairline: rgba(255, 255, 255, 0.08);
-  --pandu-border-strong: rgba(255, 255, 255, 0.14);
-  --pandu-border-control: #5e6676;
-  --pandu-border-control-strong: #646d80;
+  --pandu-border-hairline: rgba(255, 255, 255, 0.12);
+  --pandu-border-strong: rgba(255, 255, 255, 0.22);
+  --pandu-border-control: rgba(255, 255, 255, 0.24);
+  --pandu-border-control-strong: rgba(255, 255, 255, 0.42);
+  --pandu-border-bold: rgba(255, 255, 255, 0.16);
 
-  --pandu-accent: #818cf8;
-  --pandu-accent-hover: #9aa5ff;
-  --pandu-accent-on: #090a0d;
-  --pandu-accent-link: #a5b4fc;
-  --pandu-accent-soft: rgba(99, 102, 241, 0.14);
-  --pandu-focus-ring: #818cf8;
+  --pandu-accent: #38bdf8;
+  --pandu-accent-hover: #7dd3fc;
+  --pandu-accent-on: #06121c;
+  --pandu-accent-link: #7dd3fc;
+  --pandu-accent-soft: rgba(56, 189, 248, 0.14);
+  --pandu-focus-ring: #38bdf8;
 
-  --pandu-nav-active-bg: rgba(99, 102, 241, 0.14);
-  --pandu-nav-active-fg: #e0e7ff;
+  --pandu-nav-active-bg: #38bdf8;
+  --pandu-nav-active-fg: #06121c;
 
-  --pandu-ok-bg: rgba(16, 185, 129, 0.12);
-  --pandu-ok-fg: #6ee7b7;
-  --pandu-mid-bg: rgba(59, 130, 246, 0.12);
-  --pandu-mid-fg: #93c5fd;
-  --pandu-warn-bg: rgba(245, 158, 11, 0.12);
-  --pandu-warn-fg: #fbbf24;
-  --pandu-notice-bg: rgba(245, 158, 11, 0.1);
-  --pandu-notice-fg: #fcd34d;
-  --pandu-danger-bg: rgba(244, 63, 94, 0.12);
-  --pandu-danger-fg: #fca5a5;
-  --pandu-info-bg: rgba(14, 165, 233, 0.12);
+  --pandu-ok-bg: rgba(45, 212, 191, 0.14);
+  --pandu-ok-fg: #5eead4;
+  --pandu-mid-bg: rgba(56, 189, 248, 0.14);
+  --pandu-mid-fg: #7dd3fc;
+  --pandu-warn-bg: rgba(253, 224, 71, 0.14);
+  --pandu-warn-fg: #fde047;
+  --pandu-notice-bg: rgba(253, 186, 116, 0.12);
+  --pandu-notice-fg: #fdba74;
+  --pandu-danger-bg: rgba(255, 71, 126, 0.14);
+  --pandu-danger-fg: #fda4af;
+  --pandu-danger-solid: #ff477e;
+  --pandu-danger-on: #1a0410;
+  --pandu-info-bg: rgba(56, 189, 248, 0.14);
   --pandu-info-fg: #7dd3fc;
+
+  --pandu-glass-bg: rgba(18, 20, 27, 0.52);
+  --pandu-glass-bg-strong: rgba(14, 16, 22, 0.84);
+  --pandu-glass-border: rgba(255, 255, 255, 0.14);
+  --pandu-glass-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.08),
+    0 24px 60px -28px rgba(0, 0, 0, 0.9);
+  --pandu-glass-blur: 20px;
+
+  --pandu-shadow-pop:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.08),
+    0 16px 40px -24px rgba(0, 0, 0, 0.85);
+  --pandu-shadow-pop-sm:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.08),
+    0 8px 20px -14px rgba(0, 0, 0, 0.8);
+  --pandu-shadow-float: 0 24px 60px -22px rgba(0, 0, 0, 0.75);
+
+  --pandu-selection-bg: #38bdf8;
+  --pandu-selection-fg: #06121c;
 
   --cat-mtk: #d8c7fa;
   --cat-mtk-soft: #2c1d52;
@@ -159,6 +200,7 @@
   --color-hairline-strong: var(--pandu-border-strong);
   --color-border-control: var(--pandu-border-control);
   --color-border-control-strong: var(--pandu-border-control-strong);
+  --color-bold: var(--pandu-border-bold);
 
   --color-accent: var(--pandu-accent);
   --color-accent-hover: var(--pandu-accent-hover);
@@ -180,8 +222,14 @@
   --color-danger-bg: var(--pandu-danger-bg);
   --color-danger-fg: var(--pandu-danger-fg);
   --color-danger-border: color-mix(in srgb, var(--pandu-danger-fg) 30%, transparent);
+  --color-danger-solid: var(--pandu-danger-solid);
+  --color-danger-on: var(--pandu-danger-on);
   --color-info-bg: var(--pandu-info-bg);
   --color-info-fg: var(--pandu-info-fg);
+
+  --shadow-pop: var(--pandu-shadow-pop);
+  --shadow-pop-sm: var(--pandu-shadow-pop-sm);
+  --shadow-float: var(--pandu-shadow-float);
 
   /* Legacy utilities */
   --color-bg: var(--bg);
@@ -211,13 +259,15 @@
   --color-popover: var(--popover);
   --color-popover-line: var(--popover-line);
 
-  --font-sans: var(--font-sans), "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-sans--font-feature-settings: "cv02", "cv03", "cv04";
+  --font-sans: var(--font-sans), "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), "Bricolage Grotesque", "Manrope", ui-sans-serif, sans-serif;
   --font-mono: var(--font-mono), "JetBrains Mono", "Geist Mono", ui-monospace, monospace;
-  --radius-sm: 4px;
-  --radius-md: 8px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
   --radius-lg: 12px;
   --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-3xl: 24px;
   --animate-accordion-down: accordion-down 0.2s ease-out;
   --animate-accordion-up: accordion-up 0.2s ease-out;
 
@@ -251,21 +301,39 @@
     scroll-padding-top: 68px;
   }
   body {
-    background: var(--pandu-bg-canvas);
+    background-color: var(--pandu-bg-canvas);
+    background-image:
+      radial-gradient(70% 42% at 50% -8%, rgba(56, 189, 248, 0.16), transparent 72%),
+      radial-gradient(34% 30% at 100% 4%, rgba(253, 224, 71, 0.22), transparent 72%),
+      radial-gradient(30% 26% at 0% 30%, rgba(255, 71, 126, 0.08), transparent 72%);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
     color: var(--pandu-text-primary);
     font-size: 16px;
     line-height: 1.55;
-    font-feature-settings: "cv02", "cv03", "cv04";
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
+  }
+  [data-theme="dark"] body {
+    background-image:
+      radial-gradient(64% 40% at 50% -10%, rgba(56, 189, 248, 0.13), transparent 72%),
+      radial-gradient(34% 28% at 100% 0%, rgba(253, 224, 71, 0.06), transparent 72%),
+      radial-gradient(34% 30% at 0% 100%, rgba(45, 212, 191, 0.07), transparent 72%);
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display), "Bricolage Grotesque", var(--font-sans), sans-serif;
+    letter-spacing: -0.02em;
   }
   *:focus-visible {
     outline: 2px solid var(--pandu-focus-ring);
     outline-offset: 2px;
   }
   ::selection {
-    background: var(--pandu-accent-soft);
-    color: var(--pandu-nav-active-fg);
+    background: var(--pandu-selection-bg);
+    color: var(--pandu-selection-fg);
   }
   input::placeholder,
   textarea::placeholder {
@@ -305,6 +373,53 @@
     #000 calc(100% - 36px),
     transparent 100%
   );
+}
+
+/* Liquid glass panel: frosted fill + 1.5px ink/glass edge + bold offset or inner-highlight shadow. */
+@utility glass-panel {
+  background: var(--pandu-glass-bg);
+  -webkit-backdrop-filter: blur(var(--pandu-glass-blur)) saturate(150%);
+  backdrop-filter: blur(var(--pandu-glass-blur)) saturate(150%);
+  border: 1.5px solid var(--pandu-glass-border);
+  box-shadow: var(--pandu-glass-shadow);
+}
+
+/* Heavier frosted layer for dialogs, command palette, menus and toasts. */
+@utility glass-strong {
+  background: var(--pandu-glass-bg-strong);
+  -webkit-backdrop-filter: blur(26px) saturate(160%);
+  backdrop-filter: blur(26px) saturate(160%);
+  border: 1.5px solid var(--pandu-glass-border);
+  box-shadow: var(--pandu-glass-shadow);
+}
+
+/* Sticky chrome bars (sidebar, topbar, tab bar): frosted without the bold outline. */
+@utility glass-bar {
+  background: var(--pandu-bg-chrome);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  backdrop-filter: blur(22px) saturate(150%);
+}
+
+/* Lightweight frosted chip (search triggers, small pills). */
+@utility glass-chip {
+  background: var(--pandu-glass-bg);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  backdrop-filter: blur(12px) saturate(140%);
+}
+
+/* Mono uppercase section marker, e.g. "PUSTAKA // BELAJAR MANDIRI". */
+@utility eyebrow {
+  font-family: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--pandu-accent-link);
+}
+
+/* Signature rainbow progress rule from the reference: sky → yellow → pink → teal. */
+@utility rainbow-line {
+  background-image: linear-gradient(90deg, #38bdf8 0%, #fde047 34%, #ff477e 68%, #2dd4bf 100%);
 }
 
 @layer utilities {
@@ -351,7 +466,7 @@
   --tw-prose-bold: var(--pandu-text-primary);
   --tw-prose-code: var(--pandu-text-primary);
   --tw-prose-quotes: var(--pandu-text-muted);
-  --tw-prose-quote-borders: var(--pandu-border-hairline);
+  --tw-prose-quote-borders: var(--pandu-accent);
   --tw-prose-hr: var(--pandu-border-hairline);
   --tw-prose-bullets: var(--pandu-text-muted);
   --tw-prose-counters: var(--pandu-text-muted);
@@ -361,7 +476,7 @@
 }
 .prose-pandu :where(code):not(pre code) {
   background: var(--pandu-bg-surface-raised);
-  border-radius: 4px;
+  border-radius: 6px;
   padding: 0.12rem 0.35rem;
   font-weight: 500;
 }
@@ -387,13 +502,28 @@
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
 }
+.prose-pandu blockquote {
+  font-style: normal;
+  border-left-width: 3px;
+  border-left-style: solid;
+  border-radius: 0 8px 8px 0;
+  background: var(--pandu-accent-soft);
+  padding: 0.35rem 0.9rem;
+  quotes: none;
+}
+.prose-pandu blockquote p:first-of-type::before,
+.prose-pandu blockquote p:last-of-type::after {
+  content: "";
+}
 .prose-pandu h2 {
-  font-size: 1.3rem;
-  letter-spacing: -0.015em;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
   margin-top: 2rem;
 }
 .prose-pandu h3 {
-  font-size: 1.08rem;
+  font-size: 1.1rem;
+  font-weight: 700;
   margin-top: 1.5rem;
 }
 .prose-pandu katex-display,

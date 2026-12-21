@@ -23,7 +23,7 @@ export function ProblemPractice({
 
   return (
     <div>
-      <div className="rounded-xl border border-hairline bg-surface p-4 sm:p-5">
+      <div className="glass-panel rounded-2xl p-4 sm:p-5">
         <p className="mb-2 text-[12px] font-semibold uppercase tracking-wider text-fg-muted">Soal</p>
         <Markdown content={question} />
       </div>
