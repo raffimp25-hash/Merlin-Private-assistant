@@ -1,0 +1,1554 @@
+[
+  {
+    "slug": "rumus-aljabar-persamaan-kuadrat",
+    "title": "Rumus ABC Persamaan Kuadrat",
+    "category": "matematika",
+    "summary": "Menentukan akar-akar persamaan kuadrat ax^2 + bx + c = 0 dengan a tidak sama dengan nol menggunakan rumus kuadrat.",
+    "tags": ["aljabar", "persamaan-kuadrat", "akar"],
+    "content": "",
+    "metadata": {
+      "latex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+      "description": "Rumus ABC menentukan akar-akar persamaan kuadrat ax^2 + bx + c = 0 dengan a tidak sama dengan nol. Diskriminan b^2 - 4ac menentukan jenis akar yang diperoleh.",
+      "variables": [
+        {"symbol": "x", "meaning": "akar persamaan kuadrat", "unit": ""},
+        {"symbol": "a", "meaning": "koefisien suku kuadrat, a tidak sama dengan 0", "unit": ""},
+        {"symbol": "b", "meaning": "koefisien suku linear", "unit": ""},
+        {"symbol": "c", "meaning": "konstanta", "unit": ""}
+      ],
+      "example": "Persamaan $x^2 - 5x + 6 = 0$ memiliki $a=1$, $b=-5$, dan $c=6$, sehingga $x = \\frac{5 \\pm \\sqrt{25-24}}{2} = \\frac{5 \\pm 1}{2}$. Akarnya adalah $x=3$ atau $x=2$."
+    }
+  },
+  {
+    "slug": "rumus-aljabar-diskriminan",
+    "title": "Diskriminan Persamaan Kuadrat",
+    "category": "matematika",
+    "summary": "Menghitung nilai D = b^2 - 4ac untuk menentukan banyak dan jenis akar real persamaan kuadrat.",
+    "tags": ["aljabar", "persamaan-kuadrat", "diskriminan"],
+    "content": "",
+    "metadata": {
+      "latex": "D = b^2 - 4ac",
+      "description": "Diskriminan adalah nilai b^2 - 4ac yang menunjukkan sifat akar persamaan kuadrat. Jika D positif terdapat dua akar real berbeda, D = 0 menghasilkan akar kembar, dan D negatif tidak memiliki akar real.",
+      "variables": [
+        {"symbol": "D", "meaning": "nilai diskriminan", "unit": ""},
+        {"symbol": "a", "meaning": "koefisien suku kuadrat", "unit": ""},
+        {"symbol": "b", "meaning": "koefisien suku linear", "unit": ""},
+        {"symbol": "c", "meaning": "konstanta", "unit": ""}
+      ],
+      "example": "Untuk $2x^2 - 4x + 2 = 0$, diskriminannya $D = (-4)^2 - 4(2)(2) = 16 - 16 = 0$, sehingga persamaan memiliki satu akar real kembar, yaitu $x = 1$."
+    }
+  },
+  {
+    "slug": "rumus-aljabar-jumlah-hasil-kali-akar",
+    "title": "Jumlah dan Hasil Kali Akar Kuadrat",
+    "category": "matematika",
+    "summary": "Menghubungkan jumlah dan hasil kali akar-akar persamaan kuadrat dengan koefisien a, b, dan c tanpa mencari akarnya.",
+    "tags": ["aljabar", "persamaan-kuadrat", "vieta"],
+    "content": "",
+    "metadata": {
+      "latex": "x_1 + x_2 = -\\frac{b}{a}, \\quad x_1 x_2 = \\frac{c}{a}",
+      "description": "Rumus Vieta menyatakan jumlah akar sama dengan negatif b dibagi a dan hasil kali akar sama dengan c dibagi a. Rumus ini berlaku untuk akar real maupun kompleks.",
+      "variables": [
+        {"symbol": "x_1", "meaning": "akar pertama", "unit": ""},
+        {"symbol": "x_2", "meaning": "akar kedua", "unit": ""},
+        {"symbol": "a", "meaning": "koefisien suku kuadrat", "unit": ""},
+        {"symbol": "b", "meaning": "koefisien suku linear", "unit": ""},
+        {"symbol": "c", "meaning": "konstanta", "unit": ""}
+      ],
+      "example": "Jika akar-akar $x^2 - 7x + 10 = 0$ adalah $x_1$ dan $x_2$, maka $x_1 + x_2 = -\\frac{-7}{1} = 7$ dan $x_1 x_2 = \\frac{10}{1} = 10$. Akarnya adalah $2$ dan $5$."
+    }
+  },
+  {
+    "slug": "rumus-aljabar-selisih-kuadrat",
+    "title": "Faktorisasi Selisih Dua Kuadrat",
+    "category": "matematika",
+    "summary": "Menguraikan bentuk a^2 - b^2 menjadi hasil kali dua faktor linear (a + b)(a - b).",
+    "tags": ["aljabar", "faktorisasi", "identitas"],
+    "content": "",
+    "metadata": {
+      "latex": "a^2 - b^2 = (a + b)(a - b)",
+      "description": "Selisih dua kuadrat dapat difaktorkan menjadi jumlah dan selisih kedua bilangan. Identitas ini sering dipakai untuk menyederhanakan pecahan aljabar.",
+      "variables": [
+        {"symbol": "a", "meaning": "suku pertama atau bilangan pertama", "unit": ""},
+        {"symbol": "b", "meaning": "suku kedua atau bilangan kedua", "unit": ""}
+      ],
+      "example": "Bentuk $x^2 - 9$ dapat difaktorkan menjadi $(x + 3)(x - 3)$ karena $9 = 3^2$. Jika $x = 5$, nilai $x^2 - 9 = 16$ sama dengan $(5 + 3)(5 - 3) = 8 \\cdot 2 = 16$."
+    }
+  },
+  {
+    "slug": "rumus-aljabar-kuadrat-jumlah",
+    "title": "Pemangkatan Kuadrat Jumlah Dua Suku",
+    "category": "matematika",
+    "summary": "Menjabarkan bentuk (a + b)^2 menjadi a^2 + 2ab + b^2 dengan suku tengah dua kali hasil kali kedua suku.",
+    "tags": ["aljabar", "pemangkatan", "identitas"],
+    "content": "",
+    "metadata": {
+      "latex": "(a + b)^2 = a^2 + 2ab + b^2",
+      "description": "Kuadrat jumlah dua suku terdiri atas kuadrat suku pertama, dua kali hasil kali kedua suku, dan kuadrat suku kedua. Pola yang sama berlaku untuk suku bertanda negatif dengan tanda suku tengah menyesuaikan.",
+      "variables": [
+        {"symbol": "a", "meaning": "suku pertama", "unit": ""},
+        {"symbol": "b", "meaning": "suku kedua", "unit": ""}
+      ],
+      "example": "Untuk $a = 4$ dan $b = 3$, diperoleh $(4 + 3)^2 = 7^2 = 49$. Suku-suku penjabarannya adalah $4^2 + 2 \\cdot 4 \\cdot 3 + 3^2 = 16 + 24 + 9 = 49$."
+    }
+  },
+  {
+    "slug": "rumus-aljabar-jumlah-dua-kubus",
+    "title": "Faktorisasi Jumlah Dua Kubus",
+    "category": "matematika",
+    "summary": "Memfaktorkan bentuk a^3 + b^3 menjadi (a + b)(a^2 - ab + b^2) untuk menyederhanakan ekspresi aljabar.",
+    "tags": ["aljabar", "faktorisasi", "kubus"],
+    "content": "",
+    "metadata": {
+      "latex": "a^3 + b^3 = (a + b)(a^2 - ab + b^2)",
+      "description": "Jumlah dua kubus dapat ditulis sebagai hasil kali faktor linear (a + b) dan faktor kuadrat a^2 - ab + b^2. Faktor kuadrat tersebut selalu bernilai positif untuk bilangan real yang tidak keduanya nol.",
+      "variables": [
+        {"symbol": "a", "meaning": "akar kubus suku pertama", "unit": ""},
+        {"symbol": "b", "meaning": "akar kubus suku kedua", "unit": ""}
+      ],
+      "example": "Bentuk $x^3 + 8$ sama dengan $x^3 + 2^3$, sehingga faktornya $(x + 2)(x^2 - 2x + 4)$. Untuk $x = 1$, hasilnya $(1 + 2)(1 - 2 + 4) = 3 \\cdot 3 = 9$, sesuai dengan $1^3 + 8 = 9$."
+    }
+  },
+  {
+    "slug": "rumus-aljabar-selisih-dua-kubus",
+    "title": "Faktorisasi Selisih Dua Kubus",
+    "category": "matematika",
+    "summary": "Menguraikan bentuk a^3 - b^3 menjadi (a - b)(a^2 + ab + b^2) sehingga ekspresi pangkat tiga lebih mudah difaktorkan.",
+    "tags": ["aljabar", "faktorisasi", "kubus"],
+    "content": "",
+    "metadata": {
+      "latex": "a^3 - b^3 = (a - b)(a^2 + ab + b^2)",
+      "description": "Selisih dua kubus difaktorkan menjadi selisih akar-akar kubusnya dikalikan bentuk kuadrat a^2 + ab + b^2. Faktor kuadrat ini tidak dapat difaktorkan lagi menjadi linear real.",
+      "variables": [
+        {"symbol": "a", "meaning": "akar kubus suku pertama", "unit": ""},
+        {"symbol": "b", "meaning": "akar kubus suku kedua", "unit": ""}
+      ],
+      "example": "Untuk $a = 3$ dan $b = 2$, ruas kiri bernilai $3^3 - 2^3 = 27 - 8 = 19$. Ruas kanan memberikan $(3 - 2)(9 + 6 + 4) = 1 \\cdot 19 = 19$."
+    }
+  },
+  {
+    "slug": "rumus-aljabar-kuadrat-tiga-suku",
+    "title": "Kuadrat Jumlah Tiga Suku",
+    "category": "matematika",
+    "summary": "Menjabarkan bentuk (a + b + c)^2 menjadi jumlah kuadrat tiap suku ditambah dua kali hasil kali setiap pasangan suku.",
+    "tags": ["aljabar", "pemangkatan", "identitas"],
+    "content": "",
+    "metadata": {
+      "latex": "(a + b + c)^2 = a^2 + b^2 + c^2 + 2ab + 2ac + 2bc",
+      "description": "Kuadrat dari jumlah tiga suku memuat tiga kuadrat tunggal dan tiga suku silang yang masing-masing berkoefisien dua. Rumus ini memperluas pola kuadrat jumlah dua suku.",
+      "variables": [
+        {"symbol": "a", "meaning": "suku pertama", "unit": ""},
+        {"symbol": "b", "meaning": "suku kedua", "unit": ""},
+        {"symbol": "c", "meaning": "suku ketiga", "unit": ""}
+      ],
+      "example": "Substitusi $a = 1$, $b = 2$, dan $c = 3$ menghasilkan $(1 + 2 + 3)^2 = 6^2 = 36$. Penjabarannya $1 + 4 + 9 + 2(2) + 2(3) + 2(6) = 14 + 4 + 6 + 12 = 36$."
+    }
+  },
+  {
+    "slug": "rumus-aljabar-pertidaksamaan-nilai-mutlak",
+    "title": "Pertidaksamaan Nilai Mutlak Kurang Dari",
+    "category": "matematika",
+    "summary": "Mengubah pertidaksamaan |x| < a menjadi interval -a < x < a untuk a positif, atau menjelaskan syarat solusinya.",
+    "tags": ["aljabar", "nilai-mutlak", "pertidaksamaan"],
+    "content": "",
+    "metadata": {
+      "latex": "|x| < a \\iff -a < x < a, \\quad a > 0",
+      "description": "Jarak x dari nol yang kurang dari a ekuivalen dengan x berada di antara -a dan a. Jika a tidak positif, pertidaksamaan |x| < a tidak memiliki solusi real.",
+      "variables": [
+        {"symbol": "x", "meaning": "variabel yang dicari", "unit": ""},
+        {"symbol": "a", "meaning": "batas jarak positif", "unit": ""}
+      ],
+      "example": "Pertidaksamaan $|x - 1| < 3$ berarti $-3 < x - 1 < 3$. Setelah setiap ruas ditambah $1$, himpunan solusinya adalah $-2 < x < 4$ atau interval $(-2, 4)$."
+    }
+  },
+  {
+    "slug": "rumus-aljabar-am-gm-dua-bilangan",
+    "title": "Ketaksamaan Rata-Rata Aritmetika dan Geometri",
+    "category": "matematika",
+    "summary": "Menyatakan bahwa rata-rata aritmetika dua bilangan nonnegatif selalu lebih besar atau sama dengan rata-rata geometriknya.",
+    "tags": ["aljabar", "ketaksamaan", "am-gm"],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{a + b}{2} \\ge \\sqrt{ab}, \\quad a \\ge 0, \\ b \\ge 0",
+      "description": "Untuk dua bilangan real nonnegatif a dan b, rata-rata aritmetika tidak pernah lebih kecil daripada akar hasil kalinya. Kesamaan tercapai tepat ketika a = b.",
+      "variables": [
+        {"symbol": "a", "meaning": "bilangan real nonnegatif pertama", "unit": ""},
+        {"symbol": "b", "meaning": "bilangan real nonnegatif kedua", "unit": ""}
+      ],
+      "example": "Untuk $a = 2$ dan $b = 8$, rata-rata aritmetikanya adalah $\\frac{2 + 8}{2} = 5$, sedangkan rata-rata geometriknya $\\sqrt{2 \\cdot 8} = \\sqrt{16} = 4$. Karena $5 \\ge 4$, ketaksamaan terpenuhi."
+    }
+  },
+  {
+    "slug": "rumus-aljabar-teorema-sisa-polinomial",
+    "title": "Teorema Sisa Pembagian Polinomial",
+    "category": "matematika",
+    "summary": "Menentukan sisa pembagian polinomial P(x) oleh (x - c) tanpa melakukan pembagian panjang, yaitu sama dengan P(c).",
+    "tags": ["aljabar", "polinomial", "teorema-sisa"],
+    "content": "",
+    "metadata": {
+      "latex": "P(x) = (x - c)Q(x) + P(c)",
+      "description": "Jika polinomial P(x) dibagi oleh x - c, sisanya sama dengan nilai P(c). Untuk pembagi ax - c, sisa pembagian adalah P(c/a).",
+      "variables": [
+        {"symbol": "P(x)", "meaning": "polinomial yang dibagi", "unit": ""},
+        {"symbol": "x", "meaning": "variabel polinomial", "unit": ""},
+        {"symbol": "c", "meaning": "pembuat nol pembagi x - c", "unit": ""},
+        {"symbol": "Q(x)", "meaning": "hasil bagi polinomial", "unit": ""}
+      ],
+      "example": "Misalkan $P(x) = x^3 - 2x + 5$. Sisa pembagian oleh $x - 2$ adalah $P(2) = 2^3 - 2(2) + 5 = 8 - 4 + 5 = 9$. Jadi, sisanya adalah $9$."
+    }
+  },
+  {
+    "slug": "rumus-aljabar-perubahan-basis-logaritma",
+    "title": "Rumus Perubahan Basis Logaritma",
+    "category": "matematika",
+    "summary": "Mengubah logaritma dengan basis b menjadi perbandingan logaritma pada basis baru c, misalnya basis 10 atau e.",
+    "tags": ["aljabar", "logaritma", "basis"],
+    "content": "",
+    "metadata": {
+      "latex": "\\log_b a = \\frac{\\log_c a}{\\log_c b}, \\quad a > 0, \\ b > 0, \\ b \\ne 1, \\ c > 0, \\ c \\ne 1",
+      "description": "Rumus perubahan basis menyatakan logaritma basis b sebagai hasil bagi logaritma basis c dari numerus dan basis lama. Sifat ini berguna ketika kalkulator hanya menyediakan logaritma basis 10 atau basis e.",
+      "variables": [
+        {"symbol": "a", "meaning": "numerus logaritma, a > 0", "unit": ""},
+        {"symbol": "b", "meaning": "basis logaritma lama, b > 0 dan b tidak sama dengan 1", "unit": ""},
+        {"symbol": "c", "meaning": "basis logaritma baru, c > 0 dan c tidak sama dengan 1", "unit": ""}
+      ],
+      "example": "Nilai $\\log_2 8$ dapat dihitung memakai basis $4$: $\\log_2 8 = \\frac{\\log_4 8}{\\log_4 2} = \\frac{3/2}{1/2} = 3$. Hasil ini sesuai karena $2^3 = 8$."
+    }
+  },
+  {
+    "slug": "rumus-geometri-luas-segitiga",
+    "title": "Luas Segitiga dengan Alas dan Tinggi",
+    "category": "matematika",
+    "summary": "Menghitung luas segitiga dari panjang alas dan tinggi yang tegak lurus terhadap alas tersebut.",
+    "tags": ["geometri", "segitiga", "luas"],
+    "content": "",
+    "metadata": {
+      "latex": "L = \\frac{1}{2} \\cdot a \\cdot t",
+      "description": "Luas segitiga sama dengan setengah hasil kali panjang alas dan tinggi segitiga. Tinggi harus diukur tegak lurus dari alas ke titik sudut di hadapannya.",
+      "variables": [
+        {"symbol": "L", "meaning": "luas segitiga", "unit": "satuan luas"},
+        {"symbol": "a", "meaning": "panjang alas segitiga", "unit": "satuan panjang"},
+        {"symbol": "t", "meaning": "tinggi segitiga terhadap alas", "unit": "satuan panjang"}
+      ],
+      "example": "Segitiga dengan alas $a = 10$ cm dan tinggi $t = 6$ cm memiliki luas $L = \\frac{1}{2} \\cdot 10 \\cdot 6 = 30\\text{ cm}^2$."
+    }
+  },
+  {
+    "slug": "rumus-geometri-luas-segitiga-heron",
+    "title": "Rumus Heron Luas Segitiga",
+    "category": "matematika",
+    "summary": "Menghitung luas segitiga hanya dari panjang ketiga sisinya menggunakan setengah keliling s dan akar hasil kali.",
+    "tags": ["geometri", "segitiga", "heron", "luas"],
+    "content": "",
+    "metadata": {
+      "latex": "L = \\sqrt{s(s - a)(s - b)(s - c)}, \\quad s = \\frac{a + b + c}{2}",
+      "description": "Rumus Heron menentukan luas segitiga dari panjang sisi a, b, dan c melalui setengah keliling s. Hasil di dalam akar harus nonnegatif, yang terpenuhi untuk segitiga yang sah.",
+      "variables": [
+        {"symbol": "L", "meaning": "luas segitiga", "unit": "satuan luas"},
+        {"symbol": "s", "meaning": "setengah keliling segitiga", "unit": "satuan panjang"},
+        {"symbol": "a", "meaning": "panjang sisi pertama", "unit": "satuan panjang"},
+        {"symbol": "b", "meaning": "panjang sisi kedua", "unit": "satuan panjang"},
+        {"symbol": "c", "meaning": "panjang sisi ketiga", "unit": "satuan panjang"}
+      ],
+      "example": "Segitiga dengan sisi $3$, $4$, dan $5$ memiliki $s = \\frac{3 + 4 + 5}{2} = 6$. Luasnya $L = \\sqrt{6(6 - 3)(6 - 4)(6 - 5)} = \\sqrt{6 \\cdot 3 \\cdot 2 \\cdot 1} = \\sqrt{36} = 6$."
+    }
+  },
+  {
+    "slug": "rumus-geometri-teorema-pythagoras",
+    "title": "Teorema Pythagoras",
+    "category": "matematika",
+    "summary": "Menyatakan hubungan panjang sisi miring dan kedua sisi tegak pada segitiga siku-siku melalui persamaan kuadrat.",
+    "tags": ["geometri", "segitiga", "pythagoras"],
+    "content": "",
+    "metadata": {
+      "latex": "c^2 = a^2 + b^2",
+      "description": "Pada segitiga siku-siku, kuadrat panjang sisi miring sama dengan jumlah kuadrat panjang kedua sisi tegaknya. Sisi miring selalu berada di hadapan sudut siku-siku.",
+      "variables": [
+        {"symbol": "c", "meaning": "panjang sisi miring", "unit": "satuan panjang"},
+        {"symbol": "a", "meaning": "panjang sisi tegak pertama", "unit": "satuan panjang"},
+        {"symbol": "b", "meaning": "panjang sisi tegak kedua", "unit": "satuan panjang"}
+      ],
+      "example": "Segitiga siku-siku dengan sisi tegak $a = 6$ cm dan $b = 8$ cm memiliki sisi miring $c = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$ cm."
+    }
+  },
+  {
+    "slug": "rumus-geometri-luas-trapesium",
+    "title": "Luas Trapesium",
+    "category": "matematika",
+    "summary": "Menghitung luas trapesium dari jumlah panjang dua sisi sejajar dikalikan tinggi lalu dibagi dua.",
+    "tags": ["geometri", "trapesium", "luas", "bangun-datar"],
+    "content": "",
+    "metadata": {
+      "latex": "L = \\frac{a + b}{2} \\cdot t",
+      "description": "Luas trapesium sama dengan rata-rata panjang sisi sejajar a dan b dikalikan tinggi t. Tinggi adalah jarak tegak lurus antara kedua sisi sejajar tersebut.",
+      "variables": [
+        {"symbol": "L", "meaning": "luas trapesium", "unit": "satuan luas"},
+        {"symbol": "a", "meaning": "panjang sisi sejajar pertama", "unit": "satuan panjang"},
+        {"symbol": "b", "meaning": "panjang sisi sejajar kedua", "unit": "satuan panjang"},
+        {"symbol": "t", "meaning": "tinggi trapesium", "unit": "satuan panjang"}
+      ],
+      "example": "Trapesium dengan sisi sejajar $a = 8$ cm, $b = 4$ cm, dan tinggi $t = 5$ cm memiliki luas $L = \\frac{8 + 4}{2} \\cdot 5 = 6 \\cdot 5 = 30\\text{ cm}^2$."
+    }
+  },
+  {
+    "slug": "rumus-geometri-luas-belah-ketupat",
+    "title": "Luas Belah Ketupat",
+    "category": "matematika",
+    "summary": "Menghitung luas belah ketupat dari panjang kedua diagonalnya, yaitu setengah hasil kali diagonal-diagonal tersebut.",
+    "tags": ["geometri", "belah-ketupat", "luas", "bangun-datar"],
+    "content": "",
+    "metadata": {
+      "latex": "L = \\frac{1}{2} \\cdot d_1 \\cdot d_2",
+      "description": "Luas belah ketupat ditentukan oleh panjang dua diagonal yang saling berpotongan tegak lurus. Rumus ini juga berlaku untuk layang-layang karena diagonalnya saling tegak lurus.",
+      "variables": [
+        {"symbol": "L", "meaning": "luas belah ketupat", "unit": "satuan luas"},
+        {"symbol": "d_1", "meaning": "panjang diagonal pertama", "unit": "satuan panjang"},
+        {"symbol": "d_2", "meaning": "panjang diagonal kedua", "unit": "satuan panjang"}
+      ],
+      "example": "Belah ketupat dengan diagonal $d_1 = 12$ cm dan $d_2 = 9$ cm memiliki luas $L = \\frac{1}{2} \\cdot 12 \\cdot 9 = 54\\text{ cm}^2$."
+    }
+  },
+  {
+    "slug": "rumus-geometri-keliling-lingkaran",
+    "title": "Keliling Lingkaran",
+    "category": "matematika",
+    "summary": "Menghitung panjang busur penuh lingkaran dari jari-jari atau diameternya menggunakan konstanta pi.",
+    "tags": ["geometri", "lingkaran", "keliling"],
+    "content": "",
+    "metadata": {
+      "latex": "K = 2\\pi r = \\pi d",
+      "description": "Keliling lingkaran adalah panjang lintasan tertutup yang mengelilingi pusatnya. Nilainya sama dengan dua kali pi dikali jari-jari atau pi dikali diameter.",
+      "variables": [
+        {"symbol": "K", "meaning": "keliling lingkaran", "unit": "satuan panjang"},
+        {"symbol": "r", "meaning": "jari-jari lingkaran", "unit": "satuan panjang"},
+        {"symbol": "d", "meaning": "diameter lingkaran, sama dengan 2r", "unit": "satuan panjang"}
+      ],
+      "example": "Lingkaran berjari-jari $r = 7$ cm memiliki keliling $K = 2 \\cdot \\frac{22}{7} \\cdot 7 = 44$ cm dengan pendekatan $\\pi \\approx \\frac{22}{7}$."
+    }
+  },
+  {
+    "slug": "rumus-geometri-luas-lingkaran",
+    "title": "Luas Lingkaran",
+    "category": "matematika",
+    "summary": "Menghitung luas daerah di dalam lingkaran dari panjang jari-jari atau diameter menggunakan konstanta pi.",
+    "tags": ["geometri", "lingkaran", "luas"],
+    "content": "",
+    "metadata": {
+      "latex": "L = \\pi r^2 = \\frac{1}{4}\\pi d^2",
+      "description": "Luas lingkaran sebanding dengan kuadrat jari-jarinya dengan faktor pi. Jika diketahui diameter d, substitusi r = d/2 menghasilkan seperempat pi d kuadrat.",
+      "variables": [
+        {"symbol": "L", "meaning": "luas lingkaran", "unit": "satuan luas"},
+        {"symbol": "r", "meaning": "jari-jari lingkaran", "unit": "satuan panjang"},
+        {"symbol": "d", "meaning": "diameter lingkaran, sama dengan 2r", "unit": "satuan panjang"}
+      ],
+      "example": "Lingkaran berdiameter $d = 10$ cm memiliki jari-jari $r = 5$ cm, sehingga luasnya $L = \\pi \\cdot 5^2 = 25\\pi\\text{ cm}^2$."
+    }
+  },
+  {
+    "slug": "rumus-geometri-panjang-busur-lingkaran",
+    "title": "Panjang Busur Lingkaran",
+    "category": "matematika",
+    "summary": "Menghitung panjang busur lingkaran dari sudut pusat dalam derajat dan jari-jari lingkaran.",
+    "tags": ["geometri", "lingkaran", "busur"],
+    "content": "",
+    "metadata": {
+      "latex": "s = \\frac{\\theta}{360^\\circ} \\cdot 2\\pi r",
+      "description": "Panjang busur sebanding dengan besar sudut pusat yang menghadapnya. Untuk sudut pusat theta dalam derajat, busur merupakan fraksi theta/360 dari keliling lingkaran.",
+      "variables": [
+        {"symbol": "s", "meaning": "panjang busur", "unit": "satuan panjang"},
+        {"symbol": "\\theta", "meaning": "besar sudut pusat", "unit": "derajat"},
+        {"symbol": "r", "meaning": "jari-jari lingkaran", "unit": "satuan panjang"}
+      ],
+      "example": "Busur dengan sudut pusat $\\theta = 60^\\circ$ pada lingkaran berjari-jari $r = 6$ cm memiliki panjang $s = \\frac{60}{360} \\cdot 2\\pi \\cdot 6 = 2\\pi\\text{ cm}$."
+    }
+  },
+  {
+    "slug": "rumus-geometri-luas-juring-lingkaran",
+    "title": "Luas Juring Lingkaran",
+    "category": "matematika",
+    "summary": "Menghitung luas bagian lingkaran yang dibatasi dua jari-jari dan sebuah busur berdasarkan sudut pusat dalam derajat.",
+    "tags": ["geometri", "lingkaran", "juring", "luas"],
+    "content": "",
+    "metadata": {
+      "latex": "L = \\frac{\\theta}{360^\\circ} \\cdot \\pi r^2",
+      "description": "Luas juring adalah fraksi theta/360 dari luas seluruh lingkaran jika sudut pusat theta diukur dalam derajat. Juring dibatasi oleh dua jari-jari dan busur di antara keduanya.",
+      "variables": [
+        {"symbol": "L", "meaning": "luas juring", "unit": "satuan luas"},
+        {"symbol": "\\theta", "meaning": "besar sudut pusat", "unit": "derajat"},
+        {"symbol": "r", "meaning": "jari-jari lingkaran", "unit": "satuan panjang"}
+      ],
+      "example": "Juring dengan sudut pusat $\\theta = 90^\\circ$ pada lingkaran berjari-jari $r = 4$ cm memiliki luas $L = \\frac{90}{360} \\cdot \\pi \\cdot 4^2 = 4\\pi\\text{ cm}^2$."
+    }
+  },
+  {
+    "slug": "rumus-geometri-luas-permukaan-bola",
+    "title": "Luas Permukaan Bola",
+    "category": "matematika",
+    "summary": "Menghitung luas seluruh permukaan bola dari panjang jari-jarinya, yaitu empat kali pi dikali kuadrat jari-jari.",
+    "tags": ["geometri", "bola", "luas-permukaan", "bangun-ruang"],
+    "content": "",
+    "metadata": {
+      "latex": "L = 4\\pi r^2",
+      "description": "Luas permukaan bola sama dengan empat kali luas lingkaran besar yang berjari-jari sama. Rumus ini berlaku untuk bola pejal maupun kulit bola.",
+      "variables": [
+        {"symbol": "L", "meaning": "luas permukaan bola", "unit": "satuan luas"},
+        {"symbol": "r", "meaning": "jari-jari bola", "unit": "satuan panjang"}
+      ],
+      "example": "Bola berjari-jari $r = 3$ cm memiliki luas permukaan $L = 4\\pi \\cdot 3^2 = 36\\pi\\text{ cm}^2$."
+    }
+  },
+  {
+    "slug": "rumus-geometri-volume-bola",
+    "title": "Volume Bola",
+    "category": "matematika",
+    "summary": "Menghitung volume bola dari panjang jari-jarinya menggunakan empat per tiga pi dikali pangkat tiga jari-jari.",
+    "tags": ["geometri", "bola", "volume", "bangun-ruang"],
+    "content": "",
+    "metadata": {
+      "latex": "V = \\frac{4}{3}\\pi r^3",
+      "description": "Volume bola adalah empat per tiga pi dikali kubus jari-jarinya. Jika yang diketahui diameter d, gunakan r = d/2 sebelum menghitung volume.",
+      "variables": [
+        {"symbol": "V", "meaning": "volume bola", "unit": "satuan volume"},
+        {"symbol": "r", "meaning": "jari-jari bola", "unit": "satuan panjang"}
+      ],
+      "example": "Bola berjari-jari $r = 6$ cm memiliki volume $V = \\frac{4}{3}\\pi \\cdot 6^3 = \\frac{4}{3}\\pi \\cdot 216 = 288\\pi\\text{ cm}^3$."
+    }
+  },
+  {
+    "slug": "rumus-geometri-volume-tabung",
+    "title": "Volume Tabung",
+    "category": "matematika",
+    "summary": "Menghitung volume tabung dari luas alas lingkaran dan tinggi tabung, yaitu pi dikali kuadrat jari-jari dikali tinggi.",
+    "tags": ["geometri", "tabung", "volume", "bangun-ruang"],
+    "content": "",
+    "metadata": {
+      "latex": "V = \\pi r^2 t",
+      "description": "Volume tabung merupakan hasil kali luas alas lingkaran berjari-jari r dengan tinggi t. Rumus ini berlaku untuk tabung tegak maupun miring dengan alas dan tinggi yang sama.",
+      "variables": [
+        {"symbol": "V", "meaning": "volume tabung", "unit": "satuan volume"},
+        {"symbol": "r", "meaning": "jari-jari alas tabung", "unit": "satuan panjang"},
+        {"symbol": "t", "meaning": "tinggi tabung", "unit": "satuan panjang"}
+      ],
+      "example": "Tabung berjari-jari $r = 7$ cm dan tinggi $t = 10$ cm memiliki volume $V = \\frac{22}{7} \\cdot 7^2 \\cdot 10 = 1.540\\text{ cm}^3$ dengan $\\pi \\approx \\frac{22}{7}$."
+    }
+  },
+  {
+    "slug": "rumus-geometri-jarak-dua-titik",
+    "title": "Jarak Dua Titik pada Bidang Koordinat",
+    "category": "matematika",
+    "summary": "Menghitung jarak lurus antara dua titik pada bidang Kartesius menggunakan teorema Pythagoras pada selisih koordinat.",
+    "tags": ["geometri", "koordinat", "jarak"],
+    "content": "",
+    "metadata": {
+      "latex": "d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}",
+      "description": "Jarak antara titik (x1, y1) dan (x2, y2) diperoleh dari akar jumlah kuadrat selisih absis dan ordinat. Rumus ini merupakan penerapan teorema Pythagoras pada bidang koordinat.",
+      "variables": [
+        {"symbol": "d", "meaning": "jarak antara dua titik", "unit": "satuan panjang"},
+        {"symbol": "x_1", "meaning": "absis titik pertama", "unit": ""},
+        {"symbol": "y_1", "meaning": "ordinat titik pertama", "unit": ""},
+        {"symbol": "x_2", "meaning": "absis titik kedua", "unit": ""},
+        {"symbol": "y_2", "meaning": "ordinat titik kedua", "unit": ""}
+      ],
+      "example": "Jarak titik $A(1, 2)$ dan $B(4, 6)$ adalah $d = \\sqrt{(4 - 1)^2 + (6 - 2)^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$ satuan."
+    }
+  },
+  {
+    "slug": "rumus-trigonometri-identitas-pythagoras",
+    "title": "Identitas Trigonometri Pythagoras",
+    "category": "matematika",
+    "summary": "Menghubungkan sinus dan kosinus suatu sudut melalui persamaan kuadrat yang selalu bernilai satu.",
+    "tags": ["trigonometri", "identitas", "sinus", "kosinus"],
+    "content": "",
+    "metadata": {
+      "latex": "\\sin^2 \\theta + \\cos^2 \\theta = 1",
+      "description": "Untuk setiap sudut theta, jumlah kuadrat sinus dan kosinusnya selalu sama dengan satu. Identitas ini berasal dari teorema Pythagoras pada segitiga siku-siku di lingkaran satuan.",
+      "variables": [
+        {"symbol": "\\theta", "meaning": "besar sudut", "unit": "derajat atau radian"}
+      ],
+      "example": "Untuk $\\theta = 30^\\circ$, nilai $\\sin 30^\\circ = \\frac{1}{2}$ dan $\\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$. Jumlah kuadratnya $\\left(\\frac{1}{2}\\right)^2 + \\left(\\frac{\\sqrt{3}}{2}\\right)^2 = \\frac{1}{4} + \\frac{3}{4} = 1$."
+    }
+  },
+  {
+    "slug": "rumus-trigonometri-tangen-sinus-kosinus",
+    "title": "Tangen sebagai Rasio Sinus dan Kosinus",
+    "category": "matematika",
+    "summary": "Mendefinisikan tangen suatu sudut sebagai hasil bagi sinus terhadap kosinus, berlaku ketika kosinus tidak nol.",
+    "tags": ["trigonometri", "tangen", "sinus", "kosinus"],
+    "content": "",
+    "metadata": {
+      "latex": "\\tan \\theta = \\frac{\\sin \\theta}{\\cos \\theta}, \\quad \\cos \\theta \\ne 0",
+      "description": "Tangen sudut theta sama dengan perbandingan sisi depan terhadap sisi samping pada segitiga siku-siku. Dalam bentuk sinus dan kosinus, tangen merupakan hasil bagi keduanya dan tidak terdefinisi saat kosinus nol.",
+      "variables": [
+        {"symbol": "\\theta", "meaning": "besar sudut", "unit": "derajat atau radian"}
+      ],
+      "example": "Untuk $\\theta = 45^\\circ$, $\\sin 45^\\circ = \\frac{\\sqrt{2}}{2}$ dan $\\cos 45^\\circ = \\frac{\\sqrt{2}}{2}$, sehingga $\\tan 45^\\circ = \\frac{\\sqrt{2}/2}{\\sqrt{2}/2} = 1$."
+    }
+  },
+  {
+    "slug": "rumus-trigonometri-sinus-jumlah-sudut",
+    "title": "Sinus Jumlah Dua Sudut",
+    "category": "matematika",
+    "summary": "Menjabarkan sinus dari jumlah dua sudut menjadi sin a cos b ditambah cos a sin b.",
+    "tags": ["trigonometri", "rumus-jumlah-sudut", "sinus"],
+    "content": "",
+    "metadata": {
+      "latex": "\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b",
+      "description": "Sinus jumlah dua sudut sama dengan sinus sudut pertama dikali kosinus sudut kedua ditambah kosinus sudut pertama dikali sinus sudut kedua. Rumus ini berlaku untuk sudut dalam derajat maupun radian.",
+      "variables": [
+        {"symbol": "a", "meaning": "sudut pertama", "unit": "derajat atau radian"},
+        {"symbol": "b", "meaning": "sudut kedua", "unit": "derajat atau radian"}
+      ],
+      "example": "Dengan $a = 30^\\circ$ dan $b = 60^\\circ$, diperoleh $\\sin(30^\\circ + 60^\\circ) = \\sin 90^\\circ = 1$. Ruas kanan memberi $\\frac{1}{2} \\cdot \\frac{1}{2} + \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{1}{4} + \\frac{3}{4} = 1$."
+    }
+  },
+  {
+    "slug": "rumus-trigonometri-kosinus-jumlah-sudut",
+    "title": "Kosinus Jumlah Dua Sudut",
+    "category": "matematika",
+    "summary": "Menjabarkan kosinus dari jumlah dua sudut menjadi cos a cos b dikurangi sin a sin b.",
+    "tags": ["trigonometri", "rumus-jumlah-sudut", "kosinus"],
+    "content": "",
+    "metadata": {
+      "latex": "\\cos(a + b) = \\cos a \\cos b - \\sin a \\sin b",
+      "description": "Kosinus jumlah dua sudut sama dengan hasil kali kosinus kedua sudut dikurangi hasil kali sinus kedua sudut. Tanda minus pada suku kedua membedakannya dari rumus sinus jumlah sudut.",
+      "variables": [
+        {"symbol": "a", "meaning": "sudut pertama", "unit": "derajat atau radian"},
+        {"symbol": "b", "meaning": "sudut kedua", "unit": "derajat atau radian"}
+      ],
+      "example": "Untuk $a = 60^\\circ$ dan $b = 30^\\circ$, ruas kiri adalah $\\cos 90^\\circ = 0$. Ruas kanan bernilai $\\frac{1}{2} \\cdot \\frac{\\sqrt{3}}{2} - \\frac{\\sqrt{3}}{2} \\cdot \\frac{1}{2} = 0$."
+    }
+  },
+  {
+    "slug": "rumus-trigonometri-tangen-jumlah-sudut",
+    "title": "Tangen Jumlah Dua Sudut",
+    "category": "matematika",
+    "summary": "Menghitung tangen dari jumlah dua sudut melalui perbandingan jumlah tangen dan satu dikurangi hasil kali tangennya.",
+    "tags": ["trigonometri", "rumus-jumlah-sudut", "tangen"],
+    "content": "",
+    "metadata": {
+      "latex": "\\tan(a + b) = \\frac{\\tan a + \\tan b}{1 - \\tan a \\tan b}",
+      "description": "Tangen jumlah dua sudut diperoleh dari (tan a + tan b) dibagi (1 - tan a tan b). Rumus hanya berlaku jika penyebut tidak nol dan kedua tangen terdefinisi.",
+      "variables": [
+        {"symbol": "a", "meaning": "sudut pertama", "unit": "derajat atau radian"},
+        {"symbol": "b", "meaning": "sudut kedua", "unit": "derajat atau radian"}
+      ],
+      "example": "Untuk $a = 30^\\circ$ dan $b = 30^\\circ$, ruas kiri $\\tan 60^\\circ = \\sqrt{3}$. Rumus memberi $\\frac{\\frac{1}{\\sqrt{3}} + \\frac{1}{\\sqrt{3}}}{1 - \\frac{1}{3}} = \\frac{2/\\sqrt{3}}{2/3} = \\sqrt{3}$."
+    }
+  },
+  {
+    "slug": "rumus-trigonometri-sinus-sudut-ganda",
+    "title": "Sinus Sudut Ganda",
+    "category": "matematika",
+    "summary": "Menyatakan sinus dua kali suatu sudut sebagai dua kali sinus sudut tersebut dikali kosinusnya.",
+    "tags": ["trigonometri", "sudut-ganda", "sinus"],
+    "content": "",
+    "metadata": {
+      "latex": "\\sin 2a = 2 \\sin a \\cos a",
+      "description": "Sinus sudut ganda diperoleh dengan mensubstitusi b = a pada rumus sinus jumlah dua sudut. Hasilnya adalah dua kali hasil kali sinus dan kosinus sudut asal.",
+      "variables": [
+        {"symbol": "a", "meaning": "sudut asal", "unit": "derajat atau radian"}
+      ],
+      "example": "Untuk $a = 30^\\circ$, $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$. Rumus sudut ganda memberi $2 \\cdot \\frac{1}{2} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{2}$, sehingga hasilnya sama."
+    }
+  },
+  {
+    "slug": "rumus-trigonometri-kosinus-sudut-ganda",
+    "title": "Kosinus Sudut Ganda",
+    "category": "matematika",
+    "summary": "Menyatakan kosinus dua kali suatu sudut dalam tiga bentuk ekuivalen menggunakan sinus atau kosinus sudut asal.",
+    "tags": ["trigonometri", "sudut-ganda", "kosinus"],
+    "content": "",
+    "metadata": {
+      "latex": "\\cos 2a = \\cos^2 a - \\sin^2 a = 2\\cos^2 a - 1 = 1 - 2\\sin^2 a",
+      "description": "Kosinus sudut ganda dapat ditulis sebagai selisih kuadrat kosinus dan sinus, atau dalam bentuk tunggal 2 cos^2 a - 1 dan 1 - 2 sin^2 a. Ketiga bentuk ekuivalen melalui identitas Pythagoras.",
+      "variables": [
+        {"symbol": "a", "meaning": "sudut asal", "unit": "derajat atau radian"}
+      ],
+      "example": "Untuk $a = 30^\\circ$, $\\cos 60^\\circ = \\frac{1}{2}$. Bentuk $2\\cos^2 a - 1$ memberi $2\\left(\\frac{\\sqrt{3}}{2}\\right)^2 - 1 = \\frac{3}{2} - 1 = \\frac{1}{2}$."
+    }
+  },
+  {
+    "slug": "rumus-trigonometri-aturan-sinus",
+    "title": "Aturan Sinus pada Segitiga",
+    "category": "matematika",
+    "summary": "Menyatakan perbandingan panjang sisi dengan sinus sudut di hadapannya selalu sama dengan diameter lingkaran luar segitiga.",
+    "tags": ["trigonometri", "segitiga", "aturan-sinus"],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R",
+      "description": "Aturan sinus menghubungkan setiap sisi segitiga dengan sinus sudut hadapannya. Nilai perbandingan tersebut sama dengan dua kali jari-jari lingkaran luar segitiga.",
+      "variables": [
+        {"symbol": "a", "meaning": "panjang sisi di hadapan sudut A", "unit": "satuan panjang"},
+        {"symbol": "b", "meaning": "panjang sisi di hadapan sudut B", "unit": "satuan panjang"},
+        {"symbol": "c", "meaning": "panjang sisi di hadapan sudut C", "unit": "satuan panjang"},
+        {"symbol": "A", "meaning": "besar sudut di hadapan sisi a", "unit": "derajat atau radian"},
+        {"symbol": "B", "meaning": "besar sudut di hadapan sisi b", "unit": "derajat atau radian"},
+        {"symbol": "C", "meaning": "besar sudut di hadapan sisi c", "unit": "derajat atau radian"},
+        {"symbol": "R", "meaning": "jari-jari lingkaran luar segitiga", "unit": "satuan panjang"}
+      ],
+      "example": "Segitiga dengan $A = 30^\\circ$, $a = 5$ cm, dan $B = 90^\\circ$ memiliki sisi $b = \\frac{a \\sin B}{\\sin A} = \\frac{5 \\cdot 1}{1/2} = 10$ cm."
+    }
+  },
+  {
+    "slug": "rumus-trigonometri-aturan-kosinus",
+    "title": "Aturan Kosinus pada Segitiga",
+    "category": "matematika",
+    "summary": "Menghitung panjang sisi segitiga dari dua sisi lain dan sudut yang diapitnya menggunakan koreksi kosinus.",
+    "tags": ["trigonometri", "segitiga", "aturan-kosinus"],
+    "content": "",
+    "metadata": {
+      "latex": "c^2 = a^2 + b^2 - 2ab \\cos C",
+      "description": "Aturan kosinus memperluas teorema Pythagoras untuk segitiga sembarang. Suku -2ab cos C mengurangi atau menambah kuadrat sisi miring tergantung besar sudut yang diapit.",
+      "variables": [
+        {"symbol": "a", "meaning": "panjang sisi pertama", "unit": "satuan panjang"},
+        {"symbol": "b", "meaning": "panjang sisi kedua", "unit": "satuan panjang"},
+        {"symbol": "c", "meaning": "panjang sisi di hadapan sudut C", "unit": "satuan panjang"},
+        {"symbol": "C", "meaning": "sudut yang diapit sisi a dan b", "unit": "derajat atau radian"}
+      ],
+      "example": "Jika $a = 5$ cm, $b = 7$ cm, dan sudut apit $C = 60^\\circ$, maka $c^2 = 25 + 49 - 2 \\cdot 5 \\cdot 7 \\cdot \\frac{1}{2} = 74 - 35 = 39$, sehingga $c = \\sqrt{39}$ cm."
+    }
+  },
+  {
+    "slug": "rumus-kalkulus-definisi-turunan",
+    "title": "Definisi Turunan Fungsi melalui Limit",
+    "category": "matematika",
+    "summary": "Mendefinisikan turunan fungsi di suatu titik sebagai limit hasil bagi perubahan fungsi terhadap perubahan x yang mendekati nol.",
+    "tags": ["kalkulus", "turunan", "limit"],
+    "content": "",
+    "metadata": {
+      "latex": "f'(x) = \\lim_{h \\to 0} \\frac{f(x + h) - f(x)}{h}",
+      "description": "Turunan f'(x) adalah laju perubahan sesaat fungsi f terhadap x. Nilai limit ini harus ada dan berhingga agar fungsi dikatakan dapat diturunkan di titik x.",
+      "variables": [
+        {"symbol": "f", "meaning": "fungsi yang diturunkan", "unit": ""},
+        {"symbol": "x", "meaning": "variabel bebas", "unit": ""},
+        {"symbol": "h", "meaning": "pertambahan x yang mendekati nol", "unit": ""}
+      ],
+      "example": "Untuk $f(x) = x^2$, definisi turunan memberi $f'(x) = \\lim_{h \\to 0} \\frac{(x+h)^2 - x^2}{h} = \\lim_{h \\to 0} \\frac{2xh + h^2}{h} = \\lim_{h \\to 0} (2x + h) = 2x$."
+    }
+  },
+  {
+    "slug": "rumus-kalkulus-aturan-pangkat-turunan",
+    "title": "Aturan Pangkat Turunan",
+    "category": "matematika",
+    "summary": "Menentukan turunan fungsi pangkat x^n dengan mengalikan eksponen lalu menurunkan pangkatnya satu.",
+    "tags": ["kalkulus", "turunan", "aturan-pangkat"],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{d}{dx}\\left(x^n\\right) = n x^{n-1}",
+      "description": "Untuk setiap bilangan real n, turunan x pangkat n adalah n dikali x pangkat n - 1. Aturan ini berlaku untuk pangkat bulat, pecahan, maupun negatif pada domain yang sesuai.",
+      "variables": [
+        {"symbol": "x", "meaning": "variabel bebas", "unit": ""},
+        {"symbol": "n", "meaning": "eksponen atau pangkat", "unit": ""}
+      ],
+      "example": "Jika $f(x) = x^5$, maka $f'(x) = 5x^{5-1} = 5x^4$. Di titik $x = 2$, nilai turunannya adalah $5 \\cdot 2^4 = 5 \\cdot 16 = 80$."
+    }
+  },
+  {
+    "slug": "rumus-kalkulus-aturan-hasil-kali-turunan",
+    "title": "Aturan Hasil Kali Turunan",
+    "category": "matematika",
+    "summary": "Menghitung turunan hasil kali dua fungsi sebagai turunan fungsi pertama dikali fungsi kedua ditambah sebaliknya.",
+    "tags": ["kalkulus", "turunan", "aturan-hasil-kali"],
+    "content": "",
+    "metadata": {
+      "latex": "(uv)' = u'v + uv'",
+      "description": "Jika u dan v keduanya dapat diturunkan, turunan hasil kali uv adalah u'v + uv'. Urutan suku tidak boleh dianggap sebagai u'v' karena hasil kali turunan bukan turunan hasil kali.",
+      "variables": [
+        {"symbol": "u", "meaning": "fungsi pertama yang dapat diturunkan", "unit": ""},
+        {"symbol": "v", "meaning": "fungsi kedua yang dapat diturunkan", "unit": ""}
+      ],
+      "example": "Misalkan $u = x^2$ dan $v = x + 1$. Maka $(uv)' = 2x(x + 1) + x^2(1) = 2x^2 + 2x + x^2 = 3x^2 + 2x$. Memang turunan $x^3 + x^2$ adalah $3x^2 + 2x$."
+    }
+  },
+  {
+    "slug": "rumus-kalkulus-aturan-hasil-bagi-turunan",
+    "title": "Aturan Hasil Bagi Turunan",
+    "category": "matematika",
+    "summary": "Menentukan turunan pembagian dua fungsi melalui penyebut dikali turunan pembilang dikurangi pembilang dikali turunan penyebut.",
+    "tags": ["kalkulus", "turunan", "aturan-hasil-bagi"],
+    "content": "",
+    "metadata": {
+      "latex": "\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}, \\quad v \\ne 0",
+      "description": "Turunan hasil bagi u/v sama dengan (u'v - uv') dibagi v kuadrat. Rumus ini hanya berlaku ketika penyebut v tidak nol di sekitar titik yang ditinjau.",
+      "variables": [
+        {"symbol": "u", "meaning": "fungsi pembilang yang dapat diturunkan", "unit": ""},
+        {"symbol": "v", "meaning": "fungsi penyebut yang dapat diturunkan dan tidak nol", "unit": ""}
+      ],
+      "example": "Untuk $f(x) = \\frac{x^2}{x + 1}$, aturan hasil bagi memberi $f'(x) = \\frac{2x(x + 1) - x^2 \\cdot 1}{(x + 1)^2} = \\frac{x^2 + 2x}{(x + 1)^2}$."
+    }
+  },
+  {
+    "slug": "rumus-kalkulus-aturan-rantai-turunan",
+    "title": "Aturan Rantai Turunan Fungsi Komposisi",
+    "category": "matematika",
+    "summary": "Menentukan turunan fungsi komposisi f(g(x)) sebagai turunan fungsi luar di g(x) dikali turunan fungsi dalam.",
+    "tags": ["kalkulus", "turunan", "aturan-rantai", "komposisi"],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{d}{dx} f(g(x)) = f'(g(x)) \\cdot g'(x)",
+      "description": "Aturan rantai menyatakan bahwa turunan komposisi dua fungsi adalah hasil kali turunan fungsi luar yang dievaluasi pada fungsi dalam dengan turunan fungsi dalam. Aturan ini dapat diperluas ke komposisi lebih dari dua fungsi.",
+      "variables": [
+        {"symbol": "f", "meaning": "fungsi luar yang dapat diturunkan", "unit": ""},
+        {"symbol": "g", "meaning": "fungsi dalam yang dapat diturunkan", "unit": ""},
+        {"symbol": "x", "meaning": "variabel bebas", "unit": ""}
+      ],
+      "example": "Untuk $y = (3x + 1)^4$, misalkan $g(x) = 3x + 1$ dan $f(u) = u^4$. Maka $y' = 4(3x + 1)^3 \\cdot 3 = 12(3x + 1)^3$."
+    }
+  },
+  {
+    "slug": "rumus-kalkulus-turunan-sinus",
+    "title": "Turunan Fungsi Sinus",
+    "category": "matematika",
+    "summary": "Menyatakan turunan fungsi sinus terhadap x sama dengan kosinus x, berlaku untuk x dalam satuan radian.",
+    "tags": ["kalkulus", "turunan", "trigonometri", "sinus"],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{d}{dx}(\\sin x) = \\cos x",
+      "description": "Laju perubahan fungsi sinus terhadap sudut x adalah kosinus x. Rumus ini berlaku ketika x diukur dalam radian; jika x dalam derajat muncul faktor pi/180.",
+      "variables": [
+        {"symbol": "x", "meaning": "besar sudut dalam radian", "unit": "radian"}
+      ],
+      "example": "Jika $f(x) = \\sin x$, maka $f'(x) = \\cos x$. Di titik $x = 0$ radian, turunannya adalah $f'(0) = \\cos 0 = 1$."
+    }
+  },
+  {
+    "slug": "rumus-kalkulus-turunan-kosinus",
+    "title": "Turunan Fungsi Kosinus",
+    "category": "matematika",
+    "summary": "Menyatakan turunan fungsi kosinus terhadap x sama dengan negatif sinus x untuk x dalam satuan radian.",
+    "tags": ["kalkulus", "turunan", "trigonometri", "kosinus"],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{d}{dx}(\\cos x) = -\\sin x",
+      "description": "Turunan kosinus adalah negatif sinus x ketika sudut dinyatakan dalam radian. Tanda negatif muncul karena kosinus menurun saat sudut bertambah dari nol.",
+      "variables": [
+        {"symbol": "x", "meaning": "besar sudut dalam radian", "unit": "radian"}
+      ],
+      "example": "Jika $f(x) = \\cos x$, maka $f'(x) = -\\sin x$. Di titik $x = \\frac{\\pi}{6}$, turunannya adalah $-\\sin\\frac{\\pi}{6} = -\\frac{1}{2}$."
+    }
+  },
+  {
+    "slug": "rumus-kalkulus-turunan-eksponensial",
+    "title": "Turunan Fungsi Eksponensial Alami",
+    "category": "matematika",
+    "summary": "Menyatakan bahwa fungsi e pangkat x merupakan turunan dari dirinya sendiri dan menjelaskan turunan bentuk umum a pangkat x.",
+    "tags": ["kalkulus", "turunan", "eksponensial"],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{d}{dx}\\left(e^x\\right) = e^x, \\quad \\frac{d}{dx}\\left(a^x\\right) = a^x \\ln a",
+      "description": "Fungsi eksponensial dengan basis e memiliki sifat turunan sama dengan fungsi asalnya. Untuk basis a positif, turunannya adalah a pangkat x dikali logaritma natural a.",
+      "variables": [
+        {"symbol": "x", "meaning": "variabel bebas atau eksponen", "unit": ""},
+        {"symbol": "a", "meaning": "basis eksponensial positif", "unit": ""},
+        {"symbol": "e", "meaning": "bilangan Euler, sekitar 2,71828", "unit": ""}
+      ],
+      "example": "Jika $f(x) = e^{3x}$, aturan rantai memberi $f'(x) = 3e^{3x}$. Untuk $f(x) = 2^x$, turunannya adalah $f'(x) = 2^x \\ln 2$."
+    }
+  },
+  {
+    "slug": "rumus-kalkulus-turunan-logaritma-natural",
+    "title": "Turunan Fungsi Logaritma Natural",
+    "category": "matematika",
+    "summary": "Menyatakan turunan ln x sama dengan satu per x dan turunan ln dari fungsi u(x) sama dengan u' dibagi u.",
+    "tags": ["kalkulus", "turunan", "logaritma"],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{d}{dx}(\\ln x) = \\frac{1}{x}, \\quad \\frac{d}{dx}(\\ln u) = \\frac{u'}{u}",
+      "description": "Untuk x positif, turunan logaritma natural x adalah 1/x. Dengan aturan rantai, turunan ln u(x) sama dengan turunan u dibagi u, asalkan u(x) positif.",
+      "variables": [
+        {"symbol": "x", "meaning": "variabel bebas positif", "unit": ""},
+        {"symbol": "u", "meaning": "fungsi positif yang dapat diturunkan", "unit": ""}
+      ],
+      "example": "Jika $f(x) = \\ln(x^2 + 1)$, maka $u = x^2 + 1$ dan $u' = 2x$, sehingga $f'(x) = \\frac{2x}{x^2 + 1}$."
+    }
+  },
+  {
+    "slug": "rumus-kalkulus-integral-tak-tentu-pangkat",
+    "title": "Integral Tak Tentu Fungsi Pangkat",
+    "category": "matematika",
+    "summary": "Menentukan antiturunan x pangkat n terhadap x untuk n tidak sama dengan negatif satu, ditambah konstanta integrasi.",
+    "tags": ["kalkulus", "integral", "antiturunan"],
+    "content": "",
+    "metadata": {
+      "latex": "\\int x^n \\, dx = \\frac{x^{n+1}}{n+1} + C, \\quad n \\ne -1",
+      "description": "Integral tak tentu x pangkat n diperoleh dengan menaikkan pangkat satu dan membaginya dengan pangkat baru. Konstanta C mewakili seluruh keluarga antiturunan yang mungkin.",
+      "variables": [
+        {"symbol": "x", "meaning": "variabel integrasi", "unit": ""},
+        {"symbol": "n", "meaning": "pangkat yang tidak sama dengan -1", "unit": ""},
+        {"symbol": "C", "meaning": "konstanta integrasi", "unit": ""}
+      ],
+      "example": "Integral $\\int 3x^2 \\, dx$ sama dengan $3 \\cdot \\frac{x^3}{3} + C = x^3 + C$. Turunan dari $x^3 + C$ memang $3x^2$."
+    }
+  },
+  {
+    "slug": "rumus-kalkulus-integral-parsial",
+    "title": "Integrasi Parsial",
+    "category": "matematika",
+    "summary": "Mengubah integral hasil kali dua fungsi menjadi bentuk lain menggunakan pemilihan u dan dv yang tepat.",
+    "tags": ["kalkulus", "integral", "integrasi-parsial"],
+    "content": "",
+    "metadata": {
+      "latex": "\\int u \\, dv = uv - \\int v \\, du",
+      "description": "Integrasi parsial berasal dari aturan hasil kali turunan yang ditulis dalam bentuk integral. Rumus ini berguna ketika sisa integral v du lebih sederhana daripada integral asal.",
+      "variables": [
+        {"symbol": "u", "meaning": "fungsi yang dipilih untuk didiferensialkan", "unit": ""},
+        {"symbol": "v", "meaning": "fungsi yang diperoleh dari mengintegralkan dv", "unit": ""}
+      ],
+      "example": "Untuk $\\int x e^x \\, dx$, pilih $u = x$ dan $dv = e^x dx$, sehingga $du = dx$ dan $v = e^x$. Hasilnya $x e^x - \\int e^x \\, dx = x e^x - e^x + C$."
+    }
+  },
+  {
+    "slug": "rumus-statistika-rata-rata-data-tunggal",
+    "title": "Rata-Rata Data Tunggal",
+    "category": "matematika",
+    "summary": "Menghitung nilai rata-rata sekumpulan data tunggal dengan menjumlahkan semua nilai lalu membaginya dengan banyak data.",
+    "tags": ["statistika", "rata-rata", "data-tunggal"],
+    "content": "",
+    "metadata": {
+      "latex": "\\bar{x} = \\frac{\\sum_{i=1}^{n} x_i}{n}",
+      "description": "Rata-rata atau mean data tunggal adalah jumlah seluruh nilai pengamatan dibagi banyaknya pengamatan. Ukuran pemusatan ini peka terhadap nilai ekstrem atau pencilan.",
+      "variables": [
+        {"symbol": "\\bar{x}", "meaning": "rata-rata data", "unit": ""},
+        {"symbol": "x_i", "meaning": "nilai data ke-i", "unit": ""},
+        {"symbol": "n", "meaning": "banyak data", "unit": ""}
+      ],
+      "example": "Data $4, 6, 8, 10, 12$ memiliki jumlah $40$ dan banyak data $n = 5$, sehingga rata-ratanya $\\bar{x} = \\frac{40}{5} = 8$."
+    }
+  },
+  {
+    "slug": "rumus-statistika-rata-rata-data-berkelompok",
+    "title": "Rata-Rata Data Berkelompok",
+    "category": "matematika",
+    "summary": "Menghitung rata-rata data yang disajikan dalam tabel distribusi frekuensi menggunakan titik tengah setiap kelas dan frekuensinya.",
+    "tags": ["statistika", "rata-rata", "data-berkelompok"],
+    "content": "",
+    "metadata": {
+      "latex": "\\bar{x} = \\frac{\\sum_{i=1}^{k} f_i x_i}{\\sum_{i=1}^{k} f_i}",
+      "description": "Rata-rata data berkelompok adalah jumlah hasil kali frekuensi dan titik tengah kelas dibagi total frekuensi. Titik tengah kelas diperoleh dari rata-rata batas bawah dan batas atas kelas.",
+      "variables": [
+        {"symbol": "\\bar{x}", "meaning": "rata-rata data berkelompok", "unit": ""},
+        {"symbol": "f_i", "meaning": "frekuensi kelas ke-i", "unit": ""},
+        {"symbol": "x_i", "meaning": "titik tengah kelas ke-i", "unit": ""},
+        {"symbol": "k", "meaning": "banyak kelas", "unit": ""}
+      ],
+      "example": "Kelas dengan titik tengah $x_1 = 5$ berfrekuensi $f_1 = 3$ dan kelas $x_2 = 15$ berfrekuensi $f_2 = 2$ memberi $\\bar{x} = \\frac{3 \\cdot 5 + 2 \\cdot 15}{3 + 2} = \\frac{45}{5} = 9$."
+    }
+  },
+  {
+    "slug": "rumus-statistika-median-data-berkelompok",
+    "title": "Median Data Berkelompok",
+    "category": "matematika",
+    "summary": "Menentukan median tabel distribusi frekuensi menggunakan batas bawah kelas median, frekuensi kumulatif, dan panjang kelas.",
+    "tags": ["statistika", "median", "data-berkelompok"],
+    "content": "",
+    "metadata": {
+      "latex": "Me = T_b + \\left(\\frac{\\frac{n}{2} - F}{f}\\right) p",
+      "description": "Median data berkelompok dihitung dari batas bawah kelas median ditambah fraksi posisi data tengah di dalam kelas tersebut dikali panjang kelas. F adalah frekuensi kumulatif sebelum kelas median dan f adalah frekuensi kelas median.",
+      "variables": [
+        {"symbol": "Me", "meaning": "median data berkelompok", "unit": ""},
+        {"symbol": "T_b", "meaning": "batas bawah kelas median", "unit": ""},
+        {"symbol": "n", "meaning": "banyak data atau total frekuensi", "unit": ""},
+        {"symbol": "F", "meaning": "frekuensi kumulatif sebelum kelas median", "unit": ""},
+        {"symbol": "f", "meaning": "frekuensi kelas median", "unit": ""},
+        {"symbol": "p", "meaning": "panjang kelas median", "unit": ""}
+      ],
+      "example": "Misalkan $n = 20$, kelas median berbatas bawah $T_b = 60{,}5$, frekuensi kumulatif sebelumnya $F = 7$, frekuensi kelas $f = 5$, dan panjang kelas $p = 5$. Maka $Me = 60{,}5 + \\frac{10 - 7}{5} \\cdot 5 = 63{,}5$."
+    }
+  },
+  {
+    "slug": "rumus-statistika-modus-data-berkelompok",
+    "title": "Modus Data Berkelompok",
+    "category": "matematika",
+    "summary": "Menghitung modus data berkelompok dari kelas dengan frekuensi tertinggi menggunakan selisih frekuensi sebelum dan sesudahnya.",
+    "tags": ["statistika", "modus", "data-berkelompok"],
+    "content": "",
+    "metadata": {
+      "latex": "Mo = T_b + \\left(\\frac{d_1}{d_1 + d_2}\\right) p",
+      "description": "Modus data berkelompok terletak pada kelas dengan frekuensi terbesar. d1 adalah selisih frekuensi kelas modus dengan kelas sebelumnya, sedangkan d2 adalah selisihnya dengan kelas sesudahnya.",
+      "variables": [
+        {"symbol": "Mo", "meaning": "modus data berkelompok", "unit": ""},
+        {"symbol": "T_b", "meaning": "batas bawah kelas modus", "unit": ""},
+        {"symbol": "d_1", "meaning": "selisih frekuensi kelas modus dengan kelas sebelumnya", "unit": ""},
+        {"symbol": "d_2", "meaning": "selisih frekuensi kelas modus dengan kelas sesudahnya", "unit": ""},
+        {"symbol": "p", "meaning": "panjang kelas modus", "unit": ""}
+      ],
+      "example": "Kelas modus berbatas bawah $T_b = 70{,}5$ memiliki $d_1 = 4$, $d_2 = 2$, dan panjang kelas $p = 5$. Modusnya $Mo = 70{,}5 + \\frac{4}{4 + 2} \\cdot 5 = 70{,}5 + 3{,}33 \\approx 73{,}83$."
+    }
+  },
+  {
+    "slug": "rumus-statistika-kuartil-data-berkelompok",
+    "title": "Kuartil Data Berkelompok",
+    "category": "matematika",
+    "summary": "Menentukan kuartil pertama, kedua, atau ketiga dari data berkelompok berdasarkan posisi i n/4 pada tabel distribusi frekuensi.",
+    "tags": ["statistika", "kuartil", "data-berkelompok"],
+    "content": "",
+    "metadata": {
+      "latex": "Q_i = T_b + \\left(\\frac{\\frac{i n}{4} - F}{f}\\right) p, \\quad i = 1, 2, 3",
+      "description": "Kuartil ke-i membagi data terurut menjadi empat bagian. Untuk data berkelompok, posisi kuartil ditentukan oleh i n/4 lalu diinterpolasi di dalam kelas kuartil dengan panjang kelas p.",
+      "variables": [
+        {"symbol": "Q_i", "meaning": "kuartil ke-i", "unit": ""},
+        {"symbol": "T_b", "meaning": "batas bawah kelas kuartil", "unit": ""},
+        {"symbol": "i", "meaning": "nomor kuartil, yaitu 1, 2, atau 3", "unit": ""},
+        {"symbol": "n", "meaning": "banyak data atau total frekuensi", "unit": ""},
+        {"symbol": "F", "meaning": "frekuensi kumulatif sebelum kelas kuartil", "unit": ""},
+        {"symbol": "f", "meaning": "frekuensi kelas kuartil", "unit": ""},
+        {"symbol": "p", "meaning": "panjang kelas kuartil", "unit": ""}
+      ],
+      "example": "Untuk kuartil pertama data dengan $n = 40$, kelas kuartil memiliki $T_b = 50{,}5$, $F = 5$, $f = 8$, dan $p = 5$. Maka $Q_1 = 50{,}5 + \\frac{10 - 5}{8} \\cdot 5 = 50{,}5 + 3{,}125 = 53{,}625$."
+    }
+  },
+  {
+    "slug": "rumus-statistika-simpangan-baku-populasi",
+    "title": "Simpangan Baku Populasi",
+    "category": "matematika",
+    "summary": "Mengukur sebaran data populasi dari rata-ratanya dengan cara menarik akar rata-rata kuadrat simpangan setiap anggota.",
+    "tags": ["statistika", "simpangan-baku", "populasi"],
+    "content": "",
+    "metadata": {
+      "latex": "\\sigma = \\sqrt{\\frac{\\sum_{i=1}^{N} (x_i - \\mu)^2}{N}}",
+      "description": "Simpangan baku populasi sigma mengukur rata-rata jarak kuadrat data terhadap rata-rata populasi mu. Pembaginya N karena seluruh anggota populasi dianggap tersedia.",
+      "variables": [
+        {"symbol": "\\sigma", "meaning": "simpangan baku populasi", "unit": ""},
+        {"symbol": "x_i", "meaning": "nilai anggota populasi ke-i", "unit": ""},
+        {"symbol": "\\mu", "meaning": "rata-rata populasi", "unit": ""},
+        {"symbol": "N", "meaning": "banyak anggota populasi", "unit": ""}
+      ],
+      "example": "Populasi $2, 4, 6$ memiliki rata-rata $\\mu = 4$. Simpangan bakunya $\\sigma = \\sqrt{\\frac{(2-4)^2 + (4-4)^2 + (6-4)^2}{3}} = \\sqrt{\\frac{8}{3}} \\approx 1{,}63$."
+    }
+  },
+  {
+    "slug": "rumus-statistika-simpangan-baku-sampel",
+    "title": "Simpangan Baku Sampel",
+    "category": "matematika",
+    "summary": "Mengukur sebaran data sampel dari rata-rata sampelnya dengan pembagi n - 1 agar menjadi penduga tak bias.",
+    "tags": ["statistika", "simpangan-baku", "sampel"],
+    "content": "",
+    "metadata": {
+      "latex": "s = \\sqrt{\\frac{\\sum_{i=1}^{n} (x_i - \\bar{x})^2}{n - 1}}",
+      "description": "Simpangan baku sampel s menggunakan pembagi n - 1 atau derajat kebebasan. Pembagi ini mengoreksi kecenderungan simpangan baku sampel meremehkan sebaran populasi.",
+      "variables": [
+        {"symbol": "s", "meaning": "simpangan baku sampel", "unit": ""},
+        {"symbol": "x_i", "meaning": "nilai data sampel ke-i", "unit": ""},
+        {"symbol": "\\bar{x}", "meaning": "rata-rata sampel", "unit": ""},
+        {"symbol": "n", "meaning": "banyak data sampel", "unit": ""}
+      ],
+      "example": "Sampel $2, 4, 6$ memiliki rata-rata $\\bar{x} = 4$. Simpangan bakunya $s = \\sqrt{\\frac{(2-4)^2 + (4-4)^2 + (6-4)^2}{3 - 1}} = \\sqrt{\\frac{8}{2}} = 2$."
+    }
+  },
+  {
+    "slug": "rumus-statistika-koefisien-variasi",
+    "title": "Koefisien Variasi",
+    "category": "matematika",
+    "summary": "Membandingkan ukuran sebaran terhadap rata-rata dalam bentuk persen untuk membandingkan variabilitas antar-kelompok data.",
+    "tags": ["statistika", "variasi", "sebaran"],
+    "content": "",
+    "metadata": {
+      "latex": "KV = \\frac{s}{\\bar{x}} \\times 100\\%",
+      "description": "Koefisien variasi adalah simpangan baku dibagi rata-rata lalu dinyatakan dalam persen. Ukuran ini tidak berdimensi sehingga cocok untuk membandingkan data dengan satuan atau skala berbeda.",
+      "variables": [
+        {"symbol": "KV", "meaning": "koefisien variasi dalam persen", "unit": "persen"},
+        {"symbol": "s", "meaning": "simpangan baku data", "unit": ""},
+        {"symbol": "\\bar{x}", "meaning": "rata-rata data", "unit": ""}
+      ],
+      "example": "Data dengan simpangan baku $s = 4$ kg dan rata-rata $\\bar{x} = 20$ kg memiliki koefisien variasi $KV = \\frac{4}{20} \\times 100\\% = 20\\%$."
+    }
+  },
+  {
+    "slug": "rumus-statistika-skor-z",
+    "title": "Skor Z (Nilai Standar)",
+    "category": "matematika",
+    "summary": "Menyatakan berapa simpangan baku suatu nilai data berada di atas atau di bawah rata-rata populasi.",
+    "tags": ["statistika", "skor-z", "standarisasi"],
+    "content": "",
+    "metadata": {
+      "latex": "z = \\frac{x - \\mu}{\\sigma}",
+      "description": "Skor z mengubah nilai x menjadi posisi relatif terhadap rata-rata dalam satuan simpangan baku. Nilai z positif berarti data berada di atas rata-rata, sedangkan z negatif berarti di bawahnya.",
+      "variables": [
+        {"symbol": "z", "meaning": "skor z atau nilai standar", "unit": ""},
+        {"symbol": "x", "meaning": "nilai data yang diamati", "unit": ""},
+        {"symbol": "\\mu", "meaning": "rata-rata populasi", "unit": ""},
+        {"symbol": "\\sigma", "meaning": "simpangan baku populasi", "unit": ""}
+      ],
+      "example": "Nilai $x = 85$ dari populasi dengan rata-rata $\\mu = 70$ dan simpangan baku $\\sigma = 10$ memiliki skor $z = \\frac{85 - 70}{10} = 1{,}5$, artinya 1,5 simpangan baku di atas rata-rata."
+    }
+  },
+  {
+    "slug": "rumus-statistika-korelasi-pearson",
+    "title": "Koefisien Korelasi Pearson",
+    "category": "matematika",
+    "summary": "Mengukur kekuatan dan arah hubungan linear antara dua variabel melalui perbandingan kovarians dengan hasil kali simpangan bakunya.",
+    "tags": ["statistika", "korelasi", "pearson"],
+    "content": "",
+    "metadata": {
+      "latex": "r = \\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})(y_i - \\bar{y})}{\\sqrt{\\sum_{i=1}^{n}(x_i - \\bar{x})^2 \\sum_{i=1}^{n}(y_i - \\bar{y})^2}}",
+      "description": "Koefisien korelasi Pearson r bernilai antara -1 dan 1. Nilai mendekati 1 menunjukkan hubungan linear positif kuat, mendekati -1 hubungan negatif kuat, dan mendekati 0 tidak ada hubungan linear.",
+      "variables": [
+        {"symbol": "r", "meaning": "koefisien korelasi Pearson", "unit": ""},
+        {"symbol": "x_i", "meaning": "nilai variabel x ke-i", "unit": ""},
+        {"symbol": "y_i", "meaning": "nilai variabel y ke-i", "unit": ""},
+        {"symbol": "\\bar{x}", "meaning": "rata-rata variabel x", "unit": ""},
+        {"symbol": "\\bar{y}", "meaning": "rata-rata variabel y", "unit": ""},
+        {"symbol": "n", "meaning": "banyak pasangan data", "unit": ""}
+      ],
+      "example": "Untuk pasangan data $(1, 2), (2, 4), (3, 6)$, semua titik terletak pada garis $y = 2x$, sehingga koefisien korelasinya $r = 1$."
+    }
+  },
+  {
+    "slug": "rumus-peluang-permutasi",
+    "title": "Permutasi n Unsur Diambil r",
+    "category": "matematika",
+    "summary": "Menghitung banyak susunan berurutan berbeda yang dapat dibentuk dari r unsur yang dipilih dari n unsur tanpa pengulangan.",
+    "tags": ["peluang", "kombinatorika", "permutasi"],
+    "content": "",
+    "metadata": {
+      "latex": "P(n, r) = \\frac{n!}{(n - r)!}, \\quad 0 \\le r \\le n",
+      "description": "Permutasi memperhatikan urutan pemilihan. Banyaknya susunan r unsur berbeda dari n unsur adalah n faktorial dibagi (n - r) faktorial.",
+      "variables": [
+        {"symbol": "P(n, r)", "meaning": "banyak permutasi r unsur dari n unsur", "unit": ""},
+        {"symbol": "n", "meaning": "banyak unsur yang tersedia", "unit": ""},
+        {"symbol": "r", "meaning": "banyak unsur yang dipilih", "unit": ""}
+      ],
+      "example": "Banyak cara memilih ketua dan wakil ketua dari $5$ orang adalah $P(5, 2) = \\frac{5!}{(5 - 2)!} = \\frac{120}{6} = 20$ cara."
+    }
+  },
+  {
+    "slug": "rumus-peluang-kombinasi",
+    "title": "Kombinasi n Unsur Diambil r",
+    "category": "matematika",
+    "summary": "Menghitung banyak cara memilih r unsur dari n unsur tanpa memperhatikan urutan susunannya.",
+    "tags": ["peluang", "kombinatorika", "kombinasi"],
+    "content": "",
+    "metadata": {
+      "latex": "C(n, r) = \\binom{n}{r} = \\frac{n!}{r!(n - r)!}, \\quad 0 \\le r \\le n",
+      "description": "Kombinasi menghitung pemilihan tanpa memperhatikan urutan. Nilainya sama dengan permutasi P(n, r) dibagi r! karena setiap himpunan r unsur memiliki r! susunan urutan.",
+      "variables": [
+        {"symbol": "C(n, r)", "meaning": "banyak kombinasi r unsur dari n unsur", "unit": ""},
+        {"symbol": "n", "meaning": "banyak unsur yang tersedia", "unit": ""},
+        {"symbol": "r", "meaning": "banyak unsur yang dipilih", "unit": ""}
+      ],
+      "example": "Banyak cara memilih $2$ anggota tim dari $5$ orang adalah $C(5, 2) = \\frac{5!}{2! \\cdot 3!} = \\frac{120}{2 \\cdot 6} = 10$ cara."
+    }
+  },
+  {
+    "slug": "rumus-peluang-peluang-suatu-kejadian",
+    "title": "Peluang Suatu Kejadian",
+    "category": "matematika",
+    "summary": "Menghitung besar peluang kejadian A sebagai perbandingan banyak hasil yang menguntungkan terhadap seluruh hasil yang mungkin.",
+    "tags": ["peluang", "kejadian", "ruang-sampel"],
+    "content": "",
+    "metadata": {
+      "latex": "P(A) = \\frac{n(A)}{n(S)}",
+      "description": "Dalam ruang sampel berhingga yang setiap hasilnya berpeluang sama, peluang kejadian A sama dengan banyak anggota A dibagi banyak anggota ruang sampel S. Nilainya selalu berada antara 0 dan 1.",
+      "variables": [
+        {"symbol": "P(A)", "meaning": "peluang kejadian A", "unit": ""},
+        {"symbol": "n(A)", "meaning": "banyak hasil yang termasuk kejadian A", "unit": ""},
+        {"symbol": "n(S)", "meaning": "banyak seluruh hasil yang mungkin dalam ruang sampel S", "unit": ""}
+      ],
+      "example": "Pada pelemparan sebuah dadu, kejadian muncul mata dadu genap adalah $A = \\{2, 4, 6\\}$, sehingga $P(A) = \\frac{3}{6} = \\frac{1}{2}$."
+    }
+  },
+  {
+    "slug": "rumus-peluang-kejadian-komplemen",
+    "title": "Peluang Kejadian Komplemen",
+    "category": "matematika",
+    "summary": "Menghitung peluang suatu kejadian tidak terjadi sebagai satu dikurangi peluang kejadian tersebut terjadi.",
+    "tags": ["peluang", "komplemen", "kejadian"],
+    "content": "",
+    "metadata": {
+      "latex": "P(A^c) = 1 - P(A)",
+      "description": "Kejadian komplemen A^c memuat semua hasil yang bukan anggota A. Karena A dan A^c saling lepas dan menyusun seluruh ruang sampel, jumlah peluang keduanya sama dengan satu.",
+      "variables": [
+        {"symbol": "P(A^c)", "meaning": "peluang komplemen kejadian A", "unit": ""},
+        {"symbol": "P(A)", "meaning": "peluang kejadian A", "unit": ""}
+      ],
+      "example": "Jika peluang hujan besok $P(A) = 0{,}35$, maka peluang tidak hujan adalah $P(A^c) = 1 - 0{,}35 = 0{,}65$."
+    }
+  },
+  {
+    "slug": "rumus-peluang-gabungan-dua-kejadian",
+    "title": "Peluang Gabungan Dua Kejadian",
+    "category": "matematika",
+    "summary": "Menghitung peluang kejadian A atau B terjadi dengan menjumlahkan peluang keduanya lalu mengurangi peluang irisan.",
+    "tags": ["peluang", "gabungan", "irisan"],
+    "content": "",
+    "metadata": {
+      "latex": "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)",
+      "description": "Aturan penjumlahan peluang menghitung peluang minimal satu dari dua kejadian terjadi. Pengurangan P(A irisan B) mencegah anggota irisan terhitung dua kali.",
+      "variables": [
+        {"symbol": "P(A \\cup B)", "meaning": "peluang kejadian A atau B terjadi", "unit": ""},
+        {"symbol": "P(A)", "meaning": "peluang kejadian A", "unit": ""},
+        {"symbol": "P(B)", "meaning": "peluang kejadian B", "unit": ""},
+        {"symbol": "P(A \\cap B)", "meaning": "peluang kejadian A dan B terjadi bersamaan", "unit": ""}
+      ],
+      "example": "Jika $P(A) = 0{,}5$, $P(B) = 0{,}4$, dan $P(A \\cap B) = 0{,}2$, maka $P(A \\cup B) = 0{,}5 + 0{,}4 - 0{,}2 = 0{,}7$."
+    }
+  },
+  {
+    "slug": "rumus-peluang-bersyarat",
+    "title": "Peluang Bersyarat",
+    "category": "matematika",
+    "summary": "Menghitung peluang kejadian A terjadi dengan syarat kejadian B telah terjadi menggunakan perbandingan peluang irisan.",
+    "tags": ["peluang", "bersyarat", "irisan"],
+    "content": "",
+    "metadata": {
+      "latex": "P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}, \\quad P(B) > 0",
+      "description": "Peluang bersyarat A diberikan B adalah peluang irisan A dan B dibagi peluang B. Syarat P(B) positif diperlukan agar pembagian terdefinisi.",
+      "variables": [
+        {"symbol": "P(A \\mid B)", "meaning": "peluang A dengan syarat B terjadi", "unit": ""},
+        {"symbol": "P(A \\cap B)", "meaning": "peluang A dan B terjadi bersamaan", "unit": ""},
+        {"symbol": "P(B)", "meaning": "peluang kejadian B", "unit": ""}
+      ],
+      "example": "Dari dua puluh siswa, $8$ siswa suka matematika, $5$ suka matematika dan fisika. Jika dipilih satu siswa yang suka matematika, peluang ia juga suka fisika adalah $P(F \\mid M) = \\frac{5}{8}$."
+    }
+  },
+  {
+    "slug": "rumus-peluang-dua-kejadian-saling-bebas",
+    "title": "Peluang Irisan Dua Kejadian Saling Bebas",
+    "category": "matematika",
+    "summary": "Menghitung peluang kedua kejadian saling bebas terjadi bersamaan sebagai hasil kali peluang masing-masing kejadian.",
+    "tags": ["peluang", "saling-bebas", "irisan"],
+    "content": "",
+    "metadata": {
+      "latex": "P(A \\cap B) = P(A) \\cdot P(B)",
+      "description": "Dua kejadian disebut saling bebas jika terjadinya salah satu tidak mengubah peluang kejadian lainnya. Dalam kondisi itu peluang irisan sama dengan hasil kali peluang keduanya.",
+      "variables": [
+        {"symbol": "P(A \\cap B)", "meaning": "peluang A dan B terjadi bersamaan", "unit": ""},
+        {"symbol": "P(A)", "meaning": "peluang kejadian A", "unit": ""},
+        {"symbol": "P(B)", "meaning": "peluang kejadian B", "unit": ""}
+      ],
+      "example": "Peluang sebuah koin mendarat di angka adalah $\\frac{1}{2}$ dan peluang dadu menunjukkan $6$ adalah $\\frac{1}{6}$. Peluang keduanya terjadi bersamaan adalah $\\frac{1}{2} \\cdot \\frac{1}{6} = \\frac{1}{12}$."
+    }
+  },
+  {
+    "slug": "rumus-peluang-distribusi-binomial",
+    "title": "Peluang Distribusi Binomial",
+    "category": "matematika",
+    "summary": "Menghitung peluang tepat k keberhasilan dalam n percobaan Bernoulli saling bebas dengan peluang keberhasilan p.",
+    "tags": ["peluang", "binomial", "distribusi"],
+    "content": "",
+    "metadata": {
+      "latex": "P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}, \\quad k = 0, 1, \\dots, n",
+      "description": "Distribusi binomial menghitung peluang jumlah keberhasilan k dari n percobaan saling bebas yang masing-masing berpeluang sukses p. Setiap percobaan hanya memiliki dua kemungkinan hasil.",
+      "variables": [
+        {"symbol": "X", "meaning": "variabel acak jumlah keberhasilan", "unit": ""},
+        {"symbol": "k", "meaning": "banyak keberhasilan yang diinginkan", "unit": ""},
+        {"symbol": "n", "meaning": "banyak percobaan", "unit": ""},
+        {"symbol": "p", "meaning": "peluang keberhasilan pada satu percobaan", "unit": ""}
+      ],
+      "example": "Peluang tepat $2$ gambar pada $3$ kali lemparan koin setimbang adalah $P(X = 2) = \\binom{3}{2} \\left(\\frac{1}{2}\\right)^2 \\left(\\frac{1}{2}\\right)^1 = 3 \\cdot \\frac{1}{8} = \\frac{3}{8}$."
+    }
+  },
+  {
+    "slug": "rumus-peluang-nilai-harapan-variabel-diskrit",
+    "title": "Nilai Harapan Variabel Acak Diskrit",
+    "category": "matematika",
+    "summary": "Menghitung rata-rata tertimbang nilai variabel acak diskrit dengan menjumlahkan hasil kali setiap nilai dan peluangnya.",
+    "tags": ["peluang", "nilai-harapan", "variabel-acak"],
+    "content": "",
+    "metadata": {
+      "latex": "E(X) = \\sum_{i} x_i P(X = x_i)",
+      "description": "Nilai harapan E(X) menyatakan rata-rata nilai X jika percobaan diulang sangat banyak. Rumusnya adalah jumlah hasil kali setiap nilai x_i dengan peluang terjadinya.",
+      "variables": [
+        {"symbol": "E(X)", "meaning": "nilai harapan variabel acak X", "unit": ""},
+        {"symbol": "x_i", "meaning": "nilai yang mungkin diambil variabel X", "unit": ""},
+        {"symbol": "P(X = x_i)", "meaning": "peluang variabel X bernilai x_i", "unit": ""}
+      ],
+      "example": "Jika $X$ bernilai $1$ dengan peluang $0{,}2$ dan bernilai $3$ dengan peluang $0{,}8$, maka $E(X) = 1(0{,}2) + 3(0{,}8) = 0{,}2 + 2{,}4 = 2{,}6$."
+    }
+  },
+  {
+    "slug": "rumus-peluang-teorema-bayes",
+    "title": "Teorema Bayes",
+    "category": "matematika",
+    "summary": "Menghitung peluang bersyarat P(A|B) dari peluang kebalikan P(B|A) dan peluang awal masing-masing kejadian.",
+    "tags": ["peluang", "bayes", "bersyarat"],
+    "content": "",
+    "metadata": {
+      "latex": "P(A \\mid B) = \\frac{P(B \\mid A) P(A)}{P(B)}",
+      "description": "Teorema Bayes membalik arah kondisional dengan menyatakan P(A|B) melalui P(B|A), peluang prior P(A), dan peluang P(B). Teorema ini menjadi dasar pembaruan keyakinan setelah muncul bukti B.",
+      "variables": [
+        {"symbol": "A", "meaning": "kejadian yang dicari peluang bersyaratnya", "unit": ""},
+        {"symbol": "B", "meaning": "kejadian yang telah diketahui terjadi", "unit": ""},
+        {"symbol": "P(A \\mid B)", "meaning": "peluang A dengan syarat B terjadi", "unit": ""},
+        {"symbol": "P(B \\mid A)", "meaning": "peluang B dengan syarat A terjadi", "unit": ""},
+        {"symbol": "P(A)", "meaning": "peluang prior kejadian A", "unit": ""},
+        {"symbol": "P(B)", "meaning": "peluang kejadian B", "unit": ""}
+      ],
+      "example": "Jika $P(A) = 0{,}4$, $P(B \\mid A) = 0{,}9$, dan $P(B) = 0{,}6$, maka $P(A \\mid B) = \\frac{0{,}9 \\cdot 0{,}4}{0{,}6} = \\frac{0{,}36}{0{,}6} = 0{,}6$."
+    }
+  },
+  {
+    "slug": "rumus-vektor-panjang-vektor",
+    "title": "Panjang (Norma) Vektor",
+    "category": "matematika",
+    "summary": "Menghitung besar vektor pada ruang dua atau tiga dimensi dari akar jumlah kuadrat komponen-komponennya.",
+    "tags": ["vektor", "norma", "panjang"],
+    "content": "",
+    "metadata": {
+      "latex": "\\|\\mathbf{v}\\| = \\sqrt{v_1^2 + v_2^2 + v_3^2}",
+      "description": "Panjang vektor v sama dengan akar jumlah kuadrat semua komponennya. Untuk vektor dua dimensi, komponen ketiga dianggap nol sehingga rumusnya menjadi akar v1 kuadrat ditambah v2 kuadrat.",
+      "variables": [
+        {"symbol": "\\mathbf{v}", "meaning": "vektor yang dihitung panjangnya", "unit": ""},
+        {"symbol": "v_1", "meaning": "komponen vektor pada sumbu pertama", "unit": ""},
+        {"symbol": "v_2", "meaning": "komponen vektor pada sumbu kedua", "unit": ""},
+        {"symbol": "v_3", "meaning": "komponen vektor pada sumbu ketiga", "unit": ""}
+      ],
+      "example": "Vektor $\\mathbf{v} = (2, -3, 6)$ memiliki panjang $\\|\\mathbf{v}\\| = \\sqrt{2^2 + (-3)^2 + 6^2} = \\sqrt{4 + 9 + 36} = \\sqrt{49} = 7$."
+    }
+  },
+  {
+    "slug": "rumus-vektor-hasil-kali-titik",
+    "title": "Hasil Kali Titik Dua Vektor",
+    "category": "matematika",
+    "summary": "Menghitung perkalian titik dua vektor melalui jumlah hasil kali komponen searah atau melalui panjang dan sudut di antaranya.",
+    "tags": ["vektor", "dot-product", "perkalian"],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathbf{a} \\cdot \\mathbf{b} = a_1 b_1 + a_2 b_2 + a_3 b_3 = \\|\\mathbf{a}\\| \\|\\mathbf{b}\\| \\cos \\theta",
+      "description": "Hasil kali titik menghasilkan skalar yang mengukur seberapa searah dua vektor. Nilainya nol jika vektor saling tegak lurus, positif jika sudut lancip, dan negatif jika sudut tumpul.",
+      "variables": [
+        {"symbol": "\\mathbf{a}", "meaning": "vektor pertama", "unit": ""},
+        {"symbol": "\\mathbf{b}", "meaning": "vektor kedua", "unit": ""},
+        {"symbol": "a_1, a_2, a_3", "meaning": "komponen vektor a pada sumbu pertama, kedua, dan ketiga", "unit": ""},
+        {"symbol": "b_1, b_2, b_3", "meaning": "komponen vektor b pada sumbu pertama, kedua, dan ketiga", "unit": ""},
+        {"symbol": "\\theta", "meaning": "sudut antara vektor a dan b", "unit": "derajat atau radian"}
+      ],
+      "example": "Untuk $\\mathbf{a} = (1, 2, 3)$ dan $\\mathbf{b} = (4, -5, 6)$, hasil kali titiknya $\\mathbf{a} \\cdot \\mathbf{b} = 1(4) + 2(-5) + 3(6) = 4 - 10 + 18 = 12$."
+    }
+  },
+  {
+    "slug": "rumus-vektor-sudut-antara-dua-vektor",
+    "title": "Sudut antara Dua Vektor",
+    "category": "matematika",
+    "summary": "Menentukan besar sudut antara dua vektor bukan nol menggunakan hasil kali titik dibagi hasil kali panjang keduanya.",
+    "tags": ["vektor", "sudut", "dot-product"],
+    "content": "",
+    "metadata": {
+      "latex": "\\cos \\theta = \\frac{\\mathbf{a} \\cdot \\mathbf{b}}{\\|\\mathbf{a}\\| \\|\\mathbf{b}\\|}",
+      "description": "Kosinus sudut antara dua vektor diperoleh dari hasil kali titik dibagi hasil kali norma keduanya. Nilai kosinus berada antara -1 dan 1 sehingga sudut selalu terdefinisi untuk vektor bukan nol.",
+      "variables": [
+        {"symbol": "\\theta", "meaning": "sudut antara vektor a dan b", "unit": "derajat atau radian"},
+        {"symbol": "\\mathbf{a}", "meaning": "vektor pertama bukan nol", "unit": ""},
+        {"symbol": "\\mathbf{b}", "meaning": "vektor kedua bukan nol", "unit": ""}
+      ],
+      "example": "Vektor $\\mathbf{a} = (1, 0)$ dan $\\mathbf{b} = (0, 1)$ memiliki hasil kali titik $0$ dan panjang keduanya $1$. Jadi $\\cos \\theta = 0$, sehingga $\\theta = 90^\\circ$."
+    }
+  },
+  {
+    "slug": "rumus-vektor-hasil-kali-silang",
+    "title": "Hasil Kali Silang Dua Vektor di Ruang Tiga Dimensi",
+    "category": "matematika",
+    "summary": "Menghitung vektor baru yang tegak lurus terhadap dua vektor melalui determinan simbolis dengan vektor satuan i, j, k.",
+    "tags": ["vektor", "cross-product", "determinan"],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathbf{a} \\times \\mathbf{b} = (a_2 b_3 - a_3 b_2)\\mathbf{i} - (a_1 b_3 - a_3 b_1)\\mathbf{j} + (a_1 b_2 - a_2 b_1)\\mathbf{k}",
+      "description": "Hasil kali silang dua vektor di R3 menghasilkan vektor yang tegak lurus pada kedua vektor asal. Besarnya sama dengan luas jajar genjang yang dibentuk kedua vektor.",
+      "variables": [
+        {"symbol": "\\mathbf{a}", "meaning": "vektor pertama", "unit": ""},
+        {"symbol": "\\mathbf{b}", "meaning": "vektor kedua", "unit": ""},
+        {"symbol": "a_1, a_2, a_3", "meaning": "komponen vektor a pada sumbu x, y, dan z", "unit": ""},
+        {"symbol": "b_1, b_2, b_3", "meaning": "komponen vektor b pada sumbu x, y, dan z", "unit": ""},
+        {"symbol": "\\mathbf{i}, \\mathbf{j}, \\mathbf{k}", "meaning": "vektor satuan searah sumbu x, y, dan z", "unit": ""}
+      ],
+      "example": "Untuk $\\mathbf{a} = (1, 0, 0)$ dan $\\mathbf{b} = (0, 1, 0)$, hasil kali silangnya $\\mathbf{a} \\times \\mathbf{b} = (0 \\cdot 0 - 0 \\cdot 1)\\mathbf{i} - (1 \\cdot 0 - 0 \\cdot 0)\\mathbf{j} + (1 \\cdot 1 - 0 \\cdot 0)\\mathbf{k} = \\mathbf{k}$."
+    }
+  },
+  {
+    "slug": "rumus-vektor-proyeksi-skalar",
+    "title": "Proyeksi Skalar Vektor",
+    "category": "matematika",
+    "summary": "Menghitung panjang proyeksi ortogonal vektor a pada arah vektor b melalui hasil kali titik dibagi panjang b.",
+    "tags": ["vektor", "proyeksi", "dot-product"],
+    "content": "",
+    "metadata": {
+      "latex": "c = \\frac{\\mathbf{a} \\cdot \\mathbf{b}}{\\|\\mathbf{b}\\|}",
+      "description": "Proyeksi skalar c menyatakan panjang bayangan vektor a pada garis berarah b. Nilainya bertanda: negatif jika sudut antara a dan b tumpul.",
+      "variables": [
+        {"symbol": "c", "meaning": "proyeksi skalar vektor a pada vektor b", "unit": ""},
+        {"symbol": "\\mathbf{a}", "meaning": "vektor yang diproyeksikan", "unit": ""},
+        {"symbol": "\\mathbf{b}", "meaning": "vektor arah proyeksi bukan nol", "unit": ""}
+      ],
+      "example": "Proyeksi skalar $\\mathbf{a} = (3, 4)$ pada $\\mathbf{b} = (1, 0)$ adalah $c = \\frac{3 \\cdot 1 + 4 \\cdot 0}{\\sqrt{1^2 + 0^2}} = \\frac{3}{1} = 3$."
+    }
+  },
+  {
+    "slug": "rumus-vektor-satuan",
+    "title": "Vektor Satuan",
+    "category": "matematika",
+    "summary": "Membentuk vektor satuan searah vektor v dengan membagi setiap komponen v oleh panjang vektor tersebut.",
+    "tags": ["vektor", "vektor-satuan", "norma"],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathbf{u} = \\frac{\\mathbf{v}}{\\|\\mathbf{v}\\|}, \\quad \\mathbf{v} \\ne \\mathbf{0}",
+      "description": "Vektor satuan memiliki panjang satu dan menunjukkan arah yang sama dengan vektor asal. Vektor ini diperoleh dengan membagi vektor v oleh normanya sendiri.",
+      "variables": [
+        {"symbol": "\\mathbf{u}", "meaning": "vektor satuan searah vektor v", "unit": ""},
+        {"symbol": "\\mathbf{v}", "meaning": "vektor asal bukan vektor nol", "unit": ""}
+      ],
+      "example": "Untuk $\\mathbf{v} = (3, 4)$ dengan panjang $5$, vektor satuannya adalah $\\mathbf{u} = \\left(\\frac{3}{5}, \\frac{4}{5}\\right)$. Panjangnya $\\sqrt{\\frac{9}{25} + \\frac{16}{25}} = 1$."
+    }
+  },
+  {
+    "slug": "rumus-matriks-determinan-dua-kali-dua",
+    "title": "Determinan Matriks 2x2",
+    "category": "matematika",
+    "summary": "Menghitung determinan matriks berordo dua kali dua sebagai selisih hasil kali elemen diagonal utama dan diagonal samping.",
+    "tags": ["matriks", "determinan", "ordo-dua"],
+    "content": "",
+    "metadata": {
+      "latex": "\\det(A) = \\begin{vmatrix} a & b \\\\ c & d \\end{vmatrix} = ad - bc",
+      "description": "Determinan matriks 2x2 adalah ad - bc. Nilai determinan nol menandakan matriks tidak memiliki invers atau baris-barisnya saling bergantung linear.",
+      "variables": [
+        {"symbol": "A", "meaning": "matriks berordo 2x2", "unit": ""},
+        {"symbol": "a", "meaning": "elemen baris pertama kolom pertama", "unit": ""},
+        {"symbol": "b", "meaning": "elemen baris pertama kolom kedua", "unit": ""},
+        {"symbol": "c", "meaning": "elemen baris kedua kolom pertama", "unit": ""},
+        {"symbol": "d", "meaning": "elemen baris kedua kolom kedua", "unit": ""}
+      ],
+      "example": "Untuk $A = \\begin{pmatrix} 3 & 2 \\\\ 1 & 4 \\end{pmatrix}$, determinannya $\\det(A) = 3 \\cdot 4 - 2 \\cdot 1 = 12 - 2 = 10$."
+    }
+  },
+  {
+    "slug": "rumus-matriks-invers-dua-kali-dua",
+    "title": "Invers Matriks 2x2",
+    "category": "matematika",
+    "summary": "Menentukan invers matriks berordo dua kali dua melalui adjoin dibagi determinan, dengan syarat determinan tidak nol.",
+    "tags": ["matriks", "invers", "ordo-dua"],
+    "content": "",
+    "metadata": {
+      "latex": "A^{-1} = \\frac{1}{ad - bc} \\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}, \\quad ad - bc \\ne 0",
+      "description": "Invers matriks 2x2 diperoleh dengan menukar posisi a dan d, memberi tanda negatif pada b dan c, lalu membagi semua elemen dengan determinan ad - bc. Matriks hanya dapat diinverskan jika determinannya tidak nol.",
+      "variables": [
+        {"symbol": "A^{-1}", "meaning": "invers matriks A", "unit": ""},
+        {"symbol": "a, b, c, d", "meaning": "elemen-elemen matriks A pada baris dan kolomnya", "unit": ""}
+      ],
+      "example": "Untuk $A = \\begin{pmatrix} 3 & 2 \\\\ 1 & 4 \\end{pmatrix}$ dengan determinan $10$, inversnya $A^{-1} = \\frac{1}{10} \\begin{pmatrix} 4 & -2 \\\\ -1 & 3 \\end{pmatrix}$. Perkalian $A A^{-1}$ menghasilkan matriks identitas."
+    }
+  },
+  {
+    "slug": "rumus-matriks-determinan-tiga-kali-tiga-sarrus",
+    "title": "Determinan Matriks 3x3 Metode Sarrus",
+    "category": "matematika",
+    "summary": "Menghitung determinan matriks tiga kali tiga dengan menjumlahkan hasil kali diagonal utama dan mengurangi hasil kali diagonal samping.",
+    "tags": ["matriks", "determinan", "sarrus", "ordo-tiga"],
+    "content": "",
+    "metadata": {
+      "latex": "\\det(A) = aei + bfg + cdh - ceg - afh - bdi",
+      "description": "Metode Sarrus menghitung determinan matriks 3x3 dari enam suku hasil kali tiga elemen. Tiga suku diagonal utama bertanda positif dan tiga suku diagonal samping bertanda negatif.",
+      "variables": [
+        {"symbol": "A", "meaning": "matriks berordo 3x3", "unit": ""},
+        {"symbol": "a, b, c", "meaning": "elemen baris pertama dari kolom pertama hingga ketiga", "unit": ""},
+        {"symbol": "d, e, f", "meaning": "elemen baris kedua dari kolom pertama hingga ketiga", "unit": ""},
+        {"symbol": "g, h, i", "meaning": "elemen baris ketiga dari kolom pertama hingga ketiga", "unit": ""}
+      ],
+      "example": "Matriks $\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 4 \\\\ 5 & 6 & 0 \\end{pmatrix}$ memiliki determinan $1(1 \\cdot 0 - 4 \\cdot 6) - 2(0 \\cdot 0 - 4 \\cdot 5) + 3(0 \\cdot 6 - 1 \\cdot 5) = -24 + 40 - 15 = 1$."
+    }
+  },
+  {
+    "slug": "rumus-matriks-adjoin-dua-kali-dua",
+    "title": "Adjoin Matriks 2x2",
+    "category": "matematika",
+    "summary": "Membentuk matriks adjoin 2x2 dengan menukar elemen diagonal utama dan menegatifkan elemen diagonal samping.",
+    "tags": ["matriks", "adjoin", "ordo-dua"],
+    "content": "",
+    "metadata": {
+      "latex": "\\operatorname{adj}(A) = \\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}",
+      "description": "Adjoin matriks 2x2 adalah transpos dari matriks kofaktornya. Untuk matriks dengan elemen a, b, c, d, adjoin diperoleh dengan menukar a dan d serta mengubah tanda b dan c.",
+      "variables": [
+        {"symbol": "\\operatorname{adj}(A)", "meaning": "matriks adjoin dari A", "unit": ""},
+        {"symbol": "a, b, c, d", "meaning": "elemen-elemen matriks A pada baris dan kolomnya", "unit": ""}
+      ],
+      "example": "Untuk $A = \\begin{pmatrix} 2 & 5 \\\\ 1 & 3 \\end{pmatrix}$, adjoinnya $\\operatorname{adj}(A) = \\begin{pmatrix} 3 & -5 \\\\ -1 & 2 \\end{pmatrix}$. Hasil kali $A \\cdot \\operatorname{adj}(A)$ sama dengan $1$ dikali matriks identitas karena determinannya $1$."
+    }
+  },
+  {
+    "slug": "rumus-matriks-transpose-hasil-kali",
+    "title": "Transpose Hasil Kali Matriks",
+    "category": "matematika",
+    "summary": "Menyatakan transpose dari hasil kali dua matriks sama dengan hasil kali transpose masing-masing matriks dalam urutan terbalik.",
+    "tags": ["matriks", "transpose", "sifat-matriks"],
+    "content": "",
+    "metadata": {
+      "latex": "(AB)^T = B^T A^T",
+      "description": "Sifat transpose hasil kali matriks membalik urutan perkalian. Aturan yang sama berlaku untuk perkalian banyak matriks, yaitu transpose hasil kali sama dengan hasil kali transpose dari faktor terakhir hingga faktor pertama.",
+      "variables": [
+        {"symbol": "A", "meaning": "matriks pertama yang ukurannya kompatibel untuk perkalian", "unit": ""},
+        {"symbol": "B", "meaning": "matriks kedua yang ukurannya kompatibel untuk perkalian", "unit": ""}
+      ],
+      "example": "Jika $A = \\begin{pmatrix} 1 & 2 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 3 \\\\ 4 \\end{pmatrix}$, maka $AB = 11$ sehingga $(AB)^T = 11$. Di sisi lain $B^T A^T = (3 \\; 4)\\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} = 3 + 8 = 11$."
+    }
+  },
+  {
+    "slug": "rumus-matriks-persamaan-karakteristik-dua-kali-dua",
+    "title": "Persamaan Karakteristik Matriks 2x2",
+    "category": "matematika",
+    "summary": "Menentukan nilai eigen matriks 2x2 melalui persamaan kuadrat yang koefisiennya adalah trace dan determinan matriks.",
+    "tags": ["matriks", "nilai-eigen", "persamaan-karakteristik"],
+    "content": "",
+    "metadata": {
+      "latex": "\\det(A - \\lambda I) = \\lambda^2 - \\operatorname{tr}(A)\\lambda + \\det(A) = 0",
+      "description": "Nilai eigen matriks A adalah akar persamaan karakteristik det(A - lambda I) = 0. Untuk matriks 2x2, persamaan ini berbentuk kuadrat dengan koefisien negatif trace dan konstanta determinan.",
+      "variables": [
+        {"symbol": "A", "meaning": "matriks berordo 2x2", "unit": ""},
+        {"symbol": "\\lambda", "meaning": "nilai eigen matriks A", "unit": ""},
+        {"symbol": "I", "meaning": "matriks identitas berordo 2x2", "unit": ""},
+        {"symbol": "\\operatorname{tr}(A)", "meaning": "trace matriks A, yaitu jumlah elemen diagonal utama", "unit": ""},
+        {"symbol": "\\det(A)", "meaning": "determinan matriks A", "unit": ""}
+      ],
+      "example": "Matriks $A = \\begin{pmatrix} 2 & 0 \\\\ 0 & 3 \\end{pmatrix}$ memiliki trace $5$ dan determinan $6$. Persamaan karakteristiknya $\\lambda^2 - 5\\lambda + 6 = 0$, sehingga nilai eigennya $\\lambda = 2$ atau $\\lambda = 3$."
+    }
+  },
+  {
+    "slug": "rumus-matriks-aturan-cramer-dua-kali-dua",
+    "title": "Aturan Cramer untuk Sistem Persamaan Linear 2x2",
+    "category": "matematika",
+    "summary": "Menyelesaikan sistem persamaan linear dua variabel menggunakan perbandingan determinan matriks pengganti terhadap determinan koefisien.",
+    "tags": ["matriks", "cramer", "sistem-persamaan-linear"],
+    "content": "",
+    "metadata": {
+      "latex": "x = \\frac{\\det(A_x)}{\\det(A)}, \\quad y = \\frac{\\det(A_y)}{\\det(A)}, \\quad \\det(A) \\ne 0",
+      "description": "Aturan Cramer menyelesaikan sistem linear dengan determinan. Ax dibentuk mengganti kolom koefisien x dengan konstanta, sedangkan Ay dibentuk mengganti kolom koefisien y dengan konstanta.",
+      "variables": [
+        {"symbol": "x", "meaning": "nilai variabel pertama yang dicari", "unit": ""},
+        {"symbol": "y", "meaning": "nilai variabel kedua yang dicari", "unit": ""},
+        {"symbol": "A", "meaning": "matriks koefisien sistem persamaan", "unit": ""},
+        {"symbol": "A_x", "meaning": "matriks A dengan kolom x diganti konstanta", "unit": ""},
+        {"symbol": "A_y", "meaning": "matriks A dengan kolom y diganti konstanta", "unit": ""}
+      ],
+      "example": "Sistem $2x + y = 7$ dan $x - y = 2$ memiliki $\\det(A) = -3$, $\\det(A_x) = -9$, dan $\\det(A_y) = -3$. Maka $x = \\frac{-9}{-3} = 3$ dan $y = \\frac{-3}{-3} = 1$."
+    }
+  },
+  {
+    "slug": "rumus-barisan-suku-ke-n-aritmetika",
+    "title": "Suku ke-n Barisan Aritmetika",
+    "category": "matematika",
+    "summary": "Menentukan nilai suku ke-n barisan aritmetika dari suku pertama dan beda tetap antar-suku yang berurutan.",
+    "tags": ["barisan", "aritmetika", "suku-ke-n"],
+    "content": "",
+    "metadata": {
+      "latex": "U_n = a + (n - 1)b",
+      "description": "Barisan aritmetika memiliki selisih tetap b antara dua suku berurutan. Suku ke-n diperoleh dengan menambahkan suku pertama a dengan n - 1 kali beda b.",
+      "variables": [
+        {"symbol": "U_n", "meaning": "suku ke-n barisan aritmetika", "unit": ""},
+        {"symbol": "a", "meaning": "suku pertama barisan", "unit": ""},
+        {"symbol": "n", "meaning": "nomor suku yang dicari", "unit": ""},
+        {"symbol": "b", "meaning": "beda antara dua suku berurutan", "unit": ""}
+      ],
+      "example": "Barisan $3, 7, 11, \\dots$ memiliki suku pertama $a = 3$ dan beda $b = 4$. Suku kesepuluhnya adalah $U_{10} = 3 + (10 - 1) \\cdot 4 = 3 + 36 = 39$."
+    }
+  },
+  {
+    "slug": "rumus-barisan-jumlah-n-suku-pertama-aritmetika",
+    "title": "Jumlah n Suku Pertama Barisan Aritmetika",
+    "category": "matematika",
+    "summary": "Menghitung jumlah n suku pertama barisan aritmetika dari suku pertama, suku ke-n, atau dari suku pertama dan beda.",
+    "tags": ["barisan", "deret-aritmetika", "jumlah"],
+    "content": "",
+    "metadata": {
+      "latex": "S_n = \\frac{n}{2}(a + U_n) = \\frac{n}{2}\\left(2a + (n - 1)b\\right)",
+      "description": "Jumlah n suku pertama deret aritmetika sama dengan n/2 kali jumlah suku pertama dan suku ke-n. Bentuk kedua hanya memerlukan suku pertama a dan beda b.",
+      "variables": [
+        {"symbol": "S_n", "meaning": "jumlah n suku pertama deret aritmetika", "unit": ""},
+        {"symbol": "n", "meaning": "banyak suku yang dijumlahkan", "unit": ""},
+        {"symbol": "a", "meaning": "suku pertama barisan", "unit": ""},
+        {"symbol": "U_n", "meaning": "suku ke-n barisan aritmetika", "unit": ""},
+        {"symbol": "b", "meaning": "beda barisan aritmetika", "unit": ""}
+      ],
+      "example": "Deret $3 + 7 + 11 + \\dots$ hingga $10$ suku memiliki $a = 3$ dan $U_{10} = 39$. Jumlahnya $S_{10} = \\frac{10}{2}(3 + 39) = 5 \\cdot 42 = 210$."
+    }
+  },
+  {
+    "slug": "rumus-barisan-suku-ke-n-geometri",
+    "title": "Suku ke-n Barisan Geometri",
+    "category": "matematika",
+    "summary": "Menentukan suku ke-n barisan geometri dari suku pertama dan rasio tetap yang mengalikan setiap suku sebelumnya.",
+    "tags": ["barisan", "geometri", "suku-ke-n"],
+    "content": "",
+    "metadata": {
+      "latex": "U_n = a r^{n - 1}",
+      "description": "Barisan geometri memiliki rasio tetap r antara dua suku berurutan. Suku ke-n diperoleh dengan mengalikan suku pertama a dengan r pangkat n - 1.",
+      "variables": [
+        {"symbol": "U_n", "meaning": "suku ke-n barisan geometri", "unit": ""},
+        {"symbol": "a", "meaning": "suku pertama barisan", "unit": ""},
+        {"symbol": "r", "meaning": "rasio antara dua suku berurutan", "unit": ""},
+        {"symbol": "n", "meaning": "nomor suku yang dicari", "unit": ""}
+      ],
+      "example": "Barisan $2, 6, 18, \\dots$ memiliki $a = 2$ dan rasio $r = 3$. Suku keenamnya adalah $U_6 = 2 \\cdot 3^{6 - 1} = 2 \\cdot 243 = 486$."
+    }
+  },
+  {
+    "slug": "rumus-barisan-jumlah-n-suku-pertama-geometri",
+    "title": "Jumlah n Suku Pertama Barisan Geometri",
+    "category": "matematika",
+    "summary": "Menghitung jumlah n suku pertama deret geometri menggunakan suku pertama, rasio, dan banyak suku, berlaku untuk rasio tidak sama dengan satu.",
+    "tags": ["barisan", "deret-geometri", "jumlah"],
+    "content": "",
+    "metadata": {
+      "latex": "S_n = \\frac{a(r^n - 1)}{r - 1}, \\quad r \\ne 1",
+      "description": "Jumlah n suku pertama deret geometri adalah a dikali (r pangkat n dikurangi 1) dibagi (r - 1) untuk r tidak sama dengan 1. Jika r = 1, jumlahnya menjadi n kali suku pertama.",
+      "variables": [
+        {"symbol": "S_n", "meaning": "jumlah n suku pertama deret geometri", "unit": ""},
+        {"symbol": "a", "meaning": "suku pertama barisan", "unit": ""},
+        {"symbol": "r", "meaning": "rasio barisan geometri", "unit": ""},
+        {"symbol": "n", "meaning": "banyak suku yang dijumlahkan", "unit": ""}
+      ],
+      "example": "Deret $2 + 6 + 18 + \\dots$ hingga $6$ suku memiliki $a = 2$ dan $r = 3$. Jumlahnya $S_6 = \\frac{2(3^6 - 1)}{3 - 1} = \\frac{2(729 - 1)}{2} = 728$."
+    }
+  },
+  {
+    "slug": "rumus-barisan-jumlah-deret-geometri-tak-hingga",
+    "title": "Jumlah Deret Geometri Tak Hingga Konvergen",
+    "category": "matematika",
+    "summary": "Menghitung jumlah tak hingga deret geometri yang rasionya bernilai mutlak kurang dari satu melalui suku pertama dibagi satu dikurangi rasio.",
+    "tags": ["barisan", "deret-geometri", "tak-hingga"],
+    "content": "",
+    "metadata": {
+      "latex": "S_\\infty = \\frac{a}{1 - r}, \\quad |r| < 1",
+      "description": "Deret geometri tak hingga memiliki jumlah terbatas jika rasio r berada di antara -1 dan 1. Jumlahnya sama dengan suku pertama dibagi satu dikurangi rasio tersebut.",
+      "variables": [
+        {"symbol": "S_\\infty", "meaning": "jumlah deret geometri tak hingga", "unit": ""},
+        {"symbol": "a", "meaning": "suku pertama deret", "unit": ""},
+        {"symbol": "r", "meaning": "rasio deret dengan nilai mutlak kurang dari 1", "unit": ""}
+      ],
+      "example": "Deret $8 + 4 + 2 + 1 + \\dots$ memiliki $a = 8$ dan $r = \\frac{1}{2}$. Jumlah tak hingganya $S_\\infty = \\frac{8}{1 - 1/2} = \\frac{8}{1/2} = 16$."
+    }
+  },
+  {
+    "slug": "rumus-barisan-suku-tengah-aritmetika",
+    "title": "Suku Tengah Barisan Aritmetika",
+    "category": "matematika",
+    "summary": "Menentukan suku tengah barisan aritmetika berjumlah ganjil sebagai rata-rata suku pertama dan suku terakhirnya.",
+    "tags": ["barisan", "aritmetika", "suku-tengah"],
+    "content": "",
+    "metadata": {
+      "latex": "U_t = \\frac{a + U_n}{2}, \\quad n \\text{ ganjil}",
+      "description": "Jika barisan aritmetika memiliki banyak suku ganjil, suku yang tepat berada di tengah sama dengan rata-rata suku pertama dan suku terakhir. Posisi suku tengah adalah (n + 1)/2.",
+      "variables": [
+        {"symbol": "U_t", "meaning": "suku tengah barisan aritmetika", "unit": ""},
+        {"symbol": "a", "meaning": "suku pertama barisan", "unit": ""},
+        {"symbol": "U_n", "meaning": "suku terakhir barisan", "unit": ""},
+        {"symbol": "n", "meaning": "banyak suku barisan yang ganjil", "unit": ""}
+      ],
+      "example": "Barisan aritmetika dengan suku pertama $5$, suku terakhir $45$, dan $9$ suku memiliki suku tengah $U_t = \\frac{5 + 45}{2} = 25$. Suku tersebut berada pada posisi kelima."
+    }
+  },
+  {
+    "slug": "rumus-barisan-sisipan-aritmetika",
+    "title": "Beda Baru Setelah Sisipan Barisan Aritmetika",
+    "category": "matematika",
+    "summary": "Menentukan beda barisan aritmetika baru setelah menyisipkan k bilangan di antara dua suku yang berurutan.",
+    "tags": ["barisan", "aritmetika", "sisipan"],
+    "content": "",
+    "metadata": {
+      "latex": "b' = \\frac{y - x}{k + 1}",
+      "description": "Jika k bilangan disisipkan di antara dua suku x dan y agar terbentuk barisan aritmetika baru, beda barunya adalah (y - x) dibagi (k + 1). Banyak suku bertambah sebanyak k.",
+      "variables": [
+        {"symbol": "b'", "meaning": "beda barisan aritmetika baru", "unit": ""},
+        {"symbol": "x", "meaning": "suku sebelum sisipan", "unit": ""},
+        {"symbol": "y", "meaning": "suku sesudah sisipan", "unit": ""},
+        {"symbol": "k", "meaning": "banyak bilangan yang disisipkan", "unit": ""}
+      ],
+      "example": "Di antara $4$ dan $20$ disisipkan $3$ bilangan sehingga terbentuk barisan aritmetika baru. Beda barunya $b' = \\frac{20 - 4}{3 + 1} = \\frac{16}{4} = 4$, dengan barisan $4, 8, 12, 16, 20$."
+    }
+  }
+]

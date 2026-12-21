@@ -1,26 +1,454 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@plugin "@tailwindcss/typography";
 
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Pandu Design System v2 — light */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+
+  --pandu-bg-canvas: #f7f8fa;
+  --pandu-bg-chrome: #ffffff;
+  --pandu-bg-input: #ffffff;
+  --pandu-bg-surface: #ffffff;
+  --pandu-bg-surface-raised: #f1f3f7;
+  --pandu-bg-surface-overlay: #ffffff;
+
+  --pandu-text-primary: #0f172a;
+  --pandu-text-secondary: #334155;
+  --pandu-text-muted: #4b5563;
+  --pandu-text-subtle: #525b6b;
+  --pandu-text-placeholder: #525b6b;
+
+  --pandu-border-hairline: rgba(15, 23, 42, 0.08);
+  --pandu-border-strong: rgba(15, 23, 42, 0.14);
+  --pandu-border-control: #858d9d;
+  --pandu-border-control-strong: #647084;
+
+  --pandu-accent: #4f46e5;
+  --pandu-accent-hover: #4338ca;
+  --pandu-accent-on: #ffffff;
+  --pandu-accent-link: #4338ca;
+  --pandu-accent-soft: rgba(79, 70, 229, 0.1);
+  --pandu-focus-ring: #4f46e5;
+
+  --pandu-nav-active-bg: rgba(79, 70, 229, 0.1);
+  --pandu-nav-active-fg: #4338ca;
+
+  --pandu-ok-bg: #d1fae5;
+  --pandu-ok-fg: #065f46;
+  --pandu-mid-bg: #dbeafe;
+  --pandu-mid-fg: #1e40af;
+  --pandu-warn-bg: #fef3c7;
+  --pandu-warn-fg: #92400e;
+  --pandu-notice-bg: #fffbeb;
+  --pandu-notice-fg: #92400e;
+  --pandu-danger-bg: #fee2e2;
+  --pandu-danger-fg: #991b1b;
+  --pandu-info-bg: #e0f2fe;
+  --pandu-info-fg: #075985;
+
+  /* Legacy semantic aliases mapped onto v2 tokens */
+  --bg: var(--pandu-bg-canvas);
+  --surface: var(--pandu-bg-surface);
+  --surface-2: var(--pandu-bg-surface-raised);
+  --ink: var(--pandu-text-primary);
+  --muted: var(--pandu-text-muted);
+  --line: var(--pandu-border-hairline);
+  --control: var(--pandu-border-control);
+  --accent: var(--pandu-accent);
+  --accent-hover: var(--pandu-accent-hover);
+  --accent-foreground: var(--pandu-accent-on);
+  --accent-soft: var(--pandu-accent-soft);
+  --accent-soft-foreground: var(--pandu-accent-link);
+  --success: var(--pandu-ok-fg);
+  --success-soft: var(--pandu-ok-bg);
+  --warning: var(--pandu-warn-fg);
+  --warning-soft: var(--pandu-warn-bg);
+  --danger: var(--pandu-danger-fg);
+  --danger-soft: var(--pandu-danger-bg);
+  --scrim: rgba(0, 0, 0, 0.45);
+  --popover: var(--pandu-bg-surface-overlay);
+  --popover-line: var(--pandu-border-strong);
+
+  --cat-mtk: #5b21b6;
+  --cat-mtk-soft: #eee7fc;
+  --cat-fisika: #9d174d;
+  --cat-fisika-soft: #fce4ef;
+  --cat-elektronika: #0f5f5c;
+  --cat-elektronika-soft: #d9f3f1;
+  --cat-komputer: #075985;
+  --cat-komputer-soft: #ddeffa;
+  --cat-jaringan: #3f6212;
+  --cat-jaringan-soft: #eaf3d5;
+}
+
+/* Pandu Design System v2 — dark elevation ladder */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --pandu-bg-canvas: #090a0d;
+  --pandu-bg-chrome: #0d0e12;
+  --pandu-bg-input: #0e1015;
+  --pandu-bg-surface: #12141a;
+  --pandu-bg-surface-raised: #181b22;
+  --pandu-bg-surface-overlay: #1e222b;
+
+  --pandu-text-primary: #f4f5f8;
+  --pandu-text-secondary: #c8cdd8;
+  --pandu-text-muted: #949bae;
+  --pandu-text-subtle: #8a93a6;
+  --pandu-text-placeholder: #7e879c;
+
+  --pandu-border-hairline: rgba(255, 255, 255, 0.08);
+  --pandu-border-strong: rgba(255, 255, 255, 0.14);
+  --pandu-border-control: #5e6676;
+  --pandu-border-control-strong: #646d80;
+
+  --pandu-accent: #818cf8;
+  --pandu-accent-hover: #9aa5ff;
+  --pandu-accent-on: #090a0d;
+  --pandu-accent-link: #a5b4fc;
+  --pandu-accent-soft: rgba(99, 102, 241, 0.14);
+  --pandu-focus-ring: #818cf8;
+
+  --pandu-nav-active-bg: rgba(99, 102, 241, 0.14);
+  --pandu-nav-active-fg: #e0e7ff;
+
+  --pandu-ok-bg: rgba(16, 185, 129, 0.12);
+  --pandu-ok-fg: #6ee7b7;
+  --pandu-mid-bg: rgba(59, 130, 246, 0.12);
+  --pandu-mid-fg: #93c5fd;
+  --pandu-warn-bg: rgba(245, 158, 11, 0.12);
+  --pandu-warn-fg: #fbbf24;
+  --pandu-notice-bg: rgba(245, 158, 11, 0.1);
+  --pandu-notice-fg: #fcd34d;
+  --pandu-danger-bg: rgba(244, 63, 94, 0.12);
+  --pandu-danger-fg: #fca5a5;
+  --pandu-info-bg: rgba(14, 165, 233, 0.12);
+  --pandu-info-fg: #7dd3fc;
+
+  --cat-mtk: #d8c7fa;
+  --cat-mtk-soft: #2c1d52;
+  --cat-fisika: #f9a8d4;
+  --cat-fisika-soft: #45162f;
+  --cat-elektronika: #5eead4;
+  --cat-elektronika-soft: #123a38;
+  --cat-komputer: #7dd3fc;
+  --cat-komputer-soft: #0c2d42;
+  --cat-jaringan: #bef264;
+  --cat-jaringan-soft: #26330f;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-canvas: var(--pandu-bg-canvas);
+  --color-chrome: var(--pandu-bg-chrome);
+  --color-inset: var(--pandu-bg-input);
+  --color-surface: var(--pandu-bg-surface);
+  --color-surface-raised: var(--pandu-bg-surface-raised);
+  --color-surface-overlay: var(--pandu-bg-surface-overlay);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --color-fg-primary: var(--pandu-text-primary);
+  --color-fg-secondary: var(--pandu-text-secondary);
+  --color-fg-muted: var(--pandu-text-muted);
+  --color-fg-subtle: var(--pandu-text-subtle);
+  --color-fg-placeholder: var(--pandu-text-placeholder);
+
+  --color-hairline: var(--pandu-border-hairline);
+  --color-hairline-strong: var(--pandu-border-strong);
+  --color-border-control: var(--pandu-border-control);
+  --color-border-control-strong: var(--pandu-border-control-strong);
+
+  --color-accent: var(--pandu-accent);
+  --color-accent-hover: var(--pandu-accent-hover);
+  --color-accent-on: var(--pandu-accent-on);
+  --color-accent-link: var(--pandu-accent-link);
+  --color-accent-soft: var(--pandu-accent-soft);
+  --color-focus-ring: var(--pandu-focus-ring);
+  --color-nav-active-bg: var(--pandu-nav-active-bg);
+  --color-nav-active-fg: var(--pandu-nav-active-fg);
+
+  --color-ok-bg: var(--pandu-ok-bg);
+  --color-ok-fg: var(--pandu-ok-fg);
+  --color-mid-bg: var(--pandu-mid-bg);
+  --color-mid-fg: var(--pandu-mid-fg);
+  --color-warn-bg: var(--pandu-warn-bg);
+  --color-warn-fg: var(--pandu-warn-fg);
+  --color-notice-bg: var(--pandu-notice-bg);
+  --color-notice-fg: var(--pandu-notice-fg);
+  --color-danger-bg: var(--pandu-danger-bg);
+  --color-danger-fg: var(--pandu-danger-fg);
+  --color-danger-border: color-mix(in srgb, var(--pandu-danger-fg) 30%, transparent);
+  --color-info-bg: var(--pandu-info-bg);
+  --color-info-fg: var(--pandu-info-fg);
+
+  /* Legacy utilities */
+  --color-bg: var(--bg);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-control: var(--control);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-soft-foreground: var(--accent-soft-foreground);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-cat-mtk: var(--cat-mtk);
+  --color-cat-mtk-soft: var(--cat-mtk-soft);
+  --color-cat-fisika: var(--cat-fisika);
+  --color-cat-fisika-soft: var(--cat-fisika-soft);
+  --color-cat-elektronika: var(--cat-elektronika);
+  --color-cat-elektronika-soft: var(--cat-elektronika-soft);
+  --color-cat-komputer: var(--cat-komputer);
+  --color-cat-komputer-soft: var(--cat-komputer-soft);
+  --color-cat-jaringan: var(--cat-jaringan);
+  --color-cat-jaringan-soft: var(--cat-jaringan-soft);
+  --color-popover: var(--popover);
+  --color-popover-line: var(--popover-line);
+
+  --font-sans: var(--font-sans), "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans--font-feature-settings: "cv02", "cv03", "cv04";
+  --font-mono: var(--font-mono), "JetBrains Mono", "Geist Mono", ui-monospace, monospace;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  * {
+    border-color: var(--pandu-border-hairline);
+  }
+  html {
+    background-color: var(--pandu-bg-canvas);
+    color: var(--pandu-text-primary);
+    -webkit-tap-highlight-color: transparent;
+    scrollbar-gutter: stable;
+    scroll-padding-top: 68px;
+  }
+  body {
+    background: var(--pandu-bg-canvas);
+    color: var(--pandu-text-primary);
+    font-size: 16px;
+    line-height: 1.55;
+    font-feature-settings: "cv02", "cv03", "cv04";
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+  *:focus-visible {
+    outline: 2px solid var(--pandu-focus-ring);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--pandu-accent-soft);
+    color: var(--pandu-nav-active-fg);
+  }
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--pandu-text-placeholder);
+    opacity: 1;
+  }
+  select.field-select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238A93A6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 16px 16px;
+  }
+  kbd {
+    font-feature-settings: "zero", "tnum";
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility mask-fade-x {
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 20px,
+    #000 calc(100% - 36px),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 20px,
+    #000 calc(100% - 36px),
+    transparent 100%
+  );
+}
+
+@layer utilities {
+  .katex-display {
+    margin: 1rem 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 2px 0;
+  }
+  .katex {
+    font-size: 1.05em;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    scrollbar-width: none;
+  }
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .pt-safe {
+    padding-top: env(safe-area-inset-top);
+  }
+  .px-safe {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+  .kb-open .pb-safe {
+    padding-bottom: 0;
+  }
+  /* Long list rendering: skip layout/paint off-screen while keeping Ctrl+F */
+  .list-row-cv {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 96px;
+  }
+}
+
+/* Markdown prose tuned to the editorial-technical style */
+.prose-pandu {
+  --tw-prose-body: var(--pandu-text-primary);
+  --tw-prose-headings: var(--pandu-text-primary);
+  --tw-prose-links: var(--pandu-accent-link);
+  --tw-prose-bold: var(--pandu-text-primary);
+  --tw-prose-code: var(--pandu-text-primary);
+  --tw-prose-quotes: var(--pandu-text-muted);
+  --tw-prose-quote-borders: var(--pandu-border-hairline);
+  --tw-prose-hr: var(--pandu-border-hairline);
+  --tw-prose-bullets: var(--pandu-text-muted);
+  --tw-prose-counters: var(--pandu-text-muted);
+  --tw-prose-th-borders: var(--pandu-border-hairline);
+  --tw-prose-td-borders: var(--pandu-border-hairline);
+  max-width: none;
+}
+.prose-pandu :where(code):not(pre code) {
+  background: var(--pandu-bg-surface-raised);
+  border-radius: 4px;
+  padding: 0.12rem 0.35rem;
+  font-weight: 500;
+}
+.prose-pandu :where(code):not(pre code)::before,
+.prose-pandu :where(code):not(pre code)::after {
+  content: "";
+}
+.prose-pandu pre {
+  background: var(--pandu-bg-input);
+  border: 1px solid var(--pandu-border-hairline);
+  border-radius: 12px;
+  overflow-x: auto;
+  padding: 0.9rem 1rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+.prose-pandu table {
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+}
+.prose-pandu a {
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.prose-pandu h2 {
+  font-size: 1.3rem;
+  letter-spacing: -0.015em;
+  margin-top: 2rem;
+}
+.prose-pandu h3 {
+  font-size: 1.08rem;
+  margin-top: 1.5rem;
+}
+.prose-pandu katex-display,
+.prose-pandu .katex-display {
+  overflow-x: auto;
+}
+
+/* Chat viewport: fills the space between topbar and (mobile) tab bar. */
+.chat-viewport {
+  height: calc(100dvh - 3.5rem - 1px);
+}
+.composer-pad {
+  padding-bottom: calc(0.6rem + env(safe-area-inset-bottom, 0px));
+}
+.kb-open .composer-pad {
+  padding-bottom: 0.5rem;
+}
+@media (max-width: 767.98px) {
+  .chat-viewport {
+    height: calc(100dvh - 7.5rem - 1px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  }
+  .kb-open .chat-viewport {
+    height: calc(100dvh - 3.5rem - 1px - env(safe-area-inset-top, 0px) - var(--kb-offset, 0px));
+  }
+  .kb-open .tabbar {
+    display: none;
+  }
+  .kb-open .chat-main {
+    padding-bottom: 0;
+  }
+}
+
+.chat-caret::after {
+  content: "";
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 2px;
+  vertical-align: -0.12em;
+  background: var(--pandu-text-primary);
+  animation: chat-caret 1s steps(2, start) infinite;
+}
+@keyframes chat-caret {
+  to {
+    visibility: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

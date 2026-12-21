@@ -1,0 +1,2665 @@
+[
+  {
+    "slug": "rumus-konversi-desimal-ke-biner",
+    "title": "Konversi Desimal ke Biner",
+    "category": "komputer",
+    "summary": "Mengubah bilangan bulat desimal menjadi biner dengan membagi berulang kali oleh 2 lalu membaca sisa baginya dari bawah ke atas.",
+    "tags": [
+      "bilangan",
+      "biner",
+      "konversi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n = \\sum_{i=0}^{k} b_i 2^{i} \\;\\Longleftrightarrow\\; n \\div 2 = q_1 \\text{ sisa } b_0,\\; q_1 \\div 2 = q_2 \\text{ sisa } b_1,\\; \\dots",
+      "description": "Bilangan desimal dibagi 2 secara berulang; sisa pembagian (0 atau 1) menjadi bit dari posisi paling rendah hingga paling tinggi.",
+      "variables": [
+        {
+          "symbol": "n",
+          "meaning": "bilangan bulat desimal yang dikonversi",
+          "unit": ""
+        },
+        {
+          "symbol": "b_i",
+          "meaning": "bit biner pada posisi ke-i (0 atau 1)",
+          "unit": ""
+        },
+        {
+          "symbol": "q_i",
+          "meaning": "hasil bagi pada langkah ke-i",
+          "unit": ""
+        }
+      ],
+      "example": "Konversi $13$: $13/2=6$ sisa $1$, $6/2=3$ sisa $0$, $3/2=1$ sisa $1$, $1/2=0$ sisa $1$; dibaca dari bawah menjadi $1101_2$."
+    }
+  },
+  {
+    "slug": "rumus-konversi-biner-ke-desimal",
+    "title": "Konversi Biner ke Desimal",
+    "category": "komputer",
+    "summary": "Menghitung nilai desimal bilangan biner dengan menjumlahkan setiap bit dikalikan pangkat dua sesuai posisinya.",
+    "tags": [
+      "bilangan",
+      "biner",
+      "konversi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "N = \\sum_{i=0}^{k} b_i \\cdot 2^{i} = b_k 2^{k} + b_{k-1} 2^{k-1} + \\dots + b_0 2^{0}",
+      "description": "Bit paling kanan memiliki bobot 2^0, bergerak ke kiri bobotnya berlipat dua; jumlah seluruh kontribusi bit menghasilkan nilai desimal.",
+      "variables": [
+        {
+          "symbol": "N",
+          "meaning": "nilai desimal hasil konversi",
+          "unit": ""
+        },
+        {
+          "symbol": "b_i",
+          "meaning": "bit pada posisi ke-i dari kanan",
+          "unit": ""
+        },
+        {
+          "symbol": "k",
+          "meaning": "indeks bit paling kiri",
+          "unit": ""
+        }
+      ],
+      "example": "$101101_2 = 1\\cdot 32 + 0\\cdot 16 + 1\\cdot 8 + 1\\cdot 4 + 0\\cdot 2 + 1\\cdot 1 = 32+8+4+1 = 45$."
+    }
+  },
+  {
+    "slug": "rumus-konversi-desimal-ke-oktal",
+    "title": "Konversi Desimal ke Oktal",
+    "category": "komputer",
+    "summary": "Mengubah bilangan desimal menjadi oktal dengan membagi berulang oleh 8 dan menyusun sisanya dari bawah ke atas.",
+    "tags": [
+      "bilangan",
+      "oktal",
+      "konversi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n = \\sum_{i=0}^{k} o_i 8^{i}, \\qquad o_i \\in \\{0,1,\\dots,7\\}",
+      "description": "Setiap langkah membagi bilangan dengan 8; sisa bagi 0 sampai 7 dicatat sebagai digit oktal dari posisi terendah.",
+      "variables": [
+        {
+          "symbol": "n",
+          "meaning": "bilangan desimal",
+          "unit": ""
+        },
+        {
+          "symbol": "o_i",
+          "meaning": "digit oktal pada posisi ke-i",
+          "unit": ""
+        }
+      ],
+      "example": "Konversi $156$: $156 = 19 \\times 8 + 4$, $19 = 2 \\times 8 + 3$, $2 = 0 \\times 8 + 2$, sehingga $156_{10} = 234_8$."
+    }
+  },
+  {
+    "slug": "rumus-konversi-oktal-ke-desimal",
+    "title": "Konversi Oktal ke Desimal",
+    "category": "komputer",
+    "summary": "Menghitung nilai desimal bilangan oktal dengan menjumlahkan setiap digit dikalikan pangkat delapan posisinya.",
+    "tags": [
+      "bilangan",
+      "oktal",
+      "konversi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "N = \\sum_{i=0}^{k} o_i \\cdot 8^{i}",
+      "description": "Digit oktal paling kanan berbobot 8^0, digit berikutnya 8^1, dan seterusnya; jumlahnya adalah nilai desimal.",
+      "variables": [
+        {
+          "symbol": "N",
+          "meaning": "nilai desimal",
+          "unit": ""
+        },
+        {
+          "symbol": "o_i",
+          "meaning": "digit oktal ke-i dari kanan",
+          "unit": ""
+        }
+      ],
+      "example": "$345_8 = 3 \\cdot 8^2 + 4 \\cdot 8^1 + 5 \\cdot 8^0 = 192 + 32 + 5 = 229$."
+    }
+  },
+  {
+    "slug": "rumus-konversi-desimal-ke-heksadesimal",
+    "title": "Konversi Desimal ke Heksadesimal",
+    "category": "komputer",
+    "summary": "Mengubah bilangan desimal menjadi heksadesimal dengan pembagian berulang oleh 16 dan sisa 10 sampai 15 ditulis A sampai F.",
+    "tags": [
+      "bilangan",
+      "heksadesimal",
+      "konversi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n = \\sum_{i=0}^{k} h_i 16^{i}, \\qquad h_i \\in \\{0,\\dots,9,A,B,C,D,E,F\\}",
+      "description": "Bilangan dibagi 16 berulang; sisa bagi dikonversi ke simbol heksadesimal (10=A, 11=B, 12=C, 13=D, 14=E, 15=F) lalu dibaca terbalik.",
+      "variables": [
+        {
+          "symbol": "n",
+          "meaning": "bilangan desimal",
+          "unit": ""
+        },
+        {
+          "symbol": "h_i",
+          "meaning": "digit heksadesimal posisi ke-i",
+          "unit": ""
+        }
+      ],
+      "example": "Konversi $156$: $156 = 9 \\times 16 + 12$ dan $9 = 0 \\times 16 + 9$, dengan $12 = C$, sehingga $156_{10} = 9C_{16}$."
+    }
+  },
+  {
+    "slug": "rumus-konversi-heksadesimal-ke-desimal",
+    "title": "Konversi Heksadesimal ke Desimal",
+    "category": "komputer",
+    "summary": "Menghitung nilai desimal bilangan heksadesimal melalui jumlah digit dikali pangkat 16 dengan A sampai F bernilai 10 sampai 15.",
+    "tags": [
+      "bilangan",
+      "heksadesimal",
+      "konversi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "N = \\sum_{i=0}^{k} h_i \\cdot 16^{i}, \\quad A=10,\\; B=11,\\; C=12,\\; D=13,\\; E=14,\\; F=15",
+      "description": "Setiap digit heksadesimal diubah ke nilai 0 sampai 15 lalu dikalikan 16 berpangkat sesuai posisinya dari kanan.",
+      "variables": [
+        {
+          "symbol": "N",
+          "meaning": "nilai desimal",
+          "unit": ""
+        },
+        {
+          "symbol": "h_i",
+          "meaning": "nilai digit heksadesimal ke-i dari kanan",
+          "unit": ""
+        }
+      ],
+      "example": "$1F4_{16} = 1 \\cdot 256 + 15 \\cdot 16 + 4 \\cdot 1 = 256 + 240 + 4 = 500$."
+    }
+  },
+  {
+    "slug": "rumus-konversi-biner-ke-heksadesimal",
+    "title": "Konversi Biner ke Heksadesimal",
+    "category": "komputer",
+    "summary": "Mengubah biner menjadi heksadesimal dengan mengelompokkan bit per empat dari kanan lalu memetakan tiap kelompok ke satu digit heksadesimal.",
+    "tags": [
+      "bilangan",
+      "biner",
+      "heksadesimal",
+      "konversi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "(b_{4m-1}\\dots b_{4m-4})_2 \\;\\longmapsto\\; h_m, \\qquad 0000_2 = 0_{16},\\; 1010_2 = A_{16},\\; 1111_2 = F_{16}",
+      "description": "Setiap empat bit mewakili satu digit heksadesimal karena 16 = 2^4; kelompok paling kiri yang kurang dari empat bit ditambah nol di depannya.",
+      "variables": [
+        {
+          "symbol": "b_i",
+          "meaning": "bit bilangan biner",
+          "unit": ""
+        },
+        {
+          "symbol": "h_m",
+          "meaning": "digit heksadesimal kelompok ke-m",
+          "unit": ""
+        }
+      ],
+      "example": "$11011010_2$ dikelompokkan menjadi $1101$ dan $1010$, yaitu $D$ dan $A$, sehingga hasilnya $DA_{16}$."
+    }
+  },
+  {
+    "slug": "rumus-konversi-pecahan-biner-ke-desimal",
+    "title": "Konversi Pecahan Biner ke Desimal",
+    "category": "komputer",
+    "summary": "Menghitung nilai pecahan biner dengan menjumlahkan bit di belakang koma dikalikan pangkat negatif dua.",
+    "tags": [
+      "bilangan",
+      "biner",
+      "pecahan",
+      "konversi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "x = \\sum_{i=1}^{m} b_{-i} 2^{-i} = \\frac{b_{-1}}{2} + \\frac{b_{-2}}{4} + \\dots + \\frac{b_{-m}}{2^{m}}",
+      "description": "Bit pertama setelah koma bernilai 1/2, berikutnya 1/4, 1/8, dan seterusnya; jumlahkan kontribusi bit yang bernilai 1.",
+      "variables": [
+        {
+          "symbol": "x",
+          "meaning": "nilai pecahan desimal",
+          "unit": ""
+        },
+        {
+          "symbol": "b_{-i}",
+          "meaning": "bit setelah koma posisi ke-i",
+          "unit": ""
+        },
+        {
+          "symbol": "m",
+          "meaning": "jumlah bit pecahan",
+          "unit": ""
+        }
+      ],
+      "example": "$0.1011_2 = \\frac{1}{2} + \\frac{1}{8} + \\frac{1}{16} = 0.5 + 0.125 + 0.0625 = 0.6875$."
+    }
+  },
+  {
+    "slug": "rumus-penjumlahan-biner",
+    "title": "Penjumlahan Biner",
+    "category": "komputer",
+    "summary": "Menjumlahkan dua bilangan biner bit demi bit dari kanan dengan aturan 1+1=10 sehingga ada simpanan ke bit berikutnya.",
+    "tags": [
+      "biner",
+      "aritmetika",
+      "simpanan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "s_i = (a_i + b_i + c_{i-1}) \\bmod 2, \\qquad c_i = \\left\\lfloor \\frac{a_i + b_i + c_{i-1}}{2} \\right\\rfloor",
+      "description": "Jumlahkan bit seposisi ditambah simpanan c; hasilnya menjadi bit s_i dan kelebihannya menjadi simpanan c_i ke posisi kiri.",
+      "variables": [
+        {
+          "symbol": "a_i, b_i",
+          "meaning": "bit operand pada posisi ke-i",
+          "unit": ""
+        },
+        {
+          "symbol": "c_i",
+          "meaning": "bit simpanan keluar dari posisi ke-i",
+          "unit": ""
+        },
+        {
+          "symbol": "s_i",
+          "meaning": "bit hasil jumlah posisi ke-i",
+          "unit": ""
+        }
+      ],
+      "example": "$1011_2 + 0110_2 = 11 + 6 = 17$, dan dalam biner hasilnya $10001_2$ karena $1+1=10$ pada bit terbawah."
+    }
+  },
+  {
+    "slug": "rumus-pengurangan-biner",
+    "title": "Pengurangan Biner",
+    "category": "komputer",
+    "summary": "Mengurangi bilangan biner bit demi bit dari kanan dengan meminjam 2 dari bit kiri bila bit pengurang lebih besar.",
+    "tags": [
+      "biner",
+      "aritmetika",
+      "pinjaman"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "d_i = (a_i - b_i - \\beta_{i-1}) \\bmod 2, \\qquad \\beta_i = \\begin{cases} 1 & \\text{jika } a_i - b_i - \\beta_{i-1} < 0 \\\\ 0 & \\text{selainnya} \\end{cases}",
+      "description": "Jika a_i dikurangi b_i dan pinjaman bernilai negatif, tambahkan 2 pada bit hasil dan kirim pinjaman satu ke bit kiri.",
+      "variables": [
+        {
+          "symbol": "a_i",
+          "meaning": "bit bilangan yang dikurangi",
+          "unit": ""
+        },
+        {
+          "symbol": "b_i",
+          "meaning": "bit pengurang",
+          "unit": ""
+        },
+        {
+          "symbol": "\beta_i",
+          "meaning": "pinjaman keluar ke bit kiri",
+          "unit": ""
+        },
+        {
+          "symbol": "d_i",
+          "meaning": "bit hasil pengurangan",
+          "unit": ""
+        }
+      ],
+      "example": "$1101_2 - 1010_2 = 13 - 10 = 3$, sehingga hasil biner 4 bit-nya adalah $0011_2$."
+    }
+  },
+  {
+    "slug": "rumus-komplemen-satu",
+    "title": "Komplemen Satu",
+    "category": "komputer",
+    "summary": "Membentuk negasi bilangan biner dengan membalik setiap bit, yaitu 0 menjadi 1 dan 1 menjadi 0.",
+    "tags": [
+      "biner",
+      "komplemen-satu",
+      "representasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\overline{b_i} = 1 - b_i, \\qquad -N = (2^{n} - 1) - N",
+      "description": "Komplemen satu dari bilangan n bit diperoleh dengan inversi tiap bit; rentangnya simetris dari -(2^{n-1}-1) sampai +(2^{n-1}-1).",
+      "variables": [
+        {
+          "symbol": "b_i",
+          "meaning": "bit asli",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah bit",
+          "unit": ""
+        },
+        {
+          "symbol": "N",
+          "meaning": "nilai bilangan asli",
+          "unit": ""
+        }
+      ],
+      "example": "Komplemen satu 8 bit dari $00101101$ ($45$) adalah $11010010$, yang mewakili nilai $-45$."
+    }
+  },
+  {
+    "slug": "rumus-komplemen-dua",
+    "title": "Komplemen Dua",
+    "category": "komputer",
+    "summary": "Membentuk negasi bilangan biner dengan membalik semua bit lalu menambahkan satu pada bit paling rendah.",
+    "tags": [
+      "biner",
+      "komplemen-dua",
+      "representasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "-N = \\overline{N} + 1 = 2^{n} - N \\pmod{2^{n}}",
+      "description": "Komplemen dua adalah komplemen satu ditambah satu; representasi ini membuat operasi penjumlahan dan pengurangan seragam.",
+      "variables": [
+        {
+          "symbol": "N",
+          "meaning": "nilai bilangan positif",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah bit representasi",
+          "unit": ""
+        },
+        {
+          "symbol": "overline{N}",
+          "meaning": "komplemen satu dari N",
+          "unit": ""
+        }
+      ],
+      "example": "Komplemen dua 8 bit dari $5 = 00000101$ adalah $11111011$: balik bit menjadi $11111010$ lalu tambah $1$."
+    }
+  },
+  {
+    "slug": "rumus-rentang-bilangan-komplemen-dua",
+    "title": "Rentang Bilangan Komplemen Dua",
+    "category": "komputer",
+    "summary": "Menentukan batas nilai yang dapat disimpan representasi komplemen dua n bit, dari negatif 2 pangkat n-1 sampai positif 2 pangkat n-1 dikurangi 1.",
+    "tags": [
+      "biner",
+      "komplemen-dua",
+      "rentang"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "-2^{n-1} \\le x \\le 2^{n-1} - 1, \\qquad \\text{jumlah nilai} = 2^{n}",
+      "description": "Karena satu pola bit dipakai untuk nol, sisi negatif memiliki satu nilai lebih banyak daripada sisi positif.",
+      "variables": [
+        {
+          "symbol": "n",
+          "meaning": "jumlah bit",
+          "unit": ""
+        },
+        {
+          "symbol": "x",
+          "meaning": "nilai bilangan bertanda",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $n = 8$ bit, rentangnya dari $-128$ sampai $127$ dengan total $256$ nilai berbeda."
+    }
+  },
+  {
+    "slug": "rumus-penjumlahan-komplemen-dua",
+    "title": "Penjumlahan Komplemen Dua",
+    "category": "komputer",
+    "summary": "Menjumlahkan dua bilangan komplemen dua seperti biner biasa lalu membuang simpanan akhir di luar lebar bit.",
+    "tags": [
+      "biner",
+      "komplemen-dua",
+      "penjumlahan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "(A + B) \\bmod 2^{n} = \\begin{cases} A + B & \\text{jika } A + B < 2^{n} \\\\ A + B - 2^{n} & \\text{jika } A + B \\ge 2^{n} \\end{cases}",
+      "description": "Simpanan yang keluar dari bit paling kiri diabaikan sehingga hasil tetap berada dalam rentang n bit.",
+      "variables": [
+        {
+          "symbol": "A, B",
+          "meaning": "operand komplemen dua n bit",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "lebar bit",
+          "unit": ""
+        }
+      ],
+      "example": "$-5$ dalam 8 bit adalah $11111011$ dan $3$ adalah $00000011$; jumlahnya $11111110$, yaitu $-2$ setelah simpanan akhir dibuang."
+    }
+  },
+  {
+    "slug": "rumus-deteksi-overflow-komplemen-dua",
+    "title": "Deteksi Overflow Komplemen Dua",
+    "category": "komputer",
+    "summary": "Mendeteksi overflow penjumlahan komplemen dua dengan membandingkan simpanan masuk dan simpanan keluar pada bit tanda.",
+    "tags": [
+      "biner",
+      "komplemen-dua",
+      "overflow"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V = c_{\\text{in,MSB}} \\oplus c_{\\text{out,MSB}}",
+      "description": "Overflow terjadi bila dua bilangan bertanda sama menghasilkan tanda berbeda; secara ekuivalen simpanan masuk dan keluar bit paling signifikan tidak sama.",
+      "variables": [
+        {
+          "symbol": "V",
+          "meaning": "indikator overflow (1 berarti overflow)",
+          "unit": ""
+        },
+        {
+          "symbol": "c_{\text{in,MSB}}",
+          "meaning": "simpanan masuk ke bit tanda",
+          "unit": ""
+        },
+        {
+          "symbol": "c_{\text{out,MSB}}",
+          "meaning": "simpanan keluar dari bit tanda",
+          "unit": ""
+        }
+      ],
+      "example": "4 bit: $0111$ ($7$) ditambah $0001$ ($1$) menghasilkan $1000$; simpanan masuk bit tanda $1$ dan simpanan keluar $0$, sehingga $V = 1 \\oplus 0 = 1$ (overflow)."
+    }
+  },
+  {
+    "slug": "rumus-perkalian-biner-shift-and-add",
+    "title": "Perkalian Biner Shift and Add",
+    "category": "komputer",
+    "summary": "Mengalikan dua bilangan biner dengan menjumlahkan hasil kali parsial yang digeser ke kiri sesuai posisi bit pengali.",
+    "tags": [
+      "biner",
+      "perkalian",
+      "algoritma"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "A \\times B = \\sum_{i=0}^{n-1} b_i \\left(A \\cdot 2^{i}\\right)",
+      "description": "Untuk setiap bit b_i pengali yang bernilai 1, tuliskan A yang digeser i posisi lalu jumlahkan semua hasil parsial tersebut.",
+      "variables": [
+        {
+          "symbol": "A",
+          "meaning": "bilangan yang dikalikan",
+          "unit": ""
+        },
+        {
+          "symbol": "B",
+          "meaning": "pengali dengan bit b_i",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah bit pengali",
+          "unit": ""
+        }
+      ],
+      "example": "$1011_2 \\times 101_2 = 11 \\times 5 = 55$; hasil parsial $1011$ dan $101100$ dijumlahkan menjadi $110111_2$."
+    }
+  },
+  {
+    "slug": "rumus-definisi-big-o",
+    "title": "Definisi Big-O",
+    "category": "komputer",
+    "summary": "Mendefinisikan batas atas asimtotik kompleksitas waktu atau ruang suatu algoritma hingga konstanta dan ambang tertentu.",
+    "tags": [
+      "kompleksitas",
+      "big-o",
+      "algoritma"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "f(n) = O(g(n)) \\iff \\exists\\, c > 0,\\; n_0 \\ge 0 \\;:\\; 0 \\le f(n) \\le c\\,g(n) \\quad \\forall n \\ge n_0",
+      "description": "Notasi O menyatakan bahwa untuk input cukup besar, pertumbuhan f tidak melebihi g dikalikan suatu konstanta tetap.",
+      "variables": [
+        {
+          "symbol": "f(n)",
+          "meaning": "fungsi biaya waktu atau ruang",
+          "unit": ""
+        },
+        {
+          "symbol": "g(n)",
+          "meaning": "fungsi pembanding",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "meaning": "konstanta positif",
+          "unit": ""
+        },
+        {
+          "symbol": "n_0",
+          "meaning": "ambang ukuran input",
+          "unit": ""
+        }
+      ],
+      "example": "$f(n) = 3n^2 + 2n$ memenuhi $f(n) \\le 5n^2$ untuk semua $n \\ge 1$, sehingga $f(n) = O(n^2)$ dengan $c = 5$ dan $n_0 = 1$."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-waktu-konstan",
+    "title": "Kompleksitas Waktu Konstan",
+    "category": "komputer",
+    "summary": "Kompleksitas O(1) berarti banyak langkah algoritma tidak bergantung pada ukuran input.",
+    "tags": [
+      "kompleksitas",
+      "big-o",
+      "algoritma"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = O(1) \\iff \\exists\\, c > 0 : T(n) \\le c \\quad \\forall n",
+      "description": "Operasi seperti akses array berdasarkan indeks atau penjumlahan dua bilangan selalu memerlukan langkah yang sama berapa pun besar inputnya.",
+      "variables": [
+        {
+          "symbol": "T(n)",
+          "meaning": "jumlah operasi dasar",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "ukuran input",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "meaning": "batas atas konstan",
+          "unit": ""
+        }
+      ],
+      "example": "Mengambil elemen $A[500]$ dari array berukuran $10^6$ tetap butuh satu operasi dasar, sehingga $T(n) = O(1)$."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-waktu-logaritmik",
+    "title": "Kompleksitas Waktu Logaritmik",
+    "category": "komputer",
+    "summary": "Kompleksitas O(log n) muncul pada algoritma yang memangkas ukuran persoalan dengan faktor tetap setiap langkah, misalnya pencarian biner.",
+    "tags": [
+      "kompleksitas",
+      "big-o",
+      "logaritmik"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = O(\\log n) \\iff \\text{jumlah langkah} \\approx \\log_2 n",
+      "description": "Setiap langkah membagi ukuran input menjadi setengah, sehingga banyak langkah sama dengan berapa kali n harus dibagi 2 sampai habis.",
+      "variables": [
+        {
+          "symbol": "T(n)",
+          "meaning": "jumlah operasi dasar",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "ukuran input",
+          "unit": ""
+        }
+      ],
+      "example": "Pada $n = 1024$ elemen, pencarian biner hanya butuh sekitar $\\log_2 1024 = 10$ langkah pembanding."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-waktu-linear",
+    "title": "Kompleksitas Waktu Linear",
+    "category": "komputer",
+    "summary": "Kompleksitas O(n) berarti jumlah operasi tumbuh sebanding dengan ukuran input.",
+    "tags": [
+      "kompleksitas",
+      "big-o",
+      "linear"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = O(n) \\iff \\exists\\, c > 0 : T(n) \\le c\\,n \\quad \\forall n \\ge n_0",
+      "description": "Satu perulangan sederhana yang memeriksa setiap elemen tepat satu kali umumnya memiliki kompleksitas waktu linear.",
+      "variables": [
+        {
+          "symbol": "T(n)",
+          "meaning": "jumlah operasi dasar",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "ukuran input",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "meaning": "konstanta",
+          "unit": ""
+        },
+        {
+          "symbol": "n_0",
+          "meaning": "ambang input",
+          "unit": ""
+        }
+      ],
+      "example": "Algoritma dengan $T(n) = 4n + 7$ pada $n = 100$ menjalankan $407$ operasi dasar dan termasuk $O(n)$."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-waktu-n-log-n",
+    "title": "Kompleksitas Waktu n log n",
+    "category": "komputer",
+    "summary": "Kompleksitas O(n log n) merupakan batas efisien algoritma pengurutan berbasis perbandingan seperti merge sort dan heap sort.",
+    "tags": [
+      "kompleksitas",
+      "big-o",
+      "pengurutan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = O(n \\log n) \\iff T(n) \\le c\\,n \\log_2 n \\quad \\forall n \\ge n_0",
+      "description": "Algoritma melakukan log n tingkat pengerjaan dan pada tiap tingkat memproses seluruh n elemen.",
+      "variables": [
+        {
+          "symbol": "T(n)",
+          "meaning": "jumlah operasi dasar",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "meaning": "konstanta",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $n = 1024$, nilai $n \\log_2 n = 1024 \\times 10 = 10240$, jauh lebih kecil daripada $n^2 = 1.048.576$."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-waktu-kuadratik",
+    "title": "Kompleksitas Waktu Kuadratik",
+    "category": "komputer",
+    "summary": "Kompleksitas O(n^2) muncul pada perulangan bersarang yang masing-masing berjalan sebanding ukuran input.",
+    "tags": [
+      "kompleksitas",
+      "big-o",
+      "kuadratik"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = O(n^2) \\iff T(n) \\le c\\,n^2 \\quad \\forall n \\ge n_0",
+      "description": "Dua perulangan bersarang penuh melakukan sekitar n kali n operasi sehingga waktu naik kuadratik terhadap input.",
+      "variables": [
+        {
+          "symbol": "T(n)",
+          "meaning": "jumlah operasi dasar",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "ukuran input",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "meaning": "konstanta",
+          "unit": ""
+        }
+      ],
+      "example": "Algoritma dengan dua perulangan bersarang untuk $n = 100$ melakukan sekitar $100^2 = 10.000$ operasi, sehingga $T(n) = O(n^2)$."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-waktu-eksponensial",
+    "title": "Kompleksitas Waktu Eksponensial",
+    "category": "komputer",
+    "summary": "Kompleksitas O(2^n) muncul pada algoritma yang mencoba seluruh kombinasi atau himpunan bagian dari n elemen.",
+    "tags": [
+      "kompleksitas",
+      "big-o",
+      "eksponensial"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = O(2^{n}), \\qquad \\sum_{k=0}^{n} \\binom{n}{k} = 2^{n}",
+      "description": "Setiap elemen memiliki dua pilihan (ambil atau tidak), sehingga total kemungkinan berlipat dua setiap kali n bertambah satu.",
+      "variables": [
+        {
+          "symbol": "T(n)",
+          "meaning": "jumlah operasi",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "ukuran input",
+          "unit": ""
+        }
+      ],
+      "example": "Menelusuri semua himpunan bagian dari $n = 20$ elemen memeriksa $2^{20} = 1.048.576$ himpunan."
+    }
+  },
+  {
+    "slug": "rumus-aturan-penjumlahan-big-o",
+    "title": "Aturan Penjumlahan Big-O",
+    "category": "komputer",
+    "summary": "Jika dua bagian algoritma berjalan berurutan, kompleksitas total ditentukan oleh suku yang pertumbuhannya paling dominan.",
+    "tags": [
+      "kompleksitas",
+      "big-o",
+      "aljabar-big-o"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "O(f(n)) + O(g(n)) = O(\\max(f(n), g(n)))",
+      "description": "Untuk penjumlahan beberapa suku, suku berpangkat tertinggi mendominasi suku lain ketika n menuju tak hingga.",
+      "variables": [
+        {
+          "symbol": "f(n), g(n)",
+          "meaning": "fungsi kompleksitas tiap bagian",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "ukuran input",
+          "unit": ""
+        }
+      ],
+      "example": "$T(n) = 3n^2 + 100n + 50$ didominasi suku $3n^2$, sehingga $T(n) = O(n^2)$."
+    }
+  },
+  {
+    "slug": "rumus-aturan-perkalian-big-o",
+    "title": "Aturan Perkalian Big-O",
+    "category": "komputer",
+    "summary": "Untuk perulangan bersarang atau komposisi dua prosedur, kompleksitasnya adalah hasil kali kompleksitas masing-masing bagian.",
+    "tags": [
+      "kompleksitas",
+      "big-o",
+      "aljabar-big-o"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "O(f(n)) \\cdot O(g(n)) = O(f(n)\\,g(n))",
+      "description": "Jika untuk setiap dari f(n) langkah luar dijalankan g(n) langkah dalam, total operasinya berlipat menjadi f(n) dikali g(n).",
+      "variables": [
+        {
+          "symbol": "f(n)",
+          "meaning": "kompleksitas perulangan luar",
+          "unit": ""
+        },
+        {
+          "symbol": "g(n)",
+          "meaning": "kompleksitas perulangan dalam",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "ukuran input",
+          "unit": ""
+        }
+      ],
+      "example": "Perulangan luar $n = 100$ kali dengan perulangan dalam $\\log_2 64 = 6$ kali melakukan $600$ operasi, sehingga kompleksitasnya $O(n \\log n)$."
+    }
+  },
+  {
+    "slug": "rumus-teorema-master",
+    "title": "Teorema Master",
+    "category": "komputer",
+    "summary": "Rumus penyelesaian relasi rekursi divide and conquer berbentuk T(n) = aT(n/b) + f(n) melalui perbandingan f(n) dengan n pangkat log basis b dari a.",
+    "tags": [
+      "kompleksitas",
+      "rekursi",
+      "divide-and-conquer"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = a\\,T\\!\\left(\\frac{n}{b}\\right) + f(n), \\qquad T(n) = \\begin{cases} \\Theta(n^{\\log_b a}) & f(n) = O(n^{\\log_b a - \\varepsilon}) \\\\ \\Theta(n^{\\log_b a}\\log n) & f(n) = \\Theta(n^{\\log_b a}) \\\\ \\Theta(f(n)) & f(n) = \\Omega(n^{\\log_b a + \\varepsilon}) \\end{cases}",
+      "description": "Bentuk tertutup T(n) ditentukan dengan membandingkan fungsi biaya f(n) terhadap n pangkat log_b a; tiga kasus berlaku dengan syarat keteraturan.",
+      "variables": [
+        {
+          "symbol": "a",
+          "meaning": "jumlah subpersoalan",
+          "unit": ""
+        },
+        {
+          "symbol": "b",
+          "meaning": "faktor pembagi ukuran",
+          "unit": ""
+        },
+        {
+          "symbol": "f(n)",
+          "meaning": "biaya kerja di luar pemanggilan rekursif",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "ukuran persoalan",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $T(n) = 2T(n/2) + n$ diperoleh $a = 2$, $b = 2$, dan $n^{\\log_2 2} = n = f(n)$, sehingga kasus kedua memberi $T(n) = \\Theta(n \\log n)$."
+    }
+  },
+  {
+    "slug": "rumus-relasi-rekursi-merge-sort",
+    "title": "Relasi Rekursi Merge Sort",
+    "category": "komputer",
+    "summary": "Relasi rekursi merge sort membagi array menjadi dua, mengurutkan tiap bagian, lalu menggabungkannya dalam waktu linear.",
+    "tags": [
+      "rekursi",
+      "pengurutan",
+      "divide-and-conquer"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = 2T\\!\\left(\\frac{n}{2}\\right) + \\Theta(n), \\qquad T(1) = \\Theta(1) \\;\\Longrightarrow\\; T(n) = \\Theta(n \\log n)",
+      "description": "Membagi array menjadi dua bagian sama panjang, mengurutkan keduanya secara rekursif, lalu menggabungkannya dalam waktu linear.",
+      "variables": [
+        {
+          "symbol": "T(n)",
+          "meaning": "waktu pengurutan n elemen",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $n = 1024$, relasi itu menghasilkan $T(n) = 1024 \\times \\log_2 1024 = 1024 \\times 10 = 10.240$ satuan kerja."
+    }
+  },
+  {
+    "slug": "rumus-relasi-rekursi-fibonacci",
+    "title": "Relasi Rekursi Fibonacci Naif",
+    "category": "komputer",
+    "summary": "Relasi rekursi algoritma Fibonacci naif yang memanggil dua subpersoalan sehingga jumlah langkahnya tumbuh eksponensial mengikuti bilangan Fibonacci.",
+    "tags": [
+      "rekursi",
+      "fibonacci",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = T(n-1) + T(n-2) + 1, \\quad T(0)=T(1)=1 \\;\\Longrightarrow\\; T(n) = 2F_{n+1} - 1 = \\Theta(\\varphi^{n}),\\; \\varphi = \\frac{1+\\sqrt{5}}{2}",
+      "description": "Setiap pemanggilan bercabang menjadi dua subpemanggilan sehingga jumlah langkah tumbuh eksponensial mengikuti bilangan Fibonacci.",
+      "variables": [
+        {
+          "symbol": "T(n)",
+          "meaning": "jumlah pemanggilan fungsi",
+          "unit": ""
+        },
+        {
+          "symbol": "F_{n+1}",
+          "meaning": "bilangan Fibonacci ke-(n+1)",
+          "unit": ""
+        },
+        {
+          "symbol": "\u000barphi",
+          "meaning": "rasio emas, sekitar 1,618",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $n = 10$, $F_{11} = 89$, sehingga $T(10) = 2 \\times 89 - 1 = 177$ pemanggilan."
+    }
+  },
+  {
+    "slug": "rumus-relasi-rekursi-pencarian-biner",
+    "title": "Relasi Rekursi Pencarian Biner",
+    "category": "komputer",
+    "summary": "Relasi rekursi pencarian biner membagi ruang pencarian menjadi dua setiap langkah lalu hanya menelusuri satu bagian.",
+    "tags": [
+      "rekursi",
+      "pencarian",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = T\\!\\left(\\frac{n}{2}\\right) + \\Theta(1), \\quad T(1) = \\Theta(1) \\;\\Longrightarrow\\; T(n) = \\Theta(\\log n)",
+      "description": "Setiap langkah membandingkan target dengan elemen tengah dan membuang setengah array, sehingga kedalaman rekursinya sebanding log n.",
+      "variables": [
+        {
+          "symbol": "T(n)",
+          "meaning": "jumlah perbandingan",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen terurut",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $n = 1024 = 2^{10}$, rekursi berhenti setelah $10$ langkah pembagian dua, jadi $T(1024) = 10$ tingkat."
+    }
+  },
+  {
+    "slug": "rumus-relasi-rekursi-pangkat-cepat",
+    "title": "Relasi Rekursi Pangkat Cepat",
+    "category": "komputer",
+    "summary": "Menghitung a pangkat n dengan memangkatkan setengah eksponen lalu mengkuadratkannya, sehingga waktu hanya logaritmik.",
+    "tags": [
+      "rekursi",
+      "eksponensiasi",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "a^{n} = \\begin{cases} 1 & n = 0 \\\\ \\left(a^{n/2}\\right)^{2} & n \\text{ genap} \\\\ a \\cdot \\left(a^{(n-1)/2}\\right)^{2} & n \\text{ ganjil} \\end{cases}, \\qquad T(n) = T\\!\\left(\\left\\lfloor \\frac{n}{2} \\right\\rfloor\\right) + \\Theta(1) = \\Theta(\\log n)",
+      "description": "Eksponen dibelah dua setiap langkah lalu hasil kuadrat dikalikan a bila n ganjil, sehingga jumlah perkalian hanya sebanding log n.",
+      "variables": [
+        {
+          "symbol": "a",
+          "meaning": "basis bilangan",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "eksponen",
+          "unit": ""
+        },
+        {
+          "symbol": "T(n)",
+          "meaning": "jumlah perkalian",
+          "unit": ""
+        }
+      ],
+      "example": "Menghitung $2^{64}$ dengan exponentiation by squaring memerlukan $6$ pengkuadratan berturut-turut karena $\\log_2 64 = 6$."
+    }
+  },
+  {
+    "slug": "rumus-relasi-rekursi-menara-hanoi",
+    "title": "Relasi Rekursi Menara Hanoi",
+    "category": "komputer",
+    "summary": "Relasi rekursi teka-teki Menara Hanoi yang memindahkan n-1 cakram dua kali ditambah satu langkah cakram terbesar.",
+    "tags": [
+      "rekursi",
+      "menara-hanoi",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = 2T(n-1) + 1, \\quad T(1) = 1 \\;\\Longrightarrow\\; T(n) = 2^{n} - 1 = \\Theta(2^{n})",
+      "description": "Untuk memindahkan n cakram, tumpukan n-1 cakram dipindah ke tiang bantu, cakram terbesar dipindah, lalu n-1 cakram dipindah ke tujuan.",
+      "variables": [
+        {
+          "symbol": "T(n)",
+          "meaning": "jumlah langkah pemindahan",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah cakram",
+          "unit": ""
+        }
+      ],
+      "example": "Dengan $n = 10$ cakram, banyak langkah minimal adalah $2^{10} - 1 = 1024 - 1 = 1.023$ pemindahan."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-pencarian-linear",
+    "title": "Kompleksitas Pencarian Linear",
+    "category": "komputer",
+    "summary": "Pencarian linear memeriksa elemen satu per satu sehingga kasus terburuknya sebanding jumlah elemen.",
+    "tags": [
+      "pencarian",
+      "kompleksitas",
+      "algoritma"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = O(n), \\qquad T_{\\text{terburuk}}(n) = n, \\quad T_{\\text{terbaik}}(n) = 1",
+      "description": "Pencarian linear memeriksa elemen satu per satu dari awal hingga ketemu atau habis, sehingga kasus terburuk memeriksa seluruh n elemen.",
+      "variables": [
+        {
+          "symbol": "T(n)",
+          "meaning": "jumlah perbandingan",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen",
+          "unit": ""
+        }
+      ],
+      "example": "Mencari angka yang tidak ada dalam array $n = 64$ elemen membutuhkan $64$ perbandingan, sehingga $T(64) = O(64) = O(n)$."
+    }
+  },
+  {
+    "slug": "rumus-rata-rata-perbandingan-pencarian-linear",
+    "title": "Rata-rata Perbandingan Pencarian Linear",
+    "category": "komputer",
+    "summary": "Menghitung rata-rata jumlah perbandingan pencarian linear bila setiap posisi kemungkinan ditemukannya sama besar.",
+    "tags": [
+      "pencarian",
+      "analisis-algoritma",
+      "probabilitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T_{\\text{rata-rata}}(n) = \\frac{1}{n}\\sum_{i=1}^{n} i = \\frac{n+1}{2}",
+      "description": "Jika setiap posisi sama mungkin menjadi tempat elemen yang dicari, rata-rata perbandingan adalah setengah dari n ditambah satu.",
+      "variables": [
+        {
+          "symbol": "T_{\text{rata-rata}}(n)",
+          "meaning": "rata-rata perbandingan",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen",
+          "unit": ""
+        },
+        {
+          "symbol": "i",
+          "meaning": "posisi elemen yang ditemukan",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $n = 100$ data yang tersebar merata, rata-rata perbandingan adalah $(100+1)/2 = 50.5$ kali."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-pencarian-biner",
+    "title": "Kompleksitas Pencarian Biner",
+    "category": "komputer",
+    "summary": "Jumlah perbandingan terburuk pencarian biner pada array terurut sebesar satu ditambah logaritma basis dua dari n.",
+    "tags": [
+      "pencarian",
+      "kompleksitas",
+      "logaritmik"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T_{\\text{terburuk}}(n) = \\left\\lfloor \\log_2 n \\right\\rfloor + 1, \\qquad T(n) = O(\\log n)",
+      "description": "Setiap perbandingan dengan elemen tengah membuang setengah ruang pencarian, sehingga jumlah langkah paling banyak satu ditambah logaritma basis dua dari n.",
+      "variables": [
+        {
+          "symbol": "T_{\text{terburuk}}(n)",
+          "meaning": "jumlah perbandingan kasus terburuk",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen terurut",
+          "unit": ""
+        }
+      ],
+      "example": "Mencari pada array terurut berisi $n = 1000$ elemen memerlukan paling banyak $\\lfloor \\log_2 1000 \\rfloor + 1 = 9 + 1 = 10$ perbandingan."
+    }
+  },
+  {
+    "slug": "rumus-perbandingan-bubble-sort",
+    "title": "Perbandingan Bubble Sort",
+    "category": "komputer",
+    "summary": "Menghitung jumlah perbandingan dan pertukaran terburuk bubble sort sebesar n dikali n-1 dibagi dua.",
+    "tags": [
+      "pengurutan",
+      "bubble-sort",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "C(n) = \\sum_{i=1}^{n-1} (n-i) = \\frac{n(n-1)}{2}, \\qquad S_{\\max}(n) = \\frac{n(n-1)}{2}",
+      "description": "Bubble sort membandingkan pasangan bersebelahan pada setiap putaran; pada kasus terburuk (urutan menurun) terjadi n(n-1)/2 perbandingan dan pertukaran.",
+      "variables": [
+        {
+          "symbol": "C(n)",
+          "meaning": "jumlah perbandingan",
+          "unit": ""
+        },
+        {
+          "symbol": "S_{max}(n)",
+          "meaning": "jumlah pertukaran maksimum",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $n = 10$ elemen terurut menurun, bubble sort melakukan $10 \\times 9 / 2 = 45$ perbandingan dan $45$ pertukaran, sehingga O(n^2)."
+    }
+  },
+  {
+    "slug": "rumus-perbandingan-selection-sort",
+    "title": "Perbandingan Selection Sort",
+    "category": "komputer",
+    "summary": "Selection sort selalu melakukan n kali n-1 dibagi dua perbandingan, tetapi paling banyak hanya n-1 pertukaran.",
+    "tags": [
+      "pengurutan",
+      "selection-sort",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "C(n) = \\sum_{i=1}^{n-1} (n-i) = \\frac{n(n-1)}{2}, \\qquad S(n) \\le n-1",
+      "description": "Selection sort mencari elemen terkecil di sisa array pada setiap putaran, sehingga jumlah perbandingannya selalu n(n-1)/2 berapa pun urutan awalnya.",
+      "variables": [
+        {
+          "symbol": "C(n)",
+          "meaning": "jumlah perbandingan",
+          "unit": ""
+        },
+        {
+          "symbol": "S(n)",
+          "meaning": "jumlah pertukaran",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $n = 10$ elemen, selection sort selalu melakukan $45$ perbandingan dan paling banyak $9$ pertukaran."
+    }
+  },
+  {
+    "slug": "rumus-perbandingan-insertion-sort",
+    "title": "Perbandingan Insertion Sort",
+    "category": "komputer",
+    "summary": "Insertion sort memerlukan n-1 perbandingan pada kasus terbaik dan n kali n-1 dibagi dua perbandingan pada kasus terburuk.",
+    "tags": [
+      "pengurutan",
+      "insertion-sort",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "C_{\\text{terburuk}}(n) = \\frac{n(n-1)}{2}, \\qquad C_{\\text{terbaik}}(n) = n - 1",
+      "description": "Insertion sort menyisipkan setiap elemen ke posisi yang tepat di bagian kiri yang sudah terurut; array yang sudah terurut hanya butuh n-1 perbandingan.",
+      "variables": [
+        {
+          "symbol": "C(n)",
+          "meaning": "jumlah perbandingan",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $n = 10$, kasus terbaik (sudah terurut) butuh $9$ perbandingan, sedangkan kasus terburuk (terurut menurun) butuh $45$ perbandingan."
+    }
+  },
+  {
+    "slug": "rumus-perbandingan-merge-sort",
+    "title": "Perbandingan Merge Sort",
+    "category": "komputer",
+    "summary": "Batas atas jumlah perbandingan terburuk merge sort untuk n elemen adalah n kali ceil log2 n dikurangi dua pangkat ceil log2 n ditambah satu.",
+    "tags": [
+      "pengurutan",
+      "merge-sort",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "C_{\\text{terburuk}}(n) = n \\left\\lceil \\log_2 n \\right\\rceil - 2^{\\lceil \\log_2 n \\rceil} + 1",
+      "description": "Jumlah perbandingan terburuk merge sort terjadi saat dua bagian sulit digabung; untuk n yang merupakan pangkat dua rumusnya menjadi n log2 n - n + 1.",
+      "variables": [
+        {
+          "symbol": "C_{\text{terburuk}}(n)",
+          "meaning": "jumlah perbandingan terburuk",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $n = 8$, $C(8) = 8 \\times 3 - 8 + 1 = 17$ perbandingan, lebih sedikit daripada bubble sort yang butuh $28$ perbandingan."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-quick-sort-rata-rata",
+    "title": "Kompleksitas Quick Sort Rata-rata",
+    "category": "komputer",
+    "summary": "Relasi rekursi quick sort pada pembagian pivot yang seimbang menghasilkan kompleksitas rata-rata n log n.",
+    "tags": [
+      "pengurutan",
+      "quick-sort",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = \\frac{2}{n}\\sum_{k=0}^{n-1} T(k) + \\Theta(n) = \\Theta(n \\log n)",
+      "description": "Rata-rata pivot membagi array menjadi dua bagian yang relatif seimbang sehingga relasi rekursinya menyerupai merge sort dengan hasil n log n.",
+      "variables": [
+        {
+          "symbol": "T(n)",
+          "meaning": "waktu pengurutan rata-rata",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen",
+          "unit": ""
+        },
+        {
+          "symbol": "k",
+          "meaning": "ukuran partisi kiri",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $n = 1024$, kompleksitas rata-rata quicksort kira-kira $n \\log_2 n = 1024 \\times 10 = 10.240$ operasi pembanding."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-quick-sort-terburuk",
+    "title": "Kompleksitas Quick Sort Terburuk",
+    "category": "komputer",
+    "summary": "Bila pivot selalu menjadi elemen ekstrem, partisi quick sort hanya mengurangi satu elemen sehingga waktu terburuknya kuadratik.",
+    "tags": [
+      "pengurutan",
+      "quick-sort",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T_{\\text{terburuk}}(n) = T(n-1) + \\Theta(n) = \\Theta(n^2), \\qquad C_{\\max}(n) = \\frac{n(n-1)}{2}",
+      "description": "Jika pivot selalu menjadi elemen terkecil atau terbesar, partisi hanya menyisakan satu elemen di satu sisi sehingga rekursi menjadi O(n^2).",
+      "variables": [
+        {
+          "symbol": "T_{\text{terburuk}}(n)",
+          "meaning": "waktu kasus terburuk",
+          "unit": ""
+        },
+        {
+          "symbol": "C_{max}(n)",
+          "meaning": "jumlah perbandingan maksimum",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen",
+          "unit": ""
+        }
+      ],
+      "example": "Jika pivot selalu elemen terkecil pada $n = 10$ data, quicksort melakukan $10 \\times 9 / 2 = 45$ perbandingan."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-heap-sort",
+    "title": "Kompleksitas Heap Sort",
+    "category": "komputer",
+    "summary": "Heap sort membangun max-heap dalam waktu linear lalu mengekstrak n elemen masing-masing dalam waktu logaritmik.",
+    "tags": [
+      "pengurutan",
+      "heap-sort",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(n) = \\underbrace{O(n)}_{\\text{bangun heap}} + \\underbrace{n \\cdot O(\\log n)}_{\\text{ekstraksi}} = O(n \\log n)",
+      "description": "Heap sort membangun max-heap dalam waktu linear lalu mengekstrak elemen terbesar n kali, masing-masing memerlukan waktu O(log n).",
+      "variables": [
+        {
+          "symbol": "T(n)",
+          "meaning": "waktu pengurutan total",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $n = 1024$ elemen, fase bangun heap sekitar $1024$ operasi dan fase ekstraksi sekitar $1024 \\times 10 = 10.240$ operasi."
+    }
+  },
+  {
+    "slug": "rumus-tinggi-minimum-pohon-biner-seimbang",
+    "title": "Tinggi Minimum Pohon Biner Seimbang",
+    "category": "komputer",
+    "summary": "Tinggi minimum pohon biner dengan n simpul adalah logaritma basis dua dari n dibulatkan ke bawah.",
+    "tags": [
+      "pohon",
+      "struktur-data",
+      "logaritmik"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "h_{\\min}(n) = \\left\\lfloor \\log_2 n \\right\\rfloor \\quad (\\text{tinggi akar} = 0)",
+      "description": "Pohon biner dengan n simpul paling ceper bila semua tingkat terisi penuh; tinggi minimumnya adalah logaritma basis dua dari n dibulatkan ke bawah.",
+      "variables": [
+        {
+          "symbol": "h_{min}(n)",
+          "meaning": "tinggi minimum pohon",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah simpul",
+          "unit": ""
+        }
+      ],
+      "example": "Pohon biner seimbang dengan $n = 1000$ simpul memiliki tinggi minimum $\\lfloor \\log_2 1000 \\rfloor = 9$ dengan akar di tinggi $0$."
+    }
+  },
+  {
+    "slug": "rumus-jumlah-simpul-pohon-biner-penuh",
+    "title": "Jumlah Simpul Pohon Biner Penuh",
+    "category": "komputer",
+    "summary": "Pohon biner penuh setinggi h memiliki 2 pangkat h daun dan total 2 pangkat h+1 dikurangi satu simpul.",
+    "tags": [
+      "pohon",
+      "struktur-data",
+      "deret-geometri"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "N = \\sum_{i=0}^{h} 2^{i} = 2^{h+1} - 1, \\qquad L = 2^{h}",
+      "description": "Pohon biner penuh dengan tinggi h memiliki 2 pangkat h daun dan total 2 pangkat h+1 dikurangi satu simpul.",
+      "variables": [
+        {
+          "symbol": "N",
+          "meaning": "jumlah seluruh simpul",
+          "unit": ""
+        },
+        {
+          "symbol": "h",
+          "meaning": "tinggi pohon (akar = 0)",
+          "unit": ""
+        },
+        {
+          "symbol": "L",
+          "meaning": "jumlah daun",
+          "unit": ""
+        }
+      ],
+      "example": "Pohon biner penuh dengan tinggi $h = 4$ memiliki $2^{4} = 16$ daun dan total $2^{5} - 1 = 31$ simpul."
+    }
+  },
+  {
+    "slug": "rumus-lemma-jabat-tangan",
+    "title": "Lemma Jabat Tangan",
+    "category": "komputer",
+    "summary": "Jumlah seluruh derajat simpul dalam graf tidak berarah sama dengan dua kali jumlah sisinya.",
+    "tags": [
+      "graf",
+      "teori-graf",
+      "derajat"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\sum_{v \\in V} \\deg(v) = 2|E|",
+      "description": "Setiap sisi graf menyumbang satu derajat pada kedua ujungnya, sehingga jumlah seluruh derajat selalu dua kali jumlah sisi.",
+      "variables": [
+        {
+          "symbol": "deg(v)",
+          "meaning": "derajat simpul v",
+          "unit": ""
+        },
+        {
+          "symbol": "V",
+          "meaning": "himpunan simpul",
+          "unit": ""
+        },
+        {
+          "symbol": "E",
+          "meaning": "himpunan sisi",
+          "unit": ""
+        }
+      ],
+      "example": "Graf dengan $5$ sisi memiliki jumlah derajat $2 \\times 5 = 10$; contohnya derajat $2, 3, 3, 2$ pada empat simpul berjumlah $10$."
+    }
+  },
+  {
+    "slug": "rumus-jumlah-sisi-graf-lengkap",
+    "title": "Jumlah Sisi Graf Lengkap",
+    "category": "komputer",
+    "summary": "Graf lengkap dengan n simpul memiliki n kali n-1 dibagi dua sisi karena setiap pasangan simpul saling terhubung.",
+    "tags": [
+      "graf",
+      "teori-graf",
+      "kombinatorika"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "|E(K_n)| = \\binom{n}{2} = \\frac{n(n-1)}{2}",
+      "description": "Graf lengkap n simpul menghubungkan setiap pasangan simpul berbeda, sehingga jumlah sisinya adalah kombinasi dua dari n.",
+      "variables": [
+        {
+          "symbol": "|E(K_n)|",
+          "meaning": "jumlah sisi graf lengkap",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah simpul",
+          "unit": ""
+        }
+      ],
+      "example": "Graf lengkap dengan $n = 10$ simpul memiliki $10 \\times 9 / 2 = 45$ sisi."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-bfs-dfs",
+    "title": "Kompleksitas BFS dan DFS",
+    "category": "komputer",
+    "summary": "Penelusuran graf dengan BFS atau DFS memerlukan waktu linear terhadap jumlah simpul ditambah jumlah sisi.",
+    "tags": [
+      "graf",
+      "bfs",
+      "dfs",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(V, E) = O(V + E) \\qquad (\\text{dengan daftar ketetanggaan})",
+      "description": "BFS dan DFS mengunjungi setiap simpul sekali dan memeriksa setiap sisi paling banyak dua kali, sehingga waktunya linear terhadap V + E.",
+      "variables": [
+        {
+          "symbol": "V",
+          "meaning": "jumlah simpul",
+          "unit": ""
+        },
+        {
+          "symbol": "E",
+          "meaning": "jumlah sisi",
+          "unit": ""
+        }
+      ],
+      "example": "Graf dengan $V = 100$ simpul dan $E = 450$ sisi selesai ditelusuri dalam $100 + 450 = 550$ operasi dasar."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-dijkstra",
+    "title": "Kompleksitas Dijkstra dengan Heap",
+    "category": "komputer",
+    "summary": "Dijkstra dengan priority queue binary heap berjalan dalam waktu O((V + E) log V).",
+    "tags": [
+      "graf",
+      "dijkstra",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(V, E) = O\\!\\left((V + E) \\log V\\right)",
+      "description": "Dijkstra dengan priority queue berbasis binary heap melakukan paling banyak V pengurangan kunci dan E pemeriksaan sisi, masing-masing seharga log V.",
+      "variables": [
+        {
+          "symbol": "V",
+          "meaning": "jumlah simpul",
+          "unit": ""
+        },
+        {
+          "symbol": "E",
+          "meaning": "jumlah sisi",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $V = 64$ simpul dan $E = 201$ sisi, waktunya sekitar $(64 + 201)\\log_2 64 = 265 \\times 6 = 1.590$ operasi."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-floyd-warshall",
+    "title": "Kompleksitas Floyd-Warshall",
+    "category": "komputer",
+    "summary": "Floyd-Warshall menghitung jarak terpendek semua pasangan simpul dalam waktu kubik terhadap jumlah simpul.",
+    "tags": [
+      "graf",
+      "floyd-warshall",
+      "pemrograman-dinamis"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(V) = \\Theta(V^3), \\qquad D^{(k)}_{ij} = \\min\\!\\left(D^{(k-1)}_{ij},\\; D^{(k-1)}_{ik} + D^{(k-1)}_{kj}\\right)",
+      "description": "Floyd-Warshall memakai pemrograman dinamis atas tiga perulangan simpul untuk menghitung jarak terpendek semua pasangan dalam waktu kubik.",
+      "variables": [
+        {
+          "symbol": "V",
+          "meaning": "jumlah simpul",
+          "unit": ""
+        },
+        {
+          "symbol": "D^{(k)}_{ij}",
+          "meaning": "jarak terpendek i ke j melalui simpul antara 1..k",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk graf dengan $V = 100$ simpul, Floyd-Warshall memerlukan sekitar $100^3 = 1.000.000$ operasi pembanding."
+    }
+  },
+  {
+    "slug": "rumus-kompleksitas-bellman-ford",
+    "title": "Kompleksitas Bellman-Ford",
+    "category": "komputer",
+    "summary": "Bellman-Ford melakukan V-1 putaran relaksasi atas seluruh sisi sehingga waktunya O(VE).",
+    "tags": [
+      "graf",
+      "bellman-ford",
+      "kompleksitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T(V, E) = O(V \\cdot E)",
+      "description": "Bellman-Ford melakukan V - 1 putaran relaksasi dan setiap putaran memeriksa seluruh E sisi, sehingga waktunya O(VE).",
+      "variables": [
+        {
+          "symbol": "V",
+          "meaning": "jumlah simpul",
+          "unit": ""
+        },
+        {
+          "symbol": "E",
+          "meaning": "jumlah sisi",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $V = 50$ simpul dan $E = 200$ sisi, Bellman-Ford memeriksa sekitar $50 \\times 200 = 10.000$ relaksasi sisi."
+    }
+  },
+  {
+    "slug": "rumus-jumlah-pohon-rentang-cayley",
+    "title": "Rumus Cayley Pohon Rentang",
+    "category": "komputer",
+    "summary": "Graf lengkap dengan n simpul memiliki n pangkat n-2 pohon rentang yang berbeda.",
+    "tags": [
+      "graf",
+      "pohon-rentang",
+      "kombinatorika"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\tau(K_n) = n^{\\,n-2}",
+      "description": "Menurut rumus Cayley, banyak pohon rentang berbeda pada graf lengkap dengan n simpul adalah n pangkat n dikurangi dua.",
+      "variables": [
+        {
+          "symbol": "\tau(K_n)",
+          "meaning": "jumlah pohon rentang graf lengkap",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah simpul",
+          "unit": ""
+        }
+      ],
+      "example": "Graf lengkap $K_4$ memiliki $4^{4-2} = 4^2 = 16$ pohon rentang, sedangkan $K_5$ memiliki $5^3 = 125$ pohon rentang."
+    }
+  },
+  {
+    "slug": "rumus-derajat-kardinalitas-relasi",
+    "title": "Derajat dan Kardinalitas Relasi",
+    "category": "komputer",
+    "summary": "Derajat relasi adalah banyaknya atribut atau kolom, sedangkan kardinalitas adalah banyaknya tuple atau baris di dalamnya.",
+    "tags": [
+      "basis-data",
+      "relasi",
+      "skema"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\deg(R) = |A(R)|, \\qquad \\operatorname{card}(R) = |r|",
+      "description": "Derajat menghitung jumlah atribut pada skema relasi, sedangkan kardinalitas menghitung jumlah tuple yang saat ini tersimpan.",
+      "variables": [
+        {
+          "symbol": "deg(R)",
+          "meaning": "derajat relasi R",
+          "unit": ""
+        },
+        {
+          "symbol": "operatorname{card}(R)",
+          "meaning": "kardinalitas relasi R",
+          "unit": ""
+        },
+        {
+          "symbol": "A(R)",
+          "meaning": "himpunan atribut relasi R",
+          "unit": ""
+        },
+        {
+          "symbol": "r",
+          "meaning": "himpunan tuple relasi R",
+          "unit": ""
+        }
+      ],
+      "example": "Relasi Mahasiswa dengan $4$ atribut dan $320$ tuple memiliki derajat $4$ serta kardinalitas $320$."
+    }
+  },
+  {
+    "slug": "rumus-selektivitas-relasi",
+    "title": "Selektivitas Relasi",
+    "category": "komputer",
+    "summary": "Selektivitas memprediksi proporsi tuple yang lolos kondisi kesamaan atribut, yaitu satu dibagi jumlah nilai berbeda.",
+    "tags": [
+      "basis-data",
+      "selektivitas",
+      "estimasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\operatorname{sel}(R, A=a) = \\frac{1}{V(R,A)}, \\qquad \\hat{\\sigma}_{R.A=a}(R) = \\left\\lceil \\frac{|r|}{V(R,A)} \\right\\rceil",
+      "description": "Dengan asumsi sebaran nilai seragam, jumlah tuple hasil seleksi sama dengan kardinalitas relasi dibagi banyaknya nilai berbeda atribut tersebut.",
+      "variables": [
+        {
+          "symbol": "V(R,A)",
+          "meaning": "jumlah nilai berbeda atribut A pada relasi R",
+          "unit": ""
+        },
+        {
+          "symbol": "|r|",
+          "meaning": "kardinalitas relasi R",
+          "unit": ""
+        },
+        {
+          "symbol": "operatorname{sel}",
+          "meaning": "selektivitas predikat kesamaan",
+          "unit": ""
+        }
+      ],
+      "example": "Relasi berisi $10.000$ tuple dengan $V(R, \\text{Prodi}) = 20$ menghasilkan perkiraan $\\lceil 10.000/20 \\rceil = 500$ tuple dan selektivitas $0.05$."
+    }
+  },
+  {
+    "slug": "rumus-kardinalitas-join",
+    "title": "Estimasi Kardinalitas Join",
+    "category": "komputer",
+    "summary": "Memperkirakan jumlah tuple hasil join kesamaan dengan membagi hasil kali kardinalitas dengan nilai maksimum jumlah nilai berbeda atribut join.",
+    "tags": [
+      "basis-data",
+      "join",
+      "estimasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "|\\widehat{R \\bowtie_{R.a=S.a} S}| \\approx \\frac{|R| \\cdot |S|}{\\max\\left(V(R,a), V(S,a)\\right)}",
+      "description": "Nilai berbeda dari atribut join menentukan seberapa banyak pasangan tuple cocok; pembagi diambil yang terbesar agar estimasi tidak melebihi batas.",
+      "variables": [
+        {
+          "symbol": "|R|, |S|",
+          "meaning": "kardinalitas relasi R dan S",
+          "unit": ""
+        },
+        {
+          "symbol": "V(R,a)",
+          "meaning": "jumlah nilai berbeda atribut a pada R",
+          "unit": ""
+        },
+        {
+          "symbol": "V(S,a)",
+          "meaning": "jumlah nilai berbeda atribut a pada S",
+          "unit": ""
+        }
+      ],
+      "example": "Jika $|R| = 1.000$, $|S| = 500$, $V(R,a) = 100$, dan $V(S,a) = 200$, maka perkiraan hasil join adalah $1.000 \\times 500 / 200 = 2.500$ tuple."
+    }
+  },
+  {
+    "slug": "rumus-aturan-bcnf",
+    "title": "Aturan Boyce-Codd Normal Form",
+    "category": "komputer",
+    "summary": "Relasi berada dalam BCNF bila setiap dependensi fungsional nontrivial yang berlaku memiliki sisi kiri berupa superkey.",
+    "tags": [
+      "basis-data",
+      "normalisasi",
+      "bcnf"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\forall (X \\to Y) \\in F^{+}:\\quad Y \\nsubseteq X \\;\\Longrightarrow\\; X \\to R \\in F^{+}",
+      "description": "Setiap determinan fungsional nontrivial pada relasi wajib merupakan superkey; pelanggaran terjadi bila satu atribut menentukan atribut lain tetapi bukan kunci.",
+      "variables": [
+        {
+          "symbol": "F^{+}",
+          "meaning": "closure dependensi fungsional",
+          "unit": ""
+        },
+        {
+          "symbol": "X \to Y",
+          "meaning": "dependensi fungsional nontrivial",
+          "unit": ""
+        },
+        {
+          "symbol": "R",
+          "meaning": "himpunan seluruh atribut relasi",
+          "unit": ""
+        }
+      ],
+      "example": "Relasi $R(A,B,C)$ dengan $A \\to B$ dan kunci $AC$ melanggar BCNF karena $A$ bukan superkey, sebab $A^+ = \\{A,B\\}$ tidak memuat $C$."
+    }
+  },
+  {
+    "slug": "rumus-dekomposisi-lossless-join",
+    "title": "Dekomposisi Lossless Join",
+    "category": "komputer",
+    "summary": "Dekomposisi R menjadi R1 dan R2 bersifat lossless bila atribut irisannya menentukan seluruh atribut salah satu skema.",
+    "tags": [
+      "basis-data",
+      "normalisasi",
+      "dekomposisi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "R = R_1 \\bowtie R_2 \\;\\Longleftrightarrow\\; \\left(R_1 \\cap R_2\\right) \\to R_1 \\in F^{+} \\;\\lor\\; \\left(R_1 \\cap R_2\\right) \\to R_2 \\in F^{+}",
+      "description": "Dekomposisi dikatakan lossless jika irisan atribut kedua relasi hasil merupakan superkey bagi minimal salah satu di antaranya, sehingga tidak ada informasi hilang.",
+      "variables": [
+        {
+          "symbol": "R",
+          "meaning": "relasi awal",
+          "unit": ""
+        },
+        {
+          "symbol": "R_1, R_2",
+          "meaning": "relasi hasil dekomposisi",
+          "unit": ""
+        },
+        {
+          "symbol": "F^{+}",
+          "meaning": "closure dependensi fungsional",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $R(A,B,C)$, $R_1(A,B)$, dan $R_2(A,C)$, irisan $A$ adalah kunci $R_1$, sehingga $A \\to R_1$ dan dekomposisinya lossless."
+    }
+  },
+  {
+    "slug": "rumus-closure-atribut-fungsional",
+    "title": "Closure Atribut Dependensi Fungsional",
+    "category": "komputer",
+    "summary": "Closure X+ adalah himpunan semua atribut yang dapat ditentukan oleh X melalui dependensi fungsional secara berulang.",
+    "tags": [
+      "basis-data",
+      "dependensi-fungsional",
+      "closure"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "X_0^{+} = X, \\qquad X_{i+1}^{+} = X_{i}^{+} \\cup \\bigcup\\left\\{ Z \\mid (Y \\to Z) \\in F,\\; Y \\subseteq X_{i}^{+} \\right\\}, \\qquad X^{+} = X_k^{+}",
+      "description": "Mulai dari X lalu tambahkan sisi kanan setiap dependensi fungsional yang sisi kirinya sudah terkandung di closure; berhenti saat tidak ada atribut baru.",
+      "variables": [
+        {
+          "symbol": "X^{+}",
+          "meaning": "closure atribut X",
+          "unit": ""
+        },
+        {
+          "symbol": "F",
+          "meaning": "himpunan dependensi fungsional",
+          "unit": ""
+        },
+        {
+          "symbol": "Y \to Z",
+          "meaning": "satu dependensi fungsional",
+          "unit": ""
+        }
+      ],
+      "example": "Dengan $F = \\{A \\to B,\\; B \\to C,\\; A \\to D\\}$, mulai dari $X = \\{A\\}$ diperoleh $A^+ = \\{A, B, C, D\\}$."
+    }
+  },
+  {
+    "slug": "rumus-biaya-block-nested-loop-join",
+    "title": "Biaya Block Nested-Loop Join",
+    "category": "komputer",
+    "summary": "Jumlah blok I/O block nested-loop join sama dengan blok relasi luar dikali blok relasi dalam ditambah pembacaan relasi luar.",
+    "tags": [
+      "basis-data",
+      "join",
+      "biaya-io"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "C_{\\text{I/O}} = b_R \\cdot b_S + b_R, \\qquad \\text{hasil} = R \\bowtie S",
+      "description": "Untuk setiap blok relasi luar R, blok relasi dalam S dipindai ulang; totalnya b_R kali b_S pembacaan blok ditambah b_R pembacaan awal R.",
+      "variables": [
+        {
+          "symbol": "b_R",
+          "meaning": "jumlah blok relasi luar R",
+          "unit": ""
+        },
+        {
+          "symbol": "b_S",
+          "meaning": "jumlah blok relasi dalam S",
+          "unit": ""
+        },
+        {
+          "symbol": "C_{\text{I/O}}",
+          "meaning": "biaya pembacaan blok",
+          "unit": ""
+        }
+      ],
+      "example": "Jika $b_R = 100$ blok dan $b_S = 50$ blok, biaya I/O block nested-loop join adalah $100 \\times 50 + 100 = 5.100$ pembacaan blok."
+    }
+  },
+  {
+    "slug": "rumus-entropi-shannon",
+    "title": "Entropi Shannon",
+    "category": "komputer",
+    "summary": "Entropi Shannon mengukur rata-rata ketidakpastian atau kandungan informasi suatu sumber acak dalam satuan bit.",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "probabilitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "H(X) = -\\sum_{i=1}^{n} p(x_i) \\log_2 p(x_i)",
+      "description": "Semakin merata distribusi peluang, semakin besar entropi; kejadian pasti mempunyai entropi nol karena tidak membawa ketidakpastian.",
+      "variables": [
+        {
+          "symbol": "H(X)",
+          "meaning": "entropi sumber X dalam bit",
+          "unit": ""
+        },
+        {
+          "symbol": "p(x_i)",
+          "meaning": "peluang kemunculan simbol x_i",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah simbol",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk dadu setara enam sisi, setiap peluangnya $1/6$, sehingga $H = -\\log_2(1/6) = \\log_2 6 \\approx 2.585$ bit."
+    }
+  },
+  {
+    "slug": "rumus-entropi-maksimum",
+    "title": "Entropi Maksimum",
+    "category": "komputer",
+    "summary": "Entropi maksimum sumber diskret dengan n kemungkinan hasil adalah logaritma basis dua dari n, tercapai saat distribusi seragam.",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "distribusi-seragam"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "H_{\\max} = \\log_2 n, \\qquad \\text{dicapai saat } p(x_i) = \\frac{1}{n} \\;\\forall i",
+      "description": "Sumber acak dengan n simbol tidak dapat membawa lebih dari log2 n bit per simbol; kesetaraan berlaku bila semua simbol berpeluang sama.",
+      "variables": [
+        {
+          "symbol": "H_{max}",
+          "meaning": "entropi maksimum dalam bit",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah simbol atau hasil",
+          "unit": ""
+        }
+      ],
+      "example": "Sumber dengan $n = 8$ simbol seragam memiliki entropi maksimum $\\log_2 8 = 3$ bit per simbol."
+    }
+  },
+  {
+    "slug": "rumus-information-gain",
+    "title": "Information Gain",
+    "category": "komputer",
+    "summary": "Information gain adalah pengurangan entropi target setelah sebuah atribut atau fitur diketahui, dipakai untuk memilih pemisahan terbaik.",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "machine-learning"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "IG(Y; X) = H(Y) - H(Y \\mid X) = H(Y) - \\sum_{v} \\frac{|D_v|}{|D|} H(Y \\mid X = v)",
+      "description": "Semakin banyak informasi tentang Y yang diberikan X, semakin kecil entropi bersyarat H(Y|X) dan semakin besar information gain.",
+      "variables": [
+        {
+          "symbol": "IG(Y;X)",
+          "meaning": "information gain atribut X terhadap target Y",
+          "unit": ""
+        },
+        {
+          "symbol": "H(Y)",
+          "meaning": "entropi target Y",
+          "unit": ""
+        },
+        {
+          "symbol": "H(Y mid X)",
+          "meaning": "entropi bersyarat Y diberikan X",
+          "unit": ""
+        },
+        {
+          "symbol": "|D_v|, |D|",
+          "meaning": "banyak data pada cabang v dan total data",
+          "unit": ""
+        }
+      ],
+      "example": "Data dengan $H(Y) = 1$ bit terbelah oleh atribut X menjadi $H(Y \\mid X) = 0.5$ bit, sehingga $IG = 1 - 0.5 = 0.5$ bit."
+    }
+  },
+  {
+    "slug": "rumus-mutual-information",
+    "title": "Mutual Information",
+    "category": "komputer",
+    "summary": "Mutual information mengukur seberapa besar pengetahuan tentang satu variabel mengurangi ketidakpastian variabel lain.",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "mutual-information"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I(X; Y) = H(X) + H(Y) - H(X, Y) = H(X) - H(X \\mid Y)",
+      "description": "Nilainya nol bila X dan Y saling bebas, dan mencapai H(X) bila X sepenuhnya menentukan Y; rumusnya simetris terhadap kedua variabel.",
+      "variables": [
+        {
+          "symbol": "I(X;Y)",
+          "meaning": "mutual information antara X dan Y",
+          "unit": ""
+        },
+        {
+          "symbol": "H(X), H(Y)",
+          "meaning": "entropi marginal",
+          "unit": ""
+        },
+        {
+          "symbol": "H(X,Y)",
+          "meaning": "entropi gabungan",
+          "unit": ""
+        }
+      ],
+      "example": "Jika X dan Y adalah dua bit adil yang identik, $H(X) = H(Y) = H(X,Y) = 1$ bit, sehingga $I(X;Y) = 1 + 1 - 1 = 1$ bit."
+    }
+  },
+  {
+    "slug": "rumus-divergensi-kl",
+    "title": "Divergensi Kullback-Leibler",
+    "category": "komputer",
+    "summary": "Divergensi KL mengukur selisih informasi ketika distribusi Q dipakai untuk mendekati distribusi P yang sebenarnya.",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "kl-divergence"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "D_{\\mathrm{KL}}(P \\parallel Q) = \\sum_{x} p(x) \\log_2 \\frac{p(x)}{q(x)} \\ge 0",
+      "description": "Divergensi KL tidak simetris dan bernilai nol hanya jika P sama dengan Q; satuannya bit bila logaritma memakai basis dua.",
+      "variables": [
+        {
+          "symbol": "D_{mathrm{KL}}(P parallel Q)",
+          "meaning": "divergensi KL dari Q terhadap P",
+          "unit": ""
+        },
+        {
+          "symbol": "p(x)",
+          "meaning": "peluang menurut distribusi P",
+          "unit": ""
+        },
+        {
+          "symbol": "q(x)",
+          "meaning": "peluang menurut distribusi Q",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $P = (0.5, 0.5)$ dan $Q = (0.9, 0.1)$, $D_{\\mathrm{KL}} = 0.5\\log_2(0.5/0.9) + 0.5\\log_2(0.5/0.1) \\approx 0.737$ bit."
+    }
+  },
+  {
+    "slug": "rumus-kapasitas-kanal-shannon",
+    "title": "Kapasitas Kanal Shannon-Hartley",
+    "category": "komputer",
+    "summary": "Kapasitas kanal Gaussian berbanding lurus dengan lebar pita dan logaritma basis dua dari satu ditambah rasio daya sinyal terhadap derau.",
+    "tags": [
+      "teori-informasi",
+      "kanal",
+      "kapasitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "C = B \\log_2\\!\\left(1 + \\frac{S}{N}\\right)",
+      "description": "Kanal dengan lebar pita B hertz dan rasio sinyal terhadap derau linear S/N tidak dapat mengirim data melebihi C bit per detik tanpa kesalahan.",
+      "variables": [
+        {
+          "symbol": "C",
+          "meaning": "kapasitas kanal dalam bit per detik",
+          "unit": "bit/s"
+        },
+        {
+          "symbol": "B",
+          "meaning": "lebar pita kanal",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "S/N",
+          "meaning": "rasio daya sinyal terhadap derau (linear)",
+          "unit": ""
+        }
+      ],
+      "example": "Kanal $B = 1$ MHz dengan $S/N = 15$ memiliki kapasitas $C = 10^6 \\log_2(1 + 15) = 4 \\times 10^6$ bit/s atau $4$ Mbps."
+    }
+  },
+  {
+    "slug": "rumus-galat-absolut-relatif",
+    "title": "Galat Absolut dan Relatif",
+    "category": "komputer",
+    "summary": "Galat absolut adalah selisih nilai hampiran dengan nilai sejati, sedangkan galat relatif adalah galat absolut dibagi nilai sejati.",
+    "tags": [
+      "numerik",
+      "galat",
+      "aproksimasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "E_a = |x - \\hat{x}|, \\qquad E_r = \\frac{E_a}{|x|} = \\frac{|x - \\hat{x}|}{|x|}",
+      "description": "Galat relatif menyatakan ketelitian relatif dan sering dikalikan 100 persen untuk dibaca sebagai persentase kesalahan.",
+      "variables": [
+        {
+          "symbol": "E_a",
+          "meaning": "galat absolut",
+          "unit": ""
+        },
+        {
+          "symbol": "E_r",
+          "meaning": "galat relatif",
+          "unit": ""
+        },
+        {
+          "symbol": "x",
+          "meaning": "nilai sejati",
+          "unit": ""
+        },
+        {
+          "symbol": "hat{x}",
+          "meaning": "nilai hampiran",
+          "unit": ""
+        }
+      ],
+      "example": "Dengan nilai sejati $x = 3.14159$ dan hampiran $\\hat{x} = 3.14$, $E_a = 0.00159$ dan $E_r = 0.00159/3.14159 \\approx 5.06 \\times 10^{-4}$ atau $0.0506\\%$."
+    }
+  },
+  {
+    "slug": "rumus-unit-roundoff",
+    "title": "Unit Roundoff Mesin",
+    "category": "komputer",
+    "summary": "Unit roundoff adalah batas atas galat relatif pembulatan satu operasi aritmetika floating point dengan presisi t digit biner.",
+    "tags": [
+      "numerik",
+      "floating-point",
+      "galat"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "u = \\frac{1}{2} \\beta^{1-t}, \\qquad \\left|\\frac{\\mathrm{fl}(x) - x}{x}\\right| \\le u",
+      "description": "Untuk sistem bilangan biner dengan mantissa t bit, unit roundoff sama dengan setengah pangkat satu dikurangi t; nilainya setengah dari epsilon mesin.",
+      "variables": [
+        {
+          "symbol": "u",
+          "meaning": "unit roundoff",
+          "unit": ""
+        },
+        {
+          "symbol": "\beta",
+          "meaning": "basis sistem bilangan",
+          "unit": ""
+        },
+        {
+          "symbol": "t",
+          "meaning": "jumlah digit mantissa",
+          "unit": "bit"
+        }
+      ],
+      "example": "Untuk float 32 bit ($\\beta = 2$, $t = 24$), $u = 2^{-24} \\approx 5.96 \\times 10^{-8}$; untuk float 64 bit ($t = 53$), $u = 2^{-53} \\approx 1.11 \\times 10^{-16}$."
+    }
+  },
+  {
+    "slug": "rumus-metode-newton-raphson",
+    "title": "Metode Newton-Raphson",
+    "category": "komputer",
+    "summary": "Metode iteratif untuk mencari akar persamaan f(x) = 0 dengan memakai garis singgung kurva di titik tebakan saat ini.",
+    "tags": [
+      "numerik",
+      "newton-raphson",
+      "akar-persamaan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "x_{k+1} = x_k - \\frac{f(x_k)}{f'(x_k)}",
+      "description": "Dari tebakan awal x0, setiap iterasi memotong sumbu x dengan garis singgung; konvergensinya kuadratik bila f' tidak nol di dekat akar.",
+      "variables": [
+        {
+          "symbol": "x_k",
+          "meaning": "tebakan akar pada iterasi ke-k",
+          "unit": ""
+        },
+        {
+          "symbol": "f(x)",
+          "meaning": "fungsi yang dicari akarnya",
+          "unit": ""
+        },
+        {
+          "symbol": "f'(x)",
+          "meaning": "turunan pertama f",
+          "unit": ""
+        }
+      ],
+      "example": "Mencari $\\sqrt{2}$ dari $f(x) = x^2 - 2$ dengan $x_0 = 1$: $x_1 = 1 - (1-2)/(2 \\times 1) = 1.5$, lalu $x_2 = 1.5 - (2.25-2)/3 = 1.41667$."
+    }
+  },
+  {
+    "slug": "rumus-iterasi-biseksi",
+    "title": "Jumlah Iterasi Metode Biseksi",
+    "category": "komputer",
+    "summary": "Banyak iterasi biseksi yang menjamin selang akhir lebih kecil dari toleransi ditentukan oleh logaritma basis dua dari lebar awal dibagi toleransi.",
+    "tags": [
+      "numerik",
+      "biseksi",
+      "akar-persamaan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n \\ge \\left\\lceil \\log_2\\!\\left(\\frac{b-a}{\\varepsilon}\\right) \\right\\rceil, \\qquad \\text{lebar akhir} = \\frac{b-a}{2^{n}}",
+      "description": "Setiap iterasi biseksi membagi dua panjang selang, sehingga setelah n langkah lebar selang menjadi lebar awal dibagi dua pangkat n.",
+      "variables": [
+        {
+          "symbol": "n",
+          "meaning": "jumlah iterasi",
+          "unit": ""
+        },
+        {
+          "symbol": "a, b",
+          "meaning": "batas kiri dan kanan selang awal",
+          "unit": ""
+        },
+        {
+          "symbol": "\u000barepsilon",
+          "meaning": "toleransi lebar selang akhir",
+          "unit": ""
+        }
+      ],
+      "example": "Pada selang $[0, 2]$ dengan toleransi $\\varepsilon = 0.001$, dibutuhkan $n \\ge \\lceil \\log_2(2000) \\rceil = 11$ iterasi karena $2/2^{11} \\approx 0.000977 < 0.001$."
+    }
+  },
+  {
+    "slug": "rumus-aturan-trapesium",
+    "title": "Aturan Trapesium",
+    "category": "komputer",
+    "summary": "Aturan trapesium menghampiri integral tentu dengan menjumlahkan luas trapesium di bawah potongan garis lurus antar titik sampel.",
+    "tags": [
+      "numerik",
+      "integrasi",
+      "aturan-trapesium"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\int_{a}^{b} f(x)\\,dx \\approx \\frac{h}{2}\\left[f(x_0) + 2\\sum_{i=1}^{n-1} f(x_i) + f(x_n)\\right], \\qquad h = \\frac{b-a}{n}",
+      "description": "Selang integrasi dibagi n subselang sama lebar h; setiap subselang dihampiri trapesium dengan tinggi f di kedua ujungnya.",
+      "variables": [
+        {
+          "symbol": "h",
+          "meaning": "lebar subselang",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah subselang",
+          "unit": ""
+        },
+        {
+          "symbol": "x_i",
+          "meaning": "titik sampel ke-i, x_i = a + i h",
+          "unit": ""
+        },
+        {
+          "symbol": "f(x)",
+          "meaning": "fungsi yang diintegralkan",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $\\int_0^1 x^2\\,dx$ dengan $n = 2$ dan $h = 0.5$: $\\frac{0.5}{2}[0 + 2(0.25) + 1] = 0.375$, mendekati nilai eksak $1/3 \\approx 0.333$."
+    }
+  },
+  {
+    "slug": "rumus-mean-squared-error",
+    "title": "Mean Squared Error",
+    "category": "komputer",
+    "summary": "MSE merata-ratakan kuadrat selisih antara nilai prediksi dan nilai aktual sehingga memberi penalti besar pada kesalahan besar.",
+    "tags": [
+      "machine-learning",
+      "evaluasi",
+      "regresi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathrm{MSE} = \\frac{1}{n}\\sum_{i=1}^{n}\\left(y_i - \\hat{y}_i\\right)^{2}",
+      "description": "Selisih setiap pasangan nilai aktual dan prediksi dikuadratkan lalu dijumlahkan dan dibagi banyaknya sampel n.",
+      "variables": [
+        {
+          "symbol": "mathrm{MSE}",
+          "meaning": "mean squared error",
+          "unit": ""
+        },
+        {
+          "symbol": "y_i",
+          "meaning": "nilai aktual sampel ke-i",
+          "unit": ""
+        },
+        {
+          "symbol": "hat{y}_i",
+          "meaning": "nilai prediksi sampel ke-i",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah sampel",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk aktual $y = (3, 5)$ dan prediksi $\\hat{y} = (2, 5)$, $\\mathrm{MSE} = \\frac{(3-2)^2 + (5-5)^2}{2} = 0.5$."
+    }
+  },
+  {
+    "slug": "rumus-presisi-recall",
+    "title": "Presisi dan Recall",
+    "category": "komputer",
+    "summary": "Presisi mengukur proporsi prediksi positif yang benar, sedangkan recall mengukur proporsi kasus positif aktual yang berhasil ditemukan.",
+    "tags": [
+      "machine-learning",
+      "evaluasi",
+      "klasifikasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathrm{Precision} = \\frac{TP}{TP + FP}, \\qquad \\mathrm{Recall} = \\frac{TP}{TP + FN}",
+      "description": "Presisi berkaitan dengan kesalahan positif palsu, sedangkan recall berkaitan dengan positif yang terlewat atau negatif palsu.",
+      "variables": [
+        {
+          "symbol": "TP",
+          "meaning": "true positive",
+          "unit": ""
+        },
+        {
+          "symbol": "FP",
+          "meaning": "false positive",
+          "unit": ""
+        },
+        {
+          "symbol": "FN",
+          "meaning": "false negative",
+          "unit": ""
+        }
+      ],
+      "example": "Dengan $TP = 40$, $FP = 10$, dan $FN = 5$: presisi $= 40/50 = 0.8$, sedangkan recall $= 40/45 \\approx 0.889$."
+    }
+  },
+  {
+    "slug": "rumus-skor-f1",
+    "title": "Skor F1",
+    "category": "komputer",
+    "summary": "Skor F1 adalah rata-rata harmonik presisi dan recall yang memberi bobot seimbang pada keduanya.",
+    "tags": [
+      "machine-learning",
+      "evaluasi",
+      "klasifikasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "F_1 = 2 \\cdot \\frac{\\mathrm{Precision} \\cdot \\mathrm{Recall}}{\\mathrm{Precision} + \\mathrm{Recall}} = \\frac{2TP}{2TP + FP + FN}",
+      "description": "Karena rata-rata harmonik, skor F1 tinggi hanya jika presisi dan recall keduanya tinggi; nilainya sama dengan keduanya bila presisi sama dengan recall.",
+      "variables": [
+        {
+          "symbol": "F_1",
+          "meaning": "skor F1",
+          "unit": ""
+        },
+        {
+          "symbol": "TP",
+          "meaning": "true positive",
+          "unit": ""
+        },
+        {
+          "symbol": "FP",
+          "meaning": "false positive",
+          "unit": ""
+        },
+        {
+          "symbol": "FN",
+          "meaning": "false negative",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $TP = 40$, $FP = 10$, $FN = 5$: $F_1 = 2 \\times 40 / (80 + 10 + 5) = 80/95 \\approx 0.842$."
+    }
+  },
+  {
+    "slug": "rumus-gradient-descent",
+    "title": "Gradient Descent",
+    "category": "komputer",
+    "summary": "Gradient descent memperbarui parameter model langkah demi langkah ke arah berlawanan gradien untuk menurunkan fungsi biaya.",
+    "tags": [
+      "machine-learning",
+      "optimasi",
+      "gradien"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\theta_{t+1} = \\theta_t - \\eta \\,\\nabla_{\\theta} J(\\theta_t)",
+      "description": "Parameter theta digeser sebesar learning rate eta dikali gradien fungsi biaya J; nilai eta terlalu besar dapat membuat proses divergen.",
+      "variables": [
+        {
+          "symbol": "\theta_t",
+          "meaning": "parameter pada langkah t",
+          "unit": ""
+        },
+        {
+          "symbol": "eta",
+          "meaning": "learning rate",
+          "unit": ""
+        },
+        {
+          "symbol": "\nabla_{\theta} J(\theta_t)",
+          "meaning": "gradien fungsi biaya terhadap parameter",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk $J(\\theta) = \\theta^2$, gradien $2\\theta$, laju belajar $\\eta = 0.1$, dan $\\theta_0 = 1$: $\\theta_1 = 1 - 0.1(2) = 0.8$ lalu $\\theta_2 = 0.8 - 0.1(1.6) = 0.64$."
+    }
+  },
+  {
+    "slug": "rumus-binary-cross-entropy",
+    "title": "Binary Cross-Entropy Loss",
+    "category": "komputer",
+    "summary": "Fungsi kerugian cross-entropy biner menghukum prediksi probabilitas yang jauh dari label aktual 0 atau 1.",
+    "tags": [
+      "machine-learning",
+      "evaluasi",
+      "klasifikasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "L = -\\frac{1}{n}\\sum_{i=1}^{n}\\left[y_i \\ln p_i + (1 - y_i)\\ln(1 - p_i)\\right]",
+      "description": "Untuk label y = 1 hanya suku log p yang aktif, dan untuk y = 0 hanya suku log(1 - p); nilai kerugian makin kecil bila probabilitas prediksi tepat.",
+      "variables": [
+        {
+          "symbol": "L",
+          "meaning": "nilai kerugian rata-rata",
+          "unit": ""
+        },
+        {
+          "symbol": "y_i",
+          "meaning": "label biner sampel ke-i (0 atau 1)",
+          "unit": ""
+        },
+        {
+          "symbol": "p_i",
+          "meaning": "probabilitas prediksi untuk kelas 1",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah sampel",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk satu sampel berlabel $y = 1$ dengan prediksi probabilitas $p = 0.8$, kerugiannya $L = -\\ln(0.8) \\approx 0.223$."
+    }
+  },
+  {
+    "slug": "rumus-turnaround-dan-waiting-time",
+    "title": "Turnaround Time dan Waiting Time",
+    "category": "komputer",
+    "summary": "Turnaround time adalah selang dari kedatangan proses hingga selesai, sedangkan waiting time adalah turnaround dikurangi waktu eksekusi.",
+    "tags": [
+      "sistem-operasi",
+      "penjadwalan",
+      "proses"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T_{\\text{turnaround}} = C_i - A_i, \\qquad T_{\\text{tunggu}} = C_i - A_i - B_i",
+      "description": "Waktu kedatangan A, waktu selesai C, dan burst time B menentukan turnaround C - A dan waktu tunggu C - A - B.",
+      "variables": [
+        {
+          "symbol": "C_i",
+          "meaning": "waktu selesai proses ke-i",
+          "unit": "ms"
+        },
+        {
+          "symbol": "A_i",
+          "meaning": "waktu kedatangan proses ke-i",
+          "unit": "ms"
+        },
+        {
+          "symbol": "B_i",
+          "meaning": "burst time proses ke-i",
+          "unit": "ms"
+        }
+      ],
+      "example": "Proses tiba pada $A = 0$ dengan burst $B = 5$ ms dan selesai pada $C = 8$ ms: turnaround $= 8 - 0 = 8$ ms dan waktu tunggu $= 8 - 0 - 5 = 3$ ms."
+    }
+  },
+  {
+    "slug": "rumus-rata-rata-waktu-tunggu-sjf",
+    "title": "Rata-rata Waktu Tunggu SJF",
+    "category": "komputer",
+    "summary": "Rata-rata waktu tunggu Shortest Job First dihitung setelah mengurutkan proses menurut burst time terkecil, lalu menjumlahkan waktu tunggu tiap proses.",
+    "tags": [
+      "sistem-operasi",
+      "penjadwalan",
+      "sjf"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\overline{W}_{\\text{SJF}} = \\frac{1}{n}\\sum_{i=1}^{n} W_i, \\qquad W_i = \\sum_{j=1}^{i-1} B_{(j)} \\quad \\text{dengan } B_{(1)} \\le B_{(2)} \\le \\dots \\le B_{(n)}",
+      "description": "Pada SJF nonpreemptive tanpa perbedaan waktu kedatangan, proses diurutkan naik berdasarkan burst; waktu tunggu proses ke-i adalah total burst semua proses sebelumnya.",
+      "variables": [
+        {
+          "symbol": "overline{W}_{\text{SJF}}",
+          "meaning": "rata-rata waktu tunggu",
+          "unit": "ms"
+        },
+        {
+          "symbol": "W_i",
+          "meaning": "waktu tunggu proses ke-i",
+          "unit": "ms"
+        },
+        {
+          "symbol": "B_{(j)}",
+          "meaning": "burst time terurut naik ke-j",
+          "unit": "ms"
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah proses",
+          "unit": ""
+        }
+      ],
+      "example": "Tiga proses dengan burst $2, 4, 5$ ms dijadwalkan SJF: waktu tunggu $0, 2, 6$ ms, rata-rata $8/3 \\approx 2.67$ ms."
+    }
+  },
+  {
+    "slug": "rumus-utilisasi-cpu-dan-throughput",
+    "title": "Utilisasi CPU dan Throughput",
+    "category": "komputer",
+    "summary": "Utilisasi CPU adalah persentase waktu prosesor sibuk terhadap total waktu pengamatan, sedangkan throughput adalah banyak proses selesai per satuan waktu.",
+    "tags": [
+      "sistem-operasi",
+      "kinerja",
+      "throughput"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "U = \\frac{T_{\\text{sibuk}}}{T_{\\text{total}}} \\times 100\\%, \\qquad \\text{throughput} = \\frac{N}{T_{\\text{total}}}",
+      "description": "Jika dalam selang waktu tertentu CPU sibuk selama T_sibuk dan menyelesaikan N proses, bagi keduanya untuk memperoleh utilisasi dan throughput.",
+      "variables": [
+        {
+          "symbol": "U",
+          "meaning": "utilisasi CPU",
+          "unit": "%"
+        },
+        {
+          "symbol": "T_{\text{sibuk}}",
+          "meaning": "lama CPU sibuk",
+          "unit": "ms"
+        },
+        {
+          "symbol": "T_{\text{total}}",
+          "meaning": "total waktu pengamatan",
+          "unit": "ms"
+        },
+        {
+          "symbol": "N",
+          "meaning": "jumlah proses selesai",
+          "unit": "proses"
+        }
+      ],
+      "example": "Dalam interval $100$ ms CPU sibuk $75$ ms dan menyelesaikan $5$ proses: utilisasi $= 75\\%$ dan throughput $= 5/0.1 = 50$ proses per detik."
+    }
+  },
+  {
+    "slug": "rumus-hukum-amdahl",
+    "title": "Hukum Amdahl",
+    "category": "komputer",
+    "summary": "Hukum Amdahl membatasi percepatan total program bila hanya sebagian p dari pekerjaannya yang dapat dipercepat sebanyak s kali.",
+    "tags": [
+      "arsitektur-komputer",
+      "paralel",
+      "speedup"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "S = \\frac{1}{(1-p) + \\frac{p}{s}}, \\qquad S_{\\max} = \\frac{1}{1-p}",
+      "description": "Bagian 1-p tetap berjalan serial sehingga membatasi speedup; bahkan dengan s tak terhingga, percepatan maksimum adalah 1 dibagi 1-p.",
+      "variables": [
+        {
+          "symbol": "S",
+          "meaning": "percepatan total",
+          "unit": "kali"
+        },
+        {
+          "symbol": "p",
+          "meaning": "fraksi pekerjaan yang dapat dipercepat",
+          "unit": ""
+        },
+        {
+          "symbol": "s",
+          "meaning": "percepatan bagian paralel",
+          "unit": "kali"
+        }
+      ],
+      "example": "Jika $p = 0.8$ porsi program dipercepat $s = 4$ kali, maka $S = 1/(0.2 + 0.8/4) = 1/0.4 = 2.5$ kali, dengan batas maksimum $5$ kali."
+    }
+  },
+  {
+    "slug": "rumus-persamaan-kinerja-cpu",
+    "title": "Persamaan Kinerja CPU",
+    "category": "komputer",
+    "summary": "Waktu eksekusi CPU ditentukan oleh jumlah instruksi, rata-rata siklus per instruksi, dan periode atau frekuensi clock prosesor.",
+    "tags": [
+      "arsitektur-komputer",
+      "cpu",
+      "kinerja"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T_{\\text{CPU}} = IC \\times CPI \\times T_{\\text{clock}} = \\frac{IC \\times CPI}{f}",
+      "description": "Jika program mengeksekusi IC instruksi dengan CPI rata-rata pada frekuensi f, waktu eksekusinya adalah IC kali CPI dibagi f.",
+      "variables": [
+        {
+          "symbol": "T_{\text{CPU}}",
+          "meaning": "waktu eksekusi CPU",
+          "unit": "detik"
+        },
+        {
+          "symbol": "IC",
+          "meaning": "jumlah instruksi yang dieksekusi",
+          "unit": "instruksi"
+        },
+        {
+          "symbol": "CPI",
+          "meaning": "rata-rata siklus per instruksi",
+          "unit": "siklus/instruksi"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi clock",
+          "unit": "Hz"
+        }
+      ],
+      "example": "Program dengan $IC = 2 \\times 10^9$ instruksi, $CPI = 1.5$, dan $f = 3$ GHz memerlukan waktu $2 \\times 10^9 \\times 1.5 / (3 \\times 10^9) = 1$ detik."
+    }
+  },
+  {
+    "slug": "rumus-speedup-pipeline",
+    "title": "Speedup Pipeline",
+    "category": "komputer",
+    "summary": "Percepatan pipeline k tahap untuk n instruksi idealnya adalah n kali k dibagi k ditambah n dikurangi satu, mendekati k untuk n besar.",
+    "tags": [
+      "arsitektur-komputer",
+      "pipeline",
+      "speedup"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "S(n, k) = \\frac{n \\cdot k}{k + n - 1}, \\qquad \\lim_{n \\to \\infty} S(n, k) = k",
+      "description": "Tanpa hambatan pipeline, eksekusi n instruksi memerlukan k ditambah n dikurangi satu siklus, sedangkan eksekusi non-pipeline memerlukan n kali k siklus.",
+      "variables": [
+        {
+          "symbol": "S(n,k)",
+          "meaning": "percepatan pipeline",
+          "unit": "kali"
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah instruksi",
+          "unit": ""
+        },
+        {
+          "symbol": "k",
+          "meaning": "jumlah tahap pipeline",
+          "unit": "tahap"
+        }
+      ],
+      "example": "Pipeline $k = 5$ tahap untuk $n = 100$ instruksi memiliki speedup $S = 100 \\times 5 / (5 + 100 - 1) = 500/104 \\approx 4.81$ kali."
+    }
+  },
+  {
+    "slug": "rumus-hukum-little",
+    "title": "Hukum Little",
+    "category": "komputer",
+    "summary": "Hukum Little menyatakan rata-rata jumlah item dalam sistem antrean sama dengan laju kedatangan dikali rata-rata waktu tunggu di sistem.",
+    "tags": [
+      "sistem-operasi",
+      "antrean",
+      "kinerja"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "L = \\lambda W",
+      "description": "Berlaku untuk sistem antrean stabil: bila item tiba dengan laju lambda per detik dan rata-rata berada di sistem selama W detik, rata-rata jumlah item adalah L.",
+      "variables": [
+        {
+          "symbol": "L",
+          "meaning": "rata-rata jumlah item dalam sistem",
+          "unit": "item"
+        },
+        {
+          "symbol": "lambda",
+          "meaning": "laju kedatangan rata-rata",
+          "unit": "item/detik"
+        },
+        {
+          "symbol": "W",
+          "meaning": "rata-rata waktu berada di sistem",
+          "unit": "detik"
+        }
+      ],
+      "example": "Server menerima $20$ permintaan per detik dan tiap permintaan rata-rata berada di sistem $0.5$ detik: rata-rata jumlah permintaan $L = 20 \\times 0.5 = 10$."
+    }
+  }
+]

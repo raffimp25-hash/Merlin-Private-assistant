@@ -1,0 +1,3106 @@
+[
+  {
+    "slug": "rumus-hukum-ohm",
+    "title": "Hukum Ohm",
+    "category": "elektronika",
+    "summary": "Menghubungkan tegangan, arus, dan resistansi pada resistor linear: tegangan sebanding dengan arus dan resistansi.",
+    "tags": [
+      "rangkaian",
+      "ohm",
+      "dc",
+      "resistor"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V = I R",
+      "description": "Tegangan pada resistor sama dengan hasil kali arus yang mengalir dengannya dan nilai resistansinya. Berlaku untuk resistor ideal yang linear dan tidak bergantung suhu.",
+      "variables": [
+        {
+          "symbol": "V",
+          "meaning": "tegangan",
+          "unit": "V"
+        },
+        {
+          "symbol": "I",
+          "meaning": "arus",
+          "unit": "A"
+        },
+        {
+          "symbol": "R",
+          "meaning": "resistansi",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Jika $I = 2\\,\\text{A}$ mengalir pada resistor $R = 15\\,\\Omega$, maka $V = 2 \\times 15 = 30\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-daya-listrik-dc",
+    "title": "Daya Listrik DC",
+    "category": "elektronika",
+    "summary": "Menghitung daya listrik yang diserap atau didisipasikan komponen DC dari tegangan, arus, dan resistansi.",
+    "tags": [
+      "daya",
+      "dc",
+      "rangkaian"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P = V I = I^{2} R = \\frac{V^{2}}{R}",
+      "description": "Daya pada komponen resistif sama dengan tegangan dikali arus, dan dapat dinyatakan ulang memakai hukum Ohm dalam bentuk arus atau tegangan.",
+      "variables": [
+        {
+          "symbol": "P",
+          "meaning": "daya",
+          "unit": "W"
+        },
+        {
+          "symbol": "V",
+          "meaning": "tegangan",
+          "unit": "V"
+        },
+        {
+          "symbol": "I",
+          "meaning": "arus",
+          "unit": "A"
+        },
+        {
+          "symbol": "R",
+          "meaning": "resistansi",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Dengan $V = 12\\,\\text{V}$ dan $I = 2.5\\,\\text{A}$, daya $P = 12 \\times 2.5 = 30\\,\\text{W}$."
+    }
+  },
+  {
+    "slug": "rumus-energi-listrik",
+    "title": "Energi Listrik",
+    "category": "elektronika",
+    "summary": "Menghitung energi listrik yang dikonsumsi perangkat selama selang waktu tertentu dari daya dan durasinya.",
+    "tags": [
+      "energi",
+      "daya",
+      "listrik"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "W = P t",
+      "description": "Energi listrik adalah hasil kali daya yang digunakan dengan lama pemakaian. Satu kilowatt-jam setara dengan 3,6 juta joule.",
+      "variables": [
+        {
+          "symbol": "W",
+          "meaning": "energi listrik",
+          "unit": "J"
+        },
+        {
+          "symbol": "P",
+          "meaning": "daya",
+          "unit": "W"
+        },
+        {
+          "symbol": "t",
+          "meaning": "waktu pemakaian",
+          "unit": "s"
+        }
+      ],
+      "example": "Lampu $P = 100\\,\\text{W}$ menyala selama $t = 5\\,\\text{jam} = 18.000\\,\\text{s}$; energi $W = 100 \\times 18.000 = 1.800.000\\,\\text{J} = 0,5\\,\\text{kWh}$."
+    }
+  },
+  {
+    "slug": "rumus-resistor-seri",
+    "title": "Resistor Seri",
+    "category": "elektronika",
+    "summary": "Menghitung resistansi total beberapa resistor yang dirangkai seri sehingga arus yang melaluinya sama.",
+    "tags": [
+      "resistor",
+      "seri",
+      "rangkaian"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "R_s = R_1 + R_2 + \\dots + R_n",
+      "description": "Pada rangkaian seri, resistansi total adalah jumlah seluruh resistansi komponen. Tegangan sumber terbagi pada tiap resistor sebanding dengan nilainya.",
+      "variables": [
+        {
+          "symbol": "R_s",
+          "meaning": "resistansi total seri",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R_1, R_2, ..., R_n",
+          "meaning": "resistansi tiap resistor",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Tiga resistor $10\\,\\Omega$, $22\\,\\Omega$, dan $47\\,\\Omega$ disusun seri; $R_s = 10 + 22 + 47 = 79\\,\\Omega$."
+    }
+  },
+  {
+    "slug": "rumus-resistor-paralel",
+    "title": "Resistor Paralel",
+    "category": "elektronika",
+    "summary": "Menghitung resistansi pengganti resistor yang dipasang paralel; kebalikannya adalah jumlah kebalikan tiap resistansi.",
+    "tags": [
+      "resistor",
+      "paralel",
+      "rangkaian"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{1}{R_p} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\dots + \\frac{1}{R_n}",
+      "description": "Resistor yang dipasang paralel memiliki tegangan yang sama dan membagi arus total. Resistansi penggantinya selalu lebih kecil daripada resistor terkecil dalam susunan.",
+      "variables": [
+        {
+          "symbol": "R_p",
+          "meaning": "resistansi total paralel",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R_1, R_2, ..., R_n",
+          "meaning": "resistansi tiap cabang",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Untuk $R_1 = 20\\,\\Omega$ dan $R_2 = 30\\,\\Omega$ yang paralel, $1/R_p = 1/20 + 1/30 = 1/12$, sehingga $R_p = 12\\,\\Omega$."
+    }
+  },
+  {
+    "slug": "rumus-pembagi-tegangan",
+    "title": "Pembagi Tegangan",
+    "category": "elektronika",
+    "summary": "Menghitung tegangan keluaran pada pembagi tegangan resistif dua resistor yang dipasang seri terhadap sumber.",
+    "tags": [
+      "pembagi-tegangan",
+      "resistor",
+      "rangkaian",
+      "dc"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V_{out} = V_{in} \\frac{R_2}{R_1 + R_2}",
+      "description": "Tegangan keluaran diambil pada ujung resistor R2 yang dirangkai seri dengan R1. Rumus ini hanya akurat bila terminal keluaran tidak dibebani arus yang berarti.",
+      "variables": [
+        {
+          "symbol": "V_{out}",
+          "meaning": "tegangan keluaran",
+          "unit": "V"
+        },
+        {
+          "symbol": "V_{in}",
+          "meaning": "tegangan masukan",
+          "unit": "V"
+        },
+        {
+          "symbol": "R_1",
+          "meaning": "resistor atas",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R_2",
+          "meaning": "resistor bawah",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Dengan $V_{in} = 12\\,\\text{V}$, $R_1 = 10\\,\\text{k}\\Omega$, dan $R_2 = 20\\,\\text{k}\\Omega$, diperoleh $V_{out} = 12 \\times 20/30 = 8\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-pembagi-arus",
+    "title": "Pembagi Arus",
+    "category": "elektronika",
+    "summary": "Menghitung bagian arus yang mengalir pada satu cabang dari dua resistor paralel berdasarkan perbandingan resistansinya.",
+    "tags": [
+      "pembagi-arus",
+      "resistor",
+      "paralel"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I_1 = I_{total} \\frac{R_2}{R_1 + R_2}",
+      "description": "Arus total terbagi ke dua cabang paralel berbanding terbalik dengan resistansi masing-masing cabang. Cabang dengan resistansi lebih kecil dilalui arus yang lebih besar.",
+      "variables": [
+        {
+          "symbol": "I_1",
+          "meaning": "arus pada cabang R1",
+          "unit": "A"
+        },
+        {
+          "symbol": "I_{total}",
+          "meaning": "arus total yang masuk",
+          "unit": "A"
+        },
+        {
+          "symbol": "R_1",
+          "meaning": "resistansi cabang pertama",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R_2",
+          "meaning": "resistansi cabang kedua",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Arus total $I_{total} = 3\\,\\text{A}$ terbagi ke $R_1 = 4\\,\\Omega$ dan $R_2 = 8\\,\\Omega$; arus di $R_1$ adalah $I_1 = 3 \\times 8/12 = 2\\,\\text{A}$."
+    }
+  },
+  {
+    "slug": "rumus-kirchhoff-arus",
+    "title": "Hukum Kirchhoff Arus (KCL)",
+    "category": "elektronika",
+    "summary": "Jumlah aljabar arus yang masuk dan keluar suatu titik percabangan dalam rangkaian selalu sama dengan nol.",
+    "tags": [
+      "kirchhoff",
+      "kcl",
+      "rangkaian"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\sum_{k=1}^{n} I_k = 0",
+      "description": "Hukum kekekalan muatan pada sebuah simpul: arus yang masuk dihitung positif dan arus yang keluar dihitung negatif, sehingga jumlah aljabar seluruh arus cabang bernilai nol.",
+      "variables": [
+        {
+          "symbol": "I_k",
+          "meaning": "arus cabang ke-k (bertanda)",
+          "unit": "A"
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah cabang pada simpul",
+          "unit": "tanpa satuan"
+        }
+      ],
+      "example": "Pada sebuah simpul, arus masuk $5\\,\\text{A}$ dan $3\\,\\text{A}$, satu cabang keluar $2\\,\\text{A}$; arus cabang keluar lainnya $I = 5 + 3 - 2 = 6\\,\\text{A}$."
+    }
+  },
+  {
+    "slug": "rumus-kirchhoff-tegangan",
+    "title": "Hukum Kirchhoff Tegangan (KVL)",
+    "category": "elektronika",
+    "summary": "Jumlah aljabar tegangan di sekitar lintasan tertutup rangkaian sama dengan nol.",
+    "tags": [
+      "kirchhoff",
+      "kvl",
+      "rangkaian"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\sum_{k=1}^{n} V_k = 0",
+      "description": "Hukum kekekalan energi pada lintasan tertutup: jumlah kenaikan tegangan sama dengan jumlah penurunan tegangan. Tanda positif dan negatif ditetapkan mengikuti arah penelusuran loop.",
+      "variables": [
+        {
+          "symbol": "V_k",
+          "meaning": "tegangan elemen ke-k (bertanda)",
+          "unit": "V"
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah elemen dalam lintasan",
+          "unit": "tanpa satuan"
+        }
+      ],
+      "example": "Sumber $12\\,\\text{V}$ dalam satu loop menurunkan tegangan $4\\,\\text{V}$ dan $5\\,\\text{V}$ pada dua resistor; tegangan pada resistor ketiga $12 - 4 - 5 = 3\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-resistansi-kawat",
+    "title": "Resistansi Kawat Penghantar",
+    "category": "elektronika",
+    "summary": "Menghitung resistansi kawat penghantar dari resistivitas bahan, panjang, dan luas penampangnya.",
+    "tags": [
+      "resistansi",
+      "kawat",
+      "bahan",
+      "dc"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "R = \\rho \\frac{L}{A}",
+      "description": "Resistansi kawat sebanding dengan panjang dan resistivitas bahan, serta berbanding terbalik dengan luas penampang. Semakin tebal kawat, semakin kecil resistansinya.",
+      "variables": [
+        {
+          "symbol": "R",
+          "meaning": "resistansi kawat",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "resistivitas bahan",
+          "unit": "Ω·m"
+        },
+        {
+          "symbol": "L",
+          "meaning": "panjang kawat",
+          "unit": "m"
+        },
+        {
+          "symbol": "A",
+          "meaning": "luas penampang",
+          "unit": "m²"
+        }
+      ],
+      "example": "Kawat tembaga dengan $\\rho = 1.72 \\times 10^{-8}\\,\\Omega\\cdot\\text{m}$, $L = 100\\,\\text{m}$, dan $A = 1\\,\\text{mm}^2 = 10^{-6}\\,\\text{m}^2$ memiliki $R = 1.72 \\times 10^{-8} \\times 100 / 10^{-6} = 1.72\\,\\Omega$."
+    }
+  },
+  {
+    "slug": "rumus-tegangan-thevenin",
+    "title": "Tegangan Thevenin",
+    "category": "elektronika",
+    "summary": "Tegangan Thevenin suatu rangkaian linear sama dengan tegangan rangkaian terbuka antara dua terminal yang ditinjau.",
+    "tags": [
+      "thevenin",
+      "setara",
+      "rangkaian"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V_{Th} = V_{oc}",
+      "description": "Untuk mencari tegangan ekuivalen Thevenin, lepaskan beban lalu hitung tegangan antara kedua terminal. Tegangan itulah sumber tegangan pada rangkaian setara Thevenin.",
+      "variables": [
+        {
+          "symbol": "V_{Th}",
+          "meaning": "tegangan Thevenin",
+          "unit": "V"
+        },
+        {
+          "symbol": "V_{oc}",
+          "meaning": "tegangan rangkaian terbuka",
+          "unit": "V"
+        }
+      ],
+      "example": "Sumber $12\\,\\text{V}$ dengan pembagi $6\\,\\text{k}\\Omega$ dan $3\\,\\text{k}\\Omega$; tegangan terbuka pada resistor $3\\,\\text{k}\\Omega$ adalah $V_{Th} = 12 \\times 3/9 = 4\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-resistansi-thevenin",
+    "title": "Resistansi Thevenin",
+    "category": "elektronika",
+    "summary": "Resistansi Thevenin adalah resistansi ekuivalen yang dilihat dari terminal beban saat semua sumber independen dimatikan.",
+    "tags": [
+      "thevenin",
+      "resistansi",
+      "setara"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "R_{Th} = R_1 \\parallel R_2 = \\frac{R_1 R_2}{R_1 + R_2}",
+      "description": "Sumber tegangan independen diganti hubung singkat dan sumber arus diganti rangkaian terbuka, lalu resistansi dihitung dari sisi terminal beban. Contoh di sini adalah dua resistor yang terlihat paralel.",
+      "variables": [
+        {
+          "symbol": "R_{Th}",
+          "meaning": "resistansi Thevenin",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R_1",
+          "meaning": "resistansi pertama",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R_2",
+          "meaning": "resistansi kedua",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Untuk $R_1 = 6\\,\\text{k}\\Omega$ dan $R_2 = 3\\,\\text{k}\\Omega$ yang terlihat paralel dari terminal, $R_{Th} = (6 \\times 3)/(6 + 3) = 2\\,\\text{k}\\Omega$."
+    }
+  },
+  {
+    "slug": "rumus-arus-norton",
+    "title": "Arus Norton",
+    "category": "elektronika",
+    "summary": "Arus Norton sama dengan arus hubung singkat antara dua terminal dan dapat dihitung dari tegangan serta resistansi Thevenin.",
+    "tags": [
+      "norton",
+      "setara",
+      "rangkaian"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I_N = \\frac{V_{Th}}{R_{Th}}",
+      "description": "Arus Norton adalah arus yang mengalir bila kedua terminal dihubung singkat. Karena rangkaian setara Norton dan Thevenin saling menggantikan, nilainya sama dengan tegangan Thevenin dibagi resistansi Thevenin.",
+      "variables": [
+        {
+          "symbol": "I_N",
+          "meaning": "arus Norton",
+          "unit": "A"
+        },
+        {
+          "symbol": "V_{Th}",
+          "meaning": "tegangan Thevenin",
+          "unit": "V"
+        },
+        {
+          "symbol": "R_{Th}",
+          "meaning": "resistansi Thevenin",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Rangkaian dengan $V_{Th} = 4\\,\\text{V}$ dan $R_{Th} = 2\\,\\text{k}\\Omega$ memiliki arus Norton $I_N = 4/2000 = 0.002\\,\\text{A} = 2\\,\\text{mA}$."
+    }
+  },
+  {
+    "slug": "rumus-superposisi",
+    "title": "Teorema Superposisi",
+    "category": "elektronika",
+    "summary": "Respons total rangkaian linear sama dengan jumlah aljabar respons akibat setiap sumber yang bekerja sendiri-sendiri.",
+    "tags": [
+      "superposisi",
+      "linear",
+      "rangkaian"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I = I_1 + I_2 + \\dots + I_n",
+      "description": "Untuk menerapkan superposisi, aktifkan satu sumber pada satu waktu sementara sumber lain dimatikan, hitung kontribusi arus atau tegangannya, lalu jumlahkan secara aljabar. Teorema ini hanya berlaku untuk rangkaian linear.",
+      "variables": [
+        {
+          "symbol": "I",
+          "meaning": "respons arus total",
+          "unit": "A"
+        },
+        {
+          "symbol": "I_k",
+          "meaning": "kontribusi sumber ke-k",
+          "unit": "A"
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah sumber independen",
+          "unit": "tanpa satuan"
+        }
+      ],
+      "example": "Dua sumber dalam rangkaian linear memberi kontribusi arus $1.5\\,\\text{A}$ dan $0.5\\,\\text{A}$ dengan arah sama; arus total $I = 1.5 + 0.5 = 2\\,\\text{A}$."
+    }
+  },
+  {
+    "slug": "rumus-teorema-daya-maksimum",
+    "title": "Teorema Transfer Daya Maksimum",
+    "category": "elektronika",
+    "summary": "Daya maksimum yang dapat dipindahkan ke beban resistif terjadi saat resistansi beban sama dengan resistansi Thevenin.",
+    "tags": [
+      "daya-maksimum",
+      "thevenin",
+      "daya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P_{max} = \\frac{V_{Th}^{2}}{4 R_{Th}}",
+      "description": "Daya pada beban R_L mencapai puncak ketika R_L sama dengan R_Th. Pada kondisi ini efisiensi transfer daya hanya 50 persen karena daya yang sama besar terdisipasi di dalam sumber.",
+      "variables": [
+        {
+          "symbol": "P_{max}",
+          "meaning": "daya maksimum pada beban",
+          "unit": "W"
+        },
+        {
+          "symbol": "V_{Th}",
+          "meaning": "tegangan Thevenin",
+          "unit": "V"
+        },
+        {
+          "symbol": "R_{Th}",
+          "meaning": "resistansi Thevenin",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R_L",
+          "meaning": "resistansi beban saat cocok",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Sumber setara $V_{Th} = 10\\,\\text{V}$ dan $R_{Th} = 5\\,\\Omega$ memberi daya maksimum pada $R_L = 5\\,\\Omega$ sebesar $P_{max} = 10^2/(4 \\times 5) = 5\\,\\text{W}$."
+    }
+  },
+  {
+    "slug": "rumus-tegangan-terminal-sumber",
+    "title": "Tegangan Terminal Sumber Nyata",
+    "category": "elektronika",
+    "summary": "Tegangan terminal sumber nyata lebih kecil dari gaya gerak listriknya karena adanya penurunan tegangan pada resistansi dalam.",
+    "tags": [
+      "sumber-tegangan",
+      "resistansi-dalam",
+      "dc"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V_t = \\mathcal{E} - I r",
+      "description": "Setiap sumber nyata dimodelkan sebagai sumber gaya gerak listrik ideal yang seri dengan resistansi dalam. Saat arus mengalir, sebagian tegangan jatuh pada resistansi dalam sehingga tegangan terminal turun.",
+      "variables": [
+        {
+          "symbol": "V_t",
+          "meaning": "tegangan terminal",
+          "unit": "V"
+        },
+        {
+          "symbol": "E",
+          "meaning": "gaya gerak listrik sumber",
+          "unit": "V"
+        },
+        {
+          "symbol": "I",
+          "meaning": "arus yang ditarik beban",
+          "unit": "A"
+        },
+        {
+          "symbol": "r",
+          "meaning": "resistansi dalam sumber",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Baterai dengan $\\mathcal{E} = 12\\,\\text{V}$ dan resistansi dalam $r = 0.5\\,\\Omega$ mengalirkan arus $I = 2\\,\\text{A}$; tegangan terminal $V_t = 12 - 2 \\times 0.5 = 11\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-kapasitor-seri",
+    "title": "Kapasitor Seri",
+    "category": "elektronika",
+    "summary": "Menghitung kapasitansi pengganti beberapa kapasitor yang disusun seri; nilainya selalu lebih kecil dari kapasitansi terkecil.",
+    "tags": [
+      "kapasitor",
+      "seri",
+      "rangkaian"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{1}{C_s} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\dots + \\frac{1}{C_n}",
+      "description": "Kapasitor seri menyimpan muatan yang sama besar, sehingga tegangan total terbagi sebanding dengan kebalikan kapasitansinya. Susunan seri memiliki aturan kebalikan dari resistor seri.",
+      "variables": [
+        {
+          "symbol": "C_s",
+          "meaning": "kapasitansi total seri",
+          "unit": "F"
+        },
+        {
+          "symbol": "C_1, C_2, ..., C_n",
+          "meaning": "kapasitansi tiap kapasitor",
+          "unit": "F"
+        }
+      ],
+      "example": "Kapasitor $10\\,\\mu\\text{F}$ dan $15\\,\\mu\\text{F}$ dirangkai seri: $1/C_s = 1/10 + 1/15 = 1/6$, sehingga $C_s = 6\\,\\mu\\text{F}$."
+    }
+  },
+  {
+    "slug": "rumus-kapasitor-paralel",
+    "title": "Kapasitor Paralel",
+    "category": "elektronika",
+    "summary": "Menghitung kapasitansi total beberapa kapasitor yang dipasang paralel, yaitu jumlah seluruh kapasitansi masing-masing.",
+    "tags": [
+      "kapasitor",
+      "paralel",
+      "rangkaian"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "C_p = C_1 + C_2 + \\dots + C_n",
+      "description": "Kapasitor yang dipasang paralel memiliki tegangan yang sama dan muatannya saling menambah. Kapasitansi totalnya adalah penjumlahan langsung kapasitansi setiap komponen.",
+      "variables": [
+        {
+          "symbol": "C_p",
+          "meaning": "kapasitansi total paralel",
+          "unit": "F"
+        },
+        {
+          "symbol": "C_1, C_2, ..., C_n",
+          "meaning": "kapasitansi tiap kapasitor",
+          "unit": "F"
+        }
+      ],
+      "example": "Tiga kapasitor $10\\,\\mu\\text{F}$, $22\\,\\mu\\text{F}$, dan $47\\,\\mu\\text{F}$ dipasang paralel; $C_p = 10 + 22 + 47 = 79\\,\\mu\\text{F}$."
+    }
+  },
+  {
+    "slug": "rumus-muatan-kapasitor",
+    "title": "Muatan Kapasitor",
+    "category": "elektronika",
+    "summary": "Menghitung muatan listrik yang tersimpan pada kapasitor sebanding dengan kapasitansi dan tegangan antar pelatnya.",
+    "tags": [
+      "kapasitor",
+      "muatan",
+      "dc"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "Q = C V",
+      "description": "Muatan pada salah satu pelat kapasitor sama dengan kapasitansi dikali beda tegangan antar pelat. Muatan yang sama besar dengan tanda berlawanan tersimpan di pelat lainnya.",
+      "variables": [
+        {
+          "symbol": "Q",
+          "meaning": "muatan kapasitor",
+          "unit": "C"
+        },
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi",
+          "unit": "F"
+        },
+        {
+          "symbol": "V",
+          "meaning": "tegangan antar pelat",
+          "unit": "V"
+        }
+      ],
+      "example": "Kapasitor $C = 100\\,\\mu\\text{F}$ yang diberi tegangan $V = 12\\,\\text{V}$ menyimpan muatan $Q = 100 \\times 10^{-6} \\times 12 = 1.2 \\times 10^{-3}\\,\\text{C} = 1.2\\,\\text{mC}$."
+    }
+  },
+  {
+    "slug": "rumus-energi-kapasitor",
+    "title": "Energi Tersimpan Kapasitor",
+    "category": "elektronika",
+    "summary": "Menghitung energi listrik yang tersimpan dalam medan listrik kapasitor yang bermuatan pada tegangan tertentu.",
+    "tags": [
+      "kapasitor",
+      "energi",
+      "dc"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "E = \\frac{1}{2} C V^{2}",
+      "description": "Energi yang tersimpan dalam kapasitor sebanding dengan kapasitansi dan kuadrat tegangannya. Faktor setengah muncul karena tegangan naik secara linear dari nol saat kapasitor diisi.",
+      "variables": [
+        {
+          "symbol": "E",
+          "meaning": "energi tersimpan",
+          "unit": "J"
+        },
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi",
+          "unit": "F"
+        },
+        {
+          "symbol": "V",
+          "meaning": "tegangan kapasitor",
+          "unit": "V"
+        }
+      ],
+      "example": "Kapasitor $100\\,\\mu\\text{F}$ pada tegangan $12\\,\\text{V}$ menyimpan energi $E = 0.5 \\times 100 \\times 10^{-6} \\times 12^2 = 7.2\\,\\text{mJ}$."
+    }
+  },
+  {
+    "slug": "rumus-konstanta-waktu-rc",
+    "title": "Konstanta Waktu RC",
+    "category": "elektronika",
+    "summary": "Konstanta waktu rangkaian RC menentukan kecepatan pengisian dan pengosongan kapasitor melalui resistor.",
+    "tags": [
+      "rc",
+      "konstanta-waktu",
+      "transien"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\tau = R C",
+      "description": "Setelah satu konstanta waktu, tegangan kapasitor yang diisi mencapai sekitar 63,2 persen nilai akhirnya, dan saat dikosongkan turun menjadi sekitar 36,8 persen nilai awalnya.",
+      "variables": [
+        {
+          "symbol": "τ",
+          "meaning": "konstanta waktu",
+          "unit": "s"
+        },
+        {
+          "symbol": "R",
+          "meaning": "resistansi",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi",
+          "unit": "F"
+        }
+      ],
+      "example": "Resistor $R = 10\\,\\text{k}\\Omega$ dan kapasitor $C = 100\\,\\mu\\text{F}$ memberi $\\tau = 10^4 \\times 100 \\times 10^{-6} = 1\\,\\text{s}$."
+    }
+  },
+  {
+    "slug": "rumus-konstanta-waktu-rl",
+    "title": "Konstanta Waktu RL",
+    "category": "elektronika",
+    "summary": "Konstanta waktu rangkaian RL menunjukkan lamanya arus induktor mencapai sekitar 63 persen nilai tunaknya.",
+    "tags": [
+      "rl",
+      "konstanta-waktu",
+      "induktor"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\tau = \\frac{L}{R}",
+      "description": "Pada rangkaian RL seri, arus naik secara eksponensial menuju nilai tunak V/R dengan konstanta waktu L/R. Induktansi besar memperlambat perubahan arus, sedangkan resistansi besar mempercepatnya.",
+      "variables": [
+        {
+          "symbol": "τ",
+          "meaning": "konstanta waktu",
+          "unit": "s"
+        },
+        {
+          "symbol": "L",
+          "meaning": "induktansi",
+          "unit": "H"
+        },
+        {
+          "symbol": "R",
+          "meaning": "resistansi",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Induktor $L = 100\\,\\text{mH}$ dengan resistor seri $R = 20\\,\\Omega$ memiliki $\\tau = 0.1/20 = 0.005\\,\\text{s} = 5\\,\\text{ms}$."
+    }
+  },
+  {
+    "slug": "rumus-pengisian-kapasitor",
+    "title": "Pengisian Kapasitor RC",
+    "category": "elektronika",
+    "summary": "Menghitung tegangan kapasitor sebagai fungsi waktu saat diisi sumber DC melalui resistor pada rangkaian RC seri.",
+    "tags": [
+      "rc",
+      "pengisian",
+      "transien"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "v_C(t) = V_s \\left(1 - e^{-t/\\tau}\\right)",
+      "description": "Kapasitor yang mula-mula kosong diisi melalui resistor sehingga tegangannya naik secara eksponensial menuju tegangan sumber. Setelah lima konstanta waktu, kapasitor dianggap terisi penuh.",
+      "variables": [
+        {
+          "symbol": "v_C(t)",
+          "meaning": "tegangan kapasitor pada waktu t",
+          "unit": "V"
+        },
+        {
+          "symbol": "V_s",
+          "meaning": "tegangan sumber DC",
+          "unit": "V"
+        },
+        {
+          "symbol": "t",
+          "meaning": "waktu sejak pengisian dimulai",
+          "unit": "s"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "konstanta waktu RC",
+          "unit": "s"
+        }
+      ],
+      "example": "Sumber $10\\,\\text{V}$ dengan $\\tau = 2\\,\\text{ms}$ mengisi kapasitor; pada $t = 2\\,\\text{ms}$, $v_C = 10(1 - e^{-1}) \\approx 6.32\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-pengosongan-kapasitor",
+    "title": "Pengosongan Kapasitor RC",
+    "category": "elektronika",
+    "summary": "Menghitung tegangan kapasitor yang berkurang secara eksponensial saat melepaskan muatannya melalui resistor.",
+    "tags": [
+      "rc",
+      "pengosongan",
+      "transien"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "v_C(t) = V_0 e^{-t/\\tau}",
+      "description": "Jika kapasitor bermuatan awal V0 dihubungkan ke resistor, tegangannya meluruh secara eksponensial dengan konstanta waktu yang sama seperti saat pengisian.",
+      "variables": [
+        {
+          "symbol": "v_C(t)",
+          "meaning": "tegangan kapasitor pada waktu t",
+          "unit": "V"
+        },
+        {
+          "symbol": "V_0",
+          "meaning": "tegangan awal kapasitor",
+          "unit": "V"
+        },
+        {
+          "symbol": "t",
+          "meaning": "waktu sejak pengosongan dimulai",
+          "unit": "s"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "konstanta waktu RC",
+          "unit": "s"
+        }
+      ],
+      "example": "Kapasitor bertegangan awal $V_0 = 10\\,\\text{V}$ dengan $\\tau = 1\\,\\text{s}$ meluruh menjadi $v_C = 10 e^{-2} \\approx 1.35\\,\\text{V}$ setelah $t = 2\\,\\text{s}$."
+    }
+  },
+  {
+    "slug": "rumus-arus-pengisian-kapasitor",
+    "title": "Arus Pengisian Kapasitor",
+    "category": "elektronika",
+    "summary": "Menghitung arus pengisian kapasitor pada rangkaian RC seri yang mula-mula kosong dan meluruh secara eksponensial.",
+    "tags": [
+      "rc",
+      "arus",
+      "transien"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "i(t) = \\frac{V_s}{R} e^{-t/\\tau}",
+      "description": "Saat pengisian dimulai, kapasitor bertindak seperti hubung singkat sehingga arus awalnya V/R. Arus kemudian meluruh eksponensial menuju nol ketika kapasitor semakin penuh.",
+      "variables": [
+        {
+          "symbol": "i(t)",
+          "meaning": "arus pengisian pada waktu t",
+          "unit": "A"
+        },
+        {
+          "symbol": "V_s",
+          "meaning": "tegangan sumber DC",
+          "unit": "V"
+        },
+        {
+          "symbol": "R",
+          "meaning": "resistansi seri",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "t",
+          "meaning": "waktu sejak pengisian dimulai",
+          "unit": "s"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "konstanta waktu RC",
+          "unit": "s"
+        }
+      ],
+      "example": "Dengan $V_s = 10\\,\\text{V}$, $R = 100\\,\\Omega$, dan $C = 100\\,\\mu\\text{F}$ ($\\tau = 10\\,\\text{ms}$), arus awal $i(0) = 10/100 = 0.1\\,\\text{A}$."
+    }
+  },
+  {
+    "slug": "rumus-tegangan-induktor",
+    "title": "Tegangan pada Induktor",
+    "category": "elektronika",
+    "summary": "Tegangan pada induktor sebanding dengan induktansinya dan laju perubahan arus terhadap waktu.",
+    "tags": [
+      "induktor",
+      "rl",
+      "transien"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "v_L = L \\frac{di}{dt}",
+      "description": "Induktor menolak perubahan arus mendadak; semakin cepat arus berubah, semakin besar tegangan yang timbul di antara ujung-ujungnya. Tanda tegangan bergantung pada arah perubahan arus.",
+      "variables": [
+        {
+          "symbol": "v_L",
+          "meaning": "tegangan induktor",
+          "unit": "V"
+        },
+        {
+          "symbol": "L",
+          "meaning": "induktansi",
+          "unit": "H"
+        },
+        {
+          "symbol": "di/dt",
+          "meaning": "laju perubahan arus",
+          "unit": "A/s"
+        }
+      ],
+      "example": "Induktor $L = 10\\,\\text{mH}$ mengalami perubahan arus dengan laju $200\\,\\text{A/s}$; tegangan yang timbul $v_L = 0.01 \\times 200 = 2\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-frekuensi-resonansi-seri",
+    "title": "Frekuensi Resonansi RLC Seri",
+    "category": "elektronika",
+    "summary": "Menghitung frekuensi resonansi rangkaian RLC seri saat reaktansi induktif sama dengan reaktansi kapasitif.",
+    "tags": [
+      "resonansi",
+      "rlc",
+      "frekuensi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "f_0 = \\frac{1}{2\\pi\\sqrt{LC}}",
+      "description": "Pada frekuensi resonansi, reaktansi induktif dan kapasitif saling meniadakan sehingga impedansi rangkaian murni resistif dan arus mencapai nilai maksimum.",
+      "variables": [
+        {
+          "symbol": "f_0",
+          "meaning": "frekuensi resonansi",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "L",
+          "meaning": "induktansi",
+          "unit": "H"
+        },
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi",
+          "unit": "F"
+        }
+      ],
+      "example": "Untuk $L = 10\\,\\text{mH}$ dan $C = 1\\,\\mu\\text{F}$, $f_0 = 1/(2\\pi\\sqrt{10^{-8}}) \\approx 1591.5\\,\\text{Hz}$ atau sekitar $1.59\\,\\text{kHz}$."
+    }
+  },
+  {
+    "slug": "rumus-faktor-kualitas-seri",
+    "title": "Faktor Kualitas RLC Seri",
+    "category": "elektronika",
+    "summary": "Faktor kualitas rangkaian RLC seri pada resonansi menyatakan ketajaman kurva respons terhadap frekuensi.",
+    "tags": [
+      "resonansi",
+      "faktor-kualitas",
+      "rlc"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}} = \\frac{\\omega_0 L}{R}",
+      "description": "Faktor kualitas membandingkan reaktansi karakteristik rangkaian dengan resistansinya. Nilai Q yang tinggi menandakan rangkaian sangat selektif terhadap frekuensi di sekitar resonansi.",
+      "variables": [
+        {
+          "symbol": "Q",
+          "meaning": "faktor kualitas",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "R",
+          "meaning": "resistansi seri",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "L",
+          "meaning": "induktansi",
+          "unit": "H"
+        },
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi",
+          "unit": "F"
+        },
+        {
+          "symbol": "ω_0",
+          "meaning": "frekuensi sudut resonansi",
+          "unit": "rad/s"
+        }
+      ],
+      "example": "Dengan $R = 10\\,\\Omega$, $L = 10\\,\\text{mH}$, dan $C = 1\\,\\mu\\text{F}$, diperoleh $Q = (1/10)\\sqrt{0.01/10^{-6}} = 100/10 = 10$."
+    }
+  },
+  {
+    "slug": "rumus-lebar-pita-resonansi",
+    "title": "Lebar Pita Resonansi RLC Seri",
+    "category": "elektronika",
+    "summary": "Lebar pita rangkaian RLC seri adalah selisih frekuensi setengah daya di sekitar resonansi dan berbanding terbalik dengan faktor kualitas.",
+    "tags": [
+      "resonansi",
+      "lebar-pita",
+      "rlc"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "B = \\frac{f_0}{Q} = \\frac{R}{2\\pi L}",
+      "description": "Lebar pita diukur antara dua frekuensi yang dayanya setengah dari daya puncak. Semakin kecil resistansi atau semakin besar induktansi, semakin sempit pita yang dihasilkan.",
+      "variables": [
+        {
+          "symbol": "B",
+          "meaning": "lebar pita resonansi",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "f_0",
+          "meaning": "frekuensi resonansi",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "faktor kualitas",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "R",
+          "meaning": "resistansi seri",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "L",
+          "meaning": "induktansi",
+          "unit": "H"
+        }
+      ],
+      "example": "Rangkaian dengan $f_0 = 1591.5\\,\\text{Hz}$ dan $Q = 10$ memiliki lebar pita $B = 1591.5/10 = 159.15\\,\\text{Hz}$."
+    }
+  },
+  {
+    "slug": "rumus-impedansi-rlc-seri",
+    "title": "Impedansi RLC Seri",
+    "category": "elektronika",
+    "summary": "Menghitung besar impedansi rangkaian RLC seri dari resistansi serta selisih reaktansi induktif dan kapasitif.",
+    "tags": [
+      "rlc",
+      "impedansi",
+      "ac"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "Z = \\sqrt{R^{2} + \\left(X_L - X_C\\right)^{2}}",
+      "description": "Reaktansi induktif dan kapasitif bekerja berlawanan tanda dalam rangkaian seri, sehingga yang menentukan bagian reaktif impedansi adalah selisihnya. Impedansi selalu bernilai positif.",
+      "variables": [
+        {
+          "symbol": "Z",
+          "meaning": "besar impedansi",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R",
+          "meaning": "resistansi",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "X_L",
+          "meaning": "reaktansi induktif",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "X_C",
+          "meaning": "reaktansi kapasitif",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Untuk $R = 30\\,\\Omega$, $X_L = 70\\,\\Omega$, dan $X_C = 30\\,\\Omega$, diperoleh $Z = \\sqrt{30^2 + 40^2} = 50\\,\\Omega$."
+    }
+  },
+  {
+    "slug": "rumus-sudut-fase-rlc",
+    "title": "Sudut Fase RLC Seri",
+    "category": "elektronika",
+    "summary": "Menghitung sudut fase antara tegangan dan arus pada rangkaian RLC seri; positif berarti rangkaian bersifat induktif.",
+    "tags": [
+      "rlc",
+      "fase",
+      "ac"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\varphi = \\arctan\\left(\\frac{X_L - X_C}{R}\\right)",
+      "description": "Sudut fase menunjukkan apakah arus mendahului atau tertinggal dari tegangan. Jika X_L lebih besar dari X_C, sudut bernilai positif dan arus tertinggal sehingga rangkaian induktif.",
+      "variables": [
+        {
+          "symbol": "φ",
+          "meaning": "sudut fase impedansi",
+          "unit": "derajat atau rad"
+        },
+        {
+          "symbol": "X_L",
+          "meaning": "reaktansi induktif",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "X_C",
+          "meaning": "reaktansi kapasitif",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R",
+          "meaning": "resistansi",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Dengan $R = 30\\,\\Omega$, $X_L = 70\\,\\Omega$, dan $X_C = 30\\,\\Omega$, $\\varphi = \\arctan(40/30) \\approx 53.13^\\circ$ dan rangkaian bersifat induktif."
+    }
+  },
+  {
+    "slug": "rumus-reaktansi-kapasitif",
+    "title": "Reaktansi Kapasitif",
+    "category": "elektronika",
+    "summary": "Menghitung reaktansi kapasitif, yaitu hambatan kapasitor terhadap arus bolak-balik yang berkurang saat frekuensi naik.",
+    "tags": [
+      "reaktansi",
+      "kapasitor",
+      "ac"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "X_C = \\frac{1}{2\\pi f C}",
+      "description": "Reaktansi kapasitif berbanding terbalik dengan frekuensi dan kapasitansi. Pada DC dengan frekuensi nol, kapasitor bersifat rangkaian terbuka; pada frekuensi tinggi, kapasitor cenderung hubung singkat.",
+      "variables": [
+        {
+          "symbol": "X_C",
+          "meaning": "reaktansi kapasitif",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi sinyal",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi",
+          "unit": "F"
+        }
+      ],
+      "example": "Kapasitor $C = 100\\,\\mu\\text{F}$ pada frekuensi $f = 50\\,\\text{Hz}$ memiliki $X_C = 1/(2\\pi \\times 50 \\times 100 \\times 10^{-6}) \\approx 31.83\\,\\Omega$."
+    }
+  },
+  {
+    "slug": "rumus-reaktansi-induktif",
+    "title": "Reaktansi Induktif",
+    "category": "elektronika",
+    "summary": "Menghitung reaktansi induktif, yaitu hambatan induktor terhadap arus bolak-balik yang bertambah seiring frekuensi.",
+    "tags": [
+      "reaktansi",
+      "induktor",
+      "ac"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "X_L = 2\\pi f L",
+      "description": "Reaktansi induktif sebanding dengan frekuensi dan induktansi. Pada DC dengan frekuensi nol, induktor ideal bersifat hubung singkat; semakin tinggi frekuensi, semakin besar hambatannya.",
+      "variables": [
+        {
+          "symbol": "X_L",
+          "meaning": "reaktansi induktif",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi sinyal",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "L",
+          "meaning": "induktansi",
+          "unit": "H"
+        }
+      ],
+      "example": "Induktor $L = 0.1\\,\\text{H}$ pada frekuensi $f = 50\\,\\text{Hz}$ memiliki $X_L = 2\\pi \\times 50 \\times 0.1 \\approx 31.42\\,\\Omega$."
+    }
+  },
+  {
+    "slug": "rumus-impedansi-kompleks",
+    "title": "Impedansi Kompleks",
+    "category": "elektronika",
+    "summary": "Impedansi kompleks menyatakan hambatan total elemen AC sebagai bagian riil resistif ditambah bagian imajiner reaktif.",
+    "tags": [
+      "impedansi",
+      "fasor",
+      "ac"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "Z = R + jX",
+      "description": "Dalam notasi fasor, reaktansi induktif ditulis positif jX_L dan reaktansi kapasitif ditulis negatif minus jX_C. Besar impedansi adalah akar dari jumlah kuadrat bagian riil dan imajinernya.",
+      "variables": [
+        {
+          "symbol": "Z",
+          "meaning": "impedansi kompleks",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R",
+          "meaning": "bagian resistif",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "X",
+          "meaning": "bagian reaktif",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "j",
+          "meaning": "satuan imajiner",
+          "unit": "tanpa satuan"
+        }
+      ],
+      "example": "Resistor $30\\,\\Omega$ yang seri dengan reaktansi induktif $40\\,\\Omega$ memiliki $Z = 30 + j40\\,\\Omega$ dengan $|Z| = \\sqrt{30^2 + 40^2} = 50\\,\\Omega$."
+    }
+  },
+  {
+    "slug": "rumus-arus-ac-hukum-ohm",
+    "title": "Hukum Ohm untuk Arus AC",
+    "category": "elektronika",
+    "summary": "Hukum Ohm dalam bentuk fasor: arus bolak-balik sama dengan tegangan fasor dibagi impedansi kompleks rangkaian.",
+    "tags": [
+      "arus",
+      "fasor",
+      "impedansi",
+      "ac"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathbf{I} = \\frac{\\mathbf{V}}{\\mathbf{Z}}",
+      "description": "Pembagian bilangan kompleks pada fasor menghasilkan arus yang besarnya V dibagi besar Z dan fasenya bergeser sebesar sudut impedansi. Untuk impedansi induktif, arus tertinggal dari tegangan.",
+      "variables": [
+        {
+          "symbol": "I",
+          "meaning": "fasor arus",
+          "unit": "A"
+        },
+        {
+          "symbol": "V",
+          "meaning": "fasor tegangan",
+          "unit": "V"
+        },
+        {
+          "symbol": "Z",
+          "meaning": "impedansi kompleks",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Tegangan $V = 120\\angle 0^\\circ\\,\\text{V}$ pada impedansi $Z = 3 + j4\\,\\Omega = 5\\angle 53.13^\\circ\\,\\Omega$ menghasilkan $I = 120/5 = 24\\,\\text{A}$ yang tertinggal $53.13^\\circ$."
+    }
+  },
+  {
+    "slug": "rumus-daya-aktif-ac",
+    "title": "Daya Aktif AC",
+    "category": "elektronika",
+    "summary": "Menghitung daya aktif atau daya nyata yang benar-benar diserap beban AC, bergantung pada faktor daya cosinus sudut fase.",
+    "tags": [
+      "daya",
+      "ac",
+      "faktor-daya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P = V_{rms} I_{rms} \\cos\\varphi",
+      "description": "Daya aktif diukur dalam watt dan merupakan daya yang diubah menjadi kerja atau panas pada beban. Nilainya dipengaruhi oleh pergeseran fase antara tegangan dan arus.",
+      "variables": [
+        {
+          "symbol": "P",
+          "meaning": "daya aktif",
+          "unit": "W"
+        },
+        {
+          "symbol": "V_{rms}",
+          "meaning": "tegangan efektif",
+          "unit": "V"
+        },
+        {
+          "symbol": "I_{rms}",
+          "meaning": "arus efektif",
+          "unit": "A"
+        },
+        {
+          "symbol": "φ",
+          "meaning": "sudut fase antara tegangan dan arus",
+          "unit": "derajat atau rad"
+        }
+      ],
+      "example": "Beban $220\\,\\text{V}$ menarik arus $5\\,\\text{A}$ dengan $\\cos\\varphi = 0.8$; daya aktif $P = 220 \\times 5 \\times 0.8 = 880\\,\\text{W}$."
+    }
+  },
+  {
+    "slug": "rumus-daya-reaktif-ac",
+    "title": "Daya Reaktif AC",
+    "category": "elektronika",
+    "summary": "Menghitung daya reaktif yang bolak-balik antara sumber dan elemen reaktif (induktor atau kapasitor) dalam satuan VAR.",
+    "tags": [
+      "daya-reaktif",
+      "ac",
+      "reaktansi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "Q = V_{rms} I_{rms} \\sin\\varphi",
+      "description": "Daya reaktif tidak melakukan kerja neto, melainkan mengisi dan mengosongkan medan magnet atau medan listrik. Nilainya positif untuk beban induktif dan negatif untuk beban kapasitif.",
+      "variables": [
+        {
+          "symbol": "Q",
+          "meaning": "daya reaktif",
+          "unit": "VAR"
+        },
+        {
+          "symbol": "V_{rms}",
+          "meaning": "tegangan efektif",
+          "unit": "V"
+        },
+        {
+          "symbol": "I_{rms}",
+          "meaning": "arus efektif",
+          "unit": "A"
+        },
+        {
+          "symbol": "φ",
+          "meaning": "sudut fase antara tegangan dan arus",
+          "unit": "derajat atau rad"
+        }
+      ],
+      "example": "Dengan $V_{rms} = 220\\,\\text{V}$, $I_{rms} = 5\\,\\text{A}$, dan $\\sin\\varphi = 0.6$, daya reaktif $Q = 220 \\times 5 \\times 0.6 = 660\\,\\text{VAR}$."
+    }
+  },
+  {
+    "slug": "rumus-daya-semua-ac",
+    "title": "Daya Semu AC",
+    "category": "elektronika",
+    "summary": "Menghitung daya semu atau daya tampak yang disuplai sumber AC, yaitu hasil kali tegangan dan arus efektif dalam satuan VA.",
+    "tags": [
+      "daya-semua",
+      "ac",
+      "va"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "S = V_{rms} I_{rms} = \\sqrt{P^{2} + Q^{2}}",
+      "description": "Daya semu adalah besar daya yang harus disediakan sumber, termasuk komponen aktif dan reaktifnya. Nilai ini menentukan rating peralatan seperti transformator dan genset.",
+      "variables": [
+        {
+          "symbol": "S",
+          "meaning": "daya semu",
+          "unit": "VA"
+        },
+        {
+          "symbol": "V_{rms}",
+          "meaning": "tegangan efektif",
+          "unit": "V"
+        },
+        {
+          "symbol": "I_{rms}",
+          "meaning": "arus efektif",
+          "unit": "A"
+        },
+        {
+          "symbol": "P",
+          "meaning": "daya aktif",
+          "unit": "W"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "daya reaktif",
+          "unit": "VAR"
+        }
+      ],
+      "example": "Beban $220\\,\\text{V}$ dan $5\\,\\text{A}$ memiliki daya semu $S = 220 \\times 5 = 1100\\,\\text{VA}$; berlaku juga $S = \\sqrt{880^2 + 660^2} = 1100\\,\\text{VA}$."
+    }
+  },
+  {
+    "slug": "rumus-faktor-daya",
+    "title": "Faktor Daya",
+    "category": "elektronika",
+    "summary": "Faktor daya adalah perbandingan daya aktif terhadap daya semu yang menunjukkan seberapa efektif arus listrik dimanfaatkan.",
+    "tags": [
+      "faktor-daya",
+      "daya",
+      "ac"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "PF = \\cos\\varphi = \\frac{P}{S}",
+      "description": "Faktor daya bernilai antara nol dan satu. Nilai mendekati satu berarti hampir seluruh daya semu diubah menjadi daya aktif, sehingga arus yang ditarik dari sumber lebih kecil.",
+      "variables": [
+        {
+          "symbol": "PF",
+          "meaning": "faktor daya",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "φ",
+          "meaning": "sudut fase antara tegangan dan arus",
+          "unit": "derajat atau rad"
+        },
+        {
+          "symbol": "P",
+          "meaning": "daya aktif",
+          "unit": "W"
+        },
+        {
+          "symbol": "S",
+          "meaning": "daya semu",
+          "unit": "VA"
+        }
+      ],
+      "example": "Beban dengan daya aktif $P = 880\\,\\text{W}$ dan daya semu $S = 1100\\,\\text{VA}$ memiliki faktor daya $PF = 880/1100 = 0.8$."
+    }
+  },
+  {
+    "slug": "rumus-koreksi-faktor-daya",
+    "title": "Kapasitor Koreksi Faktor Daya",
+    "category": "elektronika",
+    "summary": "Menghitung kapasitansi kapasitor paralel yang diperlukan untuk memperbaiki faktor daya beban dari cos phi1 menjadi cos phi2.",
+    "tags": [
+      "faktor-daya",
+      "kapasitor",
+      "koreksi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "C = \\frac{P\\left(\\tan\\varphi_1 - \\tan\\varphi_2\\right)}{2\\pi f V_{rms}^{2}}",
+      "description": "Kapasitor dipasang paralel dengan beban induktif untuk menyuplai daya reaktif secara lokal. Dengan demikian daya reaktif yang ditarik dari sumber berkurang dan faktor daya meningkat.",
+      "variables": [
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi koreksi",
+          "unit": "F"
+        },
+        {
+          "symbol": "P",
+          "meaning": "daya aktif beban",
+          "unit": "W"
+        },
+        {
+          "symbol": "φ_1",
+          "meaning": "sudut fase faktor daya awal",
+          "unit": "derajat atau rad"
+        },
+        {
+          "symbol": "φ_2",
+          "meaning": "sudut fase faktor daya target",
+          "unit": "derajat atau rad"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi sumber",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "V_{rms}",
+          "meaning": "tegangan efektif sumber",
+          "unit": "V"
+        }
+      ],
+      "example": "Beban $P = 880\\,\\text{W}$ pada $220\\,\\text{V}$, $50\\,\\text{Hz}$ dengan $\\cos\\varphi_1 = 0.8$ ($\\tan\\varphi_1 = 0.75$) dikoreksi ke $\\cos\\varphi_2 = 0.95$ ($\\tan\\varphi_2 \\approx 0.3287$): $C \\approx 880 \\times 0.4213/(2\\pi \\times 50 \\times 220^2) \\approx 24.4\\,\\mu\\text{F}$."
+    }
+  },
+  {
+    "slug": "rumus-daya-tiga-fasa",
+    "title": "Daya Aktif Tiga Fasa Seimbang",
+    "category": "elektronika",
+    "summary": "Menghitung daya aktif total beban tiga fasa seimbang dari tegangan antar-saluran, arus saluran, dan faktor daya.",
+    "tags": [
+      "tiga-fasa",
+      "daya",
+      "ac"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P = \\sqrt{3}\\, V_L I_L \\cos\\varphi",
+      "description": "Untuk sistem tiga fasa seimbang hubungan bintang maupun segitiga, daya total sama dengan akar tiga dikali tegangan saluran-ke-saluran, arus saluran, dan faktor daya.",
+      "variables": [
+        {
+          "symbol": "P",
+          "meaning": "daya aktif total",
+          "unit": "W"
+        },
+        {
+          "symbol": "V_L",
+          "meaning": "tegangan antar-saluran",
+          "unit": "V"
+        },
+        {
+          "symbol": "I_L",
+          "meaning": "arus saluran",
+          "unit": "A"
+        },
+        {
+          "symbol": "φ",
+          "meaning": "sudut fase per fasa",
+          "unit": "derajat atau rad"
+        }
+      ],
+      "example": "Beban tiga fasa seimbang dengan $V_L = 380\\,\\text{V}$, $I_L = 10\\,\\text{A}$, dan $\\cos\\varphi = 0.8$: $P = \\sqrt{3} \\times 380 \\times 10 \\times 0.8 \\approx 5265\\,\\text{W} \\approx 5.27\\,\\text{kW}$."
+    }
+  },
+  {
+    "slug": "rumus-persamaan-dioda-shockley",
+    "title": "Persamaan Dioda Shockley",
+    "category": "elektronika",
+    "summary": "Persamaan Shockley memodelkan hubungan arus dan tegangan dioda semikonduktor secara eksponensial pada bias maju maupun mundur.",
+    "tags": [
+      "dioda",
+      "shockley",
+      "semikonduktor"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I_D = I_S \\left(e^{V_D/(n V_T)} - 1\\right)",
+      "description": "Pada bias maju, suku eksponensial mendominasi sehingga arus naik sangat cepat terhadap tegangan. Pada bias mundur, arus jenuh balik yang sangat kecil mengalir sampai dioda mengalami tembus.",
+      "variables": [
+        {
+          "symbol": "I_D",
+          "meaning": "arus dioda",
+          "unit": "A"
+        },
+        {
+          "symbol": "I_S",
+          "meaning": "arus jenuh balik",
+          "unit": "A"
+        },
+        {
+          "symbol": "V_D",
+          "meaning": "tegangan bias dioda",
+          "unit": "V"
+        },
+        {
+          "symbol": "n",
+          "meaning": "faktor idealitas",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "V_T",
+          "meaning": "tegangan termal",
+          "unit": "V"
+        }
+      ],
+      "example": "Dioda dengan $I_S = 10^{-12}\\,\\text{A}$, $n = 1$, dan $V_T = 25.85\\,\\text{mV}$ pada $V_D = 0.7\\,\\text{V}$ menghasilkan $I_D \\approx 10^{-12} e^{27.08} \\approx 0.576\\,\\text{A}$."
+    }
+  },
+  {
+    "slug": "rumus-tegangan-maju-dioda",
+    "title": "Tegangan Maju Dioda",
+    "category": "elektronika",
+    "summary": "Menghitung tegangan maju dioda dari arus yang mengalir, arus jenuh balik, faktor idealitas, dan tegangan termal.",
+    "tags": [
+      "dioda",
+      "bias-maju",
+      "shockley"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V_D = n V_T \\ln\\left(\\frac{I_D}{I_S} + 1\\right)",
+      "description": "Rumus ini adalah bentuk invers persamaan Shockley. Tegangan maju dioda silikon umumnya sekitar 0,6 sampai 0,7 volt untuk arus orde miliampere.",
+      "variables": [
+        {
+          "symbol": "V_D",
+          "meaning": "tegangan maju dioda",
+          "unit": "V"
+        },
+        {
+          "symbol": "n",
+          "meaning": "faktor idealitas",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "V_T",
+          "meaning": "tegangan termal",
+          "unit": "V"
+        },
+        {
+          "symbol": "I_D",
+          "meaning": "arus maju dioda",
+          "unit": "A"
+        },
+        {
+          "symbol": "I_S",
+          "meaning": "arus jenuh balik",
+          "unit": "A"
+        }
+      ],
+      "example": "Untuk $I_D = 10\\,\\text{mA}$, $I_S = 10^{-12}\\,\\text{A}$, $n = 1$, dan $V_T = 25.85\\,\\text{mV}$: $V_D = 0.02585 \\ln(10^{10} + 1) \\approx 0.595\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-penyearah-setengah-gelombang",
+    "title": "Tegangan DC Penyearah Setengah Gelombang",
+    "category": "elektronika",
+    "summary": "Menghitung tegangan DC rata-rata keluaran penyearah setengah gelombang dari tegangan puncak sinus masukan.",
+    "tags": [
+      "dioda",
+      "penyearah",
+      "dc"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V_{dc} = \\frac{V_p}{\\pi}",
+      "description": "Penyearah setengah gelombang hanya meneruskan satu setengah siklus positif, sehingga tegangan rata-ratanya sekitar 31,8 persen tegangan puncak. Rumus ini menganggap dioda ideal.",
+      "variables": [
+        {
+          "symbol": "V_{dc}",
+          "meaning": "tegangan DC rata-rata",
+          "unit": "V"
+        },
+        {
+          "symbol": "V_p",
+          "meaning": "tegangan puncak masukan",
+          "unit": "V"
+        }
+      ],
+      "example": "Masukan sinus bertegangan puncak $V_p = 100\\,\\text{V}$ disearahkan setengah gelombang; tegangan rata-rata $V_{dc} = 100/\\pi \\approx 31.83\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-penyearah-gelombang-penuh",
+    "title": "Tegangan DC Penyearah Gelombang Penuh",
+    "category": "elektronika",
+    "summary": "Menghitung tegangan DC rata-rata keluaran penyearah gelombang penuh dari tegangan puncak sinus masukan.",
+    "tags": [
+      "dioda",
+      "penyearah",
+      "dc"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V_{dc} = \\frac{2 V_p}{\\pi}",
+      "description": "Penyearah gelombang penuh memanfaatkan kedua setengah siklus sehingga tegangan rata-ratanya dua kali lipat penyearah setengah gelombang, yaitu sekitar 63,7 persen tegangan puncak.",
+      "variables": [
+        {
+          "symbol": "V_{dc}",
+          "meaning": "tegangan DC rata-rata",
+          "unit": "V"
+        },
+        {
+          "symbol": "V_p",
+          "meaning": "tegangan puncak masukan",
+          "unit": "V"
+        }
+      ],
+      "example": "Penyearah gelombang penuh dengan masukan puncak $V_p = 100\\,\\text{V}$ menghasilkan $V_{dc} = 2 \\times 100/\\pi \\approx 63.66\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-tegangan-riak-filter",
+    "title": "Tegangan Riak Filter Kapasitor",
+    "category": "elektronika",
+    "summary": "Menghitung perkiraan tegangan riak puncak-ke-puncak pada filter kapasitor penyearah gelombang penuh.",
+    "tags": [
+      "filter",
+      "penyearah",
+      "riak"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V_r \\approx \\frac{I_{dc}}{2 f C}",
+      "description": "Kapasitor filter diisi dua kali per siklus pada penyearah gelombang penuh lalu meluruh ke beban di antara puncak. Semakin besar kapasitansi dan frekuensi, semakin kecil riak yang tersisa.",
+      "variables": [
+        {
+          "symbol": "V_r",
+          "meaning": "tegangan riak puncak-ke-puncak",
+          "unit": "V"
+        },
+        {
+          "symbol": "I_{dc}",
+          "meaning": "arus beban DC",
+          "unit": "A"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi masukan AC",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi filter",
+          "unit": "F"
+        }
+      ],
+      "example": "Penyearah gelombang penuh $f = 50\\,\\text{Hz}$ dengan $C = 2200\\,\\mu\\text{F}$ dan arus beban $I_{dc} = 1\\,\\text{A}$ memiliki riak $V_r \\approx 1/(2 \\times 50 \\times 2200 \\times 10^{-6}) \\approx 4.55\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-regulator-zener",
+    "title": "Arus dan Daya Dioda Zener",
+    "category": "elektronika",
+    "summary": "Menghitung arus dan daya disipasi dioda Zener pada regulator seri sederhana saat Zener bekerja dalam daerah tembus.",
+    "tags": [
+      "zener",
+      "regulator",
+      "dioda"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I_Z = \\frac{V_{in} - V_Z}{R_S}, \\quad P_Z = V_Z I_Z",
+      "description": "Dioda Zener dipertahankan dalam bias mundur tembus agar tegangannya tetap V_Z. Resistor seri membatasi arus, dan daya Zener tidak boleh melampaui rating maksimumnya.",
+      "variables": [
+        {
+          "symbol": "I_Z",
+          "meaning": "arus zener",
+          "unit": "A"
+        },
+        {
+          "symbol": "V_{in}",
+          "meaning": "tegangan masukan",
+          "unit": "V"
+        },
+        {
+          "symbol": "V_Z",
+          "meaning": "tegangan zener",
+          "unit": "V"
+        },
+        {
+          "symbol": "R_S",
+          "meaning": "resistansi seri",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "P_Z",
+          "meaning": "daya disipasi zener",
+          "unit": "W"
+        }
+      ],
+      "example": "Sumber $V_{in} = 12\\,\\text{V}$ melalui $R_S = 330\\,\\Omega$ ke Zener $V_Z = 5.1\\,\\text{V}$: $I_Z = (12 - 5.1)/330 \\approx 20.9\\,\\text{mA}$ dan $P_Z = 5.1 \\times 0.0209 \\approx 106.6\\,\\text{mW}$."
+    }
+  },
+  {
+    "slug": "rumus-resistor-pembatas-led",
+    "title": "Resistor Pembatas Arus LED",
+    "category": "elektronika",
+    "summary": "Menghitung resistansi resistor seri yang diperlukan untuk membatasi arus maju LED pada nilai kerja yang aman.",
+    "tags": [
+      "led",
+      "dioda",
+      "resistor"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "R = \\frac{V_s - V_f}{I_f}",
+      "description": "LED memiliki tegangan maju yang relatif tetap, sehingga selisih antara tegangan sumber dan tegangan maju LED harus jatuh pada resistor seri. Nilai resistor dipilih dari deret standar terdekat yang lebih besar.",
+      "variables": [
+        {
+          "symbol": "R",
+          "meaning": "resistansi seri",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "V_s",
+          "meaning": "tegangan sumber",
+          "unit": "V"
+        },
+        {
+          "symbol": "V_f",
+          "meaning": "tegangan maju LED",
+          "unit": "V"
+        },
+        {
+          "symbol": "I_f",
+          "meaning": "arus maju LED",
+          "unit": "A"
+        }
+      ],
+      "example": "LED dengan $V_f = 2\\,\\text{V}$ dan arus kerja $I_f = 20\\,\\text{mA}$ dipasang pada sumber $5\\,\\text{V}$; resistor yang dibutuhkan $R = (5 - 2)/0.02 = 150\\,\\Omega$."
+    }
+  },
+  {
+    "slug": "rumus-beta-dc-transistor",
+    "title": "Penguatan Arus DC Transistor (Beta)",
+    "category": "elektronika",
+    "summary": "Penguatan arus DC transistor BJT adalah perbandingan arus kolektor terhadap arus basis pada titik kerja tertentu.",
+    "tags": [
+      "transistor",
+      "bjt",
+      "penguatan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\beta_{DC} = \\frac{I_C}{I_B}",
+      "description": "Nilai beta DC atau h_FE menunjukkan seberapa besar arus kolektor yang dikendalikan oleh arus basis. Nilainya bervariasi antar transistor sejenis dan bergantung pada arus kolektor serta suhu.",
+      "variables": [
+        {
+          "symbol": "β_{DC}",
+          "meaning": "penguatan arus DC",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "I_C",
+          "meaning": "arus kolektor",
+          "unit": "A"
+        },
+        {
+          "symbol": "I_B",
+          "meaning": "arus basis",
+          "unit": "A"
+        }
+      ],
+      "example": "Transistor dengan arus basis $I_B = 20\\,\\mu\\text{A}$ dan arus kolektor $I_C = 2\\,\\text{mA}$ memiliki $\\beta_{DC} = 2\\,\\text{mA}/20\\,\\mu\\text{A} = 100$."
+    }
+  },
+  {
+    "slug": "rumus-arus-emitor-transistor",
+    "title": "Arus Emitor Transistor",
+    "category": "elektronika",
+    "summary": "Arus emitor transistor BJT merupakan jumlah arus basis dan arus kolektor yang masuk ke transistor.",
+    "tags": [
+      "transistor",
+      "bjt",
+      "arus"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I_E = I_B + I_C = (\\beta + 1) I_B",
+      "description": "Berdasarkan hukum Kirchhoff arus pada transistor, arus yang keluar dari emitor sama dengan total arus basis dan kolektor yang masuk. Karena I_C = beta I_B, arus emitor menjadi beta plus satu kali arus basis.",
+      "variables": [
+        {
+          "symbol": "I_E",
+          "meaning": "arus emitor",
+          "unit": "A"
+        },
+        {
+          "symbol": "I_B",
+          "meaning": "arus basis",
+          "unit": "A"
+        },
+        {
+          "symbol": "I_C",
+          "meaning": "arus kolektor",
+          "unit": "A"
+        },
+        {
+          "symbol": "β",
+          "meaning": "penguatan arus transistor",
+          "unit": "tanpa satuan"
+        }
+      ],
+      "example": "Jika $I_B = 20\\,\\mu\\text{A}$ dan $\\beta = 100$, maka $I_E = (100 + 1) \\times 20\\,\\mu\\text{A} = 2020\\,\\mu\\text{A} = 2.02\\,\\text{mA}$."
+    }
+  },
+  {
+    "slug": "rumus-tegangan-kolektor-emitor",
+    "title": "Tegangan Kolektor-Emitor Transistor",
+    "category": "elektronika",
+    "summary": "Menghitung tegangan kolektor-emitor transistor pada konfigurasi common-emitter dengan resistor kolektor terhadap sumber DC.",
+    "tags": [
+      "transistor",
+      "bjt",
+      "titik-kerja"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V_{CE} = V_{CC} - I_C R_C",
+      "description": "Arus kolektor menimbulkan penurunan tegangan pada resistor kolektor, sehingga tegangan kolektor terhadap emitor lebih kecil dari tegangan catu. Agar transistor bekerja di daerah aktif, V_CE harus cukup positif.",
+      "variables": [
+        {
+          "symbol": "V_{CE}",
+          "meaning": "tegangan kolektor-emitor",
+          "unit": "V"
+        },
+        {
+          "symbol": "V_{CC}",
+          "meaning": "tegangan catu kolektor",
+          "unit": "V"
+        },
+        {
+          "symbol": "I_C",
+          "meaning": "arus kolektor",
+          "unit": "A"
+        },
+        {
+          "symbol": "R_C",
+          "meaning": "resistansi kolektor",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Transistor dengan $V_{CC} = 12\\,\\text{V}$, $I_C = 2\\,\\text{mA}$, dan $R_C = 2.2\\,\\text{k}\\Omega$ memiliki $V_{CE} = 12 - 0.002 \\times 2200 = 7.6\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-daya-disipasi-transistor",
+    "title": "Daya Disipasi Transistor",
+    "category": "elektronika",
+    "summary": "Menghitung daya yang didisipasikan sebagai panas pada transistor BJT di daerah aktif dari tegangan dan arus kolektornya.",
+    "tags": [
+      "transistor",
+      "daya",
+      "disipasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P_D = V_{CE} I_C",
+      "description": "Daya yang hilang di dalam transistor sama dengan hasil kali tegangan kolektor-emitor dan arus kolektor. Nilai ini harus berada di bawah batas daya maksimum transistor pada suhu kerja tertentu.",
+      "variables": [
+        {
+          "symbol": "P_D",
+          "meaning": "daya disipasi transistor",
+          "unit": "W"
+        },
+        {
+          "symbol": "V_{CE}",
+          "meaning": "tegangan kolektor-emitor",
+          "unit": "V"
+        },
+        {
+          "symbol": "I_C",
+          "meaning": "arus kolektor",
+          "unit": "A"
+        }
+      ],
+      "example": "Transistor dengan $V_{CE} = 7.6\\,\\text{V}$ dan $I_C = 2\\,\\text{mA}$ mendisipasikan daya $P_D = 7.6 \\times 0.002 = 15.2\\,\\text{mW}$."
+    }
+  },
+  {
+    "slug": "rumus-transkonduktansi-bjt",
+    "title": "Transkonduktansi BJT",
+    "category": "elektronika",
+    "summary": "Transkonduktansi transistor BJT menunjukkan perubahan arus kolektor per perubahan kecil tegangan basis-emitor pada titik bias.",
+    "tags": [
+      "transistor",
+      "bjt",
+      "transkonduktansi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "g_m = \\frac{I_C}{V_T}",
+      "description": "Pada model sinyal kecil, transkonduktansi sebanding dengan arus kolektor DC dan berbanding terbalik dengan tegangan termal yang bernilai sekitar 25,85 milivolt pada suhu kamar.",
+      "variables": [
+        {
+          "symbol": "g_m",
+          "meaning": "transkonduktansi",
+          "unit": "S"
+        },
+        {
+          "symbol": "I_C",
+          "meaning": "arus kolektor bias",
+          "unit": "A"
+        },
+        {
+          "symbol": "V_T",
+          "meaning": "tegangan termal",
+          "unit": "V"
+        }
+      ],
+      "example": "Pada $I_C = 1\\,\\text{mA}$ dan $V_T = 25.85\\,\\text{mV}$, diperoleh $g_m = 1\\,\\text{mA}/25.85\\,\\text{mV} \\approx 38.7\\,\\text{mS}$."
+    }
+  },
+  {
+    "slug": "rumus-penguatan-common-emitter",
+    "title": "Penguatan Tegangan Common-Emitter",
+    "category": "elektronika",
+    "summary": "Penguatan tegangan sinyal kecil penguat common-emitter tanpa resistor emitor; tanda negatif menandakan keluaran terbalik 180 derajat.",
+    "tags": [
+      "transistor",
+      "penguatan",
+      "common-emitter"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "A_v = -g_m R_C",
+      "description": "Tegangan basis-emitor mengendalikan arus kolektor melalui transkonduktansi, lalu arus itu diubah menjadi tegangan keluaran oleh resistor kolektor. Fase keluaran terbalik terhadap masukan.",
+      "variables": [
+        {
+          "symbol": "A_v",
+          "meaning": "penguatan tegangan",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "g_m",
+          "meaning": "transkonduktansi",
+          "unit": "S"
+        },
+        {
+          "symbol": "R_C",
+          "meaning": "resistansi kolektor",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Penguat common-emitter dengan $g_m = 38.7\\,\\text{mS}$ dan $R_C = 2.2\\,\\text{k}\\Omega$ memiliki penguatan $A_v = -0.0387 \\times 2200 \\approx -85.1$ kali."
+    }
+  },
+  {
+    "slug": "rumus-arus-drain-mosfet",
+    "title": "Arus Drain MOSFET Daerah Saturasi",
+    "category": "elektronika",
+    "summary": "Persamaan kuadratik MOSFET pada daerah saturasi menghubungkan arus drain dengan tegangan overdrive gate-source.",
+    "tags": [
+      "mosfet",
+      "transistor",
+      "saturasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I_D = K \\left(V_{GS} - V_{th}\\right)^{2}",
+      "description": "Pada daerah saturasi, arus drain tidak lagi bergantung pada tegangan drain-source, melainkan pada selisih tegangan gate-source terhadap tegangan ambang. Konstanta K bergantung pada teknologi dan ukuran kanal.",
+      "variables": [
+        {
+          "symbol": "I_D",
+          "meaning": "arus drain",
+          "unit": "A"
+        },
+        {
+          "symbol": "K",
+          "meaning": "konstanta konduktansi perangkat",
+          "unit": "A/V²"
+        },
+        {
+          "symbol": "V_{GS}",
+          "meaning": "tegangan gate-source",
+          "unit": "V"
+        },
+        {
+          "symbol": "V_{th}",
+          "meaning": "tegangan ambang",
+          "unit": "V"
+        }
+      ],
+      "example": "MOSFET dengan $K = 0.5\\,\\text{mA/V}^2$, $V_{GS} = 4\\,\\text{V}$, dan $V_{th} = 2\\,\\text{V}$ menghasilkan $I_D = 0.5 \\times (4 - 2)^2 = 2\\,\\text{mA}$."
+    }
+  },
+  {
+    "slug": "rumus-penguatan-inverting",
+    "title": "Penguatan Op-Amp Inverting",
+    "category": "elektronika",
+    "summary": "Penguatan tegangan penguat operasional konfigurasi inverting ditentukan oleh perbandingan resistor umpan balik dan resistor masukan.",
+    "tags": [
+      "op-amp",
+      "inverting",
+      "penguatan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "A_v = -\\frac{R_f}{R_{in}}",
+      "description": "Masukan non-inverting dihubungkan ke ground sehingga titik masukan inverting menjadi virtual ground. Penguatan hanya bergantung pada rasio dua resistor eksternal dan keluarannya berbalik fase.",
+      "variables": [
+        {
+          "symbol": "A_v",
+          "meaning": "penguatan tegangan tertutup",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "R_f",
+          "meaning": "resistor umpan balik",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R_{in}",
+          "meaning": "resistor masukan",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Op-amp inverting dengan $R_f = 10\\,\\text{k}\\Omega$ dan $R_{in} = 2\\,\\text{k}\\Omega$ memiliki penguatan $A_v = -10/2 = -5$ kali."
+    }
+  },
+  {
+    "slug": "rumus-penguatan-non-inverting",
+    "title": "Penguatan Op-Amp Non-Inverting",
+    "category": "elektronika",
+    "summary": "Penguatan tegangan penguat operasional non-inverting selalu minimal satu dan ditentukan oleh jaringan umpan balik resistif.",
+    "tags": [
+      "op-amp",
+      "non-inverting",
+      "penguatan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "A_v = 1 + \\frac{R_f}{R_{in}}",
+      "description": "Sinyal masukan diberikan langsung ke terminal non-inverting, sedangkan resistor umpan balik membagi tegangan keluaran ke terminal inverting. Keluaran sefase dengan masukan dan impedansi masukannya sangat tinggi.",
+      "variables": [
+        {
+          "symbol": "A_v",
+          "meaning": "penguatan tegangan tertutup",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "R_f",
+          "meaning": "resistor umpan balik",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R_{in}",
+          "meaning": "resistor dari terminal inverting ke ground",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Dengan $R_f = 10\\,\\text{k}\\Omega$ dan $R_{in} = 2\\,\\text{k}\\Omega$ ke ground, diperoleh $A_v = 1 + 10/2 = 6$ kali dan keluaran sefase dengan masukan."
+    }
+  },
+  {
+    "slug": "rumus-penguatan-penjumlah-inverting",
+    "title": "Op-Amp Penjumlah Inverting",
+    "category": "elektronika",
+    "summary": "Penjumlah inverting pada op-amp menjumlahkan beberapa tegangan masukan yang ditimbang oleh resistansi masing-masing terhadap resistor umpan balik.",
+    "tags": [
+      "op-amp",
+      "penjumlah",
+      "inverting"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V_{out} = -R_f \\left(\\frac{V_1}{R_1} + \\frac{V_2}{R_2}\\right)",
+      "description": "Setiap masukan dihubungkan melalui resistornya sendiri ke titik virtual ground di terminal inverting. Arus dari semua cabang dijumlahkan pada resistor umpan balik sehingga keluarannya merupakan jumlah berbobot yang terbalik fase.",
+      "variables": [
+        {
+          "symbol": "V_{out}",
+          "meaning": "tegangan keluaran",
+          "unit": "V"
+        },
+        {
+          "symbol": "R_f",
+          "meaning": "resistor umpan balik",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "V_1",
+          "meaning": "tegangan masukan pertama",
+          "unit": "V"
+        },
+        {
+          "symbol": "R_1",
+          "meaning": "resistor masukan pertama",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "V_2",
+          "meaning": "tegangan masukan kedua",
+          "unit": "V"
+        },
+        {
+          "symbol": "R_2",
+          "meaning": "resistor masukan kedua",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Dengan $R_f = R_1 = R_2 = 10\\,\\text{k}\\Omega$, $V_1 = 1\\,\\text{V}$, dan $V_2 = 2\\,\\text{V}$, keluarannya $V_{out} = -(1 + 2) = -3\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-penguatan-diferensial",
+    "title": "Penguatan Penguat Diferensial",
+    "category": "elektronika",
+    "summary": "Penguat diferensial op-amp dengan empat resistor cocok menguatkan selisih dua tegangan masukan dan meredam sinyal bersama.",
+    "tags": [
+      "op-amp",
+      "diferensial",
+      "penguatan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V_{out} = \\frac{R_f}{R_{in}}\\left(V_2 - V_1\\right)",
+      "description": "Konfigurasi ini memakai jalur inverting untuk V1 dan jalur non-inverting dengan pembagi resistor untuk V2. Jika pasangan resistor dibuat presisi dan cocok, penguatan hanya bergantung pada rasio R_f terhadap R_in.",
+      "variables": [
+        {
+          "symbol": "V_{out}",
+          "meaning": "tegangan keluaran",
+          "unit": "V"
+        },
+        {
+          "symbol": "R_f",
+          "meaning": "resistor umpan balik",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R_{in}",
+          "meaning": "resistor masukan",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "V_1",
+          "meaning": "tegangan masukan inverting",
+          "unit": "V"
+        },
+        {
+          "symbol": "V_2",
+          "meaning": "tegangan masukan non-inverting",
+          "unit": "V"
+        }
+      ],
+      "example": "Penguat diferensial dengan $R_f = 10\\,\\text{k}\\Omega$, $R_{in} = 2\\,\\text{k}\\Omega$, $V_2 = 3\\,\\text{V}$, dan $V_1 = 1\\,\\text{V}$ memberi $V_{out} = (10/2)(3 - 1) = 10\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-integrator-op-amp",
+    "title": "Integrator Op-Amp",
+    "category": "elektronika",
+    "summary": "Penguat operasional dengan kapasitor umpan balik berfungsi sebagai integrator yang keluarannya sebanding dengan integral waktu tegangan masukan.",
+    "tags": [
+      "op-amp",
+      "integrator",
+      "kalkulus"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V_{out}(t) = -\\frac{1}{R C} \\int_0^{t} V_{in}(\\tau)\\,d\\tau",
+      "description": "Arus masukan V_in dibagi R mengalir ke kapasitor umpan balik sehingga tegangannya terakumulasi terhadap waktu. Tanda negatif muncul karena arus masuk ke terminal inverting.",
+      "variables": [
+        {
+          "symbol": "V_{out}(t)",
+          "meaning": "tegangan keluaran pada waktu t",
+          "unit": "V"
+        },
+        {
+          "symbol": "R",
+          "meaning": "resistansi masukan",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi umpan balik",
+          "unit": "F"
+        },
+        {
+          "symbol": "V_{in}",
+          "meaning": "tegangan masukan",
+          "unit": "V"
+        },
+        {
+          "symbol": "t",
+          "meaning": "batas waktu integrasi",
+          "unit": "s"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "variabel integrasi",
+          "unit": "s"
+        }
+      ],
+      "example": "Integrator dengan $R = 10\\,\\text{k}\\Omega$, $C = 1\\,\\mu\\text{F}$, dan masukan tetap $V_{in} = 2\\,\\text{V}$ selama $t = 5\\,\\text{ms}$ memberi $V_{out} = -(2 \\times 0.005)/(10^4 \\times 10^{-6}) = -1\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-slew-rate-op-amp",
+    "title": "Batas Frekuensi dari Slew Rate",
+    "category": "elektronika",
+    "summary": "Slew rate membatasi frekuensi maksimum sinyal keluaran op-amp pada amplitudo puncak tertentu tanpa distorsi bentuk gelombang.",
+    "tags": [
+      "op-amp",
+      "slew-rate",
+      "frekuensi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "f_{max} = \\frac{SR}{2\\pi V_p}",
+      "description": "Slew rate adalah kecepatan maksimum perubahan tegangan keluaran op-amp. Untuk sinyal sinus dengan puncak V_p, kemiringan maksimumnya adalah 2 pi f V_p, sehingga frekuensi output penuh dibatasi oleh rumus ini.",
+      "variables": [
+        {
+          "symbol": "f_{max}",
+          "meaning": "frekuensi keluaran penuh maksimum",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "SR",
+          "meaning": "slew rate op-amp",
+          "unit": "V/s"
+        },
+        {
+          "symbol": "V_p",
+          "meaning": "amplitudo puncak keluaran",
+          "unit": "V"
+        }
+      ],
+      "example": "Op-amp dengan $SR = 1\\,\\text{V}/\\mu\\text{s}$ dan keluaran puncak $V_p = 10\\,\\text{V}$ mampu memberi sinus penuh hingga $f_{max} = 10^6/(2\\pi \\times 10) \\approx 15.9\\,\\text{kHz}$."
+    }
+  },
+  {
+    "slug": "rumus-gain-bandwidth-product",
+    "title": "Gain-Bandwidth Product Op-Amp",
+    "category": "elektronika",
+    "summary": "Produk gain-bandwidth op-amp menyatakan bahwa penguatan tertutup dan lebar pita 3 dB berbanding terbalik pada kompensasi internal.",
+    "tags": [
+      "op-amp",
+      "bandwidth",
+      "penguatan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "GBW = A_{cl} f_{3dB}",
+      "description": "Op-amp terkompensasi internal memiliki kurva penguatan yang turun 20 dB per dekade setelah kutub dominan. Hasil kali penguatan tertutup dengan lebar pita pada penguatan tersebut kira-kira konstan.",
+      "variables": [
+        {
+          "symbol": "GBW",
+          "meaning": "produk gain-bandwidth",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "A_{cl}",
+          "meaning": "penguatan tertutup",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "f_{3dB}",
+          "meaning": "lebar pita 3 dB",
+          "unit": "Hz"
+        }
+      ],
+      "example": "Op-amp dengan $GBW = 1\\,\\text{MHz}$ yang dipasang pada penguatan tertutup $A_{cl} = 10$ memiliki lebar pita $f_{3dB} = 10^6/10 = 100\\,\\text{kHz}$."
+    }
+  },
+  {
+    "slug": "rumus-frekuensi-cutoff-rc",
+    "title": "Frekuensi Cut-Off Filter RC",
+    "category": "elektronika",
+    "summary": "Menghitung frekuensi cut-off filter lolos rendah atau lolos tinggi orde pertama RC saat tegangan keluaran turun 3 dB.",
+    "tags": [
+      "filter",
+      "rc",
+      "frekuensi-cutoff"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "f_c = \\frac{1}{2\\pi R C}",
+      "description": "Frekuensi cut-off adalah titik saat reaktansi kapasitor sama besar dengan resistansi sehingga besar penguatan menjadi satu per akar dua dari penguatan pita lolos. Rumus yang sama berlaku untuk konfigurasi lolos rendah dan lolos tinggi.",
+      "variables": [
+        {
+          "symbol": "f_c",
+          "meaning": "frekuensi cut-off",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "R",
+          "meaning": "resistansi",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi",
+          "unit": "F"
+        }
+      ],
+      "example": "Filter RC dengan $R = 1\\,\\text{k}\\Omega$ dan $C = 100\\,\\text{nF}$ memiliki $f_c = 1/(2\\pi \\times 1000 \\times 100 \\times 10^{-9}) \\approx 1.59\\,\\text{kHz}$."
+    }
+  },
+  {
+    "slug": "rumus-frekuensi-cutoff-rl",
+    "title": "Frekuensi Cut-Off Filter RL",
+    "category": "elektronika",
+    "summary": "Menghitung frekuensi cut-off filter orde pertama yang tersusun dari resistor dan induktor pada konfigurasi lolos rendah maupun lolos tinggi.",
+    "tags": [
+      "filter",
+      "rl",
+      "frekuensi-cutoff"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "f_c = \\frac{R}{2\\pi L}",
+      "description": "Filter RL mencapai titik minus 3 dB ketika reaktansi induktif sama dengan resistansi. Berbeda dengan filter RC, frekuensi cut-off naik seiring bertambahnya resistansi.",
+      "variables": [
+        {
+          "symbol": "f_c",
+          "meaning": "frekuensi cut-off",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "R",
+          "meaning": "resistansi",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "L",
+          "meaning": "induktansi",
+          "unit": "H"
+        }
+      ],
+      "example": "Filter RL dengan $R = 100\\,\\Omega$ dan $L = 50\\,\\text{mH}$ memiliki $f_c = 100/(2\\pi \\times 0.05) \\approx 318.3\\,\\text{Hz}$."
+    }
+  },
+  {
+    "slug": "rumus-respons-magnitudo-filter",
+    "title": "Respons Magnitudo Filter Lolos Rendah",
+    "category": "elektronika",
+    "summary": "Menghitung besar penguatan tegangan filter lolos rendah orde pertama relatif terhadap frekuensi sinyal dibanding frekuensi cut-off.",
+    "tags": [
+      "filter",
+      "respons",
+      "frekuensi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "|H(f)| = \\frac{1}{\\sqrt{1 + \\left(f/f_c\\right)^{2}}}",
+      "description": "Pada frekuensi jauh di bawah f_c, penguatan mendekati satu. Pada frekuensi cut-off, besar penguatan turun menjadi sekitar 0,707 dan terus mengecil 20 dB per dekade di atasnya.",
+      "variables": [
+        {
+          "symbol": "|H(f)|",
+          "meaning": "rasio penguatan tegangan",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi sinyal",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "f_c",
+          "meaning": "frekuensi cut-off",
+          "unit": "Hz"
+        }
+      ],
+      "example": "Filter lolos rendah orde pertama pada frekuensi $f = 2 f_c$ memiliki penguatan $|H| = 1/\\sqrt{1 + 2^2} = 1/\\sqrt{5} \\approx 0.447$ atau sekitar $-6.99\\,\\text{dB}$."
+    }
+  },
+  {
+    "slug": "rumus-fase-filter-lowpass-rc",
+    "title": "Fase Filter Lolos Rendah RC",
+    "category": "elektronika",
+    "summary": "Menghitung pergeseran fase tegangan keluaran terhadap masukan pada filter lolos rendah RC orde pertama sebagai fungsi frekuensi.",
+    "tags": [
+      "filter",
+      "fase",
+      "rc"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\varphi(f) = -\\arctan\\left(\\frac{f}{f_c}\\right)",
+      "description": "Tegangan keluaran filter RC tertinggal dari masukan karena kapasitor membutuhkan waktu untuk mengisi. Pergeseran fase mendekati nol pada frekuensi rendah dan mendekati minus 90 derajat pada frekuensi sangat tinggi.",
+      "variables": [
+        {
+          "symbol": "φ(f)",
+          "meaning": "pergeseran fase keluaran",
+          "unit": "derajat atau rad"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi sinyal",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "f_c",
+          "meaning": "frekuensi cut-off",
+          "unit": "Hz"
+        }
+      ],
+      "example": "Pada frekuensi cut-off $f = f_c$, filter lolos rendah RC memberi pergeseran fase $\\varphi = -\\arctan(1) = -45^\\circ$."
+    }
+  },
+  {
+    "slug": "rumus-rasio-redaman-rlc",
+    "title": "Rasio Redaman RLC Seri",
+    "category": "elektronika",
+    "summary": "Rasio redaman rangkaian RLC seri menentukan apakah respons transien berlebih, kritis, atau kurang teredam.",
+    "tags": [
+      "rlc",
+      "redaman",
+      "transien"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\zeta = \\frac{R}{2}\\sqrt{\\frac{C}{L}}",
+      "description": "Rasio redaman kurang dari satu berarti rangkaian kurang teredam dan responsnya berosilasi, sama dengan satu berarti teredam kritis, dan lebih dari satu berarti redaman berlebih. Rasio ini kebalikan dari dua kali faktor kualitas.",
+      "variables": [
+        {
+          "symbol": "ζ",
+          "meaning": "rasio redaman",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "R",
+          "meaning": "resistansi seri",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi",
+          "unit": "F"
+        },
+        {
+          "symbol": "L",
+          "meaning": "induktansi",
+          "unit": "H"
+        }
+      ],
+      "example": "Rangkaian seri dengan $R = 10\\,\\Omega$, $L = 10\\,\\text{mH}$, dan $C = 1\\,\\mu\\text{F}$ memiliki $\\zeta = (10/2)\\sqrt{10^{-6}/0.01} = 5 \\times 0.01 = 0.05$ sehingga kurang teredam."
+    }
+  },
+  {
+    "slug": "rumus-aljabar-boolean-de-morgan",
+    "title": "Hukum De Morgan",
+    "category": "elektronika",
+    "summary": "Hukum De Morgan menyatakan komplemen konjungsi sama dengan disjungsi komplemen, dan sebaliknya, untuk menyederhanakan rangkaian logika.",
+    "tags": [
+      "boolean",
+      "de-morgan",
+      "digital"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\overline{A \\cdot B} = \\overline{A} + \\overline{B}, \\quad \\overline{A + B} = \\overline{A} \\cdot \\overline{B}",
+      "description": "Membalikkan operasi AND menghasilkan OR dari masukan yang dibalik, dan membalikkan OR menghasilkan AND dari masukan yang dibalik. Hukum ini memungkinkan rangkaian NAND atau NOR menggantikan kombinasi gerbang lain.",
+      "variables": [
+        {
+          "symbol": "A, B",
+          "meaning": "variabel boolean masukan",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "A̅",
+          "meaning": "komplemen A",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "B̅",
+          "meaning": "komplemen B",
+          "unit": "tanpa satuan"
+        }
+      ],
+      "example": "Jika $A = 1$ dan $B = 0$, maka $\\overline{A \\cdot B} = \\overline{0} = 1$, sedangkan $\\overline{A} + \\overline{B} = 0 + 1 = 1$ sehingga kedua ruas sama."
+    }
+  },
+  {
+    "slug": "rumus-gerbang-nand",
+    "title": "Gerbang Logika NAND",
+    "category": "elektronika",
+    "summary": "Gerbang NAND menghasilkan keluaran rendah hanya jika semua masukannya bernilai tinggi; gerbang ini bersifat universal.",
+    "tags": [
+      "gerbang-logika",
+      "nand",
+      "digital"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "Y = \\overline{A \\cdot B}",
+      "description": "NAND adalah operasi AND yang diikuti pembalikan. Karena semua fungsi logika dapat dibangun hanya dari gerbang NAND, gerbang ini disebut gerbang universal dalam desain rangkaian terpadu digital.",
+      "variables": [
+        {
+          "symbol": "Y",
+          "meaning": "keluaran boolean",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "A",
+          "meaning": "masukan pertama",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "B",
+          "meaning": "masukan kedua",
+          "unit": "tanpa satuan"
+        }
+      ],
+      "example": "Gerbang NAND dengan masukan $A = 1$ dan $B = 1$ memberi $Y = \\overline{1 \\cdot 1} = 0$; jika salah satu masukan bernilai $0$, maka $Y = 1$."
+    }
+  },
+  {
+    "slug": "rumus-gerbang-xor",
+    "title": "Gerbang Logika XOR",
+    "category": "elektronika",
+    "summary": "Gerbang XOR menghasilkan keluaran tinggi hanya jika kedua masukannya berbeda; sering dipakai sebagai penjumlah setengah.",
+    "tags": [
+      "gerbang-logika",
+      "xor",
+      "digital"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "Y = A \\oplus B = \\overline{A} B + A \\overline{B}",
+      "description": "XOR atau exclusive OR bernilai satu bila jumlah masukan yang bernilai satu adalah ganjil. Bentuk jumlah produknya menunjukkan bahwa keluaran aktif ketika A nol dan B satu, atau A satu dan B nol.",
+      "variables": [
+        {
+          "symbol": "Y",
+          "meaning": "keluaran boolean",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "A",
+          "meaning": "masukan pertama",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "B",
+          "meaning": "masukan kedua",
+          "unit": "tanpa satuan"
+        }
+      ],
+      "example": "Untuk $A = 1$ dan $B = 0$, diperoleh $Y = 1 \\oplus 0 = 1$; sedangkan bila $A = 1$ dan $B = 1$, maka $Y = 1 \\oplus 1 = 0$."
+    }
+  },
+  {
+    "slug": "rumus-aljabar-boolean-konsensus",
+    "title": "Teorema Konsensus Boolean",
+    "category": "elektronika",
+    "summary": "Teorema konsensus menyatakan suku BC berlebih karena sudah tercakup oleh AB dan komplemen A dikali C sehingga dapat dihapus.",
+    "tags": [
+      "boolean",
+      "konsensus",
+      "penyederhanaan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "A B + \\overline{A} C + B C = A B + \\overline{A} C",
+      "description": "Suku konsensus B C dihasilkan dari penggabungan A B dan komplemen A C. Suku ini tidak mengubah nilai fungsi dan dapat dihilangkan untuk mengurangi gerbang pada implementasi rangkaian.",
+      "variables": [
+        {
+          "symbol": "A, B, C",
+          "meaning": "variabel boolean",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "A̅",
+          "meaning": "komplemen A",
+          "unit": "tanpa satuan"
+        }
+      ],
+      "example": "Ambil $A = 1$, $B = 1$, dan $C = 1$: ruas kiri $1 + 0 + 1 = 1$ dan ruas kanan $1 + 0 = 1$, sehingga suku $BC$ dapat dihapus tanpa mengubah fungsi."
+    }
+  },
+  {
+    "slug": "rumus-half-adder",
+    "title": "Penjumlah Setengah (Half Adder)",
+    "category": "elektronika",
+    "summary": "Penjumlah setengah menjumlahkan dua bit tunggal dan menghasilkan bit jumlah XOR serta bit pindahan AND.",
+    "tags": [
+      "digital",
+      "adder",
+      "boolean"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "S = A \\oplus B, \\quad C_{out} = A B",
+      "description": "Half adder adalah blok aritmetika dasar yang menjumlahkan dua bit tanpa memperhitungkan pindahan masukan. Bit jumlah dihasilkan gerbang XOR, sedangkan pindahan ke posisi lebih tinggi dihasilkan gerbang AND.",
+      "variables": [
+        {
+          "symbol": "S",
+          "meaning": "bit jumlah",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "C_{out}",
+          "meaning": "bit pindahan keluaran",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "A",
+          "meaning": "bit pertama",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "B",
+          "meaning": "bit kedua",
+          "unit": "tanpa satuan"
+        }
+      ],
+      "example": "Penjumlahan biner $A = 1$ dan $B = 1$ menghasilkan $S = 1 \\oplus 1 = 0$ dan $C_{out} = 1 \\cdot 1 = 1$, yaitu bilangan biner $10_2$ yang bernilai $2_{10}$."
+    }
+  },
+  {
+    "slug": "rumus-digital-konversi-biner-ke-desimal",
+    "title": "Konversi Biner ke Desimal",
+    "category": "elektronika",
+    "summary": "Menghitung nilai desimal bilangan biner dengan menjumlahkan setiap bit dikalikan pangkat dua sesuai posisinya.",
+    "tags": [
+      "digital",
+      "biner",
+      "konversi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "N_{10} = \\sum_{i=0}^{n-1} b_i 2^{i}",
+      "description": "Setiap bit biner memiliki bobot pangkat dua mulai dari bit paling kanan sebagai pangkat nol. Nilai desimal diperoleh dengan menjumlahkan bobot dari semua bit yang bernilai satu.",
+      "variables": [
+        {
+          "symbol": "N_{10}",
+          "meaning": "nilai desimal",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "b_i",
+          "meaning": "bit ke-i bernilai 0 atau 1",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah bit",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "i",
+          "meaning": "indeks posisi bit dari kanan",
+          "unit": "tanpa satuan"
+        }
+      ],
+      "example": "Bilangan biner $1011_2$ bernilai $1 \\times 2^3 + 0 \\times 2^2 + 1 \\times 2^1 + 1 \\times 2^0 = 8 + 0 + 2 + 1 = 11$."
+    }
+  },
+  {
+    "slug": "rumus-perbandingan-tegangan-trafo",
+    "title": "Perbandingan Tegangan Transformator",
+    "category": "elektronika",
+    "summary": "Tegangan sekunder transformator ideal sebanding dengan perbandingan jumlah lilitan sekunder terhadap lilitan primer.",
+    "tags": [
+      "transformator",
+      "tegangan",
+      "lilitan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{V_s}{V_p} = \\frac{N_s}{N_p}",
+      "description": "Setiap lilitan mengalami fluks magnet yang sama sehingga tegangan induksi per lilitan sama besar di sisi primer dan sekunder. Trafo step-down memiliki lilitan sekunder lebih sedikit daripada lilitan primer.",
+      "variables": [
+        {
+          "symbol": "V_s",
+          "meaning": "tegangan sekunder",
+          "unit": "V"
+        },
+        {
+          "symbol": "V_p",
+          "meaning": "tegangan primer",
+          "unit": "V"
+        },
+        {
+          "symbol": "N_s",
+          "meaning": "jumlah lilitan sekunder",
+          "unit": "lilitan"
+        },
+        {
+          "symbol": "N_p",
+          "meaning": "jumlah lilitan primer",
+          "unit": "lilitan"
+        }
+      ],
+      "example": "Trafo dengan $N_p = 1000$ lilitan, $N_s = 100$ lilitan, dan masukan $V_p = 220\\,\\text{V}$ menghasilkan $V_s = 220 \\times 100/1000 = 22\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-perbandingan-arus-trafo",
+    "title": "Perbandingan Arus Transformator",
+    "category": "elektronika",
+    "summary": "Pada transformator ideal, arus sekunder berbanding terbalik dengan perbandingan tegangan sehingga daya masukan sama dengan daya keluaran.",
+    "tags": [
+      "transformator",
+      "arus",
+      "lilitan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{I_s}{I_p} = \\frac{N_p}{N_s}",
+      "description": "Karena daya ideal pada primer dan sekunder sama, menaikkan tegangan berarti menurunkan arus. Sisi dengan tegangan lebih rendah justru dialiri arus yang lebih besar.",
+      "variables": [
+        {
+          "symbol": "I_s",
+          "meaning": "arus sekunder",
+          "unit": "A"
+        },
+        {
+          "symbol": "I_p",
+          "meaning": "arus primer",
+          "unit": "A"
+        },
+        {
+          "symbol": "N_p",
+          "meaning": "jumlah lilitan primer",
+          "unit": "lilitan"
+        },
+        {
+          "symbol": "N_s",
+          "meaning": "jumlah lilitan sekunder",
+          "unit": "lilitan"
+        }
+      ],
+      "example": "Trafo dengan $N_p/N_s = 1000/250 = 4$ dan arus primer $I_p = 0.5\\,\\text{A}$ mengalirkan arus sekunder $I_s = 4 \\times 0.5 = 2\\,\\text{A}$."
+    }
+  },
+  {
+    "slug": "rumus-daya-trafo-ideal",
+    "title": "Daya Transformator Ideal",
+    "category": "elektronika",
+    "summary": "Pada transformator ideal tanpa rugi daya, daya masukan pada sisi primer sama dengan daya keluaran pada sisi sekunder.",
+    "tags": [
+      "transformator",
+      "daya",
+      "ideal"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V_p I_p = V_s I_s",
+      "description": "Transformator ideal tidak memiliki rugi tembaga maupun rugi inti sehingga daya yang masuk seluruhnya diteruskan ke beban. Persamaan ini menjadi dasar hubungan tegangan, arus, dan impedansi pada trafo.",
+      "variables": [
+        {
+          "symbol": "V_p",
+          "meaning": "tegangan primer",
+          "unit": "V"
+        },
+        {
+          "symbol": "I_p",
+          "meaning": "arus primer",
+          "unit": "A"
+        },
+        {
+          "symbol": "V_s",
+          "meaning": "tegangan sekunder",
+          "unit": "V"
+        },
+        {
+          "symbol": "I_s",
+          "meaning": "arus sekunder",
+          "unit": "A"
+        }
+      ],
+      "example": "Trafo ideal dengan $V_p = 220\\,\\text{V}$ dan $I_p = 0.5\\,\\text{A}$ memiliki daya $110\\,\\text{VA}$; bila $V_s = 22\\,\\text{V}$, maka $I_s = 110/22 = 5\\,\\text{A}$."
+    }
+  },
+  {
+    "slug": "rumus-efisiensi-trafo",
+    "title": "Efisiensi Transformator",
+    "category": "elektronika",
+    "summary": "Efisiensi transformator adalah perbandingan daya keluaran nyata terhadap daya masukan, memperhitungkan rugi inti dan rugi tembaga.",
+    "tags": [
+      "transformator",
+      "efisiensi",
+      "daya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\eta = \\frac{P_{out}}{P_{in}} \\times 100\\%",
+      "description": "Rugi daya pada trafo berasal dari rugi histeresis dan arus eddy di inti serta rugi resistansi pada lilitan. Trafo daya yang baik umumnya memiliki efisiensi di atas 90 persen.",
+      "variables": [
+        {
+          "symbol": "η",
+          "meaning": "efisiensi transformator",
+          "unit": "persen"
+        },
+        {
+          "symbol": "P_{out}",
+          "meaning": "daya keluaran",
+          "unit": "W"
+        },
+        {
+          "symbol": "P_{in}",
+          "meaning": "daya masukan",
+          "unit": "W"
+        }
+      ],
+      "example": "Trafo menerima daya $P_{in} = 500\\,\\text{W}$ dan memberi keluaran $P_{out} = 450\\,\\text{W}$; efisiensinya $\\eta = (450/500) \\times 100\\% = 90\\%$."
+    }
+  },
+  {
+    "slug": "rumus-impedansi-tercermin-trafo",
+    "title": "Impedansi Tercermin Transformator",
+    "category": "elektronika",
+    "summary": "Transformator ideal mencerminkan impedansi beban di sisi sekunder menjadi impedansi di sisi primer yang diskalakan kuadrat rasio lilitan.",
+    "tags": [
+      "transformator",
+      "impedansi",
+      "lilitan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "Z_p = \\left(\\frac{N_p}{N_s}\\right)^{2} Z_s",
+      "description": "Karena tegangan dan arus keduanya berubah dengan rasio lilitan, impedansi berubah dengan kuadrat rasio tersebut. Sifat ini dimanfaatkan untuk mencocokkan impedansi beban dengan penguat atau saluran transmisi.",
+      "variables": [
+        {
+          "symbol": "Z_p",
+          "meaning": "impedansi tercermin di primer",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "Z_s",
+          "meaning": "impedansi beban di sekunder",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "N_p",
+          "meaning": "jumlah lilitan primer",
+          "unit": "lilitan"
+        },
+        {
+          "symbol": "N_s",
+          "meaning": "jumlah lilitan sekunder",
+          "unit": "lilitan"
+        }
+      ],
+      "example": "Trafo dengan $N_p/N_s = 10$ dan beban sekunder $Z_s = 8\\,\\Omega$ mencerminkan impedansi $Z_p = 10^2 \\times 8 = 800\\,\\Omega$ di sisi primer."
+    }
+  },
+  {
+    "slug": "rumus-emf-balik-motor-dc",
+    "title": "GGL Balik Motor DC",
+    "category": "elektronika",
+    "summary": "Gaya gerak listrik balik motor DC sebanding dengan kecepatan putar dan mengurangi tegangan terminal sesuai penurunan tegangan pada resistansi jangkar.",
+    "tags": [
+      "motor-dc",
+      "emf-balik",
+      "jangkar"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "E_b = V - I_a R_a",
+      "description": "Saat jangkar berputar dalam medan magnet, timbul ggl induksi yang melawan tegangan sumber. Selisih antara tegangan terminal dan ggl balik adalah tegangan yang menggerakkan arus jangkar melalui resistansi jangkarnya.",
+      "variables": [
+        {
+          "symbol": "E_b",
+          "meaning": "ggl balik jangkar",
+          "unit": "V"
+        },
+        {
+          "symbol": "V",
+          "meaning": "tegangan terminal motor",
+          "unit": "V"
+        },
+        {
+          "symbol": "I_a",
+          "meaning": "arus jangkar",
+          "unit": "A"
+        },
+        {
+          "symbol": "R_a",
+          "meaning": "resistansi jangkar",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Motor DC $V = 220\\,\\text{V}$ menarik arus jangkar $I_a = 10\\,\\text{A}$ dengan $R_a = 0.5\\,\\Omega$; ggl balik $E_b = 220 - 10 \\times 0.5 = 215\\,\\text{V}$."
+    }
+  },
+  {
+    "slug": "rumus-torsi-motor-dari-daya",
+    "title": "Torsi Motor dari Daya dan Kecepatan Sudut",
+    "category": "elektronika",
+    "summary": "Torsi poros motor sama dengan daya mekanik keluaran dibagi kecepatan sudut putarnya dalam satuan radian per detik.",
+    "tags": [
+      "motor",
+      "torsi",
+      "daya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T = \\frac{P}{\\omega}",
+      "description": "Daya mekanik putar sama dengan torsi dikali kecepatan sudut. Untuk mengubah putaran per menit menjadi radian per detik, kalikan dengan dua pi lalu bagi enam puluh.",
+      "variables": [
+        {
+          "symbol": "T",
+          "meaning": "torsi poros",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "P",
+          "meaning": "daya mekanik keluaran",
+          "unit": "W"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "kecepatan sudut putar",
+          "unit": "rad/s"
+        }
+      ],
+      "example": "Motor dengan daya keluaran $P = 1500\\,\\text{W}$ berputar pada $\\omega = 150\\,\\text{rad/s}$ menghasilkan torsi $T = 1500/150 = 10\\,\\text{N}\\cdot\\text{m}$."
+    }
+  },
+  {
+    "slug": "rumus-kecepatan-sinkron-motor-ac",
+    "title": "Kecepatan Sinkron Motor AC",
+    "category": "elektronika",
+    "summary": "Menghitung kecepatan putar medan magnet stator motor AC sinkron dari frekuensi suplai dan jumlah kutub motor.",
+    "tags": [
+      "motor-ac",
+      "sinkron",
+      "frekuensi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n_s = \\frac{120 f}{p}",
+      "description": "Medan magnet putar menyelesaikan satu putaran penuh setiap dua kutub melewati satu titik, sehingga kecepatan sinkron sebanding dengan frekuensi dan berbanding terbalik dengan jumlah kutub.",
+      "variables": [
+        {
+          "symbol": "n_s",
+          "meaning": "kecepatan sinkron",
+          "unit": "rpm"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi suplai",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "p",
+          "meaning": "jumlah kutub motor",
+          "unit": "kutub"
+        }
+      ],
+      "example": "Motor AC empat kutub ($p = 4$) yang disuplai frekuensi $50\\,\\text{Hz}$ memiliki kecepatan sinkron $n_s = 120 \\times 50/4 = 1500\\,\\text{rpm}$."
+    }
+  },
+  {
+    "slug": "rumus-slip-motor-induksi",
+    "title": "Slip Motor Induksi",
+    "category": "elektronika",
+    "summary": "Slip motor induksi menyatakan selisih persentase antara kecepatan medan putar sinkron dan kecepatan rotor aktual.",
+    "tags": [
+      "motor-ac",
+      "induksi",
+      "slip"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "s = \\frac{n_s - n_r}{n_s} \\times 100\\%",
+      "description": "Rotor motor induksi harus berputar sedikit lebih lambat daripada medan stator agar terjadi induksi dan torsi. Slip bernilai nol saat rotor diam dan mendekati satu saat beban penuh atau rotor terkunci.",
+      "variables": [
+        {
+          "symbol": "s",
+          "meaning": "slip",
+          "unit": "persen"
+        },
+        {
+          "symbol": "n_s",
+          "meaning": "kecepatan sinkron medan stator",
+          "unit": "rpm"
+        },
+        {
+          "symbol": "n_r",
+          "meaning": "kecepatan rotor aktual",
+          "unit": "rpm"
+        }
+      ],
+      "example": "Motor induksi dengan kecepatan sinkron $n_s = 1500\\,\\text{rpm}$ dan putaran rotor $n_r = 1440\\,\\text{rpm}$ memiliki slip $s = (1500 - 1440)/1500 \\times 100\\% = 4\\%$."
+    }
+  },
+  {
+    "slug": "rumus-error-relatif",
+    "title": "Error Relatif Pengukuran",
+    "category": "elektronika",
+    "summary": "Menghitung kesalahan relatif pengukuran sebagai perbandingan selisih nilai terukur terhadap nilai acuan dalam persen.",
+    "tags": [
+      "pengukuran",
+      "error",
+      "akurasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\%\\text{error} = \\frac{\\left|x_{ukur} - x_{acuan}\\right|}{x_{acuan}} \\times 100\\%",
+      "description": "Error relatif menyatakan seberapa jauh hasil pengukuran menyimpang dari nilai sebenarnya secara proporsional. Nilai mutlak dipakai agar tanda kesalahan tidak memengaruhi besarnya persentase.",
+      "variables": [
+        {
+          "symbol": "x_{ukur}",
+          "meaning": "nilai hasil pengukuran",
+          "unit": "sesuai besaran"
+        },
+        {
+          "symbol": "x_{acuan}",
+          "meaning": "nilai acuan atau sebenarnya",
+          "unit": "sesuai besaran"
+        }
+      ],
+      "example": "Voltmeter menunjukkan $x_{ukur} = 9.8\\,\\text{V}$ untuk tegangan acuan $x_{acuan} = 10\\,\\text{V}$; error relatifnya $(|9.8 - 10|/10) \\times 100\\% = 2\\%$."
+    }
+  },
+  {
+    "slug": "rumus-resolusi-adc",
+    "title": "Resolusi ADC",
+    "category": "elektronika",
+    "summary": "Resolusi ADC adalah perubahan tegangan terkecil yang dapat dikenali, yaitu tegangan referensi dibagi jumlah tingkat kode bit.",
+    "tags": [
+      "adc",
+      "resolusi",
+      "digital"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\Delta V = \\frac{V_{ref}}{2^{n}}",
+      "description": "ADC dengan n bit mampu membedakan dua pangkat n tingkat kode. Resolusi menyatakan besar tegangan yang diwakili satu langkah kuantisasi atau satu LSB.",
+      "variables": [
+        {
+          "symbol": "ΔV",
+          "meaning": "resolusi tegangan per langkah",
+          "unit": "V"
+        },
+        {
+          "symbol": "V_{ref}",
+          "meaning": "tegangan referensi ADC",
+          "unit": "V"
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah bit ADC",
+          "unit": "bit"
+        }
+      ],
+      "example": "ADC 10 bit dengan $V_{ref} = 5\\,\\text{V}$ memiliki resolusi $\\Delta V = 5/2^{10} = 5/1024 \\approx 4.88\\,\\text{mV}$ per langkah."
+    }
+  },
+  {
+    "slug": "rumus-akurasi-kelas-alat-ukur",
+    "title": "Batas Kesalahan Alat Ukur Berkelas",
+    "category": "elektronika",
+    "summary": "Batas kesalahan alat ukur analog ditentukan oleh kelas ketelitian dan rentang skala penuh yang dipilih.",
+    "tags": [
+      "pengukuran",
+      "akurasi",
+      "alat-ukur"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\Delta x = \\frac{k}{100} \\times X_{fs}",
+      "description": "Kelas ketelitian alat ukur menyatakan kesalahan maksimum sebagai persentase dari skala penuh, bukan dari nilai yang ditunjukkan. Karena itu pemilihan rentang ukur yang tepat meningkatkan ketelitian pembacaan.",
+      "variables": [
+        {
+          "symbol": "Δx",
+          "meaning": "batas kesalahan pembacaan",
+          "unit": "sesuai besaran"
+        },
+        {
+          "symbol": "k",
+          "meaning": "kelas ketelitian alat ukur",
+          "unit": "persen"
+        },
+        {
+          "symbol": "X_{fs}",
+          "meaning": "nilai skala penuh rentang terpilih",
+          "unit": "sesuai besaran"
+        }
+      ],
+      "example": "Amperemeter kelas $1.0$ dengan skala penuh $10\\,\\text{A}$ memiliki batas kesalahan $\\Delta x = (1.0/100) \\times 10 = 0.1\\,\\text{A}$."
+    }
+  }
+]

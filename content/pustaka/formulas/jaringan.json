@@ -1,0 +1,1726 @@
+[
+  {
+    "slug": "rumus-jumlah-alamat-cidr-ipv4",
+    "title": "Jumlah Alamat IPv4 dalam Blok CIDR",
+    "category": "jaringan",
+    "summary": "Menghitung total alamat IPv4 dalam satu blok CIDR berdasarkan panjang prefix jaringan.",
+    "tags": [
+      "jaringan",
+      "cidr",
+      "subnetting",
+      "ipv4"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "N = 2^{32-n}",
+      "description": "Total alamat IPv4 dalam satu blok CIDR berukuran n bit. Blok /n menyisakan 32 - n bit host sehingga total alamatnya adalah 2 pangkat (32 - n).",
+      "variables": [
+        {
+          "symbol": "N",
+          "meaning": "jumlah total alamat IPv4 dalam blok",
+          "unit": "alamat"
+        },
+        {
+          "symbol": "n",
+          "meaning": "panjang prefix CIDR (0 sampai 32)",
+          "unit": "bit"
+        }
+      ],
+      "example": "Prefix $/26$ memiliki $n = 26$, sehingga $N = 2^{32-26} = 2^6 = 64$ alamat IPv4."
+    }
+  },
+  {
+    "slug": "rumus-jumlah-host-usable-ipv4",
+    "title": "Jumlah Host Usable IPv4 per Subnet",
+    "category": "jaringan",
+    "summary": "Menghitung banyak alamat host yang dapat dipakai per subnet IPv4 setelah dikurangi alamat network dan broadcast.",
+    "tags": [
+      "jaringan",
+      "subnetting",
+      "ipv4",
+      "host"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "H = 2^{32-n} - 2",
+      "description": "Jumlah host yang dapat dipakai pada subnet IPv4 berprefix n. Dua alamat dikurangi untuk alamat network dan broadcast; prefix /31 dan /32 merupakan pengecualian khusus.",
+      "variables": [
+        {
+          "symbol": "H",
+          "meaning": "jumlah host usable per subnet",
+          "unit": "host"
+        },
+        {
+          "symbol": "n",
+          "meaning": "panjang prefix subnet",
+          "unit": "bit"
+        }
+      ],
+      "example": "Subnet $192.168.10.0/26$ memiliki $H = 2^{32-26} - 2 = 64 - 2 = 62$ host usable."
+    }
+  },
+  {
+    "slug": "rumus-jumlah-subnet-dari-prefix",
+    "title": "Jumlah Subnet Hasil Pemecahan Prefix",
+    "category": "jaringan",
+    "summary": "Menghitung banyak subnet baru yang terbentuk ketika satu blok prefix dipecah menjadi prefix yang lebih panjang.",
+    "tags": [
+      "jaringan",
+      "subnetting",
+      "cidr"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "S = 2^{n_2 - n_1}",
+      "description": "Banyak subnet seragam berprefix n2 yang dihasilkan dari satu blok berprefix n1, dengan n2 lebih besar dari n1. Setiap penambahan satu bit prefix menggandakan jumlah subnet.",
+      "variables": [
+        {
+          "symbol": "S",
+          "meaning": "jumlah subnet yang terbentuk",
+          "unit": "subnet"
+        },
+        {
+          "symbol": "n_1",
+          "meaning": "panjang prefix blok awal",
+          "unit": "bit"
+        },
+        {
+          "symbol": "n_2",
+          "meaning": "panjang prefix subnet baru",
+          "unit": "bit"
+        }
+      ],
+      "example": "Satu blok $/24$ dipecah menjadi subnet $/27$: $S = 2^{27-24} = 2^3 = 8$ subnet."
+    }
+  },
+  {
+    "slug": "rumus-netmask-dari-prefix",
+    "title": "Netmask IPv4 dari Panjang Prefix",
+    "category": "jaringan",
+    "summary": "Mengubah panjang prefix CIDR menjadi nilai bilangan bulat 32-bit netmask IPv4.",
+    "tags": [
+      "jaringan",
+      "netmask",
+      "cidr",
+      "ipv4"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "M = 2^{32} - 2^{32-n}",
+      "description": "Nilai bilangan bulat netmask untuk prefix n. n bit pertama bernilai 1 dan sisanya 0, yang dalam bilangan biner sama dengan 2^32 dikurangi 2^(32-n).",
+      "variables": [
+        {
+          "symbol": "M",
+          "meaning": "nilai netmask sebagai bilangan bulat 32-bit",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "panjang prefix CIDR",
+          "unit": "bit"
+        }
+      ],
+      "example": "Untuk $n = 26$, $M = 2^{32} - 2^{6} = 4294967232$, yang dalam notasi desimal bertitik adalah $255.255.255.192$."
+    }
+  },
+  {
+    "slug": "rumus-alamat-network-operasi-and",
+    "title": "Alamat Network dengan Operasi AND",
+    "category": "jaringan",
+    "summary": "Menentukan alamat network IPv4 dari alamat host dan netmask melalui operasi bitwise AND.",
+    "tags": [
+      "jaringan",
+      "subnetting",
+      "ipv4",
+      "bitwise"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "N = A \\,\\&\\, M",
+      "description": "Alamat network diperoleh dengan melakukan operasi AND bit demi bit antara alamat IPv4 dan netmask. Semua bit host yang tidak termasuk prefix akan menjadi nol.",
+      "variables": [
+        {
+          "symbol": "N",
+          "meaning": "alamat network hasil operasi AND",
+          "unit": ""
+        },
+        {
+          "symbol": "A",
+          "meaning": "alamat IPv4 yang diperiksa",
+          "unit": ""
+        },
+        {
+          "symbol": "M",
+          "meaning": "netmask subnet",
+          "unit": ""
+        }
+      ],
+      "example": "Jika $A = 192.168.10.77$ dan $M = 255.255.255.192$ (prefix $/26$), maka $N = A \\,\\&\\, M = 192.168.10.64$."
+    }
+  },
+  {
+    "slug": "rumus-alamat-broadcast-ipv4",
+    "title": "Alamat Broadcast Subnet IPv4",
+    "category": "jaringan",
+    "summary": "Menghitung alamat broadcast IPv4 dari alamat network dan panjang prefix subnet.",
+    "tags": [
+      "jaringan",
+      "subnetting",
+      "broadcast",
+      "ipv4"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "B = N + 2^{32-n} - 1",
+      "description": "Alamat broadcast adalah alamat terakhir dalam blok subnet, yaitu alamat network ditambah ukuran blok dikurangi satu. Alamat ini dipakai untuk menjangkau semua host di subnet yang sama.",
+      "variables": [
+        {
+          "symbol": "B",
+          "meaning": "alamat broadcast subnet",
+          "unit": ""
+        },
+        {
+          "symbol": "N",
+          "meaning": "alamat network subnet",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "panjang prefix subnet",
+          "unit": "bit"
+        }
+      ],
+      "example": "Subnet $192.168.10.64/26$ memiliki $N = 192.168.10.64$, maka $B = 192.168.10.64 + 2^{6} - 1 = 192.168.10.127$."
+    }
+  },
+  {
+    "slug": "rumus-wildcard-mask-ipv4",
+    "title": "Wildcard Mask IPv4",
+    "category": "jaringan",
+    "summary": "Menghitung wildcard mask dari panjang prefix CIDR, sering dipakai pada access control list dan protokol routing.",
+    "tags": [
+      "jaringan",
+      "wildcard-mask",
+      "cidr",
+      "acl"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "W = 2^{32-n} - 1",
+      "description": "Wildcard mask adalah komplemen bitwise dari netmask. Semua bit host bernilai 1 dan bit jaringan bernilai 0, sehingga nilainya 2 pangkat (32 - n) dikurangi 1.",
+      "variables": [
+        {
+          "symbol": "W",
+          "meaning": "nilai wildcard mask 32-bit",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "panjang prefix CIDR",
+          "unit": "bit"
+        }
+      ],
+      "example": "Untuk prefix $/26$, $W = 2^{32-26} - 1 = 63$, yang ditulis sebagai wildcard mask $0.0.0.63$."
+    }
+  },
+  {
+    "slug": "rumus-alamat-network-berikutnya",
+    "title": "Alamat Network Blok Berikutnya",
+    "category": "jaringan",
+    "summary": "Menghitung alamat awal blok subnet berikutnya yang berukuran sama dalam ruang alamat IPv4.",
+    "tags": [
+      "jaringan",
+      "subnetting",
+      "cidr",
+      "ipv4"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "N_{k+1} = N_k + 2^{32-n}",
+      "description": "Alamat network blok berikutnya diperoleh dengan menambahkan ukuran blok, yaitu 2 pangkat (32 - n), ke alamat network blok sekarang. Langkah ini membantu merencanakan pembagian subnet secara berurutan.",
+      "variables": [
+        {
+          "symbol": "N_{k+1}",
+          "meaning": "alamat network blok berikutnya",
+          "unit": ""
+        },
+        {
+          "symbol": "N_k",
+          "meaning": "alamat network blok sekarang",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "panjang prefix blok",
+          "unit": "bit"
+        }
+      ],
+      "example": "Blok $192.168.10.64/26$ berukuran $64$ alamat, sehingga blok berikutnya dimulai di $N_{k+1} = 192.168.10.64 + 64 = 192.168.10.128$."
+    }
+  },
+  {
+    "slug": "rumus-prefix-vlsm-kebutuhan-host",
+    "title": "Prefix VLSM dari Kebutuhan Host",
+    "category": "jaringan",
+    "summary": "Menentukan panjang prefix terkecil yang masih cukup untuk memenuhi kebutuhan host pada perancangan VLSM.",
+    "tags": [
+      "jaringan",
+      "vlsm",
+      "subnetting",
+      "cidr"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n = 32 - \\lceil \\log_2(H+2) \\rceil",
+      "description": "Prefix yang dipilih adalah prefix terpanjang yang jumlah alamat usable-nya masih mencukupi H host. Dua alamat tambahan dialokasikan untuk alamat network dan broadcast.",
+      "variables": [
+        {
+          "symbol": "n",
+          "meaning": "panjang prefix subnet yang dipilih",
+          "unit": "bit"
+        },
+        {
+          "symbol": "H",
+          "meaning": "jumlah host yang dibutuhkan",
+          "unit": "host"
+        }
+      ],
+      "example": "Kebutuhan $H = 50$ host: $H + 2 = 52$, $\\lceil \\log_2 52 \\rceil = 6$, sehingga $n = 32 - 6 = 26$ atau prefix $/26$ dengan 62 host usable."
+    }
+  },
+  {
+    "slug": "rumus-agregasi-prefix-rute",
+    "title": "Prefix Agregasi Rute (Route Summarization)",
+    "category": "jaringan",
+    "summary": "Menghitung panjang prefix ringkasan dari sejumlah blok subnet berurutan yang ukurannya sama.",
+    "tags": [
+      "jaringan",
+      "routing",
+      "supernetting",
+      "cidr"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n_{agg} = n - \\log_2(k)",
+      "description": "Sebanyak k blok berurutan berukuran sama dan sejajar dapat digabung menjadi satu rute ringkasan. Panjang prefix ringkasan berkurang sebesar log2(k) dari panjang prefix asal.",
+      "variables": [
+        {
+          "symbol": "n_{agg}",
+          "meaning": "panjang prefix rute agregat",
+          "unit": "bit"
+        },
+        {
+          "symbol": "n",
+          "meaning": "panjang prefix tiap blok asal",
+          "unit": "bit"
+        },
+        {
+          "symbol": "k",
+          "meaning": "jumlah blok berurutan yang digabung (pangkat dua)",
+          "unit": "blok"
+        }
+      ],
+      "example": "Empat blok berurutan $/24$ ($k = 4$) dapat diringkas menjadi satu rute dengan $n_{agg} = 24 - \\log_2(4) = 24 - 2 = 22$, yaitu prefix $/22$."
+    }
+  },
+  {
+    "slug": "rumus-jumlah-id-vlan-tersedia",
+    "title": "Jumlah ID VLAN yang Dapat Dipakai",
+    "category": "jaringan",
+    "summary": "Menghitung banyak ID VLAN yang tersedia untuk konfigurasi jaringan dari ruang ID VLAN 12 bit.",
+    "tags": [
+      "jaringan",
+      "vlan",
+      "lapisan-2",
+      "switching"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V = 2^{12} - 2 = 4094",
+      "description": "Ruang ID VLAN pada frame Ethernet bertanda VLAN selebar 12 bit menyediakan 4096 nilai. ID 0 dan ID 4095 dicadangkan, sehingga ID yang dapat dipakai pengguna adalah 1 sampai 4094.",
+      "variables": [
+        {
+          "symbol": "V",
+          "meaning": "jumlah ID VLAN yang dapat dipakai",
+          "unit": "ID"
+        }
+      ],
+      "example": "Dengan 12 bit tersedia $2^{12} = 4096$ nilai, maka $V = 2^{12} - 2 = 4094$ ID VLAN yang dapat digunakan."
+    }
+  },
+  {
+    "slug": "rumus-jumlah-alamat-ipv6-prefix",
+    "title": "Jumlah Alamat IPv6 dalam Prefix",
+    "category": "jaringan",
+    "summary": "Menghitung total alamat IPv6 yang dicakup oleh sebuah prefix dari panjang prefixnya.",
+    "tags": [
+      "jaringan",
+      "ipv6",
+      "subnetting",
+      "cidr"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "N = 2^{128-n}",
+      "description": "Alamat IPv6 panjangnya 128 bit, sehingga prefix /n menyisakan 128 - n bit untuk pengalamatan host maupun subnet. Total alamat dalam prefix tersebut adalah 2 pangkat (128 - n).",
+      "variables": [
+        {
+          "symbol": "N",
+          "meaning": "jumlah alamat IPv6 dalam prefix",
+          "unit": "alamat"
+        },
+        {
+          "symbol": "n",
+          "meaning": "panjang prefix IPv6",
+          "unit": "bit"
+        }
+      ],
+      "example": "Prefix $/64$ memiliki $N = 2^{128-64} = 2^{64} = 18.446.744.073.709.551.616 \\approx 1{,}8447 \\times 10^{19}$ alamat."
+    }
+  },
+  {
+    "slug": "rumus-throughput-transfer-data",
+    "title": "Throughput Transfer Data",
+    "category": "jaringan",
+    "summary": "Menghitung laju perpindahan data efektif dari jumlah data yang dipindahkan dibagi waktu transfer.",
+    "tags": [
+      "jaringan",
+      "throughput",
+      "kinerja",
+      "transfer"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T = \\frac{D}{t}",
+      "description": "Throughput menyatakan jumlah data yang berhasil dipindahkan per satuan waktu. Nilainya dapat lebih rendah daripada kapasitas tautan karena adanya header, pengulangan transmisi, dan jeda pengiriman.",
+      "variables": [
+        {
+          "symbol": "T",
+          "meaning": "throughput rata-rata",
+          "unit": "MB/s"
+        },
+        {
+          "symbol": "D",
+          "meaning": "jumlah data yang dipindahkan",
+          "unit": "MB"
+        },
+        {
+          "symbol": "t",
+          "meaning": "waktu transfer",
+          "unit": "s"
+        }
+      ],
+      "example": "Mengirim $D = 600$ MB dalam $t = 48$ s menghasilkan $T = 600 / 48 = 12{,}5$ MB/s atau setara $100$ Mbit/s."
+    }
+  },
+  {
+    "slug": "rumus-bandwidth-delay-product",
+    "title": "Bandwidth-Delay Product (BDP)",
+    "category": "jaringan",
+    "summary": "Menghitung jumlah bit yang dapat berada di dalam jalur transmisi pada saat yang sama.",
+    "tags": [
+      "jaringan",
+      "bdp",
+      "tcp",
+      "kinerja"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathrm{BDP} = C \\cdot \\mathrm{RTT}",
+      "description": "BDP adalah kapasitas tautan dikali waktu bolak-balik, yang menunjukkan banyak bit yang dapat terkirim sebelum penerima mengirim pengakuan. Nilai ini menjadi acuan ukuran jendela TCP agar tautan terpakai penuh.",
+      "variables": [
+        {
+          "symbol": "\\mathrm{BDP}",
+          "meaning": "bandwidth-delay product",
+          "unit": "bit"
+        },
+        {
+          "symbol": "C",
+          "meaning": "kapasitas atau laju tautan",
+          "unit": "bit/s"
+        },
+        {
+          "symbol": "\\mathrm{RTT}",
+          "meaning": "waktu bolak-balik (pergi dan kembali)",
+          "unit": "s"
+        }
+      ],
+      "example": "Tautan $C = 100$ Mbit/s dengan $\\mathrm{RTT} = 40$ ms memiliki $\\mathrm{BDP} = 100 \\times 10^6 \\times 0{,}04 = 4 \\times 10^6$ bit $= 4$ Mbit $= 500$ kB."
+    }
+  },
+  {
+    "slug": "rumus-throughput-maksimum-jendela-tcp",
+    "title": "Throughput Maksimum dari Jendela TCP",
+    "category": "jaringan",
+    "summary": "Menghitung batas atas throughput satu koneksi TCP yang dibatasi ukuran jendela dan waktu bolak-balik.",
+    "tags": [
+      "jaringan",
+      "tcp",
+      "jendela-kongesti",
+      "throughput"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T_{\\max} = \\frac{W}{\\mathrm{RTT}}",
+      "description": "Jika pengirim hanya boleh memiliki W bit data yang belum diakui dalam satu waktu, throughput maksimum yang dapat dicapai adalah W dibagi waktu bolak-balik. Rumus ini mengabaikan overhead header dan penundaan pemrosesan.",
+      "variables": [
+        {
+          "symbol": "T_{\\max}",
+          "meaning": "throughput maksimum koneksi",
+          "unit": "bit/s"
+        },
+        {
+          "symbol": "W",
+          "meaning": "ukuran jendela TCP efektif",
+          "unit": "bit"
+        },
+        {
+          "symbol": "\\mathrm{RTT}",
+          "meaning": "waktu bolak-balik koneksi",
+          "unit": "s"
+        }
+      ],
+      "example": "Jendela $W = 65.536$ byte $= 524.288$ bit dengan $\\mathrm{RTT} = 80$ ms memberi $T_{\\max} = 524.288 / 0{,}08 = 6.553.600$ bit/s $\\approx 6{,}55$ Mbit/s."
+    }
+  },
+  {
+    "slug": "rumus-utilisasi-jendela-tcp",
+    "title": "Utilisasi Jendela TCP terhadap BDP",
+    "category": "jaringan",
+    "summary": "Menghitung proporsi kapasitas jalur yang terpakai berdasarkan perbandingan jendela TCP dan bandwidth-delay product.",
+    "tags": [
+      "jaringan",
+      "tcp",
+      "bdp",
+      "utilisasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "U = \\min\\left(1, \\frac{W}{C \\cdot \\mathrm{RTT}}\\right)",
+      "description": "Utilisasi sama dengan ukuran jendela dibagi bandwidth-delay product. Jika jendela minimal sebesar BDP, jalur dapat terisi penuh sehingga utilisasi dibatasi paling tinggi 1 atau 100 persen.",
+      "variables": [
+        {
+          "symbol": "U",
+          "meaning": "fraksi utilisasi jalur (0 sampai 1)",
+          "unit": ""
+        },
+        {
+          "symbol": "W",
+          "meaning": "ukuran jendela TCP",
+          "unit": "bit"
+        },
+        {
+          "symbol": "C",
+          "meaning": "kapasitas jalur",
+          "unit": "bit/s"
+        },
+        {
+          "symbol": "\\mathrm{RTT}",
+          "meaning": "waktu bolak-balik",
+          "unit": "s"
+        }
+      ],
+      "example": "Untuk $C = 100$ Mbit/s, $\\mathrm{RTT} = 50$ ms, dan $W = 500$ kB $= 4.000.000$ bit, $U = \\min(1, 4.000.000 / 5.000.000) = 0{,}8$ atau $80\\%$."
+    }
+  },
+  {
+    "slug": "rumus-hukum-little-antrean-jaringan",
+    "title": "Hukum Little untuk Antrean Jaringan",
+    "category": "jaringan",
+    "summary": "Menghubungkan jumlah rata-rata paket dalam sistem antrean dengan laju kedatangan dan waktu rata-rata berada di sistem.",
+    "tags": [
+      "jaringan",
+      "antrean",
+      "little-law",
+      "kinerja"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "L = \\lambda W",
+      "description": "Hukum Little menyatakan bahwa jumlah rata-rata item dalam sistem antrean stabil (L) sama dengan laju kedatangan rata-rata (lambda) dikali waktu rata-rata item berada di sistem (W). Berlaku umum untuk berbagai disiplin antrean selama kondisi tunak.",
+      "variables": [
+        {
+          "symbol": "L",
+          "meaning": "jumlah rata-rata item di dalam sistem",
+          "unit": "item"
+        },
+        {
+          "symbol": "\\lambda",
+          "meaning": "laju kedatangan rata-rata",
+          "unit": "item/s"
+        },
+        {
+          "symbol": "W",
+          "meaning": "waktu rata-rata item berada di dalam sistem",
+          "unit": "s"
+        }
+      ],
+      "example": "Jika router menerima rata-rata $\\lambda = 20$ paket/s dan setiap paket rata-rata berada di router selama $W = 0{,}05$ s, maka $L = 20 \\times 0{,}05 = 1$ paket berada di sistem."
+    }
+  },
+  {
+    "slug": "rumus-delay-total-paket",
+    "title": "Total Delay Paket dalam Jaringan",
+    "category": "jaringan",
+    "summary": "Menjumlahkan empat komponen penundaan yang dialami paket saat melewati satu simpul jaringan.",
+    "tags": [
+      "jaringan",
+      "delay",
+      "kinerja",
+      "paket"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "d = d_{\\mathrm{proc}} + d_{\\mathrm{queue}} + d_{\\mathrm{trans}} + d_{\\mathrm{prop}}",
+      "description": "Total delay satu paket adalah jumlah delay pemrosesan simpul, delay antrean, delay transmisi, dan delay propagasi. Analisis jaringan biasanya membedakan komponen yang tetap dan yang berubah mengikuti beban.",
+      "variables": [
+        {
+          "symbol": "d",
+          "meaning": "total delay paket",
+          "unit": "ms"
+        },
+        {
+          "symbol": "d_{\\mathrm{proc}}",
+          "meaning": "delay pemrosesan di simpul",
+          "unit": "ms"
+        },
+        {
+          "symbol": "d_{\\mathrm{queue}}",
+          "meaning": "delay menunggu di antrean",
+          "unit": "ms"
+        },
+        {
+          "symbol": "d_{\\mathrm{trans}}",
+          "meaning": "delay transmisi bit ke tautan",
+          "unit": "ms"
+        },
+        {
+          "symbol": "d_{\\mathrm{prop}}",
+          "meaning": "delay propagasi sinyal",
+          "unit": "ms"
+        }
+      ],
+      "example": "Jika $d_{\\mathrm{proc}} = 0{,}2$ ms, $d_{\\mathrm{queue}} = 1{,}5$ ms, $d_{\\mathrm{trans}} = 0{,}8$ ms, dan $d_{\\mathrm{prop}} = 2{,}5$ ms, maka $d = 0{,}2 + 1{,}5 + 0{,}8 + 2{,}5 = 5$ ms."
+    }
+  },
+  {
+    "slug": "rumus-delay-transmisi-paket",
+    "title": "Delay Transmisi (Serialization Delay)",
+    "category": "jaringan",
+    "summary": "Menghitung waktu yang diperlukan untuk mendorong seluruh bit paket ke dalam jalur transmisi.",
+    "tags": [
+      "jaringan",
+      "delay",
+      "transmisi",
+      "kinerja"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "d_{\\mathrm{trans}} = \\frac{L}{R}",
+      "description": "Delay transmisi sama dengan panjang paket dalam bit dibagi laju bit tautan. Nilai ini bergantung pada ukuran paket dan kecepatan tautan, bukan pada jarak geografis.",
+      "variables": [
+        {
+          "symbol": "d_{\\mathrm{trans}}",
+          "meaning": "delay transmisi paket",
+          "unit": "s"
+        },
+        {
+          "symbol": "L",
+          "meaning": "panjang paket dalam bit",
+          "unit": "bit"
+        },
+        {
+          "symbol": "R",
+          "meaning": "laju transmisi tautan",
+          "unit": "bit/s"
+        }
+      ],
+      "example": "Paket $1500$ byte $= 12.000$ bit pada tautan $R = 100$ Mbit/s memerlukan $d_{\\mathrm{trans}} = 12.000 / 10^8 = 120$ mikrosekon atau $0{,}12$ ms."
+    }
+  },
+  {
+    "slug": "rumus-delay-propagasi-sinyal",
+    "title": "Delay Propagasi Sinyal",
+    "category": "jaringan",
+    "summary": "Menghitung waktu tempuh sinyal dari pengirim ke penerima sepanjang media transmisi.",
+    "tags": [
+      "jaringan",
+      "delay",
+      "propagasi",
+      "media"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "d_{\\mathrm{prop}} = \\frac{d}{v}",
+      "description": "Delay propagasi adalah jarak tempuh dibagi kecepatan rambat sinyal pada media. Pada kabel tembaga atau serat optik kecepatannya sekitar dua pertiga kecepatan cahaya di ruang hampa.",
+      "variables": [
+        {
+          "symbol": "d_{\\mathrm{prop}}",
+          "meaning": "delay propagasi",
+          "unit": "s"
+        },
+        {
+          "symbol": "d",
+          "meaning": "jarak tempuh sinyal",
+          "unit": "m"
+        },
+        {
+          "symbol": "v",
+          "meaning": "kecepatan rambat sinyal pada media",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Sinyal menempuh $d = 200$ km $= 200.000$ m pada serat dengan $v = 2 \\times 10^8$ m/s, sehingga $d_{\\mathrm{prop}} = 200.000 / (2 \\times 10^8) = 1$ ms."
+    }
+  },
+  {
+    "slug": "rumus-laju-paket-maksimum",
+    "title": "Laju Paket Maksimum Tautan",
+    "category": "jaringan",
+    "summary": "Menghitung banyak paket terkecil berukuran tetap yang dapat dikirim per detik pada kapasitas tautan tertentu.",
+    "tags": [
+      "jaringan",
+      "pps",
+      "throughput",
+      "kinerja"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P_{\\mathrm{pps}} = \\frac{R}{8L}",
+      "description": "Laju paket maksimum diperoleh dengan membagi kapasitas tautan dalam bit per detik dengan ukuran paket dalam bit. Faktor 8 mengubah ukuran paket dari byte ke bit dan hasilnya dinyatakan dalam paket per detik.",
+      "variables": [
+        {
+          "symbol": "P_{\\mathrm{pps}}",
+          "meaning": "laju paket maksimum",
+          "unit": "paket/s"
+        },
+        {
+          "symbol": "R",
+          "meaning": "kapasitas tautan",
+          "unit": "bit/s"
+        },
+        {
+          "symbol": "L",
+          "meaning": "ukuran paket",
+          "unit": "byte"
+        }
+      ],
+      "example": "Tautan $R = 100$ Mbit/s yang mengirim paket berukuran $L = 1250$ byte $= 10.000$ bit mampu melaju $P_{\\mathrm{pps}} = 10^8 / 10.000 = 10.000$ paket/s."
+    }
+  },
+  {
+    "slug": "rumus-kapasitas-shannon-hartley",
+    "title": "Kapasitas Kanal Shannon-Hartley",
+    "category": "jaringan",
+    "summary": "Menghitung batas atas laju data bebas galat pada kanal bermodulasi dengan bandwidth dan rasio sinyal terhadap derau tertentu.",
+    "tags": [
+      "jaringan",
+      "shannon",
+      "kapasitas",
+      "teori-informasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "C = B \\log_2\\left(1 + \\mathrm{SNR}\\right)",
+      "description": "Kapasitas kanal menurut Shannon-Hartley adalah bandwidth B dikali logaritma basis dua dari (1 + SNR). SNR di sini adalah rasio daya linear, bukan dalam desibel; bila diketahui dalam dB, ubah dulu ke bentuk linear.",
+      "variables": [
+        {
+          "symbol": "C",
+          "meaning": "kapasitas kanal maksimum",
+          "unit": "bit/s"
+        },
+        {
+          "symbol": "B",
+          "meaning": "bandwidth kanal",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "\\mathrm{SNR}",
+          "meaning": "rasio daya sinyal terhadap derau (linear)",
+          "unit": ""
+        }
+      ],
+      "example": "Kanal $B = 1$ MHz dengan $\\mathrm{SNR} = 15$ (linear) memiliki $C = 10^6 \\times \\log_2(16) = 10^6 \\times 4 = 4$ Mbit/s."
+    }
+  },
+  {
+    "slug": "rumus-laju-nyquist-kedalaman-bit",
+    "title": "Laju Data Nyquist untuk Kanal Tanpa Derau",
+    "category": "jaringan",
+    "summary": "Menghitung laju bit maksimum pada kanal berbandwidth B tanpa derau dengan M level sinyal per simbol.",
+    "tags": [
+      "jaringan",
+      "nyquist",
+      "modulasi",
+      "teori-informasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "C = 2B \\log_2(M)",
+      "description": "Untuk kanal derau rendah berbandwidth B, laju simbol maksimum adalah 2B simbol per detik. Jika setiap simbol membawa log2(M) bit melalui M level sinyal, laju data maksimum menjadi 2B log2(M).",
+      "variables": [
+        {
+          "symbol": "C",
+          "meaning": "laju data maksimum",
+          "unit": "bit/s"
+        },
+        {
+          "symbol": "B",
+          "meaning": "bandwidth kanal",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "M",
+          "meaning": "jumlah level atau simbol tegangan",
+          "unit": "level"
+        }
+      ],
+      "example": "Kanal teoretis $B = 2$ kHz dengan $M = 8$ level sinyal menghasilkan $C = 2 \\times 2000 \\times \\log_2(8) = 4000 \\times 3 = 12.000$ bit/s."
+    }
+  },
+  {
+    "slug": "rumus-laju-simbol-faktor-rolloff",
+    "title": "Laju Simbol dengan Faktor Roll-off",
+    "category": "jaringan",
+    "summary": "Menghitung laju simbol pada sistem pita dasar termodulasi pulsa yang memakai filter raised-cosine dengan faktor roll-off tertentu.",
+    "tags": [
+      "jaringan",
+      "simbol",
+      "modulasi",
+      "bandwidth"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "R_s = \\frac{2B}{1 + \\alpha}",
+      "description": "Untuk sistem pita dasar dengan filter raised-cosine, bandwidth B yang ditempati adalah (1 + alpha) dikali laju simbol dibagi dua. Faktor roll-off alpha antara 0 dan 1 menukar efisiensi bandwidth dengan kemudahan implementasi filter.",
+      "variables": [
+        {
+          "symbol": "R_s",
+          "meaning": "laju simbol atau baud",
+          "unit": "simbol/s"
+        },
+        {
+          "symbol": "B",
+          "meaning": "bandwidth yang tersedia",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "\\alpha",
+          "meaning": "faktor roll-off (0 sampai 1)",
+          "unit": ""
+        }
+      ],
+      "example": "Dengan $B = 1$ MHz dan $\\alpha = 0{,}25$, laju simbol adalah $R_s = 2 \\times 10^6 / 1{,}25 = 1{,}6 \\times 10^6$ simbol/s atau $1{,}6$ MBaud."
+    }
+  },
+  {
+    "slug": "rumus-snr-desibel-ke-linear",
+    "title": "Konversi SNR dari Desibel ke Linear",
+    "category": "jaringan",
+    "summary": "Mengubah rasio sinyal terhadap derau yang dinyatakan dalam desibel menjadi rasio daya linear untuk perhitungan kanal.",
+    "tags": [
+      "jaringan",
+      "snr",
+      "desibel",
+      "daya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathrm{SNR} = 10^{\\,\\mathrm{SNR}_{\\mathrm{dB}} / 10}",
+      "description": "Desibel untuk rasio daya didefinisikan sebagai 10 log10 dari rasio linear. Maka rasio linear SNR diperoleh dengan menaikkan 10 ke pangkat SNR dalam dB dibagi 10, dan nilai inilah yang dipakai pada rumus kapasitas Shannon.",
+      "variables": [
+        {
+          "symbol": "\\mathrm{SNR}",
+          "meaning": "rasio daya sinyal terhadap derau (linear)",
+          "unit": ""
+        },
+        {
+          "symbol": "\\mathrm{SNR}_{\\mathrm{dB}}",
+          "meaning": "rasio sinyal terhadap derau dalam desibel",
+          "unit": "dB"
+        }
+      ],
+      "example": "SNR $\\mathrm{SNR}_{\\mathrm{dB}} = 20$ dB setara dengan $\\mathrm{SNR} = 10^{20/10} = 10^2 = 100$ kali secara linear."
+    }
+  },
+  {
+    "slug": "rumus-konversi-dbm-ke-mw",
+    "title": "Konversi Daya dBm ke Milivat",
+    "category": "jaringan",
+    "summary": "Mengubah tingkat daya dalam dBm menjadi daya absolut dalam milivat untuk perhitungan anggaran tautan.",
+    "tags": [
+      "jaringan",
+      "dbm",
+      "daya",
+      "link-budget"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P_{\\mathrm{mW}} = 10^{\\,P_{\\mathrm{dBm}} / 10}",
+      "description": "dBm adalah daya relatif terhadap 1 milivat. Daya dalam milivat sama dengan 10 pangkat (nilai dBm dibagi 10); misalnya 0 dBm sama dengan 1 mW dan setiap kenaikan 10 dB berarti sepuluh kali lipat daya.",
+      "variables": [
+        {
+          "symbol": "P_{\\mathrm{mW}}",
+          "meaning": "daya dalam milivat",
+          "unit": "mW"
+        },
+        {
+          "symbol": "P_{\\mathrm{dBm}}",
+          "meaning": "tingkat daya dalam dBm",
+          "unit": "dBm"
+        }
+      ],
+      "example": "Sinyal $P_{\\mathrm{dBm}} = 30$ dBm setara dengan $P_{\\mathrm{mW}} = 10^{30/10} = 10^3 = 1000$ mW atau $1$ W."
+    }
+  },
+  {
+    "slug": "rumus-redaman-ruang-bebas-friis",
+    "title": "Redaman Ruang Bebas (Persamaan Friis)",
+    "category": "jaringan",
+    "summary": "Menghitung redaman jalur gelombang radio di ruang bebas sebagai perbandingan daya pancar terhadap daya terima.",
+    "tags": [
+      "jaringan",
+      "nirkabel",
+      "friis",
+      "redaman"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathrm{FSPL} = \\left(\\frac{4\\pi d f}{c}\\right)^2",
+      "description": "Free-space path loss adalah perbandingan daya yang hilang karena penyebaran gelombang di ruang bebas. Nilainya naik kuadratik terhadap jarak d dan frekuensi f, dengan c adalah kecepatan cahaya sekitar 3 x 10^8 m/s.",
+      "variables": [
+        {
+          "symbol": "\\mathrm{FSPL}",
+          "meaning": "faktor redaman ruang bebas (rasio daya)",
+          "unit": ""
+        },
+        {
+          "symbol": "d",
+          "meaning": "jarak antara pengirim dan penerima",
+          "unit": "m"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi gelombang",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "c",
+          "meaning": "kecepatan cahaya di ruang hampa",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Pada $d = 1000$ m dan $f = 2{,}4 \\times 10^9$ Hz, $\\mathrm{FSPL} = \\left(\\frac{4\\pi \\times 1000 \\times 2{,}4 \\times 10^9}{3 \\times 10^8}\\right)^2 \\approx (100.531)^2 \\approx 1{,}01 \\times 10^{10}$."
+    }
+  },
+  {
+    "slug": "rumus-fspl-desibel",
+    "title": "Redaman Ruang Bebas dalam Desibel",
+    "category": "jaringan",
+    "summary": "Menghitung redaman ruang bebas dalam desibel dari jarak dan frekuensi untuk perhitungan anggaran tautan radio.",
+    "tags": [
+      "jaringan",
+      "nirkabel",
+      "fspl",
+      "desibel"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathrm{FSPL}_{\\mathrm{dB}} = 20\\log_{10}\\left(\\frac{4\\pi d f}{c}\\right)",
+      "description": "Bentuk desibel dari redaman ruang bebas adalah 20 log10 dari (4 pi d f / c). Setiap penggandaan jarak atau frekuensi menambah redaman sekitar 6 dB, sehingga bentuk ini praktis untuk anggaran tautan.",
+      "variables": [
+        {
+          "symbol": "\\mathrm{FSPL}_{\\mathrm{dB}}",
+          "meaning": "redaman ruang bebas",
+          "unit": "dB"
+        },
+        {
+          "symbol": "d",
+          "meaning": "jarak pengirim ke penerima",
+          "unit": "m"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi gelombang",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "c",
+          "meaning": "kecepatan cahaya",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Untuk $d = 1000$ m dan $f = 2{,}4 \\times 10^9$ Hz, $\\mathrm{FSPL}_{\\mathrm{dB}} = 20\\log_{10}\\left(\\frac{4\\pi \\times 1000 \\times 2{,}4 \\times 10^9}{3 \\times 10^8}\\right) \\approx 100{,}05$ dB."
+    }
+  },
+  {
+    "slug": "rumus-eirp-daya-pancar-efektif",
+    "title": "EIRP (Daya Pancar Setara Isotropik)",
+    "category": "jaringan",
+    "summary": "Menghitung daya pancar efektif sebuah pemancar radio dengan memperhitungkan penguatan antena dan redaman kabel.",
+    "tags": [
+      "jaringan",
+      "nirkabel",
+      "eirp",
+      "antena"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathrm{EIRP} = P_{\\mathrm{tx}} + G_{\\mathrm{tx}} - L_{\\mathrm{c}}",
+      "description": "EIRP adalah daya yang dipancarkan antena relatif terhadap antena isotropik. Dalam satuan dBm, nilainya adalah daya keluaran pemancar ditambah penguatan antena pemancar dikurangi redaman kabel dan konektor.",
+      "variables": [
+        {
+          "symbol": "\\mathrm{EIRP}",
+          "meaning": "daya pancar setara isotropik",
+          "unit": "dBm"
+        },
+        {
+          "symbol": "P_{\\mathrm{tx}}",
+          "meaning": "daya keluaran pemancar",
+          "unit": "dBm"
+        },
+        {
+          "symbol": "G_{\\mathrm{tx}}",
+          "meaning": "penguatan antena pemancar",
+          "unit": "dBi"
+        },
+        {
+          "symbol": "L_{\\mathrm{c}}",
+          "meaning": "redaman kabel dan konektor",
+          "unit": "dB"
+        }
+      ],
+      "example": "Pemancar $P_{\\mathrm{tx}} = 20$ dBm dengan antena $G_{\\mathrm{tx}} = 12$ dBi dan kabel $L_{\\mathrm{c}} = 2$ dB memiliki $\\mathrm{EIRP} = 20 + 12 - 2 = 30$ dBm atau $1$ W."
+    }
+  },
+  {
+    "slug": "rumus-daya-terima-link-budget",
+    "title": "Daya Terima dalam Anggaran Tautan",
+    "category": "jaringan",
+    "summary": "Menghitung daya sinyal yang tiba di penerima dari daya pancar, penguatan kedua antena, dan total redaman jalur.",
+    "tags": [
+      "jaringan",
+      "nirkabel",
+      "link-budget",
+      "daya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P_{\\mathrm{rx}} = P_{\\mathrm{tx}} + G_{\\mathrm{tx}} + G_{\\mathrm{rx}} - L",
+      "description": "Dalam bentuk desibel, daya terima sama dengan daya pancar ditambah penguatan antena pengirim dan penerima, lalu dikurangi total redaman seperti redaman ruang bebas, kabel, dan obstacle.",
+      "variables": [
+        {
+          "symbol": "P_{\\mathrm{rx}}",
+          "meaning": "daya sinyal yang diterima",
+          "unit": "dBm"
+        },
+        {
+          "symbol": "P_{\\mathrm{tx}}",
+          "meaning": "daya pancar pemancar",
+          "unit": "dBm"
+        },
+        {
+          "symbol": "G_{\\mathrm{tx}}",
+          "meaning": "penguatan antena pengirim",
+          "unit": "dBi"
+        },
+        {
+          "symbol": "G_{\\mathrm{rx}}",
+          "meaning": "penguatan antena penerima",
+          "unit": "dBi"
+        },
+        {
+          "symbol": "L",
+          "meaning": "total redaman jalur",
+          "unit": "dB"
+        }
+      ],
+      "example": "Dengan $P_{\\mathrm{tx}} = 20$ dBm, $G_{\\mathrm{tx}} = 10$ dBi, $G_{\\mathrm{rx}} = 4$ dBi, dan $L = 110$ dB, daya terima adalah $P_{\\mathrm{rx}} = 20 + 10 + 4 - 110 = -76$ dBm."
+    }
+  },
+  {
+    "slug": "rumus-efisiensi-spektral",
+    "title": "Efisiensi Spektral Tautan",
+    "category": "jaringan",
+    "summary": "Menghitung banyak bit per detik yang dapat diangkut oleh setiap hertz bandwidth pada sebuah sistem komunikasi.",
+    "tags": [
+      "jaringan",
+      "spektrum",
+      "efisiensi",
+      "kapasitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\eta = \\frac{C}{B}",
+      "description": "Efisiensi spektral adalah laju data C dibagi bandwidth B yang ditempati. Nilai yang lebih tinggi menunjukkan sistem modulasi dan pengkodean yang lebih hemat spektrum, tetapi biasanya menuntut SNR lebih besar.",
+      "variables": [
+        {
+          "symbol": "\\eta",
+          "meaning": "efisiensi spektral",
+          "unit": "bit/s/Hz"
+        },
+        {
+          "symbol": "C",
+          "meaning": "laju data atau kapasitas",
+          "unit": "bit/s"
+        },
+        {
+          "symbol": "B",
+          "meaning": "bandwidth yang ditempati",
+          "unit": "Hz"
+        }
+      ],
+      "example": "Tautan $C = 1$ Gbit/s yang menempati bandwidth $B = 100$ MHz memiliki efisiensi spektral $\\eta = 10^9 / 10^8 = 10$ bit/s/Hz."
+    }
+  },
+  {
+    "slug": "rumus-beban-erlang-tawar",
+    "title": "Beban Erlang (Offered Load)",
+    "category": "jaringan",
+    "summary": "Menghitung intensitas trafik telepon atau sesi dalam satuan Erlang dari laju kedatangan dan durasi layanan rata-rata.",
+    "tags": [
+      "jaringan",
+      "teletrafik",
+      "erlang",
+      "antrean"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "A = \\lambda H",
+      "description": "Beban Erlang adalah hasil kali laju kedatangan panggilan lambda dan durasi panggilan rata-rata H. Satu Erlang berarti satu kanal terpakai penuh sepanjang waktu, sehingga nilai A juga menunjukkan jumlah kanal yang terpakai rata-rata.",
+      "variables": [
+        {
+          "symbol": "A",
+          "meaning": "intensitas trafik yang ditawarkan",
+          "unit": "Erlang"
+        },
+        {
+          "symbol": "\\lambda",
+          "meaning": "laju kedatangan panggilan",
+          "unit": "panggilan/satuan waktu"
+        },
+        {
+          "symbol": "H",
+          "meaning": "durasi layanan rata-rata",
+          "unit": "satuan waktu"
+        }
+      ],
+      "example": "Laju $\\lambda = 5$ panggilan per menit dengan durasi rata-rata $H = 2$ menit menghasilkan beban $A = 5 \\times 2 = 10$ Erlang."
+    }
+  },
+  {
+    "slug": "rumus-blocking-erlang-b",
+    "title": "Probabilitas Blocking Erlang B",
+    "category": "jaringan",
+    "summary": "Menghitung peluang sebuah panggilan ditolak karena semua kanal sibuk pada sistem kehilangan Erlang B.",
+    "tags": [
+      "jaringan",
+      "teletrafik",
+      "erlang-b",
+      "blocking"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "B = \\frac{A^N / N!}{\\sum_{k=0}^{N} A^k / k!}",
+      "description": "Rumus Erlang B memberi peluang blocking untuk trafik Poisson dengan N kanal dan beban tawar A Erlang tanpa antrean. Panggilan yang datang saat semua kanal sibuk langsung ditolak dan tidak memengaruhi state sistem.",
+      "variables": [
+        {
+          "symbol": "B",
+          "meaning": "probabilitas blocking panggilan",
+          "unit": ""
+        },
+        {
+          "symbol": "A",
+          "meaning": "beban trafik yang ditawarkan",
+          "unit": "Erlang"
+        },
+        {
+          "symbol": "N",
+          "meaning": "jumlah kanal atau server",
+          "unit": "kanal"
+        }
+      ],
+      "example": "Untuk $A = 3$ Erlang dan $N = 4$ kanal, $B = (3^4/4!) / (1 + 3 + 9/2 + 27/6 + 81/24) = 3{,}375 / 16{,}375 \\approx 0{,}2061$ atau sekitar $20{,}61\\%$."
+    }
+  },
+  {
+    "slug": "rumus-utilisasi-antrean-mm1",
+    "title": "Utilisasi Server pada Antrean M/M/1",
+    "category": "jaringan",
+    "summary": "Menghitung proporsi waktu server sibuk pada model antrean satu server dengan kedatangan dan layanan acak.",
+    "tags": [
+      "jaringan",
+      "antrean",
+      "mm1",
+      "utilisasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\rho = \\frac{\\lambda}{\\mu}",
+      "description": "Utilisasi rho pada antrean M/M/1 adalah laju kedatangan lambda dibagi laju layanan mu. Sistem stabil hanya jika lambda lebih kecil daripada mu sehingga rho bernilai antara 0 dan 1.",
+      "variables": [
+        {
+          "symbol": "\\rho",
+          "meaning": "fraksi waktu server sibuk (utilisasi)",
+          "unit": ""
+        },
+        {
+          "symbol": "\\lambda",
+          "meaning": "laju kedatangan pelanggan atau paket",
+          "unit": "per satuan waktu"
+        },
+        {
+          "symbol": "\\mu",
+          "meaning": "laju layanan server",
+          "unit": "per satuan waktu"
+        }
+      ],
+      "example": "Jika $\\lambda = 12$ pelanggan per jam dan $\\mu = 20$ pelanggan per jam, maka $\\rho = 12/20 = 0{,}6$ atau server sibuk $60\\%$ waktu."
+    }
+  },
+  {
+    "slug": "rumus-waktu-tunggu-antrean-mm1",
+    "title": "Waktu Tunggu dalam Antrean M/M/1",
+    "category": "jaringan",
+    "summary": "Menghitung waktu rata-rata sebuah paket menunggu di antrean sebelum mulai dilayani pada sistem M/M/1.",
+    "tags": [
+      "jaringan",
+      "antrean",
+      "mm1",
+      "waiting-time"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "W_q = \\frac{\\lambda}{\\mu(\\mu - \\lambda)} = \\frac{\\rho}{\\mu(1 - \\rho)}",
+      "description": "Waktu tunggu rata-rata dalam antrean M/M/1 adalah rho dibagi mu dikali (1 - rho). Rumus ini berlaku untuk sistem stabil dengan laju kedatangan lambda lebih kecil daripada laju layanan mu dan tidak termasuk waktu pelayanan.",
+      "variables": [
+        {
+          "symbol": "W_q",
+          "meaning": "waktu tunggu rata-rata di antrean",
+          "unit": "waktu"
+        },
+        {
+          "symbol": "\\lambda",
+          "meaning": "laju kedatangan",
+          "unit": "per satuan waktu"
+        },
+        {
+          "symbol": "\\mu",
+          "meaning": "laju layanan server",
+          "unit": "per satuan waktu"
+        },
+        {
+          "symbol": "\\rho",
+          "meaning": "utilisasi server, rho = lambda / mu",
+          "unit": ""
+        }
+      ],
+      "example": "Dengan $\\lambda = 12$ dan $\\mu = 20$ per jam, $\\rho = 0{,}6$ dan $W_q = 0{,}6 / (20 \\times 0{,}4) = 0{,}075$ jam atau $4{,}5$ menit."
+    }
+  },
+  {
+    "slug": "rumus-waktu-sistem-mm1",
+    "title": "Waktu Total dalam Sistem M/M/1",
+    "category": "jaringan",
+    "summary": "Menghitung waktu rata-rata sebuah paket berada di sistem antrean M/M/1, termasuk waktu tunggu dan waktu layanan.",
+    "tags": [
+      "jaringan",
+      "antrean",
+      "mm1",
+      "sojourn-time"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "W = \\frac{1}{\\mu - \\lambda}",
+      "description": "Waktu total dalam sistem adalah kebalikan dari selisih laju layanan dan laju kedatangan. Nilainya sama dengan waktu tunggu di antrean ditambah waktu layanan rata-rata 1/mu.",
+      "variables": [
+        {
+          "symbol": "W",
+          "meaning": "waktu total rata-rata di dalam sistem",
+          "unit": "waktu"
+        },
+        {
+          "symbol": "\\lambda",
+          "meaning": "laju kedatangan",
+          "unit": "per satuan waktu"
+        },
+        {
+          "symbol": "\\mu",
+          "meaning": "laju layanan server",
+          "unit": "per satuan waktu"
+        }
+      ],
+      "example": "Untuk $\\lambda = 12$ dan $\\mu = 20$ per jam, $W = 1 / (20 - 12) = 0{,}125$ jam atau $7{,}5$ menit di dalam sistem."
+    }
+  },
+  {
+    "slug": "rumus-jumlah-item-sistem-mm1",
+    "title": "Jumlah Rata-rata Item dalam Sistem M/M/1",
+    "category": "jaringan",
+    "summary": "Menghitung jumlah rata-rata paket yang berada di antrean dan sedang dilayani pada sistem M/M/1.",
+    "tags": [
+      "jaringan",
+      "antrean",
+      "mm1",
+      "little-law"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "L = \\frac{\\rho}{1 - \\rho}",
+      "description": "Jumlah rata-rata item dalam sistem M/M/1 adalah utilisasi dibagi (1 - utilisasi). Nilai ini konsisten dengan hukum Little, yaitu L sama dengan lambda dikali waktu total dalam sistem W.",
+      "variables": [
+        {
+          "symbol": "L",
+          "meaning": "jumlah rata-rata item di dalam sistem",
+          "unit": "item"
+        },
+        {
+          "symbol": "\\rho",
+          "meaning": "utilisasi server, rho = lambda / mu",
+          "unit": ""
+        }
+      ],
+      "example": "Dengan $\\rho = 0{,}6$, $L = 0{,}6 / (1 - 0{,}6) = 1{,}5$ pelanggan rata-rata berada di dalam sistem."
+    }
+  },
+  {
+    "slug": "rumus-waktu-tunggu-md1",
+    "title": "Waktu Tunggu Antrean M/D/1",
+    "category": "jaringan",
+    "summary": "Menghitung waktu tunggu rata-rata di antrean untuk kedatangan acak dan waktu layanan yang tetap atau deterministik.",
+    "tags": [
+      "jaringan",
+      "antrean",
+      "md1",
+      "waiting-time"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "W_q = \\frac{\\rho}{2\\mu(1 - \\rho)}",
+      "description": "Pada antrean M/D/1, waktu layanan tetap sehingga variasi waktu layanan nol. Akibatnya waktu tunggu rata-rata menjadi setengah dari waktu tunggu antrean M/M/1 dengan utilisasi yang sama.",
+      "variables": [
+        {
+          "symbol": "W_q",
+          "meaning": "waktu tunggu rata-rata di antrean",
+          "unit": "waktu"
+        },
+        {
+          "symbol": "\\rho",
+          "meaning": "utilisasi server",
+          "unit": ""
+        },
+        {
+          "symbol": "\\mu",
+          "meaning": "laju layanan server",
+          "unit": "per satuan waktu"
+        }
+      ],
+      "example": "Dengan $\\rho = 0{,}6$ dan $\\mu = 20$ per jam, $W_q = 0{,}6 / (2 \\times 20 \\times 0{,}4) = 0{,}0375$ jam atau $2{,}25$ menit."
+    }
+  },
+  {
+    "slug": "rumus-mtu-payload-fragmentasi-ipv4",
+    "title": "Payload Maksimum Fragmen IPv4",
+    "category": "jaringan",
+    "summary": "Menghitung ukuran data terbesar yang masih kelipatan delapan byte dan muat dalam satu fragmen IPv4.",
+    "tags": [
+      "jaringan",
+      "mtu",
+      "fragmentasi",
+      "ipv4"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P_{\\max} = 8 \\left\\lfloor \\frac{\\mathrm{MTU} - 20}{8} \\right\\rfloor",
+      "description": "Offset fragmen IPv4 dihitung dalam satuan delapan byte, sehingga panjang data tiap fragmen selain fragmen terakhir harus kelipatan 8. Dari MTU dikurangi header IPv4 minimum 20 byte, ambil kelipatan 8 terbesar yang masih muat.",
+      "variables": [
+        {
+          "symbol": "P_{\\max}",
+          "meaning": "payload data maksimum per fragmen",
+          "unit": "byte"
+        },
+        {
+          "symbol": "\\mathrm{MTU}",
+          "meaning": "maximum transmission unit tautan",
+          "unit": "byte"
+        }
+      ],
+      "example": "Untuk MTU Ethernet $1500$ byte, $P_{\\max} = 8 \\times \\lfloor (1500 - 20)/8 \\rfloor = 8 \\times 185 = 1480$ byte data per fragmen."
+    }
+  },
+  {
+    "slug": "rumus-jumlah-fragmen-ipv4",
+    "title": "Jumlah Fragmen IPv4 yang Terbentuk",
+    "category": "jaringan",
+    "summary": "Menghitung banyak fragmen yang diperlukan untuk mengirim payload IP yang lebih besar daripada payload maksimum satu fragmen.",
+    "tags": [
+      "jaringan",
+      "fragmentasi",
+      "ipv4",
+      "mtu"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "N_f = \\left\\lceil \\frac{D}{P_{\\max}} \\right\\rceil",
+      "description": "Jumlah fragmen adalah pembulatan ke atas dari panjang data yang harus difragmentasi dibagi payload maksimum per fragmen. Jika D tidak lebih besar daripada P_max, seluruh data cukup dikirim dalam satu fragmen.",
+      "variables": [
+        {
+          "symbol": "N_f",
+          "meaning": "jumlah fragmen yang terbentuk",
+          "unit": "fragmen"
+        },
+        {
+          "symbol": "D",
+          "meaning": "panjang data IP yang harus difragmentasi",
+          "unit": "byte"
+        },
+        {
+          "symbol": "P_{\\max}",
+          "meaning": "payload maksimum per fragmen",
+          "unit": "byte"
+        }
+      ],
+      "example": "Data $D = 3000$ byte dikirim melalui MTU $1500$ byte dengan $P_{\\max} = 1480$ byte, sehingga $N_f = \\lceil 3000 / 1480 \\rceil = 3$ fragmen."
+    }
+  },
+  {
+    "slug": "rumus-ketersediaan-sistem-jaringan",
+    "title": "Ketersediaan Sistem (Availability)",
+    "category": "jaringan",
+    "summary": "Menghitung proporsi waktu sebuah sistem atau layanan berada dalam keadaan beroperasi berdasarkan MTBF dan MTTR.",
+    "tags": [
+      "jaringan",
+      "keandalan",
+      "availability",
+      "mtbf"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "A = \\frac{\\mathrm{MTBF}}{\\mathrm{MTBF} + \\mathrm{MTTR}}",
+      "description": "Ketersediaan adalah rata-rata waktu antar kegagalan dibagi jumlah waktu beroperasi dan waktu perbaikan. Nilai ini sering dinyatakan dalam persen atau sebagai angka sembilan, misalnya 99,9 persen.",
+      "variables": [
+        {
+          "symbol": "A",
+          "meaning": "ketersediaan sistem (fraksi 0 sampai 1)",
+          "unit": ""
+        },
+        {
+          "symbol": "\\mathrm{MTBF}",
+          "meaning": "mean time between failures, waktu rata-rata antar kegagalan",
+          "unit": "jam"
+        },
+        {
+          "symbol": "\\mathrm{MTTR}",
+          "meaning": "mean time to repair, waktu rata-rata perbaikan",
+          "unit": "jam"
+        }
+      ],
+      "example": "Sistem dengan $\\mathrm{MTBF} = 990$ jam dan $\\mathrm{MTTR} = 10$ jam memiliki $A = 990 / (990 + 10) = 0{,}99$ atau ketersediaan $99\\%$."
+    }
+  },
+  {
+    "slug": "rumus-downtime-dari-availability",
+    "title": "Downtime dari Nilai Ketersediaan",
+    "category": "jaringan",
+    "summary": "Menghitung total waktu henti layanan dalam satu periode dari target ketersediaan yang ditetapkan.",
+    "tags": [
+      "jaringan",
+      "keandalan",
+      "downtime",
+      "sla"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "D = (1 - A)\\,T",
+      "description": "Downtime dalam satu periode adalah fraksi tidak tersedia (1 - A) dikali panjang periode T. Rumus ini dipakai untuk menerjemahkan target ketersediaan layanan menjadi anggaran waktu henti yang masih dapat diterima.",
+      "variables": [
+        {
+          "symbol": "D",
+          "meaning": "total downtime dalam periode",
+          "unit": "jam"
+        },
+        {
+          "symbol": "A",
+          "meaning": "ketersediaan sistem sebagai fraksi",
+          "unit": ""
+        },
+        {
+          "symbol": "T",
+          "meaning": "panjang periode pengamatan",
+          "unit": "jam"
+        }
+      ],
+      "example": "Target $A = 0{,}999$ selama $T = 30$ hari $= 720$ jam memberi $D = (1 - 0{,}999) \\times 720 = 0{,}72$ jam atau $43{,}2$ menit downtime."
+    }
+  },
+  {
+    "slug": "rumus-keandalan-sistem-seri-jaringan",
+    "title": "Keandalan Sistem Seri",
+    "category": "jaringan",
+    "summary": "Menghitung probabilitas seluruh komponen dalam susunan seri berfungsi agar sistem secara keseluruhan dapat bekerja.",
+    "tags": [
+      "jaringan",
+      "keandalan",
+      "reliability",
+      "seri"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "R_s = \\prod_{i=1}^{n} R_i",
+      "description": "Pada susunan seri, sistem gagal jika salah satu komponen gagal. Jika keandalan tiap komponen saling independen, keandalan sistem adalah hasil kali seluruh keandalan komponen dan nilainya selalu lebih kecil daripada komponen terlemah.",
+      "variables": [
+        {
+          "symbol": "R_s",
+          "meaning": "keandalan sistem seri",
+          "unit": ""
+        },
+        {
+          "symbol": "R_i",
+          "meaning": "keandalan komponen ke-i",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah komponen dalam seri",
+          "unit": "komponen"
+        }
+      ],
+      "example": "Tiga komponen seri dengan $R_1 = 0{,}9$, $R_2 = 0{,}95$, dan $R_3 = 0{,}98$ memberi $R_s = 0{,}9 \\times 0{,}95 \\times 0{,}98 = 0{,}8379$ atau $83{,}79\\%$."
+    }
+  },
+  {
+    "slug": "rumus-keandalan-sistem-paralel-jaringan",
+    "title": "Keandalan Sistem Paralel",
+    "category": "jaringan",
+    "summary": "Menghitung probabilitas sistem redundan paralel tetap bekerja selama paling sedikit satu komponennya berfungsi.",
+    "tags": [
+      "jaringan",
+      "keandalan",
+      "reliability",
+      "redundansi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "R_p = 1 - \\prod_{i=1}^{n} (1 - R_i)",
+      "description": "Pada susunan paralel, sistem gagal hanya jika semua komponen gagal bersamaan. Karena itu keandalan sistem adalah satu dikurangi hasil kali probabilitas kegagalan tiap komponen yang saling independen.",
+      "variables": [
+        {
+          "symbol": "R_p",
+          "meaning": "keandalan sistem paralel",
+          "unit": ""
+        },
+        {
+          "symbol": "R_i",
+          "meaning": "keandalan komponen ke-i",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah komponen paralel",
+          "unit": "komponen"
+        }
+      ],
+      "example": "Tiga server redundan masing-masing dengan $R = 0{,}9$ memberi $R_p = 1 - (1 - 0{,}9)^3 = 1 - 0{,}001 = 0{,}999$ atau $99{,}9\\%$."
+    }
+  },
+  {
+    "slug": "rumus-waktu-brute-force-ruang-kunci",
+    "title": "Waktu Brute Force Ruang Kunci",
+    "category": "jaringan",
+    "summary": "Menghitung perkiraan waktu maksimum untuk mencoba semua kemungkinan kunci pada serangan brute force.",
+    "tags": [
+      "jaringan",
+      "kriptografi",
+      "brute-force",
+      "keamanan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "t_{\\mathrm{bf}} = \\frac{2^k}{r}",
+      "description": "Kunci simetris k bit memiliki ruang 2^k kemungkinan. Jika penyerang dapat menguji r kunci per detik, waktu maksimum untuk menelusuri seluruh ruang kunci adalah 2^k dibagi r; waktu rata-rata sekitar setengahnya.",
+      "variables": [
+        {
+          "symbol": "t_{\\mathrm{bf}}",
+          "meaning": "waktu untuk mencoba seluruh ruang kunci",
+          "unit": "s"
+        },
+        {
+          "symbol": "k",
+          "meaning": "panjang kunci dalam bit",
+          "unit": "bit"
+        },
+        {
+          "symbol": "r",
+          "meaning": "laju pengujian kunci",
+          "unit": "kunci/s"
+        }
+      ],
+      "example": "Kunci $k = 56$ bit dengan laju $r = 10^9$ kunci/s memerlukan $t_{\\mathrm{bf}} = 2^{56} / 10^9 \\approx 7{,}21 \\times 10^7$ s, sekitar $834$ hari atau $2{,}28$ tahun."
+    }
+  },
+  {
+    "slug": "rumus-entropi-kata-sandi",
+    "title": "Entropi Kata Sandi",
+    "category": "jaringan",
+    "summary": "Menghitung entropi atau banyak bit ketidakpastian sebuah kata sandi dari panjang dan ukuran himpunan karakternya.",
+    "tags": [
+      "jaringan",
+      "kriptografi",
+      "keamanan",
+      "kata-sandi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "H = L \\log_2(N)",
+      "description": "Jika kata sandi terdiri atas L karakter yang dipilih secara acak dan merata dari himpunan berukuran N, entropinya adalah L dikali log2(N) bit. Nilai ini mengukur kekuatan kata sandi terhadap tebakan menyeluruh.",
+      "variables": [
+        {
+          "symbol": "H",
+          "meaning": "entropi kata sandi",
+          "unit": "bit"
+        },
+        {
+          "symbol": "L",
+          "meaning": "panjang kata sandi dalam karakter",
+          "unit": "karakter"
+        },
+        {
+          "symbol": "N",
+          "meaning": "ukuran himpunan karakter yang dipakai",
+          "unit": "karakter"
+        }
+      ],
+      "example": "Kata sandi acak $L = 8$ karakter dari $N = 62$ karakter huruf kecil, huruf besar, dan angka memiliki $H = 8 \\times \\log_2(62) \\approx 8 \\times 5{,}954 = 47{,}63$ bit."
+    }
+  },
+  {
+    "slug": "rumus-biaya-rute-ospf",
+    "title": "Biaya Antarmuka OSPF",
+    "category": "jaringan",
+    "summary": "Menghitung metrik cost antarmuka yang dipakai OSPF dari bandwidth referensi dan bandwidth antarmuka.",
+    "tags": [
+      "jaringan",
+      "routing",
+      "ospf",
+      "metrik"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "C_i = \\max\\left(1, \\left\\lfloor \\frac{B_{\\mathrm{ref}}}{B_i} \\right\\rfloor\\right)",
+      "description": "Biaya antarmuka OSPF adalah bandwidth referensi dibagi bandwidth antarmuka, dibulatkan ke bawah, dengan nilai minimum 1. Semakin cepat antarmuka, semakin kecil biayanya sehingga semakin disukai dalam pemilihan rute.",
+      "variables": [
+        {
+          "symbol": "C_i",
+          "meaning": "biaya antarmuka OSPF",
+          "unit": ""
+        },
+        {
+          "symbol": "B_{\\mathrm{ref}}",
+          "meaning": "bandwidth referensi OSPF",
+          "unit": "bit/s"
+        },
+        {
+          "symbol": "B_i",
+          "meaning": "bandwidth antarmuka",
+          "unit": "bit/s"
+        }
+      ],
+      "example": "Dengan $B_{\\mathrm{ref}} = 100$ Mbit/s, antarmuka $B_i = 10$ Mbit/s memiliki $C_i = \\lfloor 100/10 \\rfloor = 10$, sedangkan antarmuka $1$ Gbit/s tetap bernilai $1$."
+    }
+  },
+  {
+    "slug": "rumus-efisiensi-payload-paket",
+    "title": "Efisiensi Payload dalam Paket",
+    "category": "jaringan",
+    "summary": "Menghitung perbandingan banyaknya data aplikasi terhadap total ukuran paket yang memuat payload dan header.",
+    "tags": [
+      "jaringan",
+      "overhead",
+      "paket",
+      "efisiensi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\eta = \\frac{P}{P + H_o}",
+      "description": "Efisiensi paket adalah bagian payload dibanding total panjang paket. Semakin besar header relatif terhadap payload, semakin kecil bagian kapasitas tautan yang benar-benar mengangkut data pengguna.",
+      "variables": [
+        {
+          "symbol": "\\eta",
+          "meaning": "efisiensi payload sebagai fraksi",
+          "unit": ""
+        },
+        {
+          "symbol": "P",
+          "meaning": "panjang payload data",
+          "unit": "byte"
+        },
+        {
+          "symbol": "H_o",
+          "meaning": "total panjang header dan trailer",
+          "unit": "byte"
+        }
+      ],
+      "example": "Paket Ethernet dengan payload $P = 1460$ byte dan header $H_o = 40$ byte memiliki efisiensi $\\eta = 1460 / 1500 \\approx 0{,}9733$ atau $97{,}33\\%$."
+    }
+  },
+  {
+    "slug": "rumus-ambang-tabrakan-birthday-bound",
+    "title": "Ambang Tabrakan Alamat (Birthday Bound)",
+    "category": "jaringan",
+    "summary": "Memperkirakan banyak alamat atau ID yang boleh dipilih acak sebelum peluang terjadinya tabrakan mencapai sekitar lima puluh persen.",
+    "tags": [
+      "jaringan",
+      "probabilitas",
+      "birthday",
+      "penomoran"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n \\approx 1{,}1774 \\sqrt{S}",
+      "description": "Jika n nilai dipilih acak dan merata dari S kemungkinan, peluang setidaknya satu tabrakan mencapai sekitar 50 persen ketika n mendekati 1,1774 akar S. Rumus ini dipakai untuk memperkirakan risiko tabrakan alamat acak seperti MAC atau IPv6.",
+      "variables": [
+        {
+          "symbol": "n",
+          "meaning": "jumlah nilai yang dipilih sebelum peluang tabrakan sekitar 50 persen",
+          "unit": "alamat"
+        },
+        {
+          "symbol": "S",
+          "meaning": "jumlah kemungkinan nilai yang tersedia",
+          "unit": "nilai"
+        }
+      ],
+      "example": "Untuk ruang $S = 2^{24} = 16.777.216$ kemungkinan, ambang tabrakan adalah $n \\approx 1{,}1774 \\times \\sqrt{2^{24}} = 1{,}1774 \\times 4096 \\approx 4.823$ alamat."
+    }
+  },
+  {
+    "slug": "rumus-jumlah-tautan-topologi-full-mesh",
+    "title": "Jumlah Tautan Topologi Full Mesh",
+    "category": "jaringan",
+    "summary": "Menghitung banyak tautan titik-ke-titik yang diperlukan agar setiap simpul terhubung langsung dengan semua simpul lainnya.",
+    "tags": [
+      "jaringan",
+      "topologi",
+      "mesh",
+      "tautan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "L = \\frac{n(n - 1)}{2}",
+      "description": "Pada topologi full mesh setiap pasangan simpul dihubungkan oleh satu tautan. Banyak pasangan tak berurutan dari n simpul adalah n dikali (n - 1) dibagi 2, sehingga jumlah tautan tumbuh kuadratik terhadap jumlah simpul.",
+      "variables": [
+        {
+          "symbol": "L",
+          "meaning": "jumlah tautan titik-ke-titik",
+          "unit": "tautan"
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah simpul dalam jaringan",
+          "unit": "simpul"
+        }
+      ],
+      "example": "Jaringan full mesh dengan $n = 6$ simpul memerlukan $L = 6 \\times 5 / 2 = 15$ tautan."
+    }
+  }
+]

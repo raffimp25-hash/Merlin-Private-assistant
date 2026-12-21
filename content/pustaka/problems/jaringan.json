@@ -1,0 +1,3362 @@
+[
+  {
+    "slug": "soal-jaringan-enkapsulasi-osi-001",
+    "title": "Ukuran bingkai hasil enkapsulasi TCP/IP (1)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai hasil enkapsulasi tcp/ip: Data aplikasi sebesar 1191 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "enkapsulasi-osi",
+      "osi",
+      "tcp-ip",
+      "enkapsulasi"
+    ],
+    "metadata": {
+      "question": "Data aplikasi sebesar 1191 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte, header IPv4 20 byte, header Ethernet 14 byte, dan FCS 4 byte. Berapa ukuran total bingkai Ethernet yang dikirim di kabel (tanpa preamble)?",
+      "options": [
+        "1225 byte",
+        "1229 byte",
+        "1245 byte",
+        "1249 byte",
+        "1231 byte"
+      ],
+      "answer": 3,
+      "explanation": "Enkapsulasi menambahkan header TCP 20, header IP 20, header Ethernet 14, dan FCS 4 byte. Total tambahan = 20 + 20 + 14 + 4 = 58 byte, sehingga ukuran bingkai = 1191 + 58 = 1249 byte. Data 1191 byte merupakan payload dari segmen TCP yang dibungkus ke dalam bingkai tersebut.",
+      "topic": "enkapsulasi-osi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-enkapsulasi-osi-002",
+    "title": "Ukuran bingkai hasil enkapsulasi TCP/IP (2)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai hasil enkapsulasi tcp/ip: Data aplikasi sebesar 1051 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "enkapsulasi-osi",
+      "osi",
+      "tcp-ip",
+      "enkapsulasi"
+    ],
+    "metadata": {
+      "question": "Data aplikasi sebesar 1051 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte, header IPv4 20 byte, header Ethernet 14 byte, dan FCS 4 byte. Berapa ukuran total bingkai Ethernet yang dikirim di kabel (tanpa preamble)?",
+      "options": [
+        "1109 byte",
+        "1105 byte",
+        "1085 byte",
+        "1089 byte",
+        "1091 byte"
+      ],
+      "answer": 0,
+      "explanation": "Enkapsulasi menambahkan header TCP 20, header IP 20, header Ethernet 14, dan FCS 4 byte. Total tambahan = 20 + 20 + 14 + 4 = 58 byte, sehingga ukuran bingkai = 1051 + 58 = 1109 byte. Data 1051 byte merupakan payload dari segmen TCP yang dibungkus ke dalam bingkai tersebut.",
+      "topic": "enkapsulasi-osi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-enkapsulasi-osi-003",
+    "title": "Ukuran bingkai hasil enkapsulasi TCP/IP (3)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai hasil enkapsulasi tcp/ip: Data aplikasi sebesar 451 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte,… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "enkapsulasi-osi",
+      "osi",
+      "tcp-ip",
+      "enkapsulasi"
+    ],
+    "metadata": {
+      "question": "Data aplikasi sebesar 451 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte, header IPv4 20 byte, header Ethernet 14 byte, dan FCS 4 byte. Berapa ukuran total bingkai Ethernet yang dikirim di kabel (tanpa preamble)?",
+      "options": [
+        "491 byte",
+        "509 byte",
+        "485 byte",
+        "489 byte",
+        "505 byte"
+      ],
+      "answer": 1,
+      "explanation": "Enkapsulasi menambahkan header TCP 20, header IP 20, header Ethernet 14, dan FCS 4 byte. Total tambahan = 20 + 20 + 14 + 4 = 58 byte, sehingga ukuran bingkai = 451 + 58 = 509 byte. Data 451 byte merupakan payload dari segmen TCP yang dibungkus ke dalam bingkai tersebut.",
+      "topic": "enkapsulasi-osi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-enkapsulasi-osi-004",
+    "title": "Ukuran bingkai hasil enkapsulasi TCP/IP (4)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai hasil enkapsulasi tcp/ip: Data aplikasi sebesar 1080 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "enkapsulasi-osi",
+      "osi",
+      "tcp-ip",
+      "enkapsulasi"
+    ],
+    "metadata": {
+      "question": "Data aplikasi sebesar 1080 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte, header IPv4 20 byte, header Ethernet 14 byte, dan FCS 4 byte. Berapa ukuran total bingkai Ethernet yang dikirim di kabel (tanpa preamble)?",
+      "options": [
+        "1114 byte",
+        "1138 byte",
+        "1118 byte",
+        "1120 byte",
+        "1134 byte"
+      ],
+      "answer": 1,
+      "explanation": "Enkapsulasi menambahkan header TCP 20, header IP 20, header Ethernet 14, dan FCS 4 byte. Total tambahan = 20 + 20 + 14 + 4 = 58 byte, sehingga ukuran bingkai = 1080 + 58 = 1138 byte. Data 1080 byte merupakan payload dari segmen TCP yang dibungkus ke dalam bingkai tersebut.",
+      "topic": "enkapsulasi-osi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-enkapsulasi-osi-005",
+    "title": "Ukuran bingkai hasil enkapsulasi TCP/IP (5)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai hasil enkapsulasi tcp/ip: Data aplikasi sebesar 981 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte,… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "enkapsulasi-osi",
+      "osi",
+      "tcp-ip",
+      "enkapsulasi"
+    ],
+    "metadata": {
+      "question": "Data aplikasi sebesar 981 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte, header IPv4 20 byte, header Ethernet 14 byte, dan FCS 4 byte. Berapa ukuran total bingkai Ethernet yang dikirim di kabel (tanpa preamble)?",
+      "options": [
+        "1039 byte",
+        "1035 byte",
+        "1015 byte",
+        "1019 byte",
+        "1021 byte"
+      ],
+      "answer": 0,
+      "explanation": "Enkapsulasi menambahkan header TCP 20, header IP 20, header Ethernet 14, dan FCS 4 byte. Total tambahan = 20 + 20 + 14 + 4 = 58 byte, sehingga ukuran bingkai = 981 + 58 = 1039 byte. Data 981 byte merupakan payload dari segmen TCP yang dibungkus ke dalam bingkai tersebut.",
+      "topic": "enkapsulasi-osi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-enkapsulasi-osi-006",
+    "title": "Ukuran bingkai hasil enkapsulasi TCP/IP (6)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai hasil enkapsulasi tcp/ip: Data aplikasi sebesar 772 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte,… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "enkapsulasi-osi",
+      "osi",
+      "tcp-ip",
+      "enkapsulasi"
+    ],
+    "metadata": {
+      "question": "Data aplikasi sebesar 772 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte, header IPv4 20 byte, header Ethernet 14 byte, dan FCS 4 byte. Berapa ukuran total bingkai Ethernet yang dikirim di kabel (tanpa preamble)?",
+      "options": [
+        "830 byte",
+        "810 byte",
+        "812 byte",
+        "806 byte",
+        "826 byte"
+      ],
+      "answer": 0,
+      "explanation": "Enkapsulasi menambahkan header TCP 20, header IP 20, header Ethernet 14, dan FCS 4 byte. Total tambahan = 20 + 20 + 14 + 4 = 58 byte, sehingga ukuran bingkai = 772 + 58 = 830 byte. Data 772 byte merupakan payload dari segmen TCP yang dibungkus ke dalam bingkai tersebut.",
+      "topic": "enkapsulasi-osi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-enkapsulasi-osi-007",
+    "title": "Ukuran bingkai hasil enkapsulasi TCP/IP (7)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai hasil enkapsulasi tcp/ip: Data aplikasi sebesar 636 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte,… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "enkapsulasi-osi",
+      "osi",
+      "tcp-ip",
+      "enkapsulasi"
+    ],
+    "metadata": {
+      "question": "Data aplikasi sebesar 636 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte, header IPv4 20 byte, header Ethernet 14 byte, dan FCS 4 byte. Berapa ukuran total bingkai Ethernet yang dikirim di kabel (tanpa preamble)?",
+      "options": [
+        "676 byte",
+        "690 byte",
+        "674 byte",
+        "670 byte",
+        "694 byte"
+      ],
+      "answer": 4,
+      "explanation": "Enkapsulasi menambahkan header TCP 20, header IP 20, header Ethernet 14, dan FCS 4 byte. Total tambahan = 20 + 20 + 14 + 4 = 58 byte, sehingga ukuran bingkai = 636 + 58 = 694 byte. Data 636 byte merupakan payload dari segmen TCP yang dibungkus ke dalam bingkai tersebut.",
+      "topic": "enkapsulasi-osi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-enkapsulasi-osi-008",
+    "title": "Ukuran bingkai hasil enkapsulasi TCP/IP (8)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai hasil enkapsulasi tcp/ip: Data aplikasi sebesar 960 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte,… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "enkapsulasi-osi",
+      "osi",
+      "tcp-ip",
+      "enkapsulasi"
+    ],
+    "metadata": {
+      "question": "Data aplikasi sebesar 960 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte, header IPv4 20 byte, header Ethernet 14 byte, dan FCS 4 byte. Berapa ukuran total bingkai Ethernet yang dikirim di kabel (tanpa preamble)?",
+      "options": [
+        "1000 byte",
+        "1014 byte",
+        "998 byte",
+        "994 byte",
+        "1018 byte"
+      ],
+      "answer": 4,
+      "explanation": "Enkapsulasi menambahkan header TCP 20, header IP 20, header Ethernet 14, dan FCS 4 byte. Total tambahan = 20 + 20 + 14 + 4 = 58 byte, sehingga ukuran bingkai = 960 + 58 = 1018 byte. Data 960 byte merupakan payload dari segmen TCP yang dibungkus ke dalam bingkai tersebut.",
+      "topic": "enkapsulasi-osi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-enkapsulasi-osi-009",
+    "title": "Ukuran bingkai hasil enkapsulasi TCP/IP (9)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai hasil enkapsulasi tcp/ip: Data aplikasi sebesar 1095 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "enkapsulasi-osi",
+      "osi",
+      "tcp-ip",
+      "enkapsulasi"
+    ],
+    "metadata": {
+      "question": "Data aplikasi sebesar 1095 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte, header IPv4 20 byte, header Ethernet 14 byte, dan FCS 4 byte. Berapa ukuran total bingkai Ethernet yang dikirim di kabel (tanpa preamble)?",
+      "options": [
+        "1153 byte",
+        "1149 byte",
+        "1133 byte",
+        "1129 byte",
+        "1135 byte"
+      ],
+      "answer": 0,
+      "explanation": "Enkapsulasi menambahkan header TCP 20, header IP 20, header Ethernet 14, dan FCS 4 byte. Total tambahan = 20 + 20 + 14 + 4 = 58 byte, sehingga ukuran bingkai = 1095 + 58 = 1153 byte. Data 1095 byte merupakan payload dari segmen TCP yang dibungkus ke dalam bingkai tersebut.",
+      "topic": "enkapsulasi-osi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-enkapsulasi-osi-010",
+    "title": "Ukuran bingkai hasil enkapsulasi TCP/IP (10)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai hasil enkapsulasi tcp/ip: Data aplikasi sebesar 1288 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "enkapsulasi-osi",
+      "osi",
+      "tcp-ip",
+      "enkapsulasi"
+    ],
+    "metadata": {
+      "question": "Data aplikasi sebesar 1288 byte dikirim melalui TCP di atas IPv4 dan Ethernet II tanpa opsi tambahan. Diketahui header TCP 20 byte, header IPv4 20 byte, header Ethernet 14 byte, dan FCS 4 byte. Berapa ukuran total bingkai Ethernet yang dikirim di kabel (tanpa preamble)?",
+      "options": [
+        "1342 byte",
+        "1322 byte",
+        "1328 byte",
+        "1346 byte",
+        "1326 byte"
+      ],
+      "answer": 3,
+      "explanation": "Enkapsulasi menambahkan header TCP 20, header IP 20, header Ethernet 14, dan FCS 4 byte. Total tambahan = 20 + 20 + 14 + 4 = 58 byte, sehingga ukuran bingkai = 1288 + 58 = 1346 byte. Data 1288 byte merupakan payload dari segmen TCP yang dibungkus ke dalam bingkai tersebut.",
+      "topic": "enkapsulasi-osi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-fragmentasi-mtu-001",
+    "title": "Jumlah fragmen IPv4 berdasarkan MTU (1)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah fragmen ipv4 berdasarkan mtu: Sebuah router menerima paket IPv4 berukuran payload 5.803 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 2… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "fragmentasi-mtu",
+      "mtu",
+      "fragmentasi",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah router menerima paket IPv4 berukuran payload 5.803 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 20 byte). Berapa jumlah fragmen IPv4 yang dihasilkan?",
+      "options": [
+        "6 fragmen",
+        "4 fragmen",
+        "8 fragmen",
+        "5 fragmen",
+        "3 fragmen"
+      ],
+      "answer": 1,
+      "explanation": "MTU 1500 byte dikurangi header IPv4 20 byte menyisakan 1480 byte data per fragmen. Jumlah fragmen = ceil(5.803 / 1480) = 4 fragmen (pembagian: 5803/1480 = 3.92).",
+      "topic": "fragmentasi-mtu",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-fragmentasi-mtu-002",
+    "title": "Jumlah fragmen IPv4 berdasarkan MTU (2)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah fragmen ipv4 berdasarkan mtu: Sebuah router menerima paket IPv4 berukuran payload 4.269 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 2… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "fragmentasi-mtu",
+      "mtu",
+      "fragmentasi",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah router menerima paket IPv4 berukuran payload 4.269 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 20 byte). Berapa jumlah fragmen IPv4 yang dihasilkan?",
+      "options": [
+        "2 fragmen",
+        "5 fragmen",
+        "3 fragmen",
+        "4 fragmen",
+        "6 fragmen"
+      ],
+      "answer": 2,
+      "explanation": "MTU 1500 byte dikurangi header IPv4 20 byte menyisakan 1480 byte data per fragmen. Jumlah fragmen = ceil(4.269 / 1480) = 3 fragmen (pembagian: 4269/1480 = 2.88).",
+      "topic": "fragmentasi-mtu",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-fragmentasi-mtu-003",
+    "title": "Jumlah fragmen IPv4 berdasarkan MTU (3)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah fragmen ipv4 berdasarkan mtu: Sebuah router menerima paket IPv4 berukuran payload 7.091 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 2… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "fragmentasi-mtu",
+      "mtu",
+      "fragmentasi",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah router menerima paket IPv4 berukuran payload 7.091 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 20 byte). Berapa jumlah fragmen IPv4 yang dihasilkan?",
+      "options": [
+        "7 fragmen",
+        "4 fragmen",
+        "10 fragmen",
+        "5 fragmen",
+        "6 fragmen"
+      ],
+      "answer": 3,
+      "explanation": "MTU 1500 byte dikurangi header IPv4 20 byte menyisakan 1480 byte data per fragmen. Jumlah fragmen = ceil(7.091 / 1480) = 5 fragmen (pembagian: 7091/1480 = 4.79).",
+      "topic": "fragmentasi-mtu",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-fragmentasi-mtu-004",
+    "title": "Jumlah fragmen IPv4 berdasarkan MTU (4)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah fragmen ipv4 berdasarkan mtu: Sebuah router menerima paket IPv4 berukuran payload 4.361 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 2… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "fragmentasi-mtu",
+      "mtu",
+      "fragmentasi",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah router menerima paket IPv4 berukuran payload 4.361 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 20 byte). Berapa jumlah fragmen IPv4 yang dihasilkan?",
+      "options": [
+        "6 fragmen",
+        "5 fragmen",
+        "2 fragmen",
+        "4 fragmen",
+        "3 fragmen"
+      ],
+      "answer": 4,
+      "explanation": "MTU 1500 byte dikurangi header IPv4 20 byte menyisakan 1480 byte data per fragmen. Jumlah fragmen = ceil(4.361 / 1480) = 3 fragmen (pembagian: 4361/1480 = 2.95).",
+      "topic": "fragmentasi-mtu",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-fragmentasi-mtu-005",
+    "title": "Jumlah fragmen IPv4 berdasarkan MTU (5)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah fragmen ipv4 berdasarkan mtu: Sebuah router menerima paket IPv4 berukuran payload 5.757 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 2… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "fragmentasi-mtu",
+      "mtu",
+      "fragmentasi",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah router menerima paket IPv4 berukuran payload 5.757 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 20 byte). Berapa jumlah fragmen IPv4 yang dihasilkan?",
+      "options": [
+        "8 fragmen",
+        "3 fragmen",
+        "5 fragmen",
+        "6 fragmen",
+        "4 fragmen"
+      ],
+      "answer": 4,
+      "explanation": "MTU 1500 byte dikurangi header IPv4 20 byte menyisakan 1480 byte data per fragmen. Jumlah fragmen = ceil(5.757 / 1480) = 4 fragmen (pembagian: 5757/1480 = 3.89).",
+      "topic": "fragmentasi-mtu",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-fragmentasi-mtu-006",
+    "title": "Jumlah fragmen IPv4 berdasarkan MTU (6)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah fragmen ipv4 berdasarkan mtu: Sebuah router menerima paket IPv4 berukuran payload 7.213 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 2… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "fragmentasi-mtu",
+      "mtu",
+      "fragmentasi",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah router menerima paket IPv4 berukuran payload 7.213 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 20 byte). Berapa jumlah fragmen IPv4 yang dihasilkan?",
+      "options": [
+        "10 fragmen",
+        "5 fragmen",
+        "6 fragmen",
+        "7 fragmen",
+        "4 fragmen"
+      ],
+      "answer": 1,
+      "explanation": "MTU 1500 byte dikurangi header IPv4 20 byte menyisakan 1480 byte data per fragmen. Jumlah fragmen = ceil(7.213 / 1480) = 5 fragmen (pembagian: 7213/1480 = 4.87).",
+      "topic": "fragmentasi-mtu",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-fragmentasi-mtu-007",
+    "title": "Jumlah fragmen IPv4 berdasarkan MTU (7)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah fragmen ipv4 berdasarkan mtu: Sebuah router menerima paket IPv4 berukuran payload 5.626 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 2… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "fragmentasi-mtu",
+      "mtu",
+      "fragmentasi",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah router menerima paket IPv4 berukuran payload 5.626 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 20 byte). Berapa jumlah fragmen IPv4 yang dihasilkan?",
+      "options": [
+        "3 fragmen",
+        "4 fragmen",
+        "5 fragmen",
+        "6 fragmen",
+        "8 fragmen"
+      ],
+      "answer": 1,
+      "explanation": "MTU 1500 byte dikurangi header IPv4 20 byte menyisakan 1480 byte data per fragmen. Jumlah fragmen = ceil(5.626 / 1480) = 4 fragmen (pembagian: 5626/1480 = 3.8).",
+      "topic": "fragmentasi-mtu",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-fragmentasi-mtu-008",
+    "title": "Jumlah fragmen IPv4 berdasarkan MTU (8)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah fragmen ipv4 berdasarkan mtu: Sebuah router menerima paket IPv4 berukuran payload 5.528 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 2… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "fragmentasi-mtu",
+      "mtu",
+      "fragmentasi",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah router menerima paket IPv4 berukuran payload 5.528 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 20 byte). Berapa jumlah fragmen IPv4 yang dihasilkan?",
+      "options": [
+        "3 fragmen",
+        "8 fragmen",
+        "4 fragmen",
+        "5 fragmen",
+        "6 fragmen"
+      ],
+      "answer": 2,
+      "explanation": "MTU 1500 byte dikurangi header IPv4 20 byte menyisakan 1480 byte data per fragmen. Jumlah fragmen = ceil(5.528 / 1480) = 4 fragmen (pembagian: 5528/1480 = 3.74).",
+      "topic": "fragmentasi-mtu",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-fragmentasi-mtu-009",
+    "title": "Jumlah fragmen IPv4 berdasarkan MTU (9)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah fragmen ipv4 berdasarkan mtu: Sebuah router menerima paket IPv4 berukuran payload 5.657 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 2… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "fragmentasi-mtu",
+      "mtu",
+      "fragmentasi",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah router menerima paket IPv4 berukuran payload 5.657 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 20 byte). Berapa jumlah fragmen IPv4 yang dihasilkan?",
+      "options": [
+        "5 fragmen",
+        "6 fragmen",
+        "4 fragmen",
+        "3 fragmen",
+        "8 fragmen"
+      ],
+      "answer": 2,
+      "explanation": "MTU 1500 byte dikurangi header IPv4 20 byte menyisakan 1480 byte data per fragmen. Jumlah fragmen = ceil(5.657 / 1480) = 4 fragmen (pembagian: 5657/1480 = 3.82).",
+      "topic": "fragmentasi-mtu",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-fragmentasi-mtu-010",
+    "title": "Jumlah fragmen IPv4 berdasarkan MTU (10)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah fragmen ipv4 berdasarkan mtu: Sebuah router menerima paket IPv4 berukuran payload 2.576 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 2… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "fragmentasi-mtu",
+      "mtu",
+      "fragmentasi",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah router menerima paket IPv4 berukuran payload 2.576 byte yang harus diteruskan lewat tautan ber-MTU 1500 byte (header IPv4 20 byte). Berapa jumlah fragmen IPv4 yang dihasilkan?",
+      "options": [
+        "3 fragmen",
+        "6 fragmen",
+        "1 fragmen",
+        "4 fragmen",
+        "2 fragmen"
+      ],
+      "answer": 4,
+      "explanation": "MTU 1500 byte dikurangi header IPv4 20 byte menyisakan 1480 byte data per fragmen. Jumlah fragmen = ceil(2.576 / 1480) = 2 fragmen (pembagian: 2576/1480 = 1.74).",
+      "topic": "fragmentasi-mtu",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ipv6-alamat-001",
+    "title": "Jumlah subnet IPv6 dari blok prefix (1)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet ipv6 dari blok prefix: Blok alamat IPv6 2001:db8:88c::/48 akan dibagi rata menjadi subnet berukuran /52. Berapa banyak subnet /52 yang dapat dibentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ipv6-alamat",
+      "ipv6",
+      "subnetting",
+      "prefix"
+    ],
+    "metadata": {
+      "question": "Blok alamat IPv6 2001:db8:88c::/48 akan dibagi rata menjadi subnet berukuran /52. Berapa banyak subnet /52 yang dapat dibentuk?",
+      "options": [
+        "8",
+        "32",
+        "16",
+        "17",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": "Bit subnet ID yang tersedia adalah 52 - 48 = 4 bit. Banyak subnet = 2^4 = 16 subnet /52.",
+      "topic": "ipv6-alamat",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ipv6-alamat-002",
+    "title": "Jumlah subnet IPv6 dari blok prefix (2)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet ipv6 dari blok prefix: Blok alamat IPv6 2001:db8:a30::/32 akan dibagi rata menjadi subnet berukuran /56. Berapa banyak subnet /56 yang dapat dibentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ipv6-alamat",
+      "ipv6",
+      "subnetting",
+      "prefix"
+    ],
+    "metadata": {
+      "question": "Blok alamat IPv6 2001:db8:a30::/32 akan dibagi rata menjadi subnet berukuran /56. Berapa banyak subnet /56 yang dapat dibentuk?",
+      "options": [
+        "16.777.216",
+        "16.777.217",
+        "33.554.432",
+        "16.777.215",
+        "8.388.608"
+      ],
+      "answer": 0,
+      "explanation": "Bit subnet ID yang tersedia adalah 56 - 32 = 24 bit. Banyak subnet = 2^24 = 16.777.216 subnet /56.",
+      "topic": "ipv6-alamat",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ipv6-alamat-003",
+    "title": "Jumlah subnet IPv6 dari blok prefix (3)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet ipv6 dari blok prefix: Blok alamat IPv6 2001:db8:494::/40 akan dibagi rata menjadi subnet berukuran /64. Berapa banyak subnet /64 yang dapat dibentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ipv6-alamat",
+      "ipv6",
+      "subnetting",
+      "prefix"
+    ],
+    "metadata": {
+      "question": "Blok alamat IPv6 2001:db8:494::/40 akan dibagi rata menjadi subnet berukuran /64. Berapa banyak subnet /64 yang dapat dibentuk?",
+      "options": [
+        "16.777.217",
+        "16.777.216",
+        "33.554.432",
+        "8.388.608",
+        "16.777.215"
+      ],
+      "answer": 1,
+      "explanation": "Bit subnet ID yang tersedia adalah 64 - 40 = 24 bit. Banyak subnet = 2^24 = 16.777.216 subnet /64.",
+      "topic": "ipv6-alamat",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ipv6-alamat-004",
+    "title": "Jumlah subnet IPv6 dari blok prefix (4)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet ipv6 dari blok prefix: Blok alamat IPv6 2001:db8:4c9::/32 akan dibagi rata menjadi subnet berukuran /64. Berapa banyak subnet /64 yang dapat dibentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ipv6-alamat",
+      "ipv6",
+      "subnetting",
+      "prefix"
+    ],
+    "metadata": {
+      "question": "Blok alamat IPv6 2001:db8:4c9::/32 akan dibagi rata menjadi subnet berukuran /64. Berapa banyak subnet /64 yang dapat dibentuk?",
+      "options": [
+        "4.294.967.296",
+        "4.294.967.295",
+        "8.589.934.592",
+        "4.294.967.297",
+        "2.147.483.648"
+      ],
+      "answer": 0,
+      "explanation": "Bit subnet ID yang tersedia adalah 64 - 32 = 32 bit. Banyak subnet = 2^32 = 4.294.967.296 subnet /64.",
+      "topic": "ipv6-alamat",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ipv6-alamat-005",
+    "title": "Jumlah subnet IPv6 dari blok prefix (5)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet ipv6 dari blok prefix: Blok alamat IPv6 2001:db8:a18::/32 akan dibagi rata menjadi subnet berukuran /56. Berapa banyak subnet /56 yang dapat dibentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ipv6-alamat",
+      "ipv6",
+      "subnetting",
+      "prefix"
+    ],
+    "metadata": {
+      "question": "Blok alamat IPv6 2001:db8:a18::/32 akan dibagi rata menjadi subnet berukuran /56. Berapa banyak subnet /56 yang dapat dibentuk?",
+      "options": [
+        "33.554.432",
+        "8.388.608",
+        "16.777.215",
+        "16.777.216",
+        "16.777.217"
+      ],
+      "answer": 3,
+      "explanation": "Bit subnet ID yang tersedia adalah 56 - 32 = 24 bit. Banyak subnet = 2^24 = 16.777.216 subnet /56.",
+      "topic": "ipv6-alamat",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ipv6-alamat-006",
+    "title": "Jumlah subnet IPv6 dari blok prefix (6)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet ipv6 dari blok prefix: Blok alamat IPv6 2001:db8:9c4::/48 akan dibagi rata menjadi subnet berukuran /52. Berapa banyak subnet /52 yang dapat dibentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ipv6-alamat",
+      "ipv6",
+      "subnetting",
+      "prefix"
+    ],
+    "metadata": {
+      "question": "Blok alamat IPv6 2001:db8:9c4::/48 akan dibagi rata menjadi subnet berukuran /52. Berapa banyak subnet /52 yang dapat dibentuk?",
+      "options": [
+        "16",
+        "17",
+        "8",
+        "15",
+        "32"
+      ],
+      "answer": 0,
+      "explanation": "Bit subnet ID yang tersedia adalah 52 - 48 = 4 bit. Banyak subnet = 2^4 = 16 subnet /52.",
+      "topic": "ipv6-alamat",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ipv6-alamat-007",
+    "title": "Jumlah subnet IPv6 dari blok prefix (7)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet ipv6 dari blok prefix: Blok alamat IPv6 2001:db8:dfe::/32 akan dibagi rata menjadi subnet berukuran /64. Berapa banyak subnet /64 yang dapat dibentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ipv6-alamat",
+      "ipv6",
+      "subnetting",
+      "prefix"
+    ],
+    "metadata": {
+      "question": "Blok alamat IPv6 2001:db8:dfe::/32 akan dibagi rata menjadi subnet berukuran /64. Berapa banyak subnet /64 yang dapat dibentuk?",
+      "options": [
+        "4.294.967.296",
+        "2.147.483.648",
+        "4.294.967.297",
+        "4.294.967.295",
+        "8.589.934.592"
+      ],
+      "answer": 0,
+      "explanation": "Bit subnet ID yang tersedia adalah 64 - 32 = 32 bit. Banyak subnet = 2^32 = 4.294.967.296 subnet /64.",
+      "topic": "ipv6-alamat",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ipv6-alamat-008",
+    "title": "Jumlah subnet IPv6 dari blok prefix (8)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet ipv6 dari blok prefix: Blok alamat IPv6 2001:db8:7bc::/32 akan dibagi rata menjadi subnet berukuran /64. Berapa banyak subnet /64 yang dapat dibentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ipv6-alamat",
+      "ipv6",
+      "subnetting",
+      "prefix"
+    ],
+    "metadata": {
+      "question": "Blok alamat IPv6 2001:db8:7bc::/32 akan dibagi rata menjadi subnet berukuran /64. Berapa banyak subnet /64 yang dapat dibentuk?",
+      "options": [
+        "4.294.967.295",
+        "2.147.483.648",
+        "8.589.934.592",
+        "4.294.967.297",
+        "4.294.967.296"
+      ],
+      "answer": 4,
+      "explanation": "Bit subnet ID yang tersedia adalah 64 - 32 = 32 bit. Banyak subnet = 2^32 = 4.294.967.296 subnet /64.",
+      "topic": "ipv6-alamat",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ipv6-alamat-009",
+    "title": "Jumlah subnet IPv6 dari blok prefix (9)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet ipv6 dari blok prefix: Blok alamat IPv6 2001:db8:997::/48 akan dibagi rata menjadi subnet berukuran /52. Berapa banyak subnet /52 yang dapat dibentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ipv6-alamat",
+      "ipv6",
+      "subnetting",
+      "prefix"
+    ],
+    "metadata": {
+      "question": "Blok alamat IPv6 2001:db8:997::/48 akan dibagi rata menjadi subnet berukuran /52. Berapa banyak subnet /52 yang dapat dibentuk?",
+      "options": [
+        "17",
+        "16",
+        "8",
+        "15",
+        "32"
+      ],
+      "answer": 1,
+      "explanation": "Bit subnet ID yang tersedia adalah 52 - 48 = 4 bit. Banyak subnet = 2^4 = 16 subnet /52.",
+      "topic": "ipv6-alamat",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ipv6-alamat-010",
+    "title": "Jumlah subnet IPv6 dari blok prefix (10)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet ipv6 dari blok prefix: Blok alamat IPv6 2001:db8:6ad::/32 akan dibagi rata menjadi subnet berukuran /48. Berapa banyak subnet /48 yang dapat dibentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ipv6-alamat",
+      "ipv6",
+      "subnetting",
+      "prefix"
+    ],
+    "metadata": {
+      "question": "Blok alamat IPv6 2001:db8:6ad::/32 akan dibagi rata menjadi subnet berukuran /48. Berapa banyak subnet /48 yang dapat dibentuk?",
+      "options": [
+        "131.072",
+        "65.537",
+        "65.535",
+        "32.768",
+        "65.536"
+      ],
+      "answer": 4,
+      "explanation": "Bit subnet ID yang tersedia adalah 48 - 32 = 16 bit. Banyak subnet = 2^16 = 65.536 subnet /48.",
+      "topic": "ipv6-alamat",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-jumlah-subnet-cidr-001",
+    "title": "Jumlah subnet hasil pembagian blok CIDR (1)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet hasil pembagian blok cidr: Sebuah blok alamat 172.16.0.0/16 dibagi rata menjadi subnet berukuran /20. Berapa banyak subnet /20 yang terbentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "jumlah-subnet-cidr",
+      "cidr",
+      "subnetting",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah blok alamat 172.16.0.0/16 dibagi rata menjadi subnet berukuran /20. Berapa banyak subnet /20 yang terbentuk?",
+      "options": [
+        "32",
+        "15",
+        "17",
+        "16",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Selisih panjang prefix adalah 20 - 16 = 4 bit yang dipinjam untuk nomor subnet. Banyak subnet = 2^4 = 16 subnet /20.",
+      "topic": "jumlah-subnet-cidr",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-jumlah-subnet-cidr-002",
+    "title": "Jumlah subnet hasil pembagian blok CIDR (2)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet hasil pembagian blok cidr: Sebuah blok alamat 172.16.0.0/12 dibagi rata menjadi subnet berukuran /14. Berapa banyak subnet /14 yang terbentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "jumlah-subnet-cidr",
+      "cidr",
+      "subnetting",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah blok alamat 172.16.0.0/12 dibagi rata menjadi subnet berukuran /14. Berapa banyak subnet /14 yang terbentuk?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "8",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Selisih panjang prefix adalah 14 - 12 = 2 bit yang dipinjam untuk nomor subnet. Banyak subnet = 2^2 = 4 subnet /14.",
+      "topic": "jumlah-subnet-cidr",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-jumlah-subnet-cidr-003",
+    "title": "Jumlah subnet hasil pembagian blok CIDR (3)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet hasil pembagian blok cidr: Sebuah blok alamat 192.168.0.0/20 dibagi rata menjadi subnet berukuran /24. Berapa banyak subnet /24 yang terbentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "jumlah-subnet-cidr",
+      "cidr",
+      "subnetting",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah blok alamat 192.168.0.0/20 dibagi rata menjadi subnet berukuran /24. Berapa banyak subnet /24 yang terbentuk?",
+      "options": [
+        "17",
+        "15",
+        "8",
+        "16",
+        "32"
+      ],
+      "answer": 3,
+      "explanation": "Selisih panjang prefix adalah 24 - 20 = 4 bit yang dipinjam untuk nomor subnet. Banyak subnet = 2^4 = 16 subnet /24.",
+      "topic": "jumlah-subnet-cidr",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-jumlah-subnet-cidr-004",
+    "title": "Jumlah subnet hasil pembagian blok CIDR (4)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet hasil pembagian blok cidr: Sebuah blok alamat 192.168.0.0/20 dibagi rata menjadi subnet berukuran /21. Berapa banyak subnet /21 yang terbentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "jumlah-subnet-cidr",
+      "cidr",
+      "subnetting",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah blok alamat 192.168.0.0/20 dibagi rata menjadi subnet berukuran /21. Berapa banyak subnet /21 yang terbentuk?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "Selisih panjang prefix adalah 21 - 20 = 1 bit yang dipinjam untuk nomor subnet. Banyak subnet = 2^1 = 2 subnet /21.",
+      "topic": "jumlah-subnet-cidr",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-jumlah-subnet-cidr-005",
+    "title": "Jumlah subnet hasil pembagian blok CIDR (5)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet hasil pembagian blok cidr: Sebuah blok alamat 10.0.0.0/8 dibagi rata menjadi subnet berukuran /9. Berapa banyak subnet /9 yang terbentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "jumlah-subnet-cidr",
+      "cidr",
+      "subnetting",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah blok alamat 10.0.0.0/8 dibagi rata menjadi subnet berukuran /9. Berapa banyak subnet /9 yang terbentuk?",
+      "options": [
+        "4",
+        "2",
+        "9",
+        "3",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "Selisih panjang prefix adalah 9 - 8 = 1 bit yang dipinjam untuk nomor subnet. Banyak subnet = 2^1 = 2 subnet /9.",
+      "topic": "jumlah-subnet-cidr",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-jumlah-subnet-cidr-006",
+    "title": "Jumlah subnet hasil pembagian blok CIDR (6)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet hasil pembagian blok cidr: Sebuah blok alamat 172.16.0.0/16 dibagi rata menjadi subnet berukuran /20. Berapa banyak subnet /20 yang terbentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "jumlah-subnet-cidr",
+      "cidr",
+      "subnetting",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah blok alamat 172.16.0.0/16 dibagi rata menjadi subnet berukuran /20. Berapa banyak subnet /20 yang terbentuk?",
+      "options": [
+        "16",
+        "8",
+        "15",
+        "17",
+        "32"
+      ],
+      "answer": 0,
+      "explanation": "Selisih panjang prefix adalah 20 - 16 = 4 bit yang dipinjam untuk nomor subnet. Banyak subnet = 2^4 = 16 subnet /20.",
+      "topic": "jumlah-subnet-cidr",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-jumlah-subnet-cidr-007",
+    "title": "Jumlah subnet hasil pembagian blok CIDR (7)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet hasil pembagian blok cidr: Sebuah blok alamat 192.168.0.0/20 dibagi rata menjadi subnet berukuran /21. Berapa banyak subnet /21 yang terbentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "jumlah-subnet-cidr",
+      "cidr",
+      "subnetting",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah blok alamat 192.168.0.0/20 dibagi rata menjadi subnet berukuran /21. Berapa banyak subnet /21 yang terbentuk?",
+      "options": [
+        "3",
+        "21",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": 4,
+      "explanation": "Selisih panjang prefix adalah 21 - 20 = 1 bit yang dipinjam untuk nomor subnet. Banyak subnet = 2^1 = 2 subnet /21.",
+      "topic": "jumlah-subnet-cidr",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-jumlah-subnet-cidr-008",
+    "title": "Jumlah subnet hasil pembagian blok CIDR (8)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet hasil pembagian blok cidr: Sebuah blok alamat 10.0.0.0/8 dibagi rata menjadi subnet berukuran /13. Berapa banyak subnet /13 yang terbentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "jumlah-subnet-cidr",
+      "cidr",
+      "subnetting",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah blok alamat 10.0.0.0/8 dibagi rata menjadi subnet berukuran /13. Berapa banyak subnet /13 yang terbentuk?",
+      "options": [
+        "31",
+        "64",
+        "32",
+        "16",
+        "33"
+      ],
+      "answer": 2,
+      "explanation": "Selisih panjang prefix adalah 13 - 8 = 5 bit yang dipinjam untuk nomor subnet. Banyak subnet = 2^5 = 32 subnet /13.",
+      "topic": "jumlah-subnet-cidr",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-jumlah-subnet-cidr-009",
+    "title": "Jumlah subnet hasil pembagian blok CIDR (9)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet hasil pembagian blok cidr: Sebuah blok alamat 172.16.0.0/16 dibagi rata menjadi subnet berukuran /17. Berapa banyak subnet /17 yang terbentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "jumlah-subnet-cidr",
+      "cidr",
+      "subnetting",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah blok alamat 172.16.0.0/16 dibagi rata menjadi subnet berukuran /17. Berapa banyak subnet /17 yang terbentuk?",
+      "options": [
+        "17",
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "Selisih panjang prefix adalah 17 - 16 = 1 bit yang dipinjam untuk nomor subnet. Banyak subnet = 2^1 = 2 subnet /17.",
+      "topic": "jumlah-subnet-cidr",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-jumlah-subnet-cidr-010",
+    "title": "Jumlah subnet hasil pembagian blok CIDR (10)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah subnet hasil pembagian blok cidr: Sebuah blok alamat 192.168.0.0/20 dibagi rata menjadi subnet berukuran /23. Berapa banyak subnet /23 yang terbentuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "jumlah-subnet-cidr",
+      "cidr",
+      "subnetting",
+      "ipv4"
+    ],
+    "metadata": {
+      "question": "Sebuah blok alamat 192.168.0.0/20 dibagi rata menjadi subnet berukuran /23. Berapa banyak subnet /23 yang terbentuk?",
+      "options": [
+        "4",
+        "8",
+        "7",
+        "16",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Selisih panjang prefix adalah 23 - 20 = 3 bit yang dipinjam untuk nomor subnet. Banyak subnet = 2^3 = 8 subnet /23.",
+      "topic": "jumlah-subnet-cidr",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-konversi-biner-ip-001",
+    "title": "Konversi oktet IP dan subnet mask (1)",
+    "category": "jaringan",
+    "summary": "Latihan konversi oktet ip dan subnet mask: Oktet alamat IPv4 bernilai desimal 222. Representasi biner 8 bit dari oktet tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-biner-ip",
+      "biner",
+      "ipv4",
+      "subnet-mask"
+    ],
+    "metadata": {
+      "question": "Oktet alamat IPv4 bernilai desimal 222. Representasi biner 8 bit dari oktet tersebut adalah ...",
+      "options": [
+        "11001110",
+        "11011101",
+        "11011110",
+        "11111110",
+        "11011111"
+      ],
+      "answer": 2,
+      "explanation": "Nilai tempat biner 8 bit dari kiri ke kanan adalah 128, 64, 32, 16, 8, 4, 2, 1. Kurangi 222 dengan bobot terbesar yang masih muat secara berurutan hingga sisa 0, lalu tandai bit yang dipakai dengan 1. Hasilnya 11011110, yang jika dijumlahkan bobot bit 1-nya kembali bernilai 222.",
+      "topic": "konversi-biner-ip",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-konversi-biner-ip-002",
+    "title": "Konversi oktet IP dan subnet mask (2)",
+    "category": "jaringan",
+    "summary": "Latihan konversi oktet ip dan subnet mask: Oktet alamat IPv4 ditulis dalam biner 8 bit sebagai 01010001. Nilai desimal oktet tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-biner-ip",
+      "biner",
+      "ipv4",
+      "subnet-mask"
+    ],
+    "metadata": {
+      "question": "Oktet alamat IPv4 ditulis dalam biner 8 bit sebagai 01010001. Nilai desimal oktet tersebut adalah ...",
+      "options": [
+        "80",
+        "83",
+        "82",
+        "77",
+        "81"
+      ],
+      "answer": 4,
+      "explanation": "Kalikan setiap bit dengan bobot posisinya (128, 64, 32, 16, 8, 4, 2, 1) lalu jumlahkan. Untuk 01010001 hasil penjumlahannya adalah 81, sehingga oktet tersebut bernilai desimal 81.",
+      "topic": "konversi-biner-ip",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-konversi-biner-ip-003",
+    "title": "Konversi oktet IP dan subnet mask (3)",
+    "category": "jaringan",
+    "summary": "Latihan konversi oktet ip dan subnet mask: Notasi prefix CIDR /28 ekuivalen dengan subnet mask bertitik desimal ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-biner-ip",
+      "biner",
+      "ipv4",
+      "subnet-mask"
+    ],
+    "metadata": {
+      "question": "Notasi prefix CIDR /28 ekuivalen dengan subnet mask bertitik desimal ...",
+      "options": [
+        "255.255.255.240",
+        "255.255.255.248",
+        "255.255.255.252",
+        "255.255.255.224",
+        "255.255.255.192"
+      ],
+      "answer": 0,
+      "explanation": "Prefix /28 berarti 28 bit pertama bernilai 1 dan 4 bit sisanya 0. Kelompokkan 32 bit tersebut per 8 bit: 255.255.255.240.",
+      "topic": "konversi-biner-ip",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-konversi-biner-ip-004",
+    "title": "Konversi oktet IP dan subnet mask (4)",
+    "category": "jaringan",
+    "summary": "Latihan konversi oktet ip dan subnet mask: Oktet alamat IPv4 bernilai desimal 223. Representasi biner 8 bit dari oktet tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-biner-ip",
+      "biner",
+      "ipv4",
+      "subnet-mask"
+    ],
+    "metadata": {
+      "question": "Oktet alamat IPv4 bernilai desimal 223. Representasi biner 8 bit dari oktet tersebut adalah ...",
+      "options": [
+        "11011111",
+        "11001111",
+        "11100000",
+        "11011110",
+        "11111111"
+      ],
+      "answer": 0,
+      "explanation": "Nilai tempat biner 8 bit dari kiri ke kanan adalah 128, 64, 32, 16, 8, 4, 2, 1. Kurangi 223 dengan bobot terbesar yang masih muat secara berurutan hingga sisa 0, lalu tandai bit yang dipakai dengan 1. Hasilnya 11011111, yang jika dijumlahkan bobot bit 1-nya kembali bernilai 223.",
+      "topic": "konversi-biner-ip",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-konversi-biner-ip-005",
+    "title": "Konversi oktet IP dan subnet mask (5)",
+    "category": "jaringan",
+    "summary": "Latihan konversi oktet ip dan subnet mask: Oktet alamat IPv4 ditulis dalam biner 8 bit sebagai 01011110. Nilai desimal oktet tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-biner-ip",
+      "biner",
+      "ipv4",
+      "subnet-mask"
+    ],
+    "metadata": {
+      "question": "Oktet alamat IPv4 ditulis dalam biner 8 bit sebagai 01011110. Nilai desimal oktet tersebut adalah ...",
+      "options": [
+        "96",
+        "94",
+        "93",
+        "95",
+        "90"
+      ],
+      "answer": 1,
+      "explanation": "Kalikan setiap bit dengan bobot posisinya (128, 64, 32, 16, 8, 4, 2, 1) lalu jumlahkan. Untuk 01011110 hasil penjumlahannya adalah 94, sehingga oktet tersebut bernilai desimal 94.",
+      "topic": "konversi-biner-ip",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-konversi-biner-ip-006",
+    "title": "Konversi oktet IP dan subnet mask (6)",
+    "category": "jaringan",
+    "summary": "Latihan konversi oktet ip dan subnet mask: Notasi prefix CIDR /30 ekuivalen dengan subnet mask bertitik desimal ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-biner-ip",
+      "biner",
+      "ipv4",
+      "subnet-mask"
+    ],
+    "metadata": {
+      "question": "Notasi prefix CIDR /30 ekuivalen dengan subnet mask bertitik desimal ...",
+      "options": [
+        "255.255.255.255",
+        "255.255.255.240",
+        "255.255.255.252",
+        "255.255.255.254",
+        "255.255.255.248"
+      ],
+      "answer": 2,
+      "explanation": "Prefix /30 berarti 30 bit pertama bernilai 1 dan 2 bit sisanya 0. Kelompokkan 32 bit tersebut per 8 bit: 255.255.255.252.",
+      "topic": "konversi-biner-ip",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-konversi-biner-ip-007",
+    "title": "Konversi oktet IP dan subnet mask (7)",
+    "category": "jaringan",
+    "summary": "Latihan konversi oktet ip dan subnet mask: Oktet alamat IPv4 bernilai desimal 186. Representasi biner 8 bit dari oktet tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-biner-ip",
+      "biner",
+      "ipv4",
+      "subnet-mask"
+    ],
+    "metadata": {
+      "question": "Oktet alamat IPv4 bernilai desimal 186. Representasi biner 8 bit dari oktet tersebut adalah ...",
+      "options": [
+        "10011010",
+        "10111010",
+        "10101010",
+        "10111001",
+        "10111011"
+      ],
+      "answer": 1,
+      "explanation": "Nilai tempat biner 8 bit dari kiri ke kanan adalah 128, 64, 32, 16, 8, 4, 2, 1. Kurangi 186 dengan bobot terbesar yang masih muat secara berurutan hingga sisa 0, lalu tandai bit yang dipakai dengan 1. Hasilnya 10111010, yang jika dijumlahkan bobot bit 1-nya kembali bernilai 186.",
+      "topic": "konversi-biner-ip",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-konversi-biner-ip-008",
+    "title": "Konversi oktet IP dan subnet mask (8)",
+    "category": "jaringan",
+    "summary": "Latihan konversi oktet ip dan subnet mask: Oktet alamat IPv4 ditulis dalam biner 8 bit sebagai 01011011. Nilai desimal oktet tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-biner-ip",
+      "biner",
+      "ipv4",
+      "subnet-mask"
+    ],
+    "metadata": {
+      "question": "Oktet alamat IPv4 ditulis dalam biner 8 bit sebagai 01011011. Nilai desimal oktet tersebut adalah ...",
+      "options": [
+        "90",
+        "91",
+        "92",
+        "87",
+        "93"
+      ],
+      "answer": 1,
+      "explanation": "Kalikan setiap bit dengan bobot posisinya (128, 64, 32, 16, 8, 4, 2, 1) lalu jumlahkan. Untuk 01011011 hasil penjumlahannya adalah 91, sehingga oktet tersebut bernilai desimal 91.",
+      "topic": "konversi-biner-ip",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-konversi-biner-ip-009",
+    "title": "Konversi oktet IP dan subnet mask (9)",
+    "category": "jaringan",
+    "summary": "Latihan konversi oktet ip dan subnet mask: Notasi prefix CIDR /27 ekuivalen dengan subnet mask bertitik desimal ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-biner-ip",
+      "biner",
+      "ipv4",
+      "subnet-mask"
+    ],
+    "metadata": {
+      "question": "Notasi prefix CIDR /27 ekuivalen dengan subnet mask bertitik desimal ...",
+      "options": [
+        "255.255.255.240",
+        "255.255.255.128",
+        "255.255.255.192",
+        "255.255.255.248",
+        "255.255.255.224"
+      ],
+      "answer": 4,
+      "explanation": "Prefix /27 berarti 27 bit pertama bernilai 1 dan 5 bit sisanya 0. Kelompokkan 32 bit tersebut per 8 bit: 255.255.255.224.",
+      "topic": "konversi-biner-ip",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-konversi-biner-ip-010",
+    "title": "Konversi oktet IP dan subnet mask (10)",
+    "category": "jaringan",
+    "summary": "Latihan konversi oktet ip dan subnet mask: Oktet alamat IPv4 bernilai desimal 233. Representasi biner 8 bit dari oktet tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-biner-ip",
+      "biner",
+      "ipv4",
+      "subnet-mask"
+    ],
+    "metadata": {
+      "question": "Oktet alamat IPv4 bernilai desimal 233. Representasi biner 8 bit dari oktet tersebut adalah ...",
+      "options": [
+        "11111001",
+        "11001001",
+        "11101010",
+        "11101000",
+        "11101001"
+      ],
+      "answer": 4,
+      "explanation": "Nilai tempat biner 8 bit dari kiri ke kanan adalah 128, 64, 32, 16, 8, 4, 2, 1. Kurangi 233 dengan bobot terbesar yang masih muat secara berurutan hingga sisa 0, lalu tandai bit yang dipakai dengan 1. Hasilnya 11101001, yang jika dijumlahkan bobot bit 1-nya kembali bernilai 233.",
+      "topic": "konversi-biner-ip",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ospf-cost-001",
+    "title": "Biaya OSPF antarmuka dari bandwidth (1)",
+    "category": "jaringan",
+    "summary": "Latihan biaya ospf antarmuka dari bandwidth: Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 50 Mbps memiliki nilai OSPF cost sebesar .… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ospf-cost",
+      "ospf",
+      "routing",
+      "metrik"
+    ],
+    "metadata": {
+      "question": "Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 50 Mbps memiliki nilai OSPF cost sebesar ...",
+      "options": [
+        "50",
+        "3",
+        "2",
+        "4",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Rumus metrik OSPF adalah cost = reference bandwidth / bandwidth antarmuka. Dengan nilai acuan 100 Mbps, cost = 100 / 50 = 2. Semakin kecil cost, semakin diutamakan jalur tersebut oleh OSPF.",
+      "topic": "ospf-cost",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ospf-cost-002",
+    "title": "Biaya OSPF antarmuka dari bandwidth (2)",
+    "category": "jaringan",
+    "summary": "Latihan biaya ospf antarmuka dari bandwidth: Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 50 Mbps memiliki nilai OSPF cost sebesar .… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ospf-cost",
+      "ospf",
+      "routing",
+      "metrik"
+    ],
+    "metadata": {
+      "question": "Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 50 Mbps memiliki nilai OSPF cost sebesar ...",
+      "options": [
+        "3",
+        "20",
+        "2",
+        "4",
+        "50"
+      ],
+      "answer": 2,
+      "explanation": "Rumus metrik OSPF adalah cost = reference bandwidth / bandwidth antarmuka. Dengan nilai acuan 100 Mbps, cost = 100 / 50 = 2. Semakin kecil cost, semakin diutamakan jalur tersebut oleh OSPF.",
+      "topic": "ospf-cost",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ospf-cost-003",
+    "title": "Biaya OSPF antarmuka dari bandwidth (3)",
+    "category": "jaringan",
+    "summary": "Latihan biaya ospf antarmuka dari bandwidth: Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 20 Mbps memiliki nilai OSPF cost sebesar .… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ospf-cost",
+      "ospf",
+      "routing",
+      "metrik"
+    ],
+    "metadata": {
+      "question": "Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 20 Mbps memiliki nilai OSPF cost sebesar ...",
+      "options": [
+        "5",
+        "6",
+        "20",
+        "50",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "Rumus metrik OSPF adalah cost = reference bandwidth / bandwidth antarmuka. Dengan nilai acuan 100 Mbps, cost = 100 / 20 = 5. Semakin kecil cost, semakin diutamakan jalur tersebut oleh OSPF.",
+      "topic": "ospf-cost",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ospf-cost-004",
+    "title": "Biaya OSPF antarmuka dari bandwidth (4)",
+    "category": "jaringan",
+    "summary": "Latihan biaya ospf antarmuka dari bandwidth: Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 25 Mbps memiliki nilai OSPF cost sebesar .… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ospf-cost",
+      "ospf",
+      "routing",
+      "metrik"
+    ],
+    "metadata": {
+      "question": "Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 25 Mbps memiliki nilai OSPF cost sebesar ...",
+      "options": [
+        "4",
+        "25",
+        "40",
+        "5",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Rumus metrik OSPF adalah cost = reference bandwidth / bandwidth antarmuka. Dengan nilai acuan 100 Mbps, cost = 100 / 25 = 4. Semakin kecil cost, semakin diutamakan jalur tersebut oleh OSPF.",
+      "topic": "ospf-cost",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ospf-cost-005",
+    "title": "Biaya OSPF antarmuka dari bandwidth (5)",
+    "category": "jaringan",
+    "summary": "Latihan biaya ospf antarmuka dari bandwidth: Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 10 Mbps memiliki nilai OSPF cost sebesar .… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ospf-cost",
+      "ospf",
+      "routing",
+      "metrik"
+    ],
+    "metadata": {
+      "question": "Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 10 Mbps memiliki nilai OSPF cost sebesar ...",
+      "options": [
+        "10",
+        "9",
+        "11",
+        "20",
+        "100"
+      ],
+      "answer": 0,
+      "explanation": "Rumus metrik OSPF adalah cost = reference bandwidth / bandwidth antarmuka. Dengan nilai acuan 100 Mbps, cost = 100 / 10 = 10. Semakin kecil cost, semakin diutamakan jalur tersebut oleh OSPF.",
+      "topic": "ospf-cost",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ospf-cost-006",
+    "title": "Biaya OSPF antarmuka dari bandwidth (6)",
+    "category": "jaringan",
+    "summary": "Latihan biaya ospf antarmuka dari bandwidth: Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 100 Mbps memiliki nilai OSPF cost sebesar Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ospf-cost",
+      "ospf",
+      "routing",
+      "metrik"
+    ],
+    "metadata": {
+      "question": "Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 100 Mbps memiliki nilai OSPF cost sebesar ...",
+      "options": [
+        "1",
+        "4",
+        "100",
+        "10",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Rumus metrik OSPF adalah cost = reference bandwidth / bandwidth antarmuka. Dengan nilai acuan 100 Mbps, cost = 100 / 100 = 1. Semakin kecil cost, semakin diutamakan jalur tersebut oleh OSPF.",
+      "topic": "ospf-cost",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ospf-cost-007",
+    "title": "Biaya OSPF antarmuka dari bandwidth (7)",
+    "category": "jaringan",
+    "summary": "Latihan biaya ospf antarmuka dari bandwidth: Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 10 Mbps memiliki nilai OSPF cost sebesar .… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ospf-cost",
+      "ospf",
+      "routing",
+      "metrik"
+    ],
+    "metadata": {
+      "question": "Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 10 Mbps memiliki nilai OSPF cost sebesar ...",
+      "options": [
+        "11",
+        "100",
+        "9",
+        "20",
+        "10"
+      ],
+      "answer": 4,
+      "explanation": "Rumus metrik OSPF adalah cost = reference bandwidth / bandwidth antarmuka. Dengan nilai acuan 100 Mbps, cost = 100 / 10 = 10. Semakin kecil cost, semakin diutamakan jalur tersebut oleh OSPF.",
+      "topic": "ospf-cost",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ospf-cost-008",
+    "title": "Biaya OSPF antarmuka dari bandwidth (8)",
+    "category": "jaringan",
+    "summary": "Latihan biaya ospf antarmuka dari bandwidth: Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 50 Mbps memiliki nilai OSPF cost sebesar .… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ospf-cost",
+      "ospf",
+      "routing",
+      "metrik"
+    ],
+    "metadata": {
+      "question": "Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 50 Mbps memiliki nilai OSPF cost sebesar ...",
+      "options": [
+        "50",
+        "3",
+        "20",
+        "4",
+        "2"
+      ],
+      "answer": 4,
+      "explanation": "Rumus metrik OSPF adalah cost = reference bandwidth / bandwidth antarmuka. Dengan nilai acuan 100 Mbps, cost = 100 / 50 = 2. Semakin kecil cost, semakin diutamakan jalur tersebut oleh OSPF.",
+      "topic": "ospf-cost",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ospf-cost-009",
+    "title": "Biaya OSPF antarmuka dari bandwidth (9)",
+    "category": "jaringan",
+    "summary": "Latihan biaya ospf antarmuka dari bandwidth: Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 100 Mbps memiliki nilai OSPF cost sebesar Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ospf-cost",
+      "ospf",
+      "routing",
+      "metrik"
+    ],
+    "metadata": {
+      "question": "Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 100 Mbps memiliki nilai OSPF cost sebesar ...",
+      "options": [
+        "1",
+        "10",
+        "2",
+        "100",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Rumus metrik OSPF adalah cost = reference bandwidth / bandwidth antarmuka. Dengan nilai acuan 100 Mbps, cost = 100 / 100 = 1. Semakin kecil cost, semakin diutamakan jalur tersebut oleh OSPF.",
+      "topic": "ospf-cost",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ospf-cost-010",
+    "title": "Biaya OSPF antarmuka dari bandwidth (10)",
+    "category": "jaringan",
+    "summary": "Latihan biaya ospf antarmuka dari bandwidth: Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 10 Mbps memiliki nilai OSPF cost sebesar .… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ospf-cost",
+      "ospf",
+      "routing",
+      "metrik"
+    ],
+    "metadata": {
+      "question": "Sebuah router OSPF menggunakan reference bandwidth 100 Mbps. Antarmuka dengan bandwidth 10 Mbps memiliki nilai OSPF cost sebesar ...",
+      "options": [
+        "10",
+        "9",
+        "20",
+        "100",
+        "11"
+      ],
+      "answer": 0,
+      "explanation": "Rumus metrik OSPF adalah cost = reference bandwidth / bandwidth antarmuka. Dengan nilai acuan 100 Mbps, cost = 100 / 10 = 10. Semakin kecil cost, semakin diutamakan jalur tersebut oleh OSPF.",
+      "topic": "ospf-cost",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-subnetting-ipv4-001",
+    "title": "Jumlah host layak pakai subnet IPv4 (1)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah host layak pakai subnet ipv4: Subnet 86.151.207.0/25 memiliki panjang prefix /25. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "subnetting-ipv4",
+      "ipv4",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Subnet 86.151.207.0/25 memiliki panjang prefix /25. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network dan broadcast)?",
+      "options": [
+        "126",
+        "130",
+        "124",
+        "252",
+        "128"
+      ],
+      "answer": 0,
+      "explanation": "Jumlah bit host adalah 32 - 25 = 7 bit, sehingga total alamat dalam subnet 2^7 = 128. Dua alamat selalu dipakai untuk network dan broadcast, jadi host layak pakai = 2^7 - 2 = 126.",
+      "topic": "subnetting-ipv4",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-subnetting-ipv4-002",
+    "title": "Jumlah host layak pakai subnet IPv4 (2)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah host layak pakai subnet ipv4: Subnet 101.16.81.0/30 memiliki panjang prefix /30. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "subnetting-ipv4",
+      "ipv4",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Subnet 101.16.81.0/30 memiliki panjang prefix /30. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network dan broadcast)?",
+      "options": [
+        "0",
+        "4",
+        "1",
+        "2",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "Jumlah bit host adalah 32 - 30 = 2 bit, sehingga total alamat dalam subnet 2^2 = 4. Dua alamat selalu dipakai untuk network dan broadcast, jadi host layak pakai = 2^2 - 2 = 2.",
+      "topic": "subnetting-ipv4",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-subnetting-ipv4-003",
+    "title": "Jumlah host layak pakai subnet IPv4 (3)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah host layak pakai subnet ipv4: Subnet 123.193.131.0/28 memiliki panjang prefix /28. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat networ… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "subnetting-ipv4",
+      "ipv4",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Subnet 123.193.131.0/28 memiliki panjang prefix /28. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network dan broadcast)?",
+      "options": [
+        "18",
+        "16",
+        "14",
+        "12",
+        "28"
+      ],
+      "answer": 2,
+      "explanation": "Jumlah bit host adalah 32 - 28 = 4 bit, sehingga total alamat dalam subnet 2^4 = 16. Dua alamat selalu dipakai untuk network dan broadcast, jadi host layak pakai = 2^4 - 2 = 14.",
+      "topic": "subnetting-ipv4",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-subnetting-ipv4-004",
+    "title": "Jumlah host layak pakai subnet IPv4 (4)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah host layak pakai subnet ipv4: Subnet 120.33.162.0/28 memiliki panjang prefix /28. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "subnetting-ipv4",
+      "ipv4",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Subnet 120.33.162.0/28 memiliki panjang prefix /28. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network dan broadcast)?",
+      "options": [
+        "12",
+        "28",
+        "18",
+        "14",
+        "16"
+      ],
+      "answer": 3,
+      "explanation": "Jumlah bit host adalah 32 - 28 = 4 bit, sehingga total alamat dalam subnet 2^4 = 16. Dua alamat selalu dipakai untuk network dan broadcast, jadi host layak pakai = 2^4 - 2 = 14.",
+      "topic": "subnetting-ipv4",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-subnetting-ipv4-005",
+    "title": "Jumlah host layak pakai subnet IPv4 (5)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah host layak pakai subnet ipv4: Subnet 209.207.247.0/27 memiliki panjang prefix /27. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat networ… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "subnetting-ipv4",
+      "ipv4",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Subnet 209.207.247.0/27 memiliki panjang prefix /27. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network dan broadcast)?",
+      "options": [
+        "28",
+        "34",
+        "32",
+        "60",
+        "30"
+      ],
+      "answer": 4,
+      "explanation": "Jumlah bit host adalah 32 - 27 = 5 bit, sehingga total alamat dalam subnet 2^5 = 32. Dua alamat selalu dipakai untuk network dan broadcast, jadi host layak pakai = 2^5 - 2 = 30.",
+      "topic": "subnetting-ipv4",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-subnetting-ipv4-006",
+    "title": "Jumlah host layak pakai subnet IPv4 (6)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah host layak pakai subnet ipv4: Subnet 42.247.25.0/25 memiliki panjang prefix /25. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "subnetting-ipv4",
+      "ipv4",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Subnet 42.247.25.0/25 memiliki panjang prefix /25. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network dan broadcast)?",
+      "options": [
+        "124",
+        "126",
+        "128",
+        "130",
+        "252"
+      ],
+      "answer": 1,
+      "explanation": "Jumlah bit host adalah 32 - 25 = 7 bit, sehingga total alamat dalam subnet 2^7 = 128. Dua alamat selalu dipakai untuk network dan broadcast, jadi host layak pakai = 2^7 - 2 = 126.",
+      "topic": "subnetting-ipv4",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-subnetting-ipv4-007",
+    "title": "Jumlah host layak pakai subnet IPv4 (7)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah host layak pakai subnet ipv4: Subnet 29.26.109.0/28 memiliki panjang prefix /28. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "subnetting-ipv4",
+      "ipv4",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Subnet 29.26.109.0/28 memiliki panjang prefix /28. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network dan broadcast)?",
+      "options": [
+        "14",
+        "28",
+        "18",
+        "12",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "Jumlah bit host adalah 32 - 28 = 4 bit, sehingga total alamat dalam subnet 2^4 = 16. Dua alamat selalu dipakai untuk network dan broadcast, jadi host layak pakai = 2^4 - 2 = 14.",
+      "topic": "subnetting-ipv4",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-subnetting-ipv4-008",
+    "title": "Jumlah host layak pakai subnet IPv4 (8)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah host layak pakai subnet ipv4: Subnet 89.168.209.0/28 memiliki panjang prefix /28. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "subnetting-ipv4",
+      "ipv4",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Subnet 89.168.209.0/28 memiliki panjang prefix /28. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network dan broadcast)?",
+      "options": [
+        "14",
+        "12",
+        "28",
+        "18",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "Jumlah bit host adalah 32 - 28 = 4 bit, sehingga total alamat dalam subnet 2^4 = 16. Dua alamat selalu dipakai untuk network dan broadcast, jadi host layak pakai = 2^4 - 2 = 14.",
+      "topic": "subnetting-ipv4",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-subnetting-ipv4-009",
+    "title": "Jumlah host layak pakai subnet IPv4 (9)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah host layak pakai subnet ipv4: Subnet 155.140.151.0/24 memiliki panjang prefix /24. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat networ… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "subnetting-ipv4",
+      "ipv4",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Subnet 155.140.151.0/24 memiliki panjang prefix /24. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network dan broadcast)?",
+      "options": [
+        "252",
+        "256",
+        "508",
+        "258",
+        "254"
+      ],
+      "answer": 4,
+      "explanation": "Jumlah bit host adalah 32 - 24 = 8 bit, sehingga total alamat dalam subnet 2^8 = 256. Dua alamat selalu dipakai untuk network dan broadcast, jadi host layak pakai = 2^8 - 2 = 254.",
+      "topic": "subnetting-ipv4",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-subnetting-ipv4-010",
+    "title": "Jumlah host layak pakai subnet IPv4 (10)",
+    "category": "jaringan",
+    "summary": "Latihan jumlah host layak pakai subnet ipv4: Subnet 167.207.183.0/24 memiliki panjang prefix /24. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat networ… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "subnetting-ipv4",
+      "ipv4",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Subnet 167.207.183.0/24 memiliki panjang prefix /24. Berapa jumlah alamat IP host yang dapat dipakai (tidak termasuk alamat network dan broadcast)?",
+      "options": [
+        "254",
+        "252",
+        "508",
+        "256",
+        "258"
+      ],
+      "answer": 0,
+      "explanation": "Jumlah bit host adalah 32 - 24 = 8 bit, sehingga total alamat dalam subnet 2^8 = 256. Dua alamat selalu dipakai untuk network dan broadcast, jadi host layak pakai = 2^8 - 2 = 254.",
+      "topic": "subnetting-ipv4",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-tcp-bdp-001",
+    "title": "Bandwidth-delay product (BDP) jalur TCP (1)",
+    "category": "jaringan",
+    "summary": "Latihan bandwidth-delay product (bdp) jalur tcp: Sebuah jalur TCP memiliki bandwidth 8 Mbps dan round-trip time (RTT) 100 ms. Berapa bandwidth-delay product (BDP) jalur tersebut d… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "tcp-bdp",
+      "tcp",
+      "bdp",
+      "window"
+    ],
+    "metadata": {
+      "question": "Sebuah jalur TCP memiliki bandwidth 8 Mbps dan round-trip time (RTT) 100 ms. Berapa bandwidth-delay product (BDP) jalur tersebut dalam satuan byte?",
+      "options": [
+        "1.000.000 byte",
+        "100.000 byte",
+        "800 byte",
+        "200.000 byte",
+        "50.000 byte"
+      ],
+      "answer": 1,
+      "explanation": "BDP = bandwidth x RTT. Samakan satuan: 8 Mbps = 8 x 10^6 bit/s dan 100 ms = 0.1 s. Maka BDP = 8000000 x 0.1 = 800000 bit, lalu dibagi 8 = 100.000 byte.",
+      "topic": "tcp-bdp",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-tcp-bdp-002",
+    "title": "Bandwidth-delay product (BDP) jalur TCP (2)",
+    "category": "jaringan",
+    "summary": "Latihan bandwidth-delay product (bdp) jalur tcp: Sebuah jalur TCP memiliki bandwidth 24 Mbps dan round-trip time (RTT) 80 ms. Berapa bandwidth-delay product (BDP) jalur tersebut d… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "tcp-bdp",
+      "tcp",
+      "bdp",
+      "window"
+    ],
+    "metadata": {
+      "question": "Sebuah jalur TCP memiliki bandwidth 24 Mbps dan round-trip time (RTT) 80 ms. Berapa bandwidth-delay product (BDP) jalur tersebut dalam satuan byte?",
+      "options": [
+        "120.000 byte",
+        "240.000 byte",
+        "2.400.000 byte",
+        "480.000 byte",
+        "1.920 byte"
+      ],
+      "answer": 1,
+      "explanation": "BDP = bandwidth x RTT. Samakan satuan: 24 Mbps = 24 x 10^6 bit/s dan 80 ms = 0.08 s. Maka BDP = 24000000 x 0.08 = 1920000 bit, lalu dibagi 8 = 240.000 byte.",
+      "topic": "tcp-bdp",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-tcp-bdp-003",
+    "title": "Bandwidth-delay product (BDP) jalur TCP (3)",
+    "category": "jaringan",
+    "summary": "Latihan bandwidth-delay product (bdp) jalur tcp: Sebuah jalur TCP memiliki bandwidth 8 Mbps dan round-trip time (RTT) 100 ms. Berapa bandwidth-delay product (BDP) jalur tersebut d… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "tcp-bdp",
+      "tcp",
+      "bdp",
+      "window"
+    ],
+    "metadata": {
+      "question": "Sebuah jalur TCP memiliki bandwidth 8 Mbps dan round-trip time (RTT) 100 ms. Berapa bandwidth-delay product (BDP) jalur tersebut dalam satuan byte?",
+      "options": [
+        "100.000 byte",
+        "1.000.000 byte",
+        "200.000 byte",
+        "50.000 byte",
+        "800 byte"
+      ],
+      "answer": 0,
+      "explanation": "BDP = bandwidth x RTT. Samakan satuan: 8 Mbps = 8 x 10^6 bit/s dan 100 ms = 0.1 s. Maka BDP = 8000000 x 0.1 = 800000 bit, lalu dibagi 8 = 100.000 byte.",
+      "topic": "tcp-bdp",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-tcp-bdp-004",
+    "title": "Bandwidth-delay product (BDP) jalur TCP (4)",
+    "category": "jaringan",
+    "summary": "Latihan bandwidth-delay product (bdp) jalur tcp: Sebuah jalur TCP memiliki bandwidth 8 Mbps dan round-trip time (RTT) 200 ms. Berapa bandwidth-delay product (BDP) jalur tersebut d… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "tcp-bdp",
+      "tcp",
+      "bdp",
+      "window"
+    ],
+    "metadata": {
+      "question": "Sebuah jalur TCP memiliki bandwidth 8 Mbps dan round-trip time (RTT) 200 ms. Berapa bandwidth-delay product (BDP) jalur tersebut dalam satuan byte?",
+      "options": [
+        "400.000 byte",
+        "1.600 byte",
+        "100.000 byte",
+        "2.000.000 byte",
+        "200.000 byte"
+      ],
+      "answer": 4,
+      "explanation": "BDP = bandwidth x RTT. Samakan satuan: 8 Mbps = 8 x 10^6 bit/s dan 200 ms = 0.2 s. Maka BDP = 8000000 x 0.2 = 1600000 bit, lalu dibagi 8 = 200.000 byte.",
+      "topic": "tcp-bdp",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-tcp-bdp-005",
+    "title": "Bandwidth-delay product (BDP) jalur TCP (5)",
+    "category": "jaringan",
+    "summary": "Latihan bandwidth-delay product (bdp) jalur tcp: Sebuah jalur TCP memiliki bandwidth 40 Mbps dan round-trip time (RTT) 40 ms. Berapa bandwidth-delay product (BDP) jalur tersebut d… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "tcp-bdp",
+      "tcp",
+      "bdp",
+      "window"
+    ],
+    "metadata": {
+      "question": "Sebuah jalur TCP memiliki bandwidth 40 Mbps dan round-trip time (RTT) 40 ms. Berapa bandwidth-delay product (BDP) jalur tersebut dalam satuan byte?",
+      "options": [
+        "2.000.000 byte",
+        "100.000 byte",
+        "200.000 byte",
+        "1.600 byte",
+        "400.000 byte"
+      ],
+      "answer": 2,
+      "explanation": "BDP = bandwidth x RTT. Samakan satuan: 40 Mbps = 40 x 10^6 bit/s dan 40 ms = 0.04 s. Maka BDP = 40000000 x 0.04 = 1600000 bit, lalu dibagi 8 = 200.000 byte.",
+      "topic": "tcp-bdp",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-tcp-bdp-006",
+    "title": "Bandwidth-delay product (BDP) jalur TCP (6)",
+    "category": "jaringan",
+    "summary": "Latihan bandwidth-delay product (bdp) jalur tcp: Sebuah jalur TCP memiliki bandwidth 24 Mbps dan round-trip time (RTT) 20 ms. Berapa bandwidth-delay product (BDP) jalur tersebut d… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "tcp-bdp",
+      "tcp",
+      "bdp",
+      "window"
+    ],
+    "metadata": {
+      "question": "Sebuah jalur TCP memiliki bandwidth 24 Mbps dan round-trip time (RTT) 20 ms. Berapa bandwidth-delay product (BDP) jalur tersebut dalam satuan byte?",
+      "options": [
+        "600.000 byte",
+        "120.000 byte",
+        "480 byte",
+        "30.000 byte",
+        "60.000 byte"
+      ],
+      "answer": 4,
+      "explanation": "BDP = bandwidth x RTT. Samakan satuan: 24 Mbps = 24 x 10^6 bit/s dan 20 ms = 0.02 s. Maka BDP = 24000000 x 0.02 = 480000 bit, lalu dibagi 8 = 60.000 byte.",
+      "topic": "tcp-bdp",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-tcp-bdp-007",
+    "title": "Bandwidth-delay product (BDP) jalur TCP (7)",
+    "category": "jaringan",
+    "summary": "Latihan bandwidth-delay product (bdp) jalur tcp: Sebuah jalur TCP memiliki bandwidth 80 Mbps dan round-trip time (RTT) 20 ms. Berapa bandwidth-delay product (BDP) jalur tersebut d… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "tcp-bdp",
+      "tcp",
+      "bdp",
+      "window"
+    ],
+    "metadata": {
+      "question": "Sebuah jalur TCP memiliki bandwidth 80 Mbps dan round-trip time (RTT) 20 ms. Berapa bandwidth-delay product (BDP) jalur tersebut dalam satuan byte?",
+      "options": [
+        "2.000.000 byte",
+        "1.600 byte",
+        "400.000 byte",
+        "200.000 byte",
+        "100.000 byte"
+      ],
+      "answer": 3,
+      "explanation": "BDP = bandwidth x RTT. Samakan satuan: 80 Mbps = 80 x 10^6 bit/s dan 20 ms = 0.02 s. Maka BDP = 80000000 x 0.02 = 1600000 bit, lalu dibagi 8 = 200.000 byte.",
+      "topic": "tcp-bdp",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-tcp-bdp-008",
+    "title": "Bandwidth-delay product (BDP) jalur TCP (8)",
+    "category": "jaringan",
+    "summary": "Latihan bandwidth-delay product (bdp) jalur tcp: Sebuah jalur TCP memiliki bandwidth 80 Mbps dan round-trip time (RTT) 200 ms. Berapa bandwidth-delay product (BDP) jalur tersebut Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "tcp-bdp",
+      "tcp",
+      "bdp",
+      "window"
+    ],
+    "metadata": {
+      "question": "Sebuah jalur TCP memiliki bandwidth 80 Mbps dan round-trip time (RTT) 200 ms. Berapa bandwidth-delay product (BDP) jalur tersebut dalam satuan byte?",
+      "options": [
+        "2.000.000 byte",
+        "20.000.000 byte",
+        "4.000.000 byte",
+        "1.000.000 byte",
+        "16.000 byte"
+      ],
+      "answer": 0,
+      "explanation": "BDP = bandwidth x RTT. Samakan satuan: 80 Mbps = 80 x 10^6 bit/s dan 200 ms = 0.2 s. Maka BDP = 80000000 x 0.2 = 16000000 bit, lalu dibagi 8 = 2.000.000 byte.",
+      "topic": "tcp-bdp",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-tcp-bdp-009",
+    "title": "Bandwidth-delay product (BDP) jalur TCP (9)",
+    "category": "jaringan",
+    "summary": "Latihan bandwidth-delay product (bdp) jalur tcp: Sebuah jalur TCP memiliki bandwidth 16 Mbps dan round-trip time (RTT) 80 ms. Berapa bandwidth-delay product (BDP) jalur tersebut d… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "tcp-bdp",
+      "tcp",
+      "bdp",
+      "window"
+    ],
+    "metadata": {
+      "question": "Sebuah jalur TCP memiliki bandwidth 16 Mbps dan round-trip time (RTT) 80 ms. Berapa bandwidth-delay product (BDP) jalur tersebut dalam satuan byte?",
+      "options": [
+        "1.280 byte",
+        "1.600.000 byte",
+        "320.000 byte",
+        "80.000 byte",
+        "160.000 byte"
+      ],
+      "answer": 4,
+      "explanation": "BDP = bandwidth x RTT. Samakan satuan: 16 Mbps = 16 x 10^6 bit/s dan 80 ms = 0.08 s. Maka BDP = 16000000 x 0.08 = 1280000 bit, lalu dibagi 8 = 160.000 byte.",
+      "topic": "tcp-bdp",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-tcp-bdp-010",
+    "title": "Bandwidth-delay product (BDP) jalur TCP (10)",
+    "category": "jaringan",
+    "summary": "Latihan bandwidth-delay product (bdp) jalur tcp: Sebuah jalur TCP memiliki bandwidth 8 Mbps dan round-trip time (RTT) 40 ms. Berapa bandwidth-delay product (BDP) jalur tersebut da… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "tcp-bdp",
+      "tcp",
+      "bdp",
+      "window"
+    ],
+    "metadata": {
+      "question": "Sebuah jalur TCP memiliki bandwidth 8 Mbps dan round-trip time (RTT) 40 ms. Berapa bandwidth-delay product (BDP) jalur tersebut dalam satuan byte?",
+      "options": [
+        "40.000 byte",
+        "320 byte",
+        "80.000 byte",
+        "400.000 byte",
+        "20.000 byte"
+      ],
+      "answer": 0,
+      "explanation": "BDP = bandwidth x RTT. Samakan satuan: 8 Mbps = 8 x 10^6 bit/s dan 40 ms = 0.04 s. Maka BDP = 8000000 x 0.04 = 320000 bit, lalu dibagi 8 = 40.000 byte.",
+      "topic": "tcp-bdp",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ttl-hop-001",
+    "title": "Nilai TTL setelah melewati router (1)",
+    "category": "jaringan",
+    "summary": "Latihan nilai ttl setelah melewati router: Sebuah paket IP dikirim dengan nilai TTL awal 64. Paket melewati 16 router sebelum tiba di tujuan (setiap router mengurangi TTL te… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ttl-hop",
+      "ttl",
+      "icmp",
+      "routing"
+    ],
+    "metadata": {
+      "question": "Sebuah paket IP dikirim dengan nilai TTL awal 64. Paket melewati 16 router sebelum tiba di tujuan (setiap router mengurangi TTL tepat 1). Berapa nilai TTL paket ketika diterima di tujuan?",
+      "options": [
+        "49",
+        "48",
+        "50",
+        "16",
+        "47"
+      ],
+      "answer": 1,
+      "explanation": "Setiap router meneruskan paket sambil mengurangi field TTL sebesar 1. Setelah melewati 16 router, TTL tersisa = 64 - 16 = 48. Jika TTL sempat mencapai 0, router akan membuang paket dan mengirim pesan ICMP Time Exceeded ke pengirim.",
+      "topic": "ttl-hop",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ttl-hop-002",
+    "title": "Nilai TTL setelah melewati router (2)",
+    "category": "jaringan",
+    "summary": "Latihan nilai ttl setelah melewati router: Sebuah paket IP dikirim dengan nilai TTL awal 64. Paket melewati 10 router sebelum tiba di tujuan (setiap router mengurangi TTL te… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ttl-hop",
+      "ttl",
+      "icmp",
+      "routing"
+    ],
+    "metadata": {
+      "question": "Sebuah paket IP dikirim dengan nilai TTL awal 64. Paket melewati 10 router sebelum tiba di tujuan (setiap router mengurangi TTL tepat 1). Berapa nilai TTL paket ketika diterima di tujuan?",
+      "options": [
+        "54",
+        "10",
+        "55",
+        "56",
+        "53"
+      ],
+      "answer": 0,
+      "explanation": "Setiap router meneruskan paket sambil mengurangi field TTL sebesar 1. Setelah melewati 10 router, TTL tersisa = 64 - 10 = 54. Jika TTL sempat mencapai 0, router akan membuang paket dan mengirim pesan ICMP Time Exceeded ke pengirim.",
+      "topic": "ttl-hop",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ttl-hop-003",
+    "title": "Nilai TTL setelah melewati router (3)",
+    "category": "jaringan",
+    "summary": "Latihan nilai ttl setelah melewati router: Sebuah paket IP dikirim dengan nilai TTL awal 255. Paket melewati 21 router sebelum tiba di tujuan (setiap router mengurangi TTL t… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ttl-hop",
+      "ttl",
+      "icmp",
+      "routing"
+    ],
+    "metadata": {
+      "question": "Sebuah paket IP dikirim dengan nilai TTL awal 255. Paket melewati 21 router sebelum tiba di tujuan (setiap router mengurangi TTL tepat 1). Berapa nilai TTL paket ketika diterima di tujuan?",
+      "options": [
+        "21",
+        "234",
+        "233",
+        "236",
+        "235"
+      ],
+      "answer": 1,
+      "explanation": "Setiap router meneruskan paket sambil mengurangi field TTL sebesar 1. Setelah melewati 21 router, TTL tersisa = 255 - 21 = 234. Jika TTL sempat mencapai 0, router akan membuang paket dan mengirim pesan ICMP Time Exceeded ke pengirim.",
+      "topic": "ttl-hop",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ttl-hop-004",
+    "title": "Nilai TTL setelah melewati router (4)",
+    "category": "jaringan",
+    "summary": "Latihan nilai ttl setelah melewati router: Sebuah paket IP dikirim dengan nilai TTL awal 100. Paket melewati 23 router sebelum tiba di tujuan (setiap router mengurangi TTL t… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ttl-hop",
+      "ttl",
+      "icmp",
+      "routing"
+    ],
+    "metadata": {
+      "question": "Sebuah paket IP dikirim dengan nilai TTL awal 100. Paket melewati 23 router sebelum tiba di tujuan (setiap router mengurangi TTL tepat 1). Berapa nilai TTL paket ketika diterima di tujuan?",
+      "options": [
+        "79",
+        "23",
+        "76",
+        "77",
+        "78"
+      ],
+      "answer": 3,
+      "explanation": "Setiap router meneruskan paket sambil mengurangi field TTL sebesar 1. Setelah melewati 23 router, TTL tersisa = 100 - 23 = 77. Jika TTL sempat mencapai 0, router akan membuang paket dan mengirim pesan ICMP Time Exceeded ke pengirim.",
+      "topic": "ttl-hop",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ttl-hop-005",
+    "title": "Nilai TTL setelah melewati router (5)",
+    "category": "jaringan",
+    "summary": "Latihan nilai ttl setelah melewati router: Sebuah paket IP dikirim dengan nilai TTL awal 64. Paket melewati 21 router sebelum tiba di tujuan (setiap router mengurangi TTL te… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ttl-hop",
+      "ttl",
+      "icmp",
+      "routing"
+    ],
+    "metadata": {
+      "question": "Sebuah paket IP dikirim dengan nilai TTL awal 64. Paket melewati 21 router sebelum tiba di tujuan (setiap router mengurangi TTL tepat 1). Berapa nilai TTL paket ketika diterima di tujuan?",
+      "options": [
+        "42",
+        "43",
+        "21",
+        "44",
+        "45"
+      ],
+      "answer": 1,
+      "explanation": "Setiap router meneruskan paket sambil mengurangi field TTL sebesar 1. Setelah melewati 21 router, TTL tersisa = 64 - 21 = 43. Jika TTL sempat mencapai 0, router akan membuang paket dan mengirim pesan ICMP Time Exceeded ke pengirim.",
+      "topic": "ttl-hop",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ttl-hop-006",
+    "title": "Nilai TTL setelah melewati router (6)",
+    "category": "jaringan",
+    "summary": "Latihan nilai ttl setelah melewati router: Sebuah paket IP dikirim dengan nilai TTL awal 64. Paket melewati 6 router sebelum tiba di tujuan (setiap router mengurangi TTL tep… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ttl-hop",
+      "ttl",
+      "icmp",
+      "routing"
+    ],
+    "metadata": {
+      "question": "Sebuah paket IP dikirim dengan nilai TTL awal 64. Paket melewati 6 router sebelum tiba di tujuan (setiap router mengurangi TTL tepat 1). Berapa nilai TTL paket ketika diterima di tujuan?",
+      "options": [
+        "58",
+        "6",
+        "57",
+        "60",
+        "59"
+      ],
+      "answer": 0,
+      "explanation": "Setiap router meneruskan paket sambil mengurangi field TTL sebesar 1. Setelah melewati 6 router, TTL tersisa = 64 - 6 = 58. Jika TTL sempat mencapai 0, router akan membuang paket dan mengirim pesan ICMP Time Exceeded ke pengirim.",
+      "topic": "ttl-hop",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ttl-hop-007",
+    "title": "Nilai TTL setelah melewati router (7)",
+    "category": "jaringan",
+    "summary": "Latihan nilai ttl setelah melewati router: Sebuah paket IP dikirim dengan nilai TTL awal 100. Paket melewati 18 router sebelum tiba di tujuan (setiap router mengurangi TTL t… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ttl-hop",
+      "ttl",
+      "icmp",
+      "routing"
+    ],
+    "metadata": {
+      "question": "Sebuah paket IP dikirim dengan nilai TTL awal 100. Paket melewati 18 router sebelum tiba di tujuan (setiap router mengurangi TTL tepat 1). Berapa nilai TTL paket ketika diterima di tujuan?",
+      "options": [
+        "84",
+        "82",
+        "83",
+        "18",
+        "81"
+      ],
+      "answer": 1,
+      "explanation": "Setiap router meneruskan paket sambil mengurangi field TTL sebesar 1. Setelah melewati 18 router, TTL tersisa = 100 - 18 = 82. Jika TTL sempat mencapai 0, router akan membuang paket dan mengirim pesan ICMP Time Exceeded ke pengirim.",
+      "topic": "ttl-hop",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ttl-hop-008",
+    "title": "Nilai TTL setelah melewati router (8)",
+    "category": "jaringan",
+    "summary": "Latihan nilai ttl setelah melewati router: Sebuah paket IP dikirim dengan nilai TTL awal 255. Paket melewati 5 router sebelum tiba di tujuan (setiap router mengurangi TTL te… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ttl-hop",
+      "ttl",
+      "icmp",
+      "routing"
+    ],
+    "metadata": {
+      "question": "Sebuah paket IP dikirim dengan nilai TTL awal 255. Paket melewati 5 router sebelum tiba di tujuan (setiap router mengurangi TTL tepat 1). Berapa nilai TTL paket ketika diterima di tujuan?",
+      "options": [
+        "251",
+        "250",
+        "5",
+        "252",
+        "249"
+      ],
+      "answer": 1,
+      "explanation": "Setiap router meneruskan paket sambil mengurangi field TTL sebesar 1. Setelah melewati 5 router, TTL tersisa = 255 - 5 = 250. Jika TTL sempat mencapai 0, router akan membuang paket dan mengirim pesan ICMP Time Exceeded ke pengirim.",
+      "topic": "ttl-hop",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ttl-hop-009",
+    "title": "Nilai TTL setelah melewati router (9)",
+    "category": "jaringan",
+    "summary": "Latihan nilai ttl setelah melewati router: Sebuah paket IP dikirim dengan nilai TTL awal 64. Paket melewati 20 router sebelum tiba di tujuan (setiap router mengurangi TTL te… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ttl-hop",
+      "ttl",
+      "icmp",
+      "routing"
+    ],
+    "metadata": {
+      "question": "Sebuah paket IP dikirim dengan nilai TTL awal 64. Paket melewati 20 router sebelum tiba di tujuan (setiap router mengurangi TTL tepat 1). Berapa nilai TTL paket ketika diterima di tujuan?",
+      "options": [
+        "45",
+        "44",
+        "43",
+        "20",
+        "46"
+      ],
+      "answer": 1,
+      "explanation": "Setiap router meneruskan paket sambil mengurangi field TTL sebesar 1. Setelah melewati 20 router, TTL tersisa = 64 - 20 = 44. Jika TTL sempat mencapai 0, router akan membuang paket dan mengirim pesan ICMP Time Exceeded ke pengirim.",
+      "topic": "ttl-hop",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-ttl-hop-010",
+    "title": "Nilai TTL setelah melewati router (10)",
+    "category": "jaringan",
+    "summary": "Latihan nilai ttl setelah melewati router: Sebuah paket IP dikirim dengan nilai TTL awal 64. Paket melewati 21 router sebelum tiba di tujuan (setiap router mengurangi TTL te… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ttl-hop",
+      "ttl",
+      "icmp",
+      "routing"
+    ],
+    "metadata": {
+      "question": "Sebuah paket IP dikirim dengan nilai TTL awal 64. Paket melewati 21 router sebelum tiba di tujuan (setiap router mengurangi TTL tepat 1). Berapa nilai TTL paket ketika diterima di tujuan?",
+      "options": [
+        "45",
+        "21",
+        "42",
+        "43",
+        "44"
+      ],
+      "answer": 3,
+      "explanation": "Setiap router meneruskan paket sambil mengurangi field TTL sebesar 1. Setelah melewati 21 router, TTL tersisa = 64 - 21 = 43. Jika TTL sempat mencapai 0, router akan membuang paket dan mengirim pesan ICMP Time Exceeded ke pengirim.",
+      "topic": "ttl-hop",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlan-frame-001",
+    "title": "Ukuran bingkai Ethernet dengan tag VLAN 802.1Q (1)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai ethernet dengan tag vlan 802.1q: Sebuah bingkai Ethernet II membawa payload 1298 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlan-frame",
+      "ethernet",
+      "vlan",
+      "802-1q"
+    ],
+    "metadata": {
+      "question": "Sebuah bingkai Ethernet II membawa payload 1298 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 12 byte, field EtherType 2 byte, serta FCS 4 byte, berapa ukuran bingkai Ethernet bertag tersebut (tanpa preamble)?",
+      "options": [
+        "1324 byte",
+        "1312 byte",
+        "1320 byte",
+        "1306 byte",
+        "1316 byte"
+      ],
+      "answer": 2,
+      "explanation": "Header Ethernet II = 12 byte alamat MAC + 2 byte EtherType = 14 byte. Tambahkan tag 802.1Q 4 byte dan FCS 4 byte, sehingga total overhead = 14 + 4 + 4 = 22 byte. Ukuran bingkai = 1298 + 22 = 1320 byte.",
+      "topic": "vlan-frame",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlan-frame-002",
+    "title": "Ukuran bingkai Ethernet dengan tag VLAN 802.1Q (2)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai ethernet dengan tag vlan 802.1q: Sebuah bingkai Ethernet II membawa payload 897 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 1… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlan-frame",
+      "ethernet",
+      "vlan",
+      "802-1q"
+    ],
+    "metadata": {
+      "question": "Sebuah bingkai Ethernet II membawa payload 897 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 12 byte, field EtherType 2 byte, serta FCS 4 byte, berapa ukuran bingkai Ethernet bertag tersebut (tanpa preamble)?",
+      "options": [
+        "923 byte",
+        "911 byte",
+        "915 byte",
+        "905 byte",
+        "919 byte"
+      ],
+      "answer": 4,
+      "explanation": "Header Ethernet II = 12 byte alamat MAC + 2 byte EtherType = 14 byte. Tambahkan tag 802.1Q 4 byte dan FCS 4 byte, sehingga total overhead = 14 + 4 + 4 = 22 byte. Ukuran bingkai = 897 + 22 = 919 byte.",
+      "topic": "vlan-frame",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlan-frame-003",
+    "title": "Ukuran bingkai Ethernet dengan tag VLAN 802.1Q (3)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai ethernet dengan tag vlan 802.1q: Sebuah bingkai Ethernet II membawa payload 456 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 1… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlan-frame",
+      "ethernet",
+      "vlan",
+      "802-1q"
+    ],
+    "metadata": {
+      "question": "Sebuah bingkai Ethernet II membawa payload 456 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 12 byte, field EtherType 2 byte, serta FCS 4 byte, berapa ukuran bingkai Ethernet bertag tersebut (tanpa preamble)?",
+      "options": [
+        "478 byte",
+        "470 byte",
+        "464 byte",
+        "482 byte",
+        "474 byte"
+      ],
+      "answer": 0,
+      "explanation": "Header Ethernet II = 12 byte alamat MAC + 2 byte EtherType = 14 byte. Tambahkan tag 802.1Q 4 byte dan FCS 4 byte, sehingga total overhead = 14 + 4 + 4 = 22 byte. Ukuran bingkai = 456 + 22 = 478 byte.",
+      "topic": "vlan-frame",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlan-frame-004",
+    "title": "Ukuran bingkai Ethernet dengan tag VLAN 802.1Q (4)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai ethernet dengan tag vlan 802.1q: Sebuah bingkai Ethernet II membawa payload 796 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 1… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlan-frame",
+      "ethernet",
+      "vlan",
+      "802-1q"
+    ],
+    "metadata": {
+      "question": "Sebuah bingkai Ethernet II membawa payload 796 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 12 byte, field EtherType 2 byte, serta FCS 4 byte, berapa ukuran bingkai Ethernet bertag tersebut (tanpa preamble)?",
+      "options": [
+        "810 byte",
+        "804 byte",
+        "814 byte",
+        "822 byte",
+        "818 byte"
+      ],
+      "answer": 4,
+      "explanation": "Header Ethernet II = 12 byte alamat MAC + 2 byte EtherType = 14 byte. Tambahkan tag 802.1Q 4 byte dan FCS 4 byte, sehingga total overhead = 14 + 4 + 4 = 22 byte. Ukuran bingkai = 796 + 22 = 818 byte.",
+      "topic": "vlan-frame",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlan-frame-005",
+    "title": "Ukuran bingkai Ethernet dengan tag VLAN 802.1Q (5)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai ethernet dengan tag vlan 802.1q: Sebuah bingkai Ethernet II membawa payload 975 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 1… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlan-frame",
+      "ethernet",
+      "vlan",
+      "802-1q"
+    ],
+    "metadata": {
+      "question": "Sebuah bingkai Ethernet II membawa payload 975 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 12 byte, field EtherType 2 byte, serta FCS 4 byte, berapa ukuran bingkai Ethernet bertag tersebut (tanpa preamble)?",
+      "options": [
+        "1001 byte",
+        "989 byte",
+        "997 byte",
+        "983 byte",
+        "993 byte"
+      ],
+      "answer": 2,
+      "explanation": "Header Ethernet II = 12 byte alamat MAC + 2 byte EtherType = 14 byte. Tambahkan tag 802.1Q 4 byte dan FCS 4 byte, sehingga total overhead = 14 + 4 + 4 = 22 byte. Ukuran bingkai = 975 + 22 = 997 byte.",
+      "topic": "vlan-frame",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlan-frame-006",
+    "title": "Ukuran bingkai Ethernet dengan tag VLAN 802.1Q (6)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai ethernet dengan tag vlan 802.1q: Sebuah bingkai Ethernet II membawa payload 525 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 1… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlan-frame",
+      "ethernet",
+      "vlan",
+      "802-1q"
+    ],
+    "metadata": {
+      "question": "Sebuah bingkai Ethernet II membawa payload 525 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 12 byte, field EtherType 2 byte, serta FCS 4 byte, berapa ukuran bingkai Ethernet bertag tersebut (tanpa preamble)?",
+      "options": [
+        "547 byte",
+        "543 byte",
+        "551 byte",
+        "539 byte",
+        "533 byte"
+      ],
+      "answer": 0,
+      "explanation": "Header Ethernet II = 12 byte alamat MAC + 2 byte EtherType = 14 byte. Tambahkan tag 802.1Q 4 byte dan FCS 4 byte, sehingga total overhead = 14 + 4 + 4 = 22 byte. Ukuran bingkai = 525 + 22 = 547 byte.",
+      "topic": "vlan-frame",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlan-frame-007",
+    "title": "Ukuran bingkai Ethernet dengan tag VLAN 802.1Q (7)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai ethernet dengan tag vlan 802.1q: Sebuah bingkai Ethernet II membawa payload 1147 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlan-frame",
+      "ethernet",
+      "vlan",
+      "802-1q"
+    ],
+    "metadata": {
+      "question": "Sebuah bingkai Ethernet II membawa payload 1147 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 12 byte, field EtherType 2 byte, serta FCS 4 byte, berapa ukuran bingkai Ethernet bertag tersebut (tanpa preamble)?",
+      "options": [
+        "1161 byte",
+        "1169 byte",
+        "1155 byte",
+        "1173 byte",
+        "1165 byte"
+      ],
+      "answer": 1,
+      "explanation": "Header Ethernet II = 12 byte alamat MAC + 2 byte EtherType = 14 byte. Tambahkan tag 802.1Q 4 byte dan FCS 4 byte, sehingga total overhead = 14 + 4 + 4 = 22 byte. Ukuran bingkai = 1147 + 22 = 1169 byte.",
+      "topic": "vlan-frame",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlan-frame-008",
+    "title": "Ukuran bingkai Ethernet dengan tag VLAN 802.1Q (8)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai ethernet dengan tag vlan 802.1q: Sebuah bingkai Ethernet II membawa payload 1077 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlan-frame",
+      "ethernet",
+      "vlan",
+      "802-1q"
+    ],
+    "metadata": {
+      "question": "Sebuah bingkai Ethernet II membawa payload 1077 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 12 byte, field EtherType 2 byte, serta FCS 4 byte, berapa ukuran bingkai Ethernet bertag tersebut (tanpa preamble)?",
+      "options": [
+        "1099 byte",
+        "1095 byte",
+        "1091 byte",
+        "1085 byte",
+        "1103 byte"
+      ],
+      "answer": 0,
+      "explanation": "Header Ethernet II = 12 byte alamat MAC + 2 byte EtherType = 14 byte. Tambahkan tag 802.1Q 4 byte dan FCS 4 byte, sehingga total overhead = 14 + 4 + 4 = 22 byte. Ukuran bingkai = 1077 + 22 = 1099 byte.",
+      "topic": "vlan-frame",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlan-frame-009",
+    "title": "Ukuran bingkai Ethernet dengan tag VLAN 802.1Q (9)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai ethernet dengan tag vlan 802.1q: Sebuah bingkai Ethernet II membawa payload 411 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 1… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlan-frame",
+      "ethernet",
+      "vlan",
+      "802-1q"
+    ],
+    "metadata": {
+      "question": "Sebuah bingkai Ethernet II membawa payload 411 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 12 byte, field EtherType 2 byte, serta FCS 4 byte, berapa ukuran bingkai Ethernet bertag tersebut (tanpa preamble)?",
+      "options": [
+        "437 byte",
+        "419 byte",
+        "433 byte",
+        "429 byte",
+        "425 byte"
+      ],
+      "answer": 2,
+      "explanation": "Header Ethernet II = 12 byte alamat MAC + 2 byte EtherType = 14 byte. Tambahkan tag 802.1Q 4 byte dan FCS 4 byte, sehingga total overhead = 14 + 4 + 4 = 22 byte. Ukuran bingkai = 411 + 22 = 433 byte.",
+      "topic": "vlan-frame",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlan-frame-010",
+    "title": "Ukuran bingkai Ethernet dengan tag VLAN 802.1Q (10)",
+    "category": "jaringan",
+    "summary": "Latihan ukuran bingkai ethernet dengan tag vlan 802.1q: Sebuah bingkai Ethernet II membawa payload 721 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 1… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlan-frame",
+      "ethernet",
+      "vlan",
+      "802-1q"
+    ],
+    "metadata": {
+      "question": "Sebuah bingkai Ethernet II membawa payload 721 byte dan diberi tag VLAN 802.1Q berukuran 4 byte. Dengan header tujuan dan sumber 12 byte, field EtherType 2 byte, serta FCS 4 byte, berapa ukuran bingkai Ethernet bertag tersebut (tanpa preamble)?",
+      "options": [
+        "743 byte",
+        "735 byte",
+        "739 byte",
+        "729 byte",
+        "747 byte"
+      ],
+      "answer": 0,
+      "explanation": "Header Ethernet II = 12 byte alamat MAC + 2 byte EtherType = 14 byte. Tambahkan tag 802.1Q 4 byte dan FCS 4 byte, sehingga total overhead = 14 + 4 + 4 = 22 byte. Ukuran bingkai = 721 + 22 = 743 byte.",
+      "topic": "vlan-frame",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlsm-prefix-001",
+    "title": "Prefix VLSM paling efisien untuk kebutuhan host (1)",
+    "category": "jaringan",
+    "summary": "Latihan prefix vlsm paling efisien untuk kebutuhan host: Sebuah departemen membutuhkan 50 alamat host. Dari blok induk 192.168.60.0/24, panjang prefix paling panjang (paling efisien) yang… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlsm-prefix",
+      "vlsm",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Sebuah departemen membutuhkan 50 alamat host. Dari blok induk 192.168.60.0/24, panjang prefix paling panjang (paling efisien) yang masih mencukupi kebutuhan host tersebut adalah ...",
+      "options": [
+        "/26",
+        "/25",
+        "/28",
+        "/27",
+        "/24"
+      ],
+      "answer": 0,
+      "explanation": "Tambahkan dua alamat untuk network dan broadcast: 50 + 2 = 52. Cari pangkat 2 terkecil yang mencukupi, yaitu 2^6 = 64. Maka bit host = 6 dan prefix = 32 - 6 = /26 (menyediakan 62 host layak pakai).",
+      "topic": "vlsm-prefix",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlsm-prefix-002",
+    "title": "Prefix VLSM paling efisien untuk kebutuhan host (2)",
+    "category": "jaringan",
+    "summary": "Latihan prefix vlsm paling efisien untuk kebutuhan host: Sebuah departemen membutuhkan 30 alamat host. Dari blok induk 192.168.88.0/24, panjang prefix paling panjang (paling efisien) yang… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlsm-prefix",
+      "vlsm",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Sebuah departemen membutuhkan 30 alamat host. Dari blok induk 192.168.88.0/24, panjang prefix paling panjang (paling efisien) yang masih mencukupi kebutuhan host tersebut adalah ...",
+      "options": [
+        "/28",
+        "/25",
+        "/26",
+        "/29",
+        "/27"
+      ],
+      "answer": 4,
+      "explanation": "Tambahkan dua alamat untuk network dan broadcast: 30 + 2 = 32. Cari pangkat 2 terkecil yang mencukupi, yaitu 2^5 = 32. Maka bit host = 5 dan prefix = 32 - 5 = /27 (menyediakan 30 host layak pakai).",
+      "topic": "vlsm-prefix",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlsm-prefix-003",
+    "title": "Prefix VLSM paling efisien untuk kebutuhan host (3)",
+    "category": "jaringan",
+    "summary": "Latihan prefix vlsm paling efisien untuk kebutuhan host: Sebuah departemen membutuhkan 100 alamat host. Dari blok induk 192.168.83.0/24, panjang prefix paling panjang (paling efisien) yan… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlsm-prefix",
+      "vlsm",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Sebuah departemen membutuhkan 100 alamat host. Dari blok induk 192.168.83.0/24, panjang prefix paling panjang (paling efisien) yang masih mencukupi kebutuhan host tersebut adalah ...",
+      "options": [
+        "/25",
+        "/24",
+        "/27",
+        "/26",
+        "/23"
+      ],
+      "answer": 0,
+      "explanation": "Tambahkan dua alamat untuk network dan broadcast: 100 + 2 = 102. Cari pangkat 2 terkecil yang mencukupi, yaitu 2^7 = 128. Maka bit host = 7 dan prefix = 32 - 7 = /25 (menyediakan 126 host layak pakai).",
+      "topic": "vlsm-prefix",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlsm-prefix-004",
+    "title": "Prefix VLSM paling efisien untuk kebutuhan host (4)",
+    "category": "jaringan",
+    "summary": "Latihan prefix vlsm paling efisien untuk kebutuhan host: Sebuah departemen membutuhkan 100 alamat host. Dari blok induk 192.168.140.0/24, panjang prefix paling panjang (paling efisien) ya… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlsm-prefix",
+      "vlsm",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Sebuah departemen membutuhkan 100 alamat host. Dari blok induk 192.168.140.0/24, panjang prefix paling panjang (paling efisien) yang masih mencukupi kebutuhan host tersebut adalah ...",
+      "options": [
+        "/26",
+        "/24",
+        "/23",
+        "/27",
+        "/25"
+      ],
+      "answer": 4,
+      "explanation": "Tambahkan dua alamat untuk network dan broadcast: 100 + 2 = 102. Cari pangkat 2 terkecil yang mencukupi, yaitu 2^7 = 128. Maka bit host = 7 dan prefix = 32 - 7 = /25 (menyediakan 126 host layak pakai).",
+      "topic": "vlsm-prefix",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlsm-prefix-005",
+    "title": "Prefix VLSM paling efisien untuk kebutuhan host (5)",
+    "category": "jaringan",
+    "summary": "Latihan prefix vlsm paling efisien untuk kebutuhan host: Sebuah departemen membutuhkan 2 alamat host. Dari blok induk 192.168.236.0/24, panjang prefix paling panjang (paling efisien) yang… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlsm-prefix",
+      "vlsm",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Sebuah departemen membutuhkan 2 alamat host. Dari blok induk 192.168.236.0/24, panjang prefix paling panjang (paling efisien) yang masih mencukupi kebutuhan host tersebut adalah ...",
+      "options": [
+        "/32",
+        "/29",
+        "/28",
+        "/30",
+        "/31"
+      ],
+      "answer": 3,
+      "explanation": "Tambahkan dua alamat untuk network dan broadcast: 2 + 2 = 4. Cari pangkat 2 terkecil yang mencukupi, yaitu 2^2 = 4. Maka bit host = 2 dan prefix = 32 - 2 = /30 (menyediakan 2 host layak pakai).",
+      "topic": "vlsm-prefix",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlsm-prefix-006",
+    "title": "Prefix VLSM paling efisien untuk kebutuhan host (6)",
+    "category": "jaringan",
+    "summary": "Latihan prefix vlsm paling efisien untuk kebutuhan host: Sebuah departemen membutuhkan 6 alamat host. Dari blok induk 192.168.157.0/24, panjang prefix paling panjang (paling efisien) yang… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlsm-prefix",
+      "vlsm",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Sebuah departemen membutuhkan 6 alamat host. Dari blok induk 192.168.157.0/24, panjang prefix paling panjang (paling efisien) yang masih mencukupi kebutuhan host tersebut adalah ...",
+      "options": [
+        "/31",
+        "/30",
+        "/29",
+        "/27",
+        "/28"
+      ],
+      "answer": 2,
+      "explanation": "Tambahkan dua alamat untuk network dan broadcast: 6 + 2 = 8. Cari pangkat 2 terkecil yang mencukupi, yaitu 2^3 = 8. Maka bit host = 3 dan prefix = 32 - 3 = /29 (menyediakan 6 host layak pakai).",
+      "topic": "vlsm-prefix",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlsm-prefix-007",
+    "title": "Prefix VLSM paling efisien untuk kebutuhan host (7)",
+    "category": "jaringan",
+    "summary": "Latihan prefix vlsm paling efisien untuk kebutuhan host: Sebuah departemen membutuhkan 100 alamat host. Dari blok induk 192.168.19.0/24, panjang prefix paling panjang (paling efisien) yan… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlsm-prefix",
+      "vlsm",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Sebuah departemen membutuhkan 100 alamat host. Dari blok induk 192.168.19.0/24, panjang prefix paling panjang (paling efisien) yang masih mencukupi kebutuhan host tersebut adalah ...",
+      "options": [
+        "/26",
+        "/23",
+        "/27",
+        "/24",
+        "/25"
+      ],
+      "answer": 4,
+      "explanation": "Tambahkan dua alamat untuk network dan broadcast: 100 + 2 = 102. Cari pangkat 2 terkecil yang mencukupi, yaitu 2^7 = 128. Maka bit host = 7 dan prefix = 32 - 7 = /25 (menyediakan 126 host layak pakai).",
+      "topic": "vlsm-prefix",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlsm-prefix-008",
+    "title": "Prefix VLSM paling efisien untuk kebutuhan host (8)",
+    "category": "jaringan",
+    "summary": "Latihan prefix vlsm paling efisien untuk kebutuhan host: Sebuah departemen membutuhkan 5 alamat host. Dari blok induk 192.168.244.0/24, panjang prefix paling panjang (paling efisien) yang… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlsm-prefix",
+      "vlsm",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Sebuah departemen membutuhkan 5 alamat host. Dari blok induk 192.168.244.0/24, panjang prefix paling panjang (paling efisien) yang masih mencukupi kebutuhan host tersebut adalah ...",
+      "options": [
+        "/28",
+        "/29",
+        "/31",
+        "/30",
+        "/27"
+      ],
+      "answer": 1,
+      "explanation": "Tambahkan dua alamat untuk network dan broadcast: 5 + 2 = 7. Cari pangkat 2 terkecil yang mencukupi, yaitu 2^3 = 8. Maka bit host = 3 dan prefix = 32 - 3 = /29 (menyediakan 6 host layak pakai).",
+      "topic": "vlsm-prefix",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlsm-prefix-009",
+    "title": "Prefix VLSM paling efisien untuk kebutuhan host (9)",
+    "category": "jaringan",
+    "summary": "Latihan prefix vlsm paling efisien untuk kebutuhan host: Sebuah departemen membutuhkan 2 alamat host. Dari blok induk 192.168.64.0/24, panjang prefix paling panjang (paling efisien) yang Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlsm-prefix",
+      "vlsm",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Sebuah departemen membutuhkan 2 alamat host. Dari blok induk 192.168.64.0/24, panjang prefix paling panjang (paling efisien) yang masih mencukupi kebutuhan host tersebut adalah ...",
+      "options": [
+        "/29",
+        "/31",
+        "/30",
+        "/32",
+        "/28"
+      ],
+      "answer": 2,
+      "explanation": "Tambahkan dua alamat untuk network dan broadcast: 2 + 2 = 4. Cari pangkat 2 terkecil yang mencukupi, yaitu 2^2 = 4. Maka bit host = 2 dan prefix = 32 - 2 = /30 (menyediakan 2 host layak pakai).",
+      "topic": "vlsm-prefix",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-vlsm-prefix-010",
+    "title": "Prefix VLSM paling efisien untuk kebutuhan host (10)",
+    "category": "jaringan",
+    "summary": "Latihan prefix vlsm paling efisien untuk kebutuhan host: Sebuah departemen membutuhkan 6 alamat host. Dari blok induk 192.168.122.0/24, panjang prefix paling panjang (paling efisien) yang… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "vlsm-prefix",
+      "vlsm",
+      "subnetting",
+      "cidr"
+    ],
+    "metadata": {
+      "question": "Sebuah departemen membutuhkan 6 alamat host. Dari blok induk 192.168.122.0/24, panjang prefix paling panjang (paling efisien) yang masih mencukupi kebutuhan host tersebut adalah ...",
+      "options": [
+        "/29",
+        "/28",
+        "/30",
+        "/31",
+        "/27"
+      ],
+      "answer": 0,
+      "explanation": "Tambahkan dua alamat untuk network dan broadcast: 6 + 2 = 8. Cari pangkat 2 terkecil yang mencukupi, yaitu 2^3 = 8. Maka bit host = 3 dan prefix = 32 - 3 = /29 (menyediakan 6 host layak pakai).",
+      "topic": "vlsm-prefix",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-waktu-transfer-001",
+    "title": "Perkiraan waktu transfer berkas (1)",
+    "category": "jaringan",
+    "summary": "Latihan perkiraan waktu transfer berkas: Sebuah berkas berukuran 225 MB diunduh melalui tautan berkecepatan 120 Mbps. Dengan asumsi throughput efektif sama dengan kecepata… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "waktu-transfer",
+      "throughput",
+      "bandwidth",
+      "transfer"
+    ],
+    "metadata": {
+      "question": "Sebuah berkas berukuran 225 MB diunduh melalui tautan berkecepatan 120 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan tautan (1 byte = 8 bit), waktu unduh yang diperlukan adalah ...",
+      "options": [
+        "120 detik",
+        "30 detik",
+        "15 detik",
+        "8 detik",
+        "23 detik"
+      ],
+      "answer": 2,
+      "explanation": "Ubah ukuran berkas ke bit: 225 MB = 225 x 8 = 1.800 Mbit. Waktu transfer = 1.800 Mbit / 120 Mbps = 15 detik.",
+      "topic": "waktu-transfer",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-waktu-transfer-002",
+    "title": "Perkiraan waktu transfer berkas (2)",
+    "category": "jaringan",
+    "summary": "Latihan perkiraan waktu transfer berkas: Sebuah berkas berukuran 24 MB diunduh melalui tautan berkecepatan 16 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "waktu-transfer",
+      "throughput",
+      "bandwidth",
+      "transfer"
+    ],
+    "metadata": {
+      "question": "Sebuah berkas berukuran 24 MB diunduh melalui tautan berkecepatan 16 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan tautan (1 byte = 8 bit), waktu unduh yang diperlukan adalah ...",
+      "options": [
+        "96 detik",
+        "12 detik",
+        "20 detik",
+        "6 detik",
+        "24 detik"
+      ],
+      "answer": 1,
+      "explanation": "Ubah ukuran berkas ke bit: 24 MB = 24 x 8 = 192 Mbit. Waktu transfer = 192 Mbit / 16 Mbps = 12 detik.",
+      "topic": "waktu-transfer",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-waktu-transfer-003",
+    "title": "Perkiraan waktu transfer berkas (3)",
+    "category": "jaringan",
+    "summary": "Latihan perkiraan waktu transfer berkas: Sebuah berkas berukuran 20 MB diunduh melalui tautan berkecepatan 8 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan t… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "waktu-transfer",
+      "throughput",
+      "bandwidth",
+      "transfer"
+    ],
+    "metadata": {
+      "question": "Sebuah berkas berukuran 20 MB diunduh melalui tautan berkecepatan 8 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan tautan (1 byte = 8 bit), waktu unduh yang diperlukan adalah ...",
+      "options": [
+        "10 detik",
+        "40 detik",
+        "28 detik",
+        "20 detik",
+        "160 detik"
+      ],
+      "answer": 3,
+      "explanation": "Ubah ukuran berkas ke bit: 20 MB = 20 x 8 = 160 Mbit. Waktu transfer = 160 Mbit / 8 Mbps = 20 detik.",
+      "topic": "waktu-transfer",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-waktu-transfer-004",
+    "title": "Perkiraan waktu transfer berkas (4)",
+    "category": "jaringan",
+    "summary": "Latihan perkiraan waktu transfer berkas: Sebuah berkas berukuran 26 MB diunduh melalui tautan berkecepatan 16 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "waktu-transfer",
+      "throughput",
+      "bandwidth",
+      "transfer"
+    ],
+    "metadata": {
+      "question": "Sebuah berkas berukuran 26 MB diunduh melalui tautan berkecepatan 16 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan tautan (1 byte = 8 bit), waktu unduh yang diperlukan adalah ...",
+      "options": [
+        "104 detik",
+        "7 detik",
+        "26 detik",
+        "13 detik",
+        "21 detik"
+      ],
+      "answer": 3,
+      "explanation": "Ubah ukuran berkas ke bit: 26 MB = 26 x 8 = 208 Mbit. Waktu transfer = 208 Mbit / 16 Mbps = 13 detik.",
+      "topic": "waktu-transfer",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-waktu-transfer-005",
+    "title": "Perkiraan waktu transfer berkas (5)",
+    "category": "jaringan",
+    "summary": "Latihan perkiraan waktu transfer berkas: Sebuah berkas berukuran 120 MB diunduh melalui tautan berkecepatan 96 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "waktu-transfer",
+      "throughput",
+      "bandwidth",
+      "transfer"
+    ],
+    "metadata": {
+      "question": "Sebuah berkas berukuran 120 MB diunduh melalui tautan berkecepatan 96 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan tautan (1 byte = 8 bit), waktu unduh yang diperlukan adalah ...",
+      "options": [
+        "5 detik",
+        "80 detik",
+        "10 detik",
+        "20 detik",
+        "18 detik"
+      ],
+      "answer": 2,
+      "explanation": "Ubah ukuran berkas ke bit: 120 MB = 120 x 8 = 960 Mbit. Waktu transfer = 960 Mbit / 96 Mbps = 10 detik.",
+      "topic": "waktu-transfer",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-waktu-transfer-006",
+    "title": "Perkiraan waktu transfer berkas (6)",
+    "category": "jaringan",
+    "summary": "Latihan perkiraan waktu transfer berkas: Sebuah berkas berukuran 16 MB diunduh melalui tautan berkecepatan 8 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan t… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "waktu-transfer",
+      "throughput",
+      "bandwidth",
+      "transfer"
+    ],
+    "metadata": {
+      "question": "Sebuah berkas berukuran 16 MB diunduh melalui tautan berkecepatan 8 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan tautan (1 byte = 8 bit), waktu unduh yang diperlukan adalah ...",
+      "options": [
+        "128 detik",
+        "16 detik",
+        "24 detik",
+        "8 detik",
+        "32 detik"
+      ],
+      "answer": 1,
+      "explanation": "Ubah ukuran berkas ke bit: 16 MB = 16 x 8 = 128 Mbit. Waktu transfer = 128 Mbit / 8 Mbps = 16 detik.",
+      "topic": "waktu-transfer",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-waktu-transfer-007",
+    "title": "Perkiraan waktu transfer berkas (7)",
+    "category": "jaringan",
+    "summary": "Latihan perkiraan waktu transfer berkas: Sebuah berkas berukuran 90 MB diunduh melalui tautan berkecepatan 40 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "waktu-transfer",
+      "throughput",
+      "bandwidth",
+      "transfer"
+    ],
+    "metadata": {
+      "question": "Sebuah berkas berukuran 90 MB diunduh melalui tautan berkecepatan 40 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan tautan (1 byte = 8 bit), waktu unduh yang diperlukan adalah ...",
+      "options": [
+        "36 detik",
+        "9 detik",
+        "26 detik",
+        "144 detik",
+        "18 detik"
+      ],
+      "answer": 4,
+      "explanation": "Ubah ukuran berkas ke bit: 90 MB = 90 x 8 = 720 Mbit. Waktu transfer = 720 Mbit / 40 Mbps = 18 detik.",
+      "topic": "waktu-transfer",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-waktu-transfer-008",
+    "title": "Perkiraan waktu transfer berkas (8)",
+    "category": "jaringan",
+    "summary": "Latihan perkiraan waktu transfer berkas: Sebuah berkas berukuran 84 MB diunduh melalui tautan berkecepatan 48 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "waktu-transfer",
+      "throughput",
+      "bandwidth",
+      "transfer"
+    ],
+    "metadata": {
+      "question": "Sebuah berkas berukuran 84 MB diunduh melalui tautan berkecepatan 48 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan tautan (1 byte = 8 bit), waktu unduh yang diperlukan adalah ...",
+      "options": [
+        "7 detik",
+        "22 detik",
+        "28 detik",
+        "112 detik",
+        "14 detik"
+      ],
+      "answer": 4,
+      "explanation": "Ubah ukuran berkas ke bit: 84 MB = 84 x 8 = 672 Mbit. Waktu transfer = 672 Mbit / 48 Mbps = 14 detik.",
+      "topic": "waktu-transfer",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-waktu-transfer-009",
+    "title": "Perkiraan waktu transfer berkas (9)",
+    "category": "jaringan",
+    "summary": "Latihan perkiraan waktu transfer berkas: Sebuah berkas berukuran 8 MB diunduh melalui tautan berkecepatan 8 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan ta… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "waktu-transfer",
+      "throughput",
+      "bandwidth",
+      "transfer"
+    ],
+    "metadata": {
+      "question": "Sebuah berkas berukuran 8 MB diunduh melalui tautan berkecepatan 8 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan tautan (1 byte = 8 bit), waktu unduh yang diperlukan adalah ...",
+      "options": [
+        "16 detik",
+        "64 detik",
+        "8 detik",
+        "4 detik",
+        "2 detik"
+      ],
+      "answer": 2,
+      "explanation": "Ubah ukuran berkas ke bit: 8 MB = 8 x 8 = 64 Mbit. Waktu transfer = 64 Mbit / 8 Mbps = 8 detik.",
+      "topic": "waktu-transfer",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-jaringan-waktu-transfer-010",
+    "title": "Perkiraan waktu transfer berkas (10)",
+    "category": "jaringan",
+    "summary": "Latihan perkiraan waktu transfer berkas: Sebuah berkas berukuran 78 MB diunduh melalui tautan berkecepatan 48 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "waktu-transfer",
+      "throughput",
+      "bandwidth",
+      "transfer"
+    ],
+    "metadata": {
+      "question": "Sebuah berkas berukuran 78 MB diunduh melalui tautan berkecepatan 48 Mbps. Dengan asumsi throughput efektif sama dengan kecepatan tautan (1 byte = 8 bit), waktu unduh yang diperlukan adalah ...",
+      "options": [
+        "13 detik",
+        "21 detik",
+        "26 detik",
+        "104 detik",
+        "7 detik"
+      ],
+      "answer": 0,
+      "explanation": "Ubah ukuran berkas ke bit: 78 MB = 78 x 8 = 624 Mbit. Waktu transfer = 624 Mbit / 48 Mbps = 13 detik.",
+      "topic": "waktu-transfer",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  }
+]

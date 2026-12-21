@@ -1,0 +1,621 @@
+[
+  {
+    "slug": "referensi-attention-is-all-you-need",
+    "title": "Attention Is All You Need",
+    "category": "riset",
+    "summary": "Makalah fondasional arsitektur Transformer yang bertumpu pada mekanisme atensi untuk pemodelan urutan; rujukan konseptual bagi riset machine learning terapan.",
+    "content": "Makalah ini memperkenalkan arsitektur Transformer yang sepenuhnya bertumpu pada mekanisme atensi untuk pemodelan urutan, menggantikan rekurensi dan konvolusi. Bagi mahasiswa yang mempelajari pemrosesan sinyal atau data deret waktu, paper ini berguna untuk memahami bagaimana atensi menangkap ketergantungan jarak jauh. Bacalah bagian arsitektur dan perhitungan scaled dot-product attention sebelum masuk ke detail pelatihan; kutip untuk landasan konseptual, bukan sebagai bukti keunggulan pada data sensor.",
+    "tags": [
+      "machine-learning",
+      "transformer",
+      "attention",
+      "deep-learning"
+    ],
+    "source_url": "https://arxiv.org/abs/1706.03762",
+    "metadata": {
+      "authors": [
+        "Ashish Vaswani",
+        "Noam Shazeer",
+        "Niki Parmar",
+        "Jakob Uszkoreit",
+        "Llion Jones",
+        "Aidan N. Gomez",
+        "Lukasz Kaiser",
+        "Illia Polosukhin"
+      ],
+      "year": "2017",
+      "venue": "arXiv"
+    }
+  },
+  {
+    "slug": "referensi-deep-residual-learning-image-recognition",
+    "title": "Deep Residual Learning for Image Recognition",
+    "category": "riset",
+    "summary": "Paper yang memperkenalkan koneksi residual untuk melatih jaringan konvolusi sangat dalam; dasar penting untuk riset visi komputer dan inspeksi visual.",
+    "content": "Paper ini mengusulkan koneksi pintas residual agar jaringan konvolusi yang sangat dalam tetap mudah dioptimasi, lalu menunjukkan galat yang lebih rendah dibandingkan jaringan tanpa residual. Untuk riset visi komputer industri seperti inspeksi permukaan, koneksi residual adalah rujukan desain tulang punggung yang penting. Pahami diagram blok residual dan perbedaan bottleneck sebelum mencoba arsitektur pada data terbatas; kutip sebagai dasar arsitektur, bukan jaminan akurasi pada domain baru.",
+    "tags": [
+      "machine-learning",
+      "computer-vision",
+      "deep-learning",
+      "residual-network"
+    ],
+    "source_url": "https://arxiv.org/abs/1512.03385",
+    "metadata": {
+      "authors": [
+        "Kaiming He",
+        "Xiangyu Zhang",
+        "Shaoqing Ren",
+        "Jian Sun"
+      ],
+      "year": "2015",
+      "venue": "arXiv"
+    }
+  },
+  {
+    "slug": "referensi-adam-stochastic-optimization",
+    "title": "Adam: A Method for Stochastic Optimization",
+    "category": "riset",
+    "summary": "Paper pengenalan optimizer Adam dengan laju belajar adaptif per parameter; rujukan praktis saat melatih model machine learning pada data sensor atau citra.",
+    "content": "Kingma dan Ba memperkenalkan Adam, metode optimasi gradien yang mengadaptasi laju belajar per parameter menggunakan estimasi momen pertama dan kedua. Algoritma ini sering menjadi pilihan awal saat melatih model pada data sensor atau citra berukuran menengah. Untuk skripsi terapan, bacalah bagian pembaruan parameter dan koreksi bias, lalu catat nilai hyperparameter yang dipakai. Kutip paper ini saat menyebut optimizer, tetapi tetap laporkan sensitivitas hasil terhadap laju belajar di eksperimenmu.",
+    "tags": [
+      "machine-learning",
+      "optimization",
+      "gradient-descent"
+    ],
+    "source_url": "https://arxiv.org/abs/1412.6980",
+    "metadata": {
+      "authors": [
+        "Diederik P. Kingma",
+        "Jimmy Ba"
+      ],
+      "year": "2014",
+      "venue": "arXiv"
+    }
+  },
+  {
+    "slug": "referensi-auto-encoding-variational-bayes",
+    "title": "Auto-Encoding Variational Bayes",
+    "category": "riset",
+    "summary": "Paper dasar variational autoencoder dan reparameterisasi gradien; relevan untuk deteksi anomali, augmentasi data, dan pemampatan representasi sinyal.",
+    "content": "Paper ini merumuskan variational autoencoder dan teknik reparameterisasi yang memungkinkan pelatihan model generatif probabilistik dengan penurunan gradien. Relevansinya untuk riset mahasiswa mencakup deteksi anomali, augmentasi data, dan pemampatan representasi sinyal. Bacalah penurunan batas bawah variasional beserta asumsi distribusinya secara kritis. Saat mengutip, tekankan bahwa kualitas rekonstruksi dan pilihan distribusi laten sangat memengaruhi hasil, sehingga perlu divalidasi pada data sendiri.",
+    "tags": [
+      "machine-learning",
+      "generative-model",
+      "variational-inference"
+    ],
+    "source_url": "https://arxiv.org/abs/1312.6114",
+    "metadata": {
+      "authors": [
+        "Diederik P. Kingma",
+        "Max Welling"
+      ],
+      "year": "2013",
+      "venue": "arXiv"
+    }
+  },
+  {
+    "slug": "referensi-mobilenets-efficient-convolutional-networks",
+    "title": "MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications",
+    "category": "riset",
+    "summary": "Paper keluarga model visi ringan berbasis depthwise separable convolution; rujukan untuk merancang klasifikasi citra pada perangkat tepi berdaya terbatas.",
+    "content": "Howard dan kolega memperkenalkan keluarga model visi ringan berbasis depthwise separable convolution dengan parameter lebar dan resolusi untuk menyeimbangkan akurasi dan biaya komputasi. Paper ini relevan bagi perancangan inspeksi visual atau pengenalan objek di perangkat tepi. Bacalah tabel faktor skala dan bagian arsitektur untuk memahami kompromi yang ditawarkan. Kutip sebagai rujukan efisiensi model, lalu bandingkan dengan data dan latensi perangkat yang benar-benar kamu ukur.",
+    "tags": [
+      "computer-vision",
+      "edge-computing",
+      "efficient-ml",
+      "cnn"
+    ],
+    "source_url": "https://arxiv.org/abs/1704.04861",
+    "metadata": {
+      "authors": [
+        "Andrew G. Howard",
+        "Menglong Zhu",
+        "Bo Chen",
+        "Dmitry Kalenichenko",
+        "Weijun Wang",
+        "Tobias Weyand",
+        "Marco Andreetto",
+        "Hartwig Adam"
+      ],
+      "year": "2017",
+      "venue": "arXiv"
+    }
+  },
+  {
+    "slug": "referensi-mcunet-tiny-deep-learning-iot",
+    "title": "MCUNet: Tiny Deep Learning on IoT Devices",
+    "category": "riset",
+    "summary": "Paper ko-desain arsitektur dan sistem inferensi agar deep learning berjalan pada mikrokontroler berdaya rendah; rujukan inti riset TinyML dan IoT.",
+    "content": "MCUNet memadukan pencarian arsitektur dan sistem inferensi agar jaringan saraf dalam dapat berjalan pada mikrokontroler dengan memori sangat terbatas. Kontribusinya penting untuk riset TinyML, misalnya klasifikasi getaran, suara, atau citra sederhana di lapangan. Bacalah bagaimana batasan memori SRAM dan flash diperlakukan sebagai bagian dari desain, bukan hal setelah model selesai. Kutip untuk menjustifikasi pentingnya ko-desain model dan perangkat saat menargetkan mikrokontroler.",
+    "tags": [
+      "tinyml",
+      "embedded",
+      "iot",
+      "efficient-ml"
+    ],
+    "source_url": "https://arxiv.org/abs/2007.10319",
+    "metadata": {
+      "authors": [
+        "Ji Lin",
+        "Wei-Ming Chen",
+        "Yujun Lin",
+        "John Cohn",
+        "Chuang Gan",
+        "Song Han"
+      ],
+      "year": "2020",
+      "venue": "arXiv"
+    }
+  },
+  {
+    "slug": "referensi-transfer-learning-non-intrusive-load-monitoring",
+    "title": "Transfer Learning for Non-Intrusive Load Monitoring",
+    "category": "riset",
+    "summary": "Paper pemisahan beban listrik non-intrusif yang mengkaji transfer learning antarrumah; relevan untuk riset pemantauan energi dengan data berlabel terbatas.",
+    "content": "Paper ini mengkaji pemindahan pengetahuan antarrumah untuk pemisahan beban listrik non-intrusif, masalah penting dalam pemantauan energi. Penulis membandingkan strategi transfer learning ketika data berlabel di rumah target sedikit. Bagi mahasiswa Elektro Industri, paper ini menunjukkan cara menilai generalisasi model energi lintas pelanggan. Bacalah bagian skenario transfer dan metrik evaluasi; kutip sebagai contoh metodologi, lalu sesuaikan dengan dataset serta kondisi instalasi yang kamu miliki.",
+    "tags": [
+      "energy",
+      "iot",
+      "transfer-learning",
+      "load-monitoring"
+    ],
+    "source_url": "https://arxiv.org/abs/1902.08835",
+    "metadata": {
+      "authors": [
+        "Michele D'Incecco",
+        "Stefano Squartini",
+        "Mingjun Zhong"
+      ],
+      "year": "2019",
+      "venue": "arXiv"
+    }
+  },
+  {
+    "slug": "referensi-survey-machine-deep-learning-iot-security",
+    "title": "A Survey of Machine and Deep Learning Methods for Internet of Things (IoT) Security",
+    "category": "riset",
+    "summary": "Survei taksonomi serangan IoT dan penerapan metode machine learning untuk deteksi serta mitigasi; peta literatur untuk riset keamanan jaringan sensor.",
+    "content": "Survei ini memetakan serangan terhadap IoT dan bagaimana metode pembelajaran mesin serta pembelajaran mendalam dipakai untuk deteksi, klasifikasi, dan mitigasi. Nilainya bagi mahasiswa adalah kerangka taksonomi yang membantu memilih fitur dan algoritma untuk riset keamanan jaringan. Baca bagian taksonomi serangan dan tabel ringkasan metode, lalu telusuri beberapa rujukan primer yang paling dekat dengan kasusmu. Kutip untuk pemetaan literatur, bukan sebagai bukti kinerja pada lingkungan uji tertentu.",
+    "tags": [
+      "iot",
+      "security",
+      "machine-learning",
+      "intrusion-detection"
+    ],
+    "source_url": "https://arxiv.org/abs/1807.11023",
+    "metadata": {
+      "authors": [
+        "Mohammed Ali Al-Garadi",
+        "Amr Mohamed",
+        "Abdulla Al-Ali",
+        "Xiaojiang Du",
+        "Mohsen Guizani"
+      ],
+      "year": "2018",
+      "venue": "arXiv"
+    }
+  },
+  {
+    "slug": "referensi-security-iot-smart-grids-bibliometric",
+    "title": "Security Aspects of Internet of Things aided Smart Grids: a Bibliometric Survey",
+    "category": "riset",
+    "summary": "Survei bibliometrik tren riset keamanan smart grid berbantuan IoT; menghubungkan keamanan siber dengan sistem tenaga listrik dan menunjukkan celah riset.",
+    "content": "Survei bibliometrik ini memetakan tren riset keamanan pada smart grid yang melibatkan IoT, termasuk pola publikasi, topik dominan, dan celah penelitian. Relevansinya kuat bagi mahasiswa Teknik Elektro Industri yang ingin menghubungkan keamanan siber dengan sistem tenaga listrik. Bacalah metode pengumpulan data bibliometrik dan bagian celah riset secara kritis. Kutip sebagai pemetaan lanskap riset awal, lalu lengkapi dengan studi primer terbaru karena analisis bibliometrik cepat menua.",
+    "tags": [
+      "smart-grid",
+      "iot",
+      "security",
+      "bibliometric"
+    ],
+    "source_url": "https://arxiv.org/abs/2005.00915",
+    "metadata": {
+      "authors": [
+        "Jacob Sakhnini",
+        "Hadis Karimipour",
+        "Ali Dehghantanha",
+        "Reza M. Parizi",
+        "Gautam Srivastava"
+      ],
+      "year": "2020",
+      "venue": "arXiv"
+    }
+  },
+  {
+    "slug": "referensi-survey-scalable-lorawan-massive-iot",
+    "title": "A Survey on Scalable LoRaWAN for Massive IoT: Recent Advances, Potentials, and Challenges",
+    "category": "riset",
+    "summary": "Survei tantangan skalabilitas LoRaWAN untuk IoT massal, mencakup arsitektur, manajemen jaringan, dan alokasi sumber daya; landasan desain jaringan LPWAN.",
+    "content": "Survei ini membahas tantangan skalabilitas LoRaWAN untuk jutaan perangkat IoT, mencakup arsitektur fisik-MAC, manajemen jaringan, dan teknik alokasi sumber daya. Untuk riset pemantauan kampus atau pertanian, paper ini membantu memahami mengapa kinerja LoRaWAN tidak cukup dinilai dari jangkauan saja. Bacalah bagian pembagian kanal dan laju data adaptif, lalu catat parameter jaringan yang relevan dengan skenario. Kutip untuk landasan desain jaringan LoRa, bukan sebagai pengganti pengukuran lapangan.",
+    "tags": [
+      "lorawan",
+      "iot",
+      "networking",
+      "scalability"
+    ],
+    "source_url": "https://arxiv.org/abs/2202.11082",
+    "metadata": {
+      "authors": [
+        "Mohammed Jouhari",
+        "Nasir Saeed",
+        "Mohamed-Slim Alouini",
+        "El Mehdi Amhoud"
+      ],
+      "year": "2022",
+      "venue": "arXiv"
+    }
+  },
+  {
+    "slug": "referensi-understanding-mirai-botnet",
+    "title": "Understanding the Mirai Botnet",
+    "category": "riset",
+    "summary": "Studi empiris perekrutan dan operasi botnet Mirai yang menginfeksi perangkat IoT; pelajaran penting tentang kata sandi bawaan dan keamanan jaringan.",
+    "content": "Studi empiris ini menganalisis bagaimana botnet Mirai membangun jaringan perangkat IoT yang terinfeksi dan melancarkan serangan banjir lalu lintas berskala besar. Kontribusinya pada riset keamanan adalah pelajaran tentang risiko kata sandi bawaan, pemindaian massal, dan pemantauan trafik internet. Mahasiswa dapat membaca bagian rekrutmen dan pengukuran operasional untuk merancang uji keamanan yang etis. Kutip untuk motivasi riset pengamanan perangkat IoT, dan hindari menggeneralisasi angka ke lingkungan yang berbeda.",
+    "tags": [
+      "botnet",
+      "iot-security",
+      "network-security",
+      "malware"
+    ],
+    "source_url": "https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/antonakakis",
+    "metadata": {
+      "authors": [
+        "Manos Antonakakis",
+        "Tim April",
+        "Michael Bailey",
+        "Matt Bernhard",
+        "Elie Bursztein",
+        "Jaime Cochran",
+        "Zakir Durumeric",
+        "J. Alex Halderman",
+        "Luca Invernizzi",
+        "Michalis Kallitsis",
+        "Deepak Kumar",
+        "Chaz Lever",
+        "Zane Ma",
+        "Joshua Mason",
+        "Damian Menscher",
+        "Chad Seaman",
+        "Nick Sullivan",
+        "Kurt Thomas",
+        "Yi Zhou"
+      ],
+      "year": "2017",
+      "venue": "26th USENIX Security Symposium (USENIX Security 17)"
+    }
+  },
+  {
+    "slug": "referensi-rfc7252-constrained-application-protocol",
+    "title": "The Constrained Application Protocol (CoAP)",
+    "category": "riset",
+    "summary": "Standar IETF RFC 7252 yang mendefinisikan CoAP, protokol web ringan untuk node dan jaringan terbatas; rujukan primer perbandingan protokol IoT.",
+    "content": "Dokumen standar IETF ini mendefinisikan Constrained Application Protocol, protokol web ringan untuk node dan jaringan terbatas, termasuk metode REST, opsi pesan, serta mode pengiriman yang andal dan tidak andal. Dokumen ini menjadi rujukan primer untuk merancang atau membandingkan protokol aplikasi IoT. Bacalah format pesan dan opsi penting, lalu gunakan nomor RFC serta tahun terbit dalam sitasi. Kutip untuk spesifikasi perilaku protokol, bukan sebagai klaim kinerja; kinerja harus diuji melalui implementasi atau simulasi.",
+    "tags": [
+      "coap",
+      "iot",
+      "protocol",
+      "rfc"
+    ],
+    "source_url": "https://www.rfc-editor.org/rfc/rfc7252.html",
+    "metadata": {
+      "authors": [
+        "Zach Shelby",
+        "Klaus Hartke",
+        "Carsten Bormann"
+      ],
+      "year": "2014",
+      "venue": "IETF RFC Editor (RFC 7252)"
+    }
+  },
+  {
+    "slug": "referensi-in-search-understandable-consensus-raft",
+    "title": "In Search of an Understandable Consensus Algorithm",
+    "category": "riset",
+    "summary": "Paper yang memperkenalkan Raft, algoritma konsensus terdistribusi yang dirancang mudah dipahami; rujukan inti untuk replikasi log dan toleransi kegagalan.",
+    "content": "Paper ini menyajikan Raft, algoritma konsensus untuk replikasi log terdistribusi yang dirancang agar lebih mudah dipahami daripada Paxos, lengkap dengan pemilihan pemimpin dan prosedur keselamatan. Mahasiswa sistem terdistribusi dapat memakai pemaparan ini untuk memahami replikasi state machine dan penanganan kegagalan node. Bacalah bagian keselamatan dan perubahan keanggotaan secara bertahap, lalu bandingkan dengan kode implementasi. Kutip sebagai rujukan desain konsensus dan dasar diskusi kompromi antara keterbacaan serta kinerja.",
+    "tags": [
+      "distributed-systems",
+      "consensus",
+      "replication",
+      "fault-tolerance"
+    ],
+    "source_url": "https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro",
+    "metadata": {
+      "authors": [
+        "Diego Ongaro",
+        "John Ousterhout"
+      ],
+      "year": "2014",
+      "venue": "2014 USENIX Annual Technical Conference (USENIX ATC 14)"
+    }
+  },
+  {
+    "slug": "referensi-mapreduce-simplified-data-processing",
+    "title": "MapReduce: Simplified Data Processing on Large Clusters",
+    "category": "riset",
+    "summary": "Paper klasik model pemrograman MapReduce untuk pemrosesan data skala besar secara paralel; fondasi pemahaman pipeline data terdistribusi.",
+    "content": "Dean dan Ghemawat memperkenalkan model pemrograman MapReduce yang menyederhanakan pemrosesan data besar melalui fungsi map dan reduce, dengan kerangka kerja yang menangani partisi, penjadwalan, dan kegagalan. Paper klasik ini relevan untuk memahami dasar pemrosesan paralel dan pipeline data. Bacalah contoh pemodelan masalah serta bagian toleransi kegagalan. Kutip untuk menunjukkan asal gagasan pemrosesan data terdistribusi, lalu tambahkan pembahasan sistem modern bila penelitianmu memakai Hadoop atau Spark.",
+    "tags": [
+      "distributed-computing",
+      "big-data",
+      "parallel-processing"
+    ],
+    "source_url": "https://www.usenix.org/legacy/events/osdi04/tech/dean.html",
+    "metadata": {
+      "authors": [
+        "Jeffrey Dean",
+        "Sanjay Ghemawat"
+      ],
+      "year": "2004",
+      "venue": "OSDI '04 (USENIX Symposium on Operating Systems Design and Implementation)"
+    }
+  },
+  {
+    "slug": "referensi-above-the-clouds-berkeley-view",
+    "title": "Above the Clouds: A Berkeley View of Cloud Computing",
+    "category": "riset",
+    "summary": "Laporan teknis yang memetakan peluang, model layanan, ekonomi, dan hambatan cloud computing; kerangka kritis untuk menilai adopsi layanan awan.",
+    "content": "Laporan teknis ini merangkum peluang dan tantangan cloud computing dari sudut pandang akademik, mencakup model layanan, ekonomi komputasi, serta hambatan adopsi. Relevansinya adalah kerangka berpikir kritis untuk menilai keputusan memindahkan layanan ke cloud. Mahasiswa dapat membaca bagian hambatan dan peluang untuk merumuskan pertanyaan riset atau analisis biaya. Kutip sebagai rujukan konseptual awal; data harga dan kapasitas di dalamnya sudah usang sehingga perlu diperbarui dengan sumber terkini.",
+    "tags": [
+      "cloud-computing",
+      "distributed-systems",
+      "economics"
+    ],
+    "source_url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2009/EECS-2009-28.html",
+    "metadata": {
+      "authors": [
+        "Michael Armbrust",
+        "Armando Fox",
+        "Rean Griffith",
+        "Anthony D. Joseph",
+        "Randy H. Katz",
+        "Andrew Konwinski",
+        "Gunho Lee",
+        "David A. Patterson",
+        "Ariel Rabkin",
+        "Ion Stoica",
+        "Matei Zaharia"
+      ],
+      "year": "2009",
+      "venue": "UC Berkeley EECS Technical Report UCB/EECS-2009-28"
+    }
+  },
+  {
+    "slug": "referensi-mit-ocw-6002-circuits-electronics",
+    "title": "6.002 Circuits and Electronics",
+    "category": "riset",
+    "summary": "Kursus terbuka MIT tentang abstraksi rangkaian, transistor MOS, penguat, dan respons waktu-frekuensi; fondasi elektronika untuk riset akuisisi sinyal dan sensor.",
+    "content": "Kursus terbuka ini menyediakan kuliah, catatan, dan latihan tentang abstraksi rangkaian terpusat, elemen rangkaian, transistor MOS, penguat, serta respons waktu dan frekuensi. Materi ini menjadi fondasi bagi riset elektronika, akuisisi sinyal, dan antarmuka sensor. Untuk mahasiswa terapan, fokuslah pada contoh desain dan latihan laboratoriumnya, lalu catat asumsi model yang dipakai. Kutip sebagai sumber belajar dan rujukan pedagogis untuk metode analisis rangkaian, bukan sebagai paper hasil eksperimen terbaru.",
+    "tags": [
+      "electronics",
+      "circuits",
+      "mit-ocw"
+    ],
+    "source_url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+    "metadata": {
+      "authors": [
+        "Anant Agarwal"
+      ],
+      "year": "2007",
+      "venue": "MIT OpenCourseWare"
+    }
+  },
+  {
+    "slug": "referensi-mit-ocw-6003-signals-systems",
+    "title": "6.003 Signals and Systems",
+    "category": "riset",
+    "summary": "Kursus terbuka MIT tentang sinyal dan sistem linier, Fourier, Laplace, Z, sampling, dan respons frekuensi; dasar pengolahan sinyal sensor dan getaran.",
+    "content": "Kursus MIT ini membahas analisis sinyal dan sistem linier waktu-invarian, representasi Fourier, transformasi Laplace dan Z, sampling, serta respons frekuensi. Materi ini relevan untuk riset pengolahan sinyal sensor, getaran, arus, dan citra yang memakai FFT atau filter digital. Bacalah kuliah tentang sampling dan transformasi sesuai kebutuhan topikmu, lalu kerjakan soal latihan untuk menguji pemahaman. Kutip untuk definisi dan teorema dasar, dan lengkapi dengan pustaka teknik untuk implementasi.",
+    "tags": [
+      "signals-systems",
+      "signal-processing",
+      "mit-ocw"
+    ],
+    "source_url": "https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/",
+    "metadata": {
+      "authors": [
+        "Dennis Freeman"
+      ],
+      "year": "2011",
+      "venue": "MIT OpenCourseWare"
+    }
+  },
+  {
+    "slug": "referensi-mit-ocw-6033-computer-system-engineering",
+    "title": "6.033 Computer System Engineering",
+    "category": "riset",
+    "summary": "Kursus terbuka MIT tentang rekayasa sistem komputer, modularitas, jaringan, keamanan, dan toleransi kegagalan; berguna untuk desain arsitektur sistem terapan.",
+    "content": "Kursus ini mengajarkan cara mengendalikan kompleksitas sistem komputer melalui modularitas, klien-server, sistem berkas, jaringan, keamanan, hingga sistem tahan kegagalan. Mahasiswa Teknik Komputer dan Teknologi Rekayasa Internet dapat memakai catatan dan tugas desainnya untuk memahami kompromi arsitektur. Fokuskan bacaan pada bab yang terkait topik seperti penamaan, replikasi, atau isolasi. Kutip sebagai bahan ajar sistem, lalu cocokkan dengan literatur khusus saat merancang eksperimen.",
+    "tags": [
+      "computer-systems",
+      "networking",
+      "security",
+      "mit-ocw"
+    ],
+    "source_url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/",
+    "metadata": {
+      "authors": [
+        "Katrina LaCurts"
+      ],
+      "year": "2018",
+      "venue": "MIT OpenCourseWare"
+    }
+  },
+  {
+    "slug": "referensi-mit-ocw-1806-linear-algebra",
+    "title": "18.06 Linear Algebra",
+    "category": "riset",
+    "summary": "Kursus terbuka MIT tentang aljabar linier, nilai eigen, ortogonalitas, dan dekomposisi matriks; penopang metode numerik, PCA, dan regresi.",
+    "content": "Kursus Linear Algebra oleh Gilbert Strang mencakup eliminasi, ruang vektor, ortogonalitas, determinan, nilai eigen, dan dekomposisi matriks melalui kuliah dan latihan. Materi ini menopang banyak topik riset terapan seperti analisis komponen utama, regresi, sistem persamaan, dan pemrosesan citra. Mahasiswa yang memakai metode numerik sebaiknya memahami bagian nilai eigen dan proyeksi ortogonal. Kutip sebagai rujukan pembelajaran konsep, bukan sumber data empiris, dan kerjakan latihan untuk memperkuat intuisi.",
+    "tags": [
+      "linear-algebra",
+      "mathematics",
+      "mit-ocw"
+    ],
+    "source_url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+    "metadata": {
+      "authors": [
+        "Gilbert Strang"
+      ],
+      "year": "2010",
+      "venue": "MIT OpenCourseWare"
+    }
+  },
+  {
+    "slug": "referensi-mit-ocw-6042j-mathematics-computer-science",
+    "title": "6.042J Mathematics for Computer Science",
+    "category": "riset",
+    "summary": "Kursus terbuka MIT tentang matematika diskret, logika, induksi, graf, dan probabilitas dasar; melatih penalaran formal untuk kebenaran algoritma.",
+    "content": "Kursus ini menyajikan matematika diskret untuk teknik, termasuk logika, teknik pembuktian, induksi, relasi, teori graf, dan dasar probabilitas. Relevansinya adalah melatih penalaran formal dan pembuktian kebenaran yang sering terlewat dalam proyek terapan. Bacalah bab pembuktian dan induksi sebelum menyusun argumen kebenaran algoritma pada skripsi. Kutip untuk konsep dan metode bukti, lalu gunakan pustaka khusus untuk pembahasan yang lebih dalam.",
+    "tags": [
+      "discrete-mathematics",
+      "proof",
+      "mit-ocw"
+    ],
+    "source_url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
+    "metadata": {
+      "authors": [
+        "Tom Leighton",
+        "Marten van Dijk"
+      ],
+      "year": "2010",
+      "venue": "MIT OpenCourseWare"
+    }
+  },
+  {
+    "slug": "referensi-mit-ocw-18650-statistics-applications",
+    "title": "18.650 Statistics for Applications",
+    "category": "riset",
+    "summary": "Kursus terbuka MIT tentang inferensi statistik terapan, estimasi, uji hipotesis, dan regresi; panduan merancang analisis data eksperimen.",
+    "content": "Kursus ini membahas inferensi statistik dan penerapannya, mencakup estimasi, uji hipotesis, model regresi, dan analisis data dengan pendekatan yang berorientasi aplikasi. Materi ini relevan untuk merancang eksperimen, menghitung interval kepercayaan, serta memilih uji yang tepat pada data sensor. Bacalah bagian inferensi dan regresi yang sesuai dengan desain penelitianmu. Kutip sebagai rujukan pembelajaran metodologi statistik, dan selalu konsultasikan asumsi distribusi sebelum menerapkan prosedurnya.",
+    "tags": [
+      "statistics",
+      "inference",
+      "regression",
+      "mit-ocw"
+    ],
+    "source_url": "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/",
+    "metadata": {
+      "authors": [
+        "Philippe Rigollet"
+      ],
+      "year": "2016",
+      "venue": "MIT OpenCourseWare"
+    }
+  },
+  {
+    "slug": "referensi-ten-simple-rules-writing-literature-review",
+    "title": "Ten Simple Rules for Writing a Literature Review",
+    "category": "riset",
+    "summary": "Esai sepuluh kaidah praktis menulis tinjauan pustaka, dari merumuskan pertanyaan hingga seleksi dan sintesis; panduan menyusun bab landasan teori.",
+    "content": "Esai ini memberikan sepuluh kaidah praktis untuk merencanakan, mencari, menyeleksi, dan menulis tinjauan pustaka, termasuk pentingnya pertanyaan yang fokus dan pembacaan kritis. Sangat relevan bagi mahasiswa yang menyusun bab landasan teori atau artikel survei kecil. Bacalah bagian penyusunan pertanyaan dan pengelolaan referensi, lalu terapkan pada draf tinjauanmu. Kutip sebagai panduan metodologis penulisan, dan tetap ikuti pedoman sitasi serta etika akademik di program studi.",
+    "tags": [
+      "research-methods",
+      "literature-review",
+      "academic-writing"
+    ],
+    "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003149",
+    "metadata": {
+      "authors": [
+        "Marco Pautasso"
+      ],
+      "year": "2013",
+      "venue": "PLOS Computational Biology"
+    }
+  },
+  {
+    "slug": "referensi-ten-simple-rules-reproducible-computational-research",
+    "title": "Ten Simple Rules for Reproducible Computational Research",
+    "category": "riset",
+    "summary": "Esai sepuluh kaidah keterulangan riset komputasi, mencakup versi kode, dokumentasi parameter, dan pengelolaan data; panduan praktis proyek skripsi.",
+    "content": "Esai ini merumuskan kaidah agar hasil komputasi dapat direproduksi, mulai dari pencatatan versi kode dan dependensi hingga pengelolaan data mentah serta eksperimen otomatis. Sangat berguna untuk riset yang melibatkan skrip pengolahan data, pelatihan model, atau analisis sinyal. Bacalah kaidah yang berkaitan dengan struktur berkas dan dokumentasi parameter, lalu terapkan pada repositori proyekmu. Kutip sebagai rujukan praktik penelitian terbuka dan keterulangan.",
+    "tags": [
+      "research-methods",
+      "reproducibility",
+      "open-science"
+    ],
+    "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285",
+    "metadata": {
+      "authors": [
+        "Geir Kjetil Sandve",
+        "Anton Nekrutenko",
+        "James Taylor",
+        "Eivind Hovig"
+      ],
+      "year": "2013",
+      "venue": "PLOS Computational Biology"
+    }
+  },
+  {
+    "slug": "referensi-fair-guiding-principles-scientific-data",
+    "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+    "category": "riset",
+    "summary": "Artikel perumusan prinsip FAIR untuk pengelolaan data dan metadata ilmiah; kerangka agar data sensor dan hasil riset dapat ditemukan serta digunakan kembali.",
+    "content": "Artikel ini merumuskan prinsip FAIR, yaitu findable, accessible, interoperable, dan reusable, untuk pengelolaan data dan metadata ilmiah agar dapat ditemukan dan digunakan kembali. Relevansinya bagi mahasiswa adalah panduan menyusun arsip data sensor, citra, atau kode agar memenuhi standar keterbukaan. Bacalah penjelasan tiap huruf dan subprinsip, lalu petakan pada kebutuhan repositori institusimu. Kutip sebagai kerangka tata kelola data, dengan pemahaman bahwa penerapannya perlu menyesuaikan sumber daya dan kebijakan setempat.",
+    "tags": [
+      "research-data",
+      "open-science",
+      "metadata",
+      "research-methods"
+    ],
+    "source_url": "https://www.nature.com/articles/sdata201618",
+    "metadata": {
+      "authors": [
+        "Mark D. Wilkinson",
+        "Michel Dumontier",
+        "IJsbrand Jan Aalbersberg",
+        "Gabrielle Appleton",
+        "Myles Axton",
+        "Arie Baak",
+        "Niklas Blomberg",
+        "Jan-Willem Boiten",
+        "Luiz Bonino da Silva Santos",
+        "Philip E. Bourne",
+        "Jildau Bouwman",
+        "Anthony J. Brookes",
+        "Tim Clark",
+        "Mercè Crosas",
+        "Ingrid Dillo",
+        "Olivier Dumon",
+        "Scott Edmunds",
+        "Chris T. Evelo",
+        "Richard Finkers",
+        "Alejandra Gonzalez-Beltran",
+        "Alasdair J.G. Gray",
+        "Paul Groth",
+        "Carole Goble",
+        "Jeffrey S. Grethe",
+        "Jaap Heringa",
+        "Peter A.C. 't Hoen",
+        "Rob Hooft",
+        "Tobias Kuhn",
+        "Ruben Kok",
+        "Joost Kok",
+        "Scott J. Lusher",
+        "Maryann E. Martone",
+        "Albert Mons",
+        "Abel L. Packer",
+        "Bengt Persson",
+        "Philippe Rocca-Serra",
+        "Marco Roos",
+        "Rene van Schaik",
+        "Susanna-Assunta Sansone",
+        "Erik Schultes",
+        "Thierry Sengstag",
+        "Ted Slater",
+        "George Strawn",
+        "Morris A. Swertz",
+        "Mark Thompson",
+        "Johan van der Lei",
+        "Erik van Mulligen",
+        "Jan Velterop",
+        "Andra Waagmeester",
+        "Peter Wittenburg",
+        "Katherine Wolstencroft",
+        "Jun Zhao",
+        "Barend Mons"
+      ],
+      "year": "2016",
+      "venue": "Scientific Data"
+    }
+  }
+]

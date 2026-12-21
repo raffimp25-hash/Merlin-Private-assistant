@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "kampus-pens-profil",
+    "type": "program",
+    "category": "kampus",
+    "title": "Politeknik Elektronika Negeri Surabaya (PENS) — profil singkat",
+    "summary": "Politeknik negeri di Surabaya dengan tradisi pendidikan vokasi teknik elektro, informatika, dan rekayasa internet.",
+    "tags": ["pens", "politeknik", "profil-kampus", "surabaya"],
+    "content": "## Tentang PENS\n\nPoliteknik Elektronika Negeri Surabaya (PENS) adalah perguruan tinggi vokasi negeri di Surabaya, Jawa Timur. Menurut laman resminya, sejarah PENS dimulai pada 1984 melalui kerja sama hibah Japan International Cooperation Agency (JICA) dengan Institut Teknologi Sepuluh Nopember (ITS), yang menyediakan lahan pembangunan politeknik.\n\n## Jenjang dan bidang\n\nPENS menyelenggarakan program Diploma 3 (D3), Sarjana Terapan (S.Tr.), PJJ, serta pascasarjana (S2 Teknik Elektro, S2 Teknik Informatika dan Komputer, dan S3 Sistem Siber Fisik). Bidang keahliannya mencakup teknik elektro, teknik informatika dan komputer, teknik mekanika dan energi, serta teknologi multimedia kreatif.\n\n## Kontak\n\nAlamat: Jl. Raya ITS, Sukolilo, Kampus PENS, Surabaya. Telepon 031-5947280. Situs resmi: pens.ac.id. Seluruh informasi profil, program studi, dan penerimaan mahasiswa baru dapat berubah; periksa selalu halaman resmi PENS sebelum mengambil keputusan.",
+    "source_url": "https://www.pens.ac.id/tentang-pens/",
+    "verified_at": "2026-12-20",
+    "metadata": {
+      "jenis": "Politeknik negeri",
+      "kota": "Surabaya",
+      "situs": "https://www.pens.ac.id/"
+    }
+  },
+  {
+    "slug": "kampus-pens-teknik-elektro-industri",
+    "type": "program",
+    "category": "kampus",
+    "title": "Sarjana Terapan Teknik Elektro Industri",
+    "summary": "Program sarjana terapan yang berfokus pada utilitas ketenagalistrikan dan utilitas industri.",
+    "tags": ["pens", "elektro-industri", "sarjana-terapan", "ketenagalistrikan"],
+    "content": "## Gambaran program\n\nSarjana Terapan Teknik Elektro Industri di PENS diarahkan pada bidang emerging technology dengan keahlian pelayanan utilitas ketenagalistrikan dan utilitas industri, baik dalam skala nasional maupun internasional.\n\n## Akreditasi\n\nBerdasarkan Keputusan LAM Teknik Nomor 0125/SK/LAM Teknik/VST/IV/2025, Program Studi Teknik Elektro Industri pada Program Sarjana Terapan PENS memperoleh peringkat akreditasi **Unggul**, berlaku 21 April 2025 sampai 20 April 2030.\n\n## Profil lulusan\n\nProfil lulusan yang dicantumkan laman prodi meliputi ahli rekayasa kelistrikan, ahli desain kelistrikan, ahli pemasaran produk/desain kelistrikan, serta manajer/pengawas/pemimpin di industri dan institusi.\n\n## Catatan\n\nKurikulum, konsentrasi, dan jalur karier dapat diperbarui oleh perguruan tinggi. Periksa halaman resmi prodi untuk informasi paling mutakhir.",
+    "source_url": "https://www.pens.ac.id/te/sarjana-terapan-teknik-elektro-industri/",
+    "verified_at": "2026-12-20",
+    "metadata": {
+      "jenjang": "Sarjana Terapan (S.Tr.)",
+      "akreditasi": "Unggul",
+      "nomor_sk": "0125/SK/LAM Teknik/VST/IV/2025",
+      "berlaku_sampai": "2030-04-20"
+    }
+  },
+  {
+    "slug": "kampus-pens-teknik-komputer",
+    "type": "program",
+    "category": "kampus",
+    "title": "Sarjana Terapan Teknik Komputer",
+    "summary": "Program sarjana terapan yang memadukan teknik elektro dan ilmu komputer: perangkat keras, perangkat lunak, dan jaringan.",
+    "tags": ["pens", "teknik-komputer", "sarjana-terapan", "embedded"],
+    "content": "## Gambaran program\n\nTeknik Komputer (dikenal juga sebagai Sistem Komputer) memadukan teknik elektro dan ilmu komputer untuk merancang perangkat keras, perangkat lunak, dan jaringan komputer. Menurut laman prodi, pembelajaran menekankan cara merancang dan membangun sistem pengendali berbasis prosesor/chip, mulai dari instruksi perangkat keras, memori, hingga algoritma, dengan penekanan pada pemrograman tingkat mesin.\n\n## Akreditasi\n\nBerdasarkan Keputusan LAM INFOKOM Nomor 024/SK/LAM-INFOKOM/Ak.B/STr/IV/2023, Program Studi Teknik Komputer pada Program Sarjana Terapan PENS memperoleh peringkat akreditasi **Unggul**, berlaku 14 April 2023 sampai 14 April 2028.\n\n## Kompetensi lulusan\n\nLaman prodi menyebutkan kompetensi seperti merancang dan mengimplementasikan sistem tertanam (embedded system) serta sistem operasi waktu nyata, mendesain dan mengelola perangkat jaringan, serta mengembangkan sistem berbasis komputer dan jaringan.\n\n## Catatan\n\nDetail kurikulum dan penerimaan dapat berubah. Selalu rujuk laman resmi prodi.",
+    "source_url": "https://www.pens.ac.id/tik/sarjana-terapan-teknik-komputer/",
+    "verified_at": "2026-12-20",
+    "metadata": {
+      "jenjang": "Sarjana Terapan (S.Tr.)",
+      "akreditasi": "Unggul",
+      "nomor_sk": "024/SK/LAM-INFOKOM/Ak.B/STr/IV/2023",
+      "berlaku_sampai": "2028-04-14"
+    }
+  },
+  {
+    "slug": "kampus-pens-teknologi-rekayasa-internet",
+    "type": "program",
+    "category": "kampus",
+    "title": "Sarjana Terapan Teknologi Rekayasa Internet",
+    "summary": "Program sarjana terapan yang paling dekat dengan bidang infrastruktur jaringan: keamanan jaringan, cloud, mobile, web, dan IoT.",
+    "tags": ["pens", "teknologi-rekayasa-internet", "jaringan", "keamanan-jaringan", "cloud"],
+    "content": "## Gambaran program\n\nDi antara program studi PENS, Teknologi Rekayasa Internet adalah yang paling dekat dengan bidang infrastruktur jaringan (network engineer). Program ini memberi teori dan praktik tentang elektronika umum, pengembangan aplikasi website, network security, cloud computing, mobile computing, dan Internet of Things (IoT).\n\n## Akreditasi\n\nBerdasarkan Keputusan LAM INFOKOM Nomor 007/SK/LAM-INFOKOM/Ak.P/STr/XII/2022, Program Studi Teknologi Rekayasa Internet pada Program D4 PENS memperoleh peringkat akreditasi **Baik Sekali**, berlaku 5 Desember 2022 sampai 5 Desember 2027.\n\n## Kompetensi lulusan\n\nLaman prodi mencantumkan kompetensi seperti Internet Developer, Internet Network Engineer, Network Security Engineer, Cloud Computing Engineer, serta Mobile dan IoT Engineer. Profil lulusan yang disebutkan antara lain pengembang aplikasi web (UI, web server, basis data) dan peran terkait keamanan jaringan serta komputasi awan.\n\n## Catatan\n\nNama prodi resmi di situs PENS adalah Teknologi Rekayasa Internet. Kurikulum dan skema penerimaan dapat diperbarui; periksa halaman resmi prodi.",
+    "source_url": "https://www.pens.ac.id/te/sarjana-terapan-teknologi-rekayasa-internet/",
+    "verified_at": "2026-12-20",
+    "metadata": {
+      "jenjang": "Sarjana Terapan (D4)",
+      "akreditasi": "Baik Sekali",
+      "nomor_sk": "007/SK/LAM-INFOKOM/Ak.P/STr/XII/2022",
+      "berlaku_sampai": "2027-12-05"
+    }
+  },
+  {
+    "slug": "kampus-pens-jalur-masuk",
+    "type": "admission",
+    "category": "kampus",
+    "title": "Jalur penerimaan mahasiswa baru PENS (ringkas)",
+    "summary": "Ringkasan kanal penerimaan yang tercantum di situs resmi PENS dan portal PMB.",
+    "tags": ["pens", "pmb", "snbp", "snbt", "simandiri"],
+    "content": "## Kanal penerimaan\n\nMenu Penerimaan Mahasiswa Baru di situs resmi PENS dan portal PMB (pmb.pens.ac.id) mencantumkan jalur antara lain:\n\n- **SNBP** (Seleksi Nasional Berdasarkan Prestasi)\n- **SNBT** (Seleksi Nasional Berdasarkan Tes)\n- **SIMANDIRI** (seleksi mandiri PENS)\n- **International Undergraduate Program**\n- **Pascasarjana**\n\n## Cara memakai informasi ini\n\nJadwal pendaftaran, persyaratan, program studi yang dibuka, dan biaya pendidikan ditetapkan ulang setiap tahun. Selalu buka pmb.pens.ac.id dan ikuti pengumuman resmi; jangan mengandalkan ringkasan ini sebagai acuan pendaftaran.\n\n## Catatan\n\nHalaman ini hanya merangkum kanal yang tampak di navigasi resmi. Bila ada perbedaan informasi, situs resmi PENS dan portal PMB yang berlaku.",
+    "source_url": "https://pmb.pens.ac.id/",
+    "verified_at": "2026-12-20",
+    "metadata": {
+      "portal_resmi": "https://pmb.pens.ac.id/"
+    }
+  }
+]

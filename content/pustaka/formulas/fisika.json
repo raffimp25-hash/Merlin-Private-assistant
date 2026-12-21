@@ -1,0 +1,3182 @@
+[
+  {
+    "slug": "rumus-kinematika-kecepatan-rata-rata",
+    "title": "Kecepatan Rata-Rata",
+    "category": "fisika",
+    "summary": "Menghitung perpindahan yang ditempuh benda dibagi selang waktu tempuhnya pada gerak lurus.",
+    "tags": [
+      "kinematika",
+      "gerak-lurus",
+      "kecepatan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "v = \\frac{\\Delta s}{\\Delta t}",
+      "description": "Kecepatan rata-rata adalah perpindahan benda selama selang waktu tertentu dibagi selang waktu tersebut. Nilainya menyatakan seberapa cepat posisi benda berubah secara keseluruhan.",
+      "variables": [
+        {
+          "symbol": "v",
+          "meaning": "kecepatan rata-rata",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "Δs",
+          "meaning": "perpindahan",
+          "unit": "m"
+        },
+        {
+          "symbol": "Δt",
+          "meaning": "selang waktu",
+          "unit": "s"
+        }
+      ],
+      "example": "Sebuah mobil menempuh perpindahan $\\Delta s = 120\\text{ m}$ dalam waktu $\\Delta t = 15\\text{ s}$, sehingga $v = \\frac{120}{15} = 8\\text{ m/s}$."
+    }
+  },
+  {
+    "slug": "rumus-kinematika-percepatan-rata-rata",
+    "title": "Percepatan Rata-Rata",
+    "category": "fisika",
+    "summary": "Menentukan laju perubahan kecepatan benda terhadap waktu selama selang waktu tertentu.",
+    "tags": [
+      "kinematika",
+      "percepatan",
+      "gerak-lurus"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "a = \\frac{\\Delta v}{\\Delta t}",
+      "description": "Percepatan rata-rata menyatakan perubahan kecepatan yang dialami benda setiap satuan waktu. Nilai positif berarti kecepatan bertambah dan nilai negatif berarti kecepatan berkurang.",
+      "variables": [
+        {
+          "symbol": "a",
+          "meaning": "percepatan rata-rata",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "Δv",
+          "meaning": "perubahan kecepatan",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "Δt",
+          "meaning": "selang waktu",
+          "unit": "s"
+        }
+      ],
+      "example": "Kecepatan sebuah benda naik dari $2\\text{ m/s}$ menjadi $14\\text{ m/s}$ dalam $4\\text{ s}$, maka $a = \\frac{14-2}{4} = 3\\text{ m/s}^2$."
+    }
+  },
+  {
+    "slug": "rumus-kinematika-glbb-kecepatan",
+    "title": "Kecepatan pada GLBB",
+    "category": "fisika",
+    "summary": "Menghitung kecepatan akhir benda pada gerak lurus berubah beraturan dengan percepatan tetap.",
+    "tags": [
+      "kinematika",
+      "glbb",
+      "kecepatan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "v = v_0 + a t",
+      "description": "Pada gerak lurus berubah beraturan, kecepatan akhir sama dengan kecepatan awal ditambah hasil kali percepatan tetap dan waktu tempuh. Rumus ini berlaku bila percepatan konstan.",
+      "variables": [
+        {
+          "symbol": "v",
+          "meaning": "kecepatan akhir",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v0",
+          "meaning": "kecepatan awal",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "a",
+          "meaning": "percepatan",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "t",
+          "meaning": "waktu tempuh",
+          "unit": "s"
+        }
+      ],
+      "example": "Benda bergerak dengan $v_0 = 5\\text{ m/s}$ dan $a = 2\\text{ m/s}^2$ selama $6\\text{ s}$, sehingga $v = 5 + 2 \\cdot 6 = 17\\text{ m/s}$."
+    }
+  },
+  {
+    "slug": "rumus-kinematika-glbb-jarak",
+    "title": "Jarak Tempuh pada GLBB",
+    "category": "fisika",
+    "summary": "Menghitung perpindahan benda pada gerak lurus berubah beraturan dalam waktu tertentu.",
+    "tags": [
+      "kinematika",
+      "glbb",
+      "jarak"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "s = v_0 t + \\frac{1}{2} a t^2",
+      "description": "Perpindahan pada GLBB merupakan jumlah perpindahan akibat kecepatan awal dan perpindahan tambahan akibat percepatan tetap. Untuk gerak diperlambat, percepatan diberi tanda negatif.",
+      "variables": [
+        {
+          "symbol": "s",
+          "meaning": "perpindahan",
+          "unit": "m"
+        },
+        {
+          "symbol": "v0",
+          "meaning": "kecepatan awal",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "a",
+          "meaning": "percepatan",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "t",
+          "meaning": "waktu tempuh",
+          "unit": "s"
+        }
+      ],
+      "example": "Dengan $v_0 = 4\\text{ m/s}$, $a = 2\\text{ m/s}^2$, dan $t = 5\\text{ s}$: $s = 4 \\cdot 5 + \\frac{1}{2} \\cdot 2 \\cdot 5^2 = 20 + 25 = 45\\text{ m}$."
+    }
+  },
+  {
+    "slug": "rumus-kinematika-glbb-hubungan-kecepatan-posisi",
+    "title": "Hubungan Kecepatan dan Posisi pada GLBB",
+    "category": "fisika",
+    "summary": "Menghubungkan kecepatan awal, kecepatan akhir, percepatan, dan perpindahan tanpa memakai waktu.",
+    "tags": [
+      "kinematika",
+      "glbb",
+      "perpindahan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "v^2 = v_0^2 + 2 a s",
+      "description": "Rumus ini diperoleh dengan mengeliminasi waktu dari persamaan kecepatan dan perpindahan GLBB. Cocok dipakai saat waktu tempuh tidak diketahui atau tidak ditanyakan.",
+      "variables": [
+        {
+          "symbol": "v",
+          "meaning": "kecepatan akhir",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v0",
+          "meaning": "kecepatan awal",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "a",
+          "meaning": "percepatan",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "s",
+          "meaning": "perpindahan",
+          "unit": "m"
+        }
+      ],
+      "example": "Benda bergerak dari $v_0 = 3\\text{ m/s}$ dengan $a = 2\\text{ m/s}^2$ sejauh $s = 8\\text{ m}$: $v^2 = 3^2 + 2 \\cdot 2 \\cdot 8 = 41$, sehingga $v = \\sqrt{41} \\approx 6.40\\text{ m/s}$."
+    }
+  },
+  {
+    "slug": "rumus-kinematika-jatuh-bebas-kecepatan",
+    "title": "Kecepatan Akhir Jatuh Bebas",
+    "category": "fisika",
+    "summary": "Menghitung kecepatan benda saat mencapai tanah bila dijatuhkan tanpa kecepatan awal dari ketinggian h.",
+    "tags": [
+      "kinematika",
+      "jatuh-bebas",
+      "gravitasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "v = \\sqrt{2 g h}",
+      "description": "Pada jatuh bebas, benda hanya dipengaruhi gravitasi sehingga percepatannya sama dengan percepatan gravitasi. Kecepatan saat tiba di titik acuan bergantung pada ketinggian jatuh dan tidak bergantung pada massa benda.",
+      "variables": [
+        {
+          "symbol": "v",
+          "meaning": "kecepatan akhir",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "g",
+          "meaning": "percepatan gravitasi",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "h",
+          "meaning": "ketinggian jatuh",
+          "unit": "m"
+        }
+      ],
+      "example": "Benda dijatuhkan dari ketinggian $h = 20\\text{ m}$ dengan $g = 10\\text{ m/s}^2$: $v = \\sqrt{2 \\cdot 10 \\cdot 20} = \\sqrt{400} = 20\\text{ m/s}$."
+    }
+  },
+  {
+    "slug": "rumus-kinematika-parabola-tinggi-maksimum",
+    "title": "Tinggi Maksimum Gerak Parabola",
+    "category": "fisika",
+    "summary": "Menghitung ketinggian puncak yang dicapai proyektil pada gerak parabola di medan gravitasi seragam.",
+    "tags": [
+      "kinematika",
+      "gerak-parabola",
+      "proyektil"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "h_{\\max} = \\frac{v_0^2 \\sin^2\\theta}{2g}",
+      "description": "Tinggi maksimum tercapai saat komponen kecepatan vertikal proyektil menjadi nol. Nilainya sebanding dengan kuadrat kecepatan awal dan bergantung pada sudut elevasi serta percepatan gravitasi.",
+      "variables": [
+        {
+          "symbol": "hmax",
+          "meaning": "tinggi maksimum",
+          "unit": "m"
+        },
+        {
+          "symbol": "v0",
+          "meaning": "kecepatan awal",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "sudut elevasi",
+          "unit": "radian atau derajat"
+        },
+        {
+          "symbol": "g",
+          "meaning": "percepatan gravitasi",
+          "unit": "m/s²"
+        }
+      ],
+      "example": "Proyektil ditembakkan dengan $v_0 = 20\\text{ m/s}$ pada sudut $45^\\circ$ dan $g = 10\\text{ m/s}^2$: $h_{\\max} = \\frac{20^2 \\cdot 0.5}{2 \\cdot 10} = 10\\text{ m}$."
+    }
+  },
+  {
+    "slug": "rumus-kinematika-percepatan-sentripetal",
+    "title": "Percepatan Sentripetal",
+    "category": "fisika",
+    "summary": "Menghitung percepatan yang selalu mengarah ke pusat lintasan pada gerak melingkar beraturan.",
+    "tags": [
+      "kinematika",
+      "gerak-melingkar",
+      "percepatan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "a_s = \\frac{v^2}{r}",
+      "description": "Pada gerak melingkar beraturan, arah kecepatan terus berubah sehingga muncul percepatan sentripetal yang menuju pusat lingkaran. Besarnya berbanding lurus dengan kuadrat kecepatan dan berbanding terbalik dengan jari-jari lintasan.",
+      "variables": [
+        {
+          "symbol": "as",
+          "meaning": "percepatan sentripetal",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "v",
+          "meaning": "kecepatan linear",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "r",
+          "meaning": "jari-jari lintasan",
+          "unit": "m"
+        }
+      ],
+      "example": "Sebuah benda bergerak melingkar dengan $v = 10\\text{ m/s}$ pada lintasan berjari-jari $r = 5\\text{ m}$, maka $a_s = \\frac{10^2}{5} = 20\\text{ m/s}^2$."
+    }
+  },
+  {
+    "slug": "rumus-dinamika-hukum-newton-dua",
+    "title": "Hukum II Newton",
+    "category": "fisika",
+    "summary": "Menghitung gaya resultan yang bekerja pada benda bermassa sehingga menimbulkan percepatan.",
+    "tags": [
+      "dinamika",
+      "hukum-newton",
+      "gaya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "F = m a",
+      "description": "Gaya resultan yang bekerja pada suatu benda sama dengan hasil kali massa benda dan percepatannya. Arah percepatan selalu searah dengan arah gaya resultan.",
+      "variables": [
+        {
+          "symbol": "F",
+          "meaning": "gaya resultan",
+          "unit": "N"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa benda",
+          "unit": "kg"
+        },
+        {
+          "symbol": "a",
+          "meaning": "percepatan benda",
+          "unit": "m/s²"
+        }
+      ],
+      "example": "Gaya sebesar $F$ bekerja pada benda bermassa $m = 5\\text{ kg}$ hingga mengalami percepatan $a = 3\\text{ m/s}^2$: $F = 5 \\cdot 3 = 15\\text{ N}$."
+    }
+  },
+  {
+    "slug": "rumus-dinamika-berat-benda",
+    "title": "Gaya Berat Benda",
+    "category": "fisika",
+    "summary": "Menghitung gaya gravitasi yang menarik suatu benda bermassa di dekat permukaan bumi.",
+    "tags": [
+      "dinamika",
+      "gaya-berat",
+      "gravitasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "w = m g",
+      "description": "Berat adalah gaya gravitasi yang bekerja pada benda bermassa. Berat bergantung pada massa benda dan percepatan gravitasi di tempat benda berada, sehingga dapat berbeda di planet lain.",
+      "variables": [
+        {
+          "symbol": "w",
+          "meaning": "gaya berat",
+          "unit": "N"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa benda",
+          "unit": "kg"
+        },
+        {
+          "symbol": "g",
+          "meaning": "percepatan gravitasi",
+          "unit": "m/s²"
+        }
+      ],
+      "example": "Benda bermassa $m = 4\\text{ kg}$ di permukaan bumi dengan $g = 9.8\\text{ m/s}^2$ memiliki berat $w = 4 \\cdot 9.8 = 39.2\\text{ N}$."
+    }
+  },
+  {
+    "slug": "rumus-dinamika-gaya-gesek",
+    "title": "Gaya Gesek Kinetis",
+    "category": "fisika",
+    "summary": "Menghitung besar gaya gesek saat permukaan benda bergesekan dengan gaya normal tertentu.",
+    "tags": [
+      "dinamika",
+      "gaya-gesek",
+      "gesekan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "f = \\mu N",
+      "description": "Gaya gesek kinetis sebanding dengan gaya normal yang menekan permukaan dan koefisien gesek kinetis antara kedua permukaan. Gaya ini melawan arah gerak relatif benda.",
+      "variables": [
+        {
+          "symbol": "f",
+          "meaning": "gaya gesek",
+          "unit": "N"
+        },
+        {
+          "symbol": "μ",
+          "meaning": "koefisien gesek",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "N",
+          "meaning": "gaya normal",
+          "unit": "N"
+        }
+      ],
+      "example": "Kotak dengan gaya normal $N = 50\\text{ N}$ meluncur di permukaan berkoefisien gesek $\\mu = 0.3$: $f = 0.3 \\cdot 50 = 15\\text{ N}$."
+    }
+  },
+  {
+    "slug": "rumus-dinamika-gaya-bidang-miring",
+    "title": "Komponen Gaya Berat pada Bidang Miring",
+    "category": "fisika",
+    "summary": "Menghitung komponen gaya berat yang sejajar permukaan bidang miring bersudut kemiringan theta.",
+    "tags": [
+      "dinamika",
+      "bidang-miring",
+      "gaya-berat"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "F_{\\parallel} = m g \\sin\\theta",
+      "description": "Pada bidang miring tanpa gesekan, komponen gaya berat yang menarik benda menuruni bidang adalah mg sin theta. Komponen yang menekan bidang tegak lurus permukaan sebesar mg cos theta dan diimbangi gaya normal.",
+      "variables": [
+        {
+          "symbol": "F",
+          "meaning": "komponen gaya berat sejajar bidang",
+          "unit": "N"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa benda",
+          "unit": "kg"
+        },
+        {
+          "symbol": "g",
+          "meaning": "percepatan gravitasi",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "sudut kemiringan bidang",
+          "unit": "radian atau derajat"
+        }
+      ],
+      "example": "Benda bermassa $m = 2\\text{ kg}$ berada di bidang miring bersudut $30^\\circ$ dengan $g = 10\\text{ m/s}^2$: $F_{\\parallel} = 2 \\cdot 10 \\cdot \\sin 30^\\circ = 10\\text{ N}$."
+    }
+  },
+  {
+    "slug": "rumus-gravitasi-hukum-newton",
+    "title": "Hukum Gravitasi Universal Newton",
+    "category": "fisika",
+    "summary": "Menghitung besar gaya tarik gravitasi antara dua benda bermassa yang terpisah pada jarak r.",
+    "tags": [
+      "gravitasi",
+      "hukum-newton",
+      "gaya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "F = G \\frac{m_1 m_2}{r^2}",
+      "description": "Setiap pasangan benda bermassa saling menarik dengan gaya yang sebanding dengan hasil kali massanya dan berbanding terbalik dengan kuadrat jarak antara keduanya.",
+      "variables": [
+        {
+          "symbol": "F",
+          "meaning": "gaya tarik gravitasi",
+          "unit": "N"
+        },
+        {
+          "symbol": "G",
+          "meaning": "konstanta gravitasi umum",
+          "unit": "N·m²/kg²"
+        },
+        {
+          "symbol": "m1",
+          "meaning": "massa benda pertama",
+          "unit": "kg"
+        },
+        {
+          "symbol": "m2",
+          "meaning": "massa benda kedua",
+          "unit": "kg"
+        },
+        {
+          "symbol": "r",
+          "meaning": "jarak antara pusat kedua benda",
+          "unit": "m"
+        }
+      ],
+      "example": "Dua benda masing-masing bermassa $m_1 = m_2 = 100\\text{ kg}$ terpisah $r = 10\\text{ m}$: $F = 6.67 \\times 10^{-11} \\cdot \\frac{100 \\cdot 100}{10^2} = 6.67 \\times 10^{-9}\\text{ N}$."
+    }
+  },
+  {
+    "slug": "rumus-gravitasi-percepatan-permukaan",
+    "title": "Percepatan Gravitasi Permukaan Planet",
+    "category": "fisika",
+    "summary": "Menghitung kuat medan gravitasi di permukaan planet bermassa M dan berjari-jari R.",
+    "tags": [
+      "gravitasi",
+      "percepatan-gravitasi",
+      "planet"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "g = G \\frac{M}{R^2}",
+      "description": "Percepatan gravitasi di permukaan planet atau benda langit bergantung pada massanya dan berbanding terbalik dengan kuadrat jari-jarinya. Nilai ini sering disebut kuat medan gravitasi permukaan.",
+      "variables": [
+        {
+          "symbol": "g",
+          "meaning": "percepatan gravitasi permukaan",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "G",
+          "meaning": "konstanta gravitasi umum",
+          "unit": "N·m²/kg²"
+        },
+        {
+          "symbol": "M",
+          "meaning": "massa planet",
+          "unit": "kg"
+        },
+        {
+          "symbol": "R",
+          "meaning": "jari-jari planet",
+          "unit": "m"
+        }
+      ],
+      "example": "Untuk bumi dengan $M = 5.97 \\times 10^{24}\\text{ kg}$ dan $R = 6.37 \\times 10^6\\text{ m}$: $g = 6.67 \\times 10^{-11} \\cdot \\frac{5.97 \\times 10^{24}}{(6.37 \\times 10^6)^2} \\approx 9.81\\text{ m/s}^2$."
+    }
+  },
+  {
+    "slug": "rumus-gravitasi-kecepatan-orbit",
+    "title": "Kecepatan Orbit Satelit",
+    "category": "fisika",
+    "summary": "Menghitung kelajuan satelit yang mengorbit planet pada lintasan lingkaran berjari-jari r.",
+    "tags": [
+      "gravitasi",
+      "orbit",
+      "satelit"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "v = \\sqrt{\\frac{G M}{r}}",
+      "description": "Pada orbit lingkaran, gaya gravitasi planet menyediakan gaya sentripetal bagi satelit. Kelajuan orbit hanya bergantung pada massa planet dan jarak dari pusat planet, tidak pada massa satelit.",
+      "variables": [
+        {
+          "symbol": "v",
+          "meaning": "kecepatan orbit",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "G",
+          "meaning": "konstanta gravitasi umum",
+          "unit": "N·m²/kg²"
+        },
+        {
+          "symbol": "M",
+          "meaning": "massa planet",
+          "unit": "kg"
+        },
+        {
+          "symbol": "r",
+          "meaning": "jari-jari orbit dari pusat planet",
+          "unit": "m"
+        }
+      ],
+      "example": "Satelit mengorbit bumi dengan $M = 6.0 \\times 10^{24}\\text{ kg}$ pada $r = 7.0 \\times 10^6\\text{ m}$: $v = \\sqrt{\\frac{6.67 \\times 10^{-11} \\cdot 6.0 \\times 10^{24}}{7.0 \\times 10^6}} \\approx 7.56 \\times 10^3\\text{ m/s}$."
+    }
+  },
+  {
+    "slug": "rumus-gravitasi-periode-orbit",
+    "title": "Periode Orbit Satelit",
+    "category": "fisika",
+    "summary": "Menghitung waktu satu kali putaran penuh satelit pada orbit lingkaran mengelilingi planet.",
+    "tags": [
+      "gravitasi",
+      "orbit",
+      "periode"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T = 2\\pi \\sqrt{\\frac{r^3}{G M}}",
+      "description": "Periode orbit lingkaran diperoleh dengan menyamakan gaya gravitasi dengan gaya sentripetal dan mengganti kecepatan orbit. Periode bertambah seiring bertambahnya jari-jari orbit dan berkurang bila massa planet lebih besar.",
+      "variables": [
+        {
+          "symbol": "T",
+          "meaning": "periode orbit",
+          "unit": "s"
+        },
+        {
+          "symbol": "r",
+          "meaning": "jari-jari orbit dari pusat planet",
+          "unit": "m"
+        },
+        {
+          "symbol": "G",
+          "meaning": "konstanta gravitasi umum",
+          "unit": "N·m²/kg²"
+        },
+        {
+          "symbol": "M",
+          "meaning": "massa planet",
+          "unit": "kg"
+        }
+      ],
+      "example": "Untuk $r = 7.0 \\times 10^6\\text{ m}$ dan $M = 6.0 \\times 10^{24}\\text{ kg}$: $T = 2\\pi \\sqrt{\\frac{(7.0 \\times 10^6)^3}{6.67 \\times 10^{-11} \\cdot 6.0 \\times 10^{24}}} \\approx 5.82 \\times 10^3\\text{ s}$."
+    }
+  },
+  {
+    "slug": "rumus-energi-usaha",
+    "title": "Usaha oleh Gaya Konstan",
+    "category": "fisika",
+    "summary": "Menghitung usaha yang dilakukan gaya konstan yang membentuk sudut terhadap perpindahan benda.",
+    "tags": [
+      "usaha",
+      "energi",
+      "gaya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "W = F s \\cos\\theta",
+      "description": "Usaha adalah hasil kali besar gaya, besar perpindahan, dan kosinus sudut antara gaya dan perpindahan. Usaha bernilai nol bila gaya tegak lurus perpindahan dan bernilai negatif bila gaya berlawanan arah perpindahan.",
+      "variables": [
+        {
+          "symbol": "W",
+          "meaning": "usaha",
+          "unit": "J"
+        },
+        {
+          "symbol": "F",
+          "meaning": "besar gaya",
+          "unit": "N"
+        },
+        {
+          "symbol": "s",
+          "meaning": "besar perpindahan",
+          "unit": "m"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "sudut antara gaya dan perpindahan",
+          "unit": "radian atau derajat"
+        }
+      ],
+      "example": "Gaya $F = 50\\text{ N}$ menarik benda sejauh $s = 10\\text{ m}$ dengan sudut $60^\\circ$: $W = 50 \\cdot 10 \\cdot \\cos 60^\\circ = 250\\text{ J}$."
+    }
+  },
+  {
+    "slug": "rumus-energi-kinetik",
+    "title": "Energi Kinetik",
+    "category": "fisika",
+    "summary": "Menghitung energi yang dimiliki benda bermassa karena sedang bergerak dengan kecepatan v.",
+    "tags": [
+      "energi",
+      "energi-kinetik",
+      "mekanika"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "E_k = \\frac{1}{2} m v^2",
+      "description": "Energi kinetik sebanding dengan massa benda dan kuadrat kecepatannya. Benda yang diam memiliki energi kinetik nol, dan benda yang lebih cepat memiliki energi kinetik jauh lebih besar.",
+      "variables": [
+        {
+          "symbol": "Ek",
+          "meaning": "energi kinetik",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa benda",
+          "unit": "kg"
+        },
+        {
+          "symbol": "v",
+          "meaning": "kecepatan benda",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Benda bermassa $m = 4\\text{ kg}$ bergerak dengan kecepatan $v = 10\\text{ m/s}$: $E_k = \\frac{1}{2} \\cdot 4 \\cdot 10^2 = 200\\text{ J}$."
+    }
+  },
+  {
+    "slug": "rumus-energi-potensial-gravitasi",
+    "title": "Energi Potensial Gravitasi",
+    "category": "fisika",
+    "summary": "Menghitung energi potensial benda akibat ketinggiannya dalam medan gravitasi seragam di dekat bumi.",
+    "tags": [
+      "energi",
+      "energi-potensial",
+      "gravitasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "E_p = m g h",
+      "description": "Energi potensial gravitasi adalah energi yang tersimpan karena posisi benda pada ketinggian tertentu terhadap titik acuan. Semakin tinggi dan semakin berat benda, semakin besar energi potensialnya.",
+      "variables": [
+        {
+          "symbol": "Ep",
+          "meaning": "energi potensial gravitasi",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa benda",
+          "unit": "kg"
+        },
+        {
+          "symbol": "g",
+          "meaning": "percepatan gravitasi",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "h",
+          "meaning": "ketinggian terhadap acuan",
+          "unit": "m"
+        }
+      ],
+      "example": "Benda bermassa $m = 3\\text{ kg}$ berada pada ketinggian $h = 5\\text{ m}$ dengan $g = 10\\text{ m/s}^2$: $E_p = 3 \\cdot 10 \\cdot 5 = 150\\text{ J}$."
+    }
+  },
+  {
+    "slug": "rumus-energi-teorema-usaha-kinetik",
+    "title": "Teorema Usaha-Energi Kinetik",
+    "category": "fisika",
+    "summary": "Menyatakan usaha total yang dilakukan gaya resultan sama dengan perubahan energi kinetik benda.",
+    "tags": [
+      "usaha",
+      "energi-kinetik",
+      "teorema-usaha-energi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "W = \\Delta E_k = \\frac{1}{2} m (v^2 - v_0^2)",
+      "description": "Usaha total oleh resultan gaya yang bekerja pada benda sama dengan selisih energi kinetik akhir dan energi kinetik awal. Teorema ini menghubungkan gaya, perpindahan, dan perubahan kelajuan dalam satu persamaan.",
+      "variables": [
+        {
+          "symbol": "W",
+          "meaning": "usaha total",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa benda",
+          "unit": "kg"
+        },
+        {
+          "symbol": "v",
+          "meaning": "kecepatan akhir",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v0",
+          "meaning": "kecepatan awal",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Benda bermassa $m = 2\\text{ kg}$ dipercepat dari $v_0 = 2\\text{ m/s}$ menjadi $v = 6\\text{ m/s}$: $W = \\frac{1}{2} \\cdot 2 \\cdot (6^2 - 2^2) = 32\\text{ J}$."
+    }
+  },
+  {
+    "slug": "rumus-energi-potensial-pegas",
+    "title": "Energi Potensial Pegas",
+    "category": "fisika",
+    "summary": "Menghitung energi yang tersimpan dalam pegas yang diregangkan atau dimampatkan sejauh x.",
+    "tags": [
+      "energi",
+      "pegas",
+      "energi-potensial"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "E_p = \\frac{1}{2} k x^2",
+      "description": "Energi potensial elastis pegas sebanding dengan konstanta pegas dan kuadrat perubahan panjangnya. Energi ini tersimpan selama pegas berada dalam batas elastisitasnya.",
+      "variables": [
+        {
+          "symbol": "Ep",
+          "meaning": "energi potensial pegas",
+          "unit": "J"
+        },
+        {
+          "symbol": "k",
+          "meaning": "konstanta pegas",
+          "unit": "N/m"
+        },
+        {
+          "symbol": "x",
+          "meaning": "pertambahan atau pemampatan panjang pegas",
+          "unit": "m"
+        }
+      ],
+      "example": "Pegas dengan konstanta $k = 200\\text{ N/m}$ diregangkan sejauh $x = 0.1\\text{ m}$: $E_p = \\frac{1}{2} \\cdot 200 \\cdot (0.1)^2 = 1\\text{ J}$."
+    }
+  },
+  {
+    "slug": "rumus-energi-daya",
+    "title": "Daya Rata-Rata",
+    "category": "fisika",
+    "summary": "Menghitung laju dilakukannya usaha atau laju perubahan energi terhadap waktu.",
+    "tags": [
+      "usaha",
+      "energi",
+      "daya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P = \\frac{W}{t}",
+      "description": "Daya menyatakan banyaknya usaha atau energi yang dipindahkan setiap satuan waktu. Satu watt setara dengan satu joule usaha per detik.",
+      "variables": [
+        {
+          "symbol": "P",
+          "meaning": "daya rata-rata",
+          "unit": "W atau J/s"
+        },
+        {
+          "symbol": "W",
+          "meaning": "usaha atau energi",
+          "unit": "J"
+        },
+        {
+          "symbol": "t",
+          "meaning": "selang waktu",
+          "unit": "s"
+        }
+      ],
+      "example": "Sebuah motor melakukan usaha $W = 600\\text{ J}$ dalam waktu $t = 4\\text{ s}$, sehingga dayanya $P = \\frac{600}{4} = 150\\text{ W}$."
+    }
+  },
+  {
+    "slug": "rumus-momentum-linear",
+    "title": "Momentum Linear",
+    "category": "fisika",
+    "summary": "Menghitung momentum suatu benda bermassa yang bergerak dengan kecepatan tertentu.",
+    "tags": [
+      "momentum",
+      "mekanika",
+      "gerak"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "p = m v",
+      "description": "Momentum linear adalah besaran vektor yang menyatakan ukuran kesulitan menghentikan benda yang bergerak. Arahnya sama dengan arah kecepatan benda.",
+      "variables": [
+        {
+          "symbol": "p",
+          "meaning": "momentum linear",
+          "unit": "kg·m/s"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa benda",
+          "unit": "kg"
+        },
+        {
+          "symbol": "v",
+          "meaning": "kecepatan benda",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Benda bermassa $m = 3\\text{ kg}$ bergerak dengan kecepatan $v = 8\\text{ m/s}$: $p = 3 \\cdot 8 = 24\\text{ kg}\\cdot\\text{m/s}$."
+    }
+  },
+  {
+    "slug": "rumus-momentum-impuls",
+    "title": "Impuls dan Perubahan Momentum",
+    "category": "fisika",
+    "summary": "Menghitung impuls dari gaya yang bekerja selama selang waktu dan menghubungkannya dengan perubahan momentum.",
+    "tags": [
+      "momentum",
+      "impuls",
+      "gaya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I = F \\Delta t = \\Delta p",
+      "description": "Impuls adalah hasil kali gaya rata-rata dan selang waktu bekerjanya gaya. Impuls yang diterima benda sama dengan perubahan momentum yang dialaminya.",
+      "variables": [
+        {
+          "symbol": "I",
+          "meaning": "impuls",
+          "unit": "N·s"
+        },
+        {
+          "symbol": "F",
+          "meaning": "gaya rata-rata",
+          "unit": "N"
+        },
+        {
+          "symbol": "Δt",
+          "meaning": "selang waktu gaya bekerja",
+          "unit": "s"
+        },
+        {
+          "symbol": "Δp",
+          "meaning": "perubahan momentum",
+          "unit": "kg·m/s"
+        }
+      ],
+      "example": "Gaya $F = 20\\text{ N}$ bekerja selama $\\Delta t = 0.5\\text{ s}$ pada benda, sehingga impulsnya $I = 20 \\cdot 0.5 = 10\\text{ N}\\cdot\\text{s}$."
+    }
+  },
+  {
+    "slug": "rumus-momentum-kekekalan-tumbukan",
+    "title": "Hukum Kekekalan Momentum",
+    "category": "fisika",
+    "summary": "Menyatakan jumlah momentum benda-benda sebelum dan sesudah tumbukan bernilai sama bila tidak ada gaya luar.",
+    "tags": [
+      "momentum",
+      "tumbukan",
+      "kekekalan-momentum"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "m_1 v_1 + m_2 v_2 = m_1 v_1' + m_2 v_2'",
+      "description": "Jika resultan gaya luar pada sistem selama tumbukan diabaikan, momentum total sistem sebelum tumbukan sama dengan momentum total sesudahnya. Untuk tumbukan tidak lenting sama sekali, kedua benda bergerak bersama setelah tumbukan.",
+      "variables": [
+        {
+          "symbol": "m1",
+          "meaning": "massa benda pertama",
+          "unit": "kg"
+        },
+        {
+          "symbol": "v1",
+          "meaning": "kecepatan awal benda pertama",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "m2",
+          "meaning": "massa benda kedua",
+          "unit": "kg"
+        },
+        {
+          "symbol": "v2",
+          "meaning": "kecepatan awal benda kedua",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v1'",
+          "meaning": "kecepatan akhir benda pertama",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v2'",
+          "meaning": "kecepatan akhir benda kedua",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Bola $m_1 = 2\\text{ kg}$ dengan $v_1 = 6\\text{ m/s}$ menumbuk bola $m_2 = 3\\text{ kg}$ yang diam lalu bergerak bersama: $2 \\cdot 6 + 0 = (2+3)v'$, sehingga $v' = 2.4\\text{ m/s}$."
+    }
+  },
+  {
+    "slug": "rumus-momentum-koefisien-restitusi",
+    "title": "Koefisien Restitusi Tumbukan",
+    "category": "fisika",
+    "summary": "Menentukan tingkat kelentingan tumbukan dari perbandingan kecepatan relatif sesudah dan sebelum tumbukan.",
+    "tags": [
+      "momentum",
+      "tumbukan",
+      "restitusi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "e = -\\frac{v_2' - v_1'}{v_2 - v_1}",
+      "description": "Koefisien restitusi bernilai antara nol dan satu untuk tumbukan di dunia nyata. Tumbukan lenting sempurna memiliki e sama dengan satu, tumbukan tidak lenting sama sekali memiliki e sama dengan nol, dan tumbukan sebagian bersifat lenting sebagian.",
+      "variables": [
+        {
+          "symbol": "e",
+          "meaning": "koefisien restitusi",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "v1",
+          "meaning": "kecepatan awal benda pertama",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v2",
+          "meaning": "kecepatan awal benda kedua",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v1'",
+          "meaning": "kecepatan akhir benda pertama",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v2'",
+          "meaning": "kecepatan akhir benda kedua",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Dua benda bergerak searah dengan $v_1 = 4\\text{ m/s}$, $v_2 = 0$, lalu $v_1' = 1\\text{ m/s}$ dan $v_2' = 3\\text{ m/s}$: $e = -\\frac{3-1}{0-4} = 0.5$."
+    }
+  },
+  {
+    "slug": "rumus-rotasi-momen-gaya",
+    "title": "Momen Gaya (Torsi)",
+    "category": "fisika",
+    "summary": "Menghitung kemampuan gaya untuk memutar benda terhadap poros pada jarak r dari titik kerja gaya.",
+    "tags": [
+      "rotasi",
+      "torsi",
+      "momen-gaya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\tau = r F \\sin\\theta",
+      "description": "Momen gaya bergantung pada lengan gaya, besar gaya, dan sudut antara vektor posisi dan gaya. Gaya yang tegak lurus lengan menghasilkan torsi maksimum, sedangkan gaya yang sejajar lengan tidak menghasilkan torsi.",
+      "variables": [
+        {
+          "symbol": "τ",
+          "meaning": "momen gaya",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "r",
+          "meaning": "jarak dari poros ke titik kerja gaya",
+          "unit": "m"
+        },
+        {
+          "symbol": "F",
+          "meaning": "besar gaya",
+          "unit": "N"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "sudut antara r dan F",
+          "unit": "radian atau derajat"
+        }
+      ],
+      "example": "Gaya $F = 20\\text{ N}$ bekerja tegak lurus pada lengan $r = 0.5\\text{ m}$: $\\tau = 0.5 \\cdot 20 \\cdot \\sin 90^\\circ = 10\\text{ N}\\cdot\\text{m}$."
+    }
+  },
+  {
+    "slug": "rumus-rotasi-momen-inersia-partikel",
+    "title": "Momen Inersia Partikel",
+    "category": "fisika",
+    "summary": "Menghitung ukuran kelembaman rotasi sebuah partikel bermassa yang berjarak r dari sumbu putar.",
+    "tags": [
+      "rotasi",
+      "momen-inersia",
+      "dinamika-rotasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I = m r^2",
+      "description": "Momen inersia partikel terhadap suatu sumbu sebanding dengan massa partikel dan kuadrat jaraknya dari sumbu putar. Semakin jauh massa dari poros, semakin sulit benda diputar.",
+      "variables": [
+        {
+          "symbol": "I",
+          "meaning": "momen inersia",
+          "unit": "kg·m²"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa partikel",
+          "unit": "kg"
+        },
+        {
+          "symbol": "r",
+          "meaning": "jarak partikel ke sumbu putar",
+          "unit": "m"
+        }
+      ],
+      "example": "Partikel bermassa $m = 2\\text{ kg}$ berada $r = 0.5\\text{ m}$ dari poros: $I = 2 \\cdot (0.5)^2 = 0.5\\text{ kg}\\cdot\\text{m}^2$."
+    }
+  },
+  {
+    "slug": "rumus-rotasi-hukum-newton-dua",
+    "title": "Hukum II Newton untuk Rotasi",
+    "category": "fisika",
+    "summary": "Menghitung momen gaya total yang diperlukan untuk memberi percepatan sudut pada benda dengan momen inersia I.",
+    "tags": [
+      "rotasi",
+      "hukum-newton",
+      "percepatan-sudut"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\tau = I \\alpha",
+      "description": "Momen gaya eksternal total pada benda tegar sama dengan hasil kali momen inersia benda terhadap sumbu putar dan percepatan sudutnya. Persamaan ini merupakan padanan rotasi dari hukum II Newton.",
+      "variables": [
+        {
+          "symbol": "τ",
+          "meaning": "momen gaya total",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "I",
+          "meaning": "momen inersia",
+          "unit": "kg·m²"
+        },
+        {
+          "symbol": "α",
+          "meaning": "percepatan sudut",
+          "unit": "rad/s²"
+        }
+      ],
+      "example": "Roda dengan momen inersia $I = 2\\text{ kg}\\cdot\\text{m}^2$ diberi percepatan sudut $\\alpha = 3\\text{ rad/s}^2$: $\\tau = 2 \\cdot 3 = 6\\text{ N}\\cdot\\text{m}$."
+    }
+  },
+  {
+    "slug": "rumus-rotasi-energi-kinetik",
+    "title": "Energi Kinetik Rotasi",
+    "category": "fisika",
+    "summary": "Menghitung energi kinetik benda tegar yang berputar terhadap suatu sumbu dengan kecepatan sudut omega.",
+    "tags": [
+      "rotasi",
+      "energi-kinetik",
+      "energi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "E_k = \\frac{1}{2} I \\omega^2",
+      "description": "Benda yang berotasi memiliki energi kinetik yang bergantung pada momen inersia dan kuadrat kecepatan sudutnya. Bentuk rumusnya analog dengan energi kinetik translasi dengan massa diganti momen inersia dan kecepatan diganti kecepatan sudut.",
+      "variables": [
+        {
+          "symbol": "Ek",
+          "meaning": "energi kinetik rotasi",
+          "unit": "J"
+        },
+        {
+          "symbol": "I",
+          "meaning": "momen inersia",
+          "unit": "kg·m²"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "kecepatan sudut",
+          "unit": "rad/s"
+        }
+      ],
+      "example": "Benda berputar dengan $I = 0.5\\text{ kg}\\cdot\\text{m}^2$ dan $\\omega = 4\\text{ rad/s}$: $E_k = \\frac{1}{2} \\cdot 0.5 \\cdot 4^2 = 4\\text{ J}$."
+    }
+  },
+  {
+    "slug": "rumus-rotasi-momentum-sudut",
+    "title": "Momentum Sudut",
+    "category": "fisika",
+    "summary": "Menghitung momentum sudut benda tegar yang berputar terhadap sumbu tertentu dengan kecepatan sudut omega.",
+    "tags": [
+      "rotasi",
+      "momentum-sudut",
+      "momentum"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "L = I \\omega",
+      "description": "Momentum sudut adalah padanan rotasi dari momentum linear. Besarnya sama dengan hasil kali momen inersia dan kecepatan sudut, dan arahnya ditentukan oleh aturan tangan kanan.",
+      "variables": [
+        {
+          "symbol": "L",
+          "meaning": "momentum sudut",
+          "unit": "kg·m²/s"
+        },
+        {
+          "symbol": "I",
+          "meaning": "momen inersia",
+          "unit": "kg·m²"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "kecepatan sudut",
+          "unit": "rad/s"
+        }
+      ],
+      "example": "Roda dengan momen inersia $I = 2\\text{ kg}\\cdot\\text{m}^2$ berputar pada $\\omega = 5\\text{ rad/s}$: $L = 2 \\cdot 5 = 10\\text{ kg}\\cdot\\text{m}^2/\\text{s}$."
+    }
+  },
+  {
+    "slug": "rumus-rotasi-kekekalan-momentum-sudut",
+    "title": "Hukum Kekekalan Momentum Sudut",
+    "category": "fisika",
+    "summary": "Menyatakan momentum sudut sistem tetap bila tidak ada momen gaya luar yang bekerja pada sistem.",
+    "tags": [
+      "rotasi",
+      "momentum-sudut",
+      "kekekalan-momentum"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I_1 \\omega_1 = I_2 \\omega_2",
+      "description": "Jika momen gaya luar total pada sistem nol, momentum sudut total sistem kekal. Ketika momen inersia benda berkurang, kecepatan sudutnya bertambah agar momentum sudutnya tetap.",
+      "variables": [
+        {
+          "symbol": "I1",
+          "meaning": "momen inersia awal",
+          "unit": "kg·m²"
+        },
+        {
+          "symbol": "ω1",
+          "meaning": "kecepatan sudut awal",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "I2",
+          "meaning": "momen inersia akhir",
+          "unit": "kg·m²"
+        },
+        {
+          "symbol": "ω2",
+          "meaning": "kecepatan sudut akhir",
+          "unit": "rad/s"
+        }
+      ],
+      "example": "Penari dengan $I_1 = 4\\text{ kg}\\cdot\\text{m}^2$ dan $\\omega_1 = 2\\text{ rad/s}$ merapatkan tangan sehingga $I_2 = 1\\text{ kg}\\cdot\\text{m}^2$: $\\omega_2 = \\frac{4 \\cdot 2}{1} = 8\\text{ rad/s}$."
+    }
+  },
+  {
+    "slug": "rumus-fluida-massa-jenis",
+    "title": "Massa Jenis Zat",
+    "category": "fisika",
+    "summary": "Menghitung massa per satuan volume suatu zat atau bahan dari massa dan volumenya.",
+    "tags": [
+      "fluida",
+      "massa-jenis",
+      "zat"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\rho = \\frac{m}{V}",
+      "description": "Massa jenis menyatakan banyaknya massa zat dalam setiap satuan volume. Setiap zat murni pada suhu dan tekanan tertentu memiliki massa jenis yang khas.",
+      "variables": [
+        {
+          "symbol": "ρ",
+          "meaning": "massa jenis zat",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa zat",
+          "unit": "kg"
+        },
+        {
+          "symbol": "V",
+          "meaning": "volume zat",
+          "unit": "m³"
+        }
+      ],
+      "example": "Zat bermassa $m = 0.8\\text{ kg}$ menempati volume $V = 0.001\\text{ m}^3$: $\\rho = \\frac{0.8}{0.001} = 800\\text{ kg/m}^3$."
+    }
+  },
+  {
+    "slug": "rumus-fluida-tekanan",
+    "title": "Tekanan pada Permukaan",
+    "category": "fisika",
+    "summary": "Menghitung besar gaya yang bekerja tegak lurus per satuan luas permukaan suatu bidang.",
+    "tags": [
+      "fluida",
+      "tekanan",
+      "gaya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P = \\frac{F}{A}",
+      "description": "Tekanan didefinisikan sebagai gaya tegak lurus yang bekerja pada suatu luas permukaan dibagi luas tersebut. Untuk gaya yang sama, luas permukaan yang lebih kecil menghasilkan tekanan yang lebih besar.",
+      "variables": [
+        {
+          "symbol": "P",
+          "meaning": "tekanan",
+          "unit": "Pa atau N/m²"
+        },
+        {
+          "symbol": "F",
+          "meaning": "gaya tegak lurus permukaan",
+          "unit": "N"
+        },
+        {
+          "symbol": "A",
+          "meaning": "luas permukaan",
+          "unit": "m²"
+        }
+      ],
+      "example": "Gaya $F = 100\\text{ N}$ menekan bidang seluas $A = 0.02\\text{ m}^2$: $P = \\frac{100}{0.02} = 5000\\text{ Pa}$."
+    }
+  },
+  {
+    "slug": "rumus-fluida-tekanan-hidrostatis",
+    "title": "Tekanan Hidrostatis",
+    "category": "fisika",
+    "summary": "Menghitung tekanan zat cair diam pada kedalaman h dari permukaan akibat berat kolom cairan.",
+    "tags": [
+      "fluida",
+      "hidrostatis",
+      "tekanan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P = \\rho g h",
+      "description": "Tekanan hidrostatis bergantung pada massa jenis cairan, percepatan gravitasi, dan kedalaman diukur dari permukaan cairan. Tekanan ini tidak bergantung pada bentuk atau luas wadah.",
+      "variables": [
+        {
+          "symbol": "P",
+          "meaning": "tekanan hidrostatis",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "massa jenis cairan",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "g",
+          "meaning": "percepatan gravitasi",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "h",
+          "meaning": "kedalaman dari permukaan cairan",
+          "unit": "m"
+        }
+      ],
+      "example": "Pada kedalaman $h = 2\\text{ m}$ di air dengan $\\rho = 1000\\text{ kg/m}^3$ dan $g = 10\\text{ m/s}^2$: $P = 1000 \\cdot 10 \\cdot 2 = 20000\\text{ Pa}$."
+    }
+  },
+  {
+    "slug": "rumus-fluida-gaya-archimedes",
+    "title": "Gaya Apung Archimedes",
+    "category": "fisika",
+    "summary": "Menghitung gaya ke atas yang dialami benda tercelup dalam fluida sebesar berat fluida yang dipindahkan.",
+    "tags": [
+      "fluida",
+      "archimedes",
+      "gaya-apung"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "F_a = \\rho_f g V",
+      "description": "Benda yang tercelup sebagian atau seluruhnya dalam fluida mengalami gaya apung ke atas sebesar berat fluida yang dipindahkan. Gaya apung bergantung pada massa jenis fluida dan volume benda yang tercelup.",
+      "variables": [
+        {
+          "symbol": "Fa",
+          "meaning": "gaya apung",
+          "unit": "N"
+        },
+        {
+          "symbol": "ρf",
+          "meaning": "massa jenis fluida",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "g",
+          "meaning": "percepatan gravitasi",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "V",
+          "meaning": "volume benda yang tercelup",
+          "unit": "m³"
+        }
+      ],
+      "example": "Benda bervolume tercelup $V = 5 \\times 10^{-4}\\text{ m}^3$ dalam air ($\\rho_f = 1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$): $F_a = 1000 \\cdot 10 \\cdot 5 \\times 10^{-4} = 5\\text{ N}$."
+    }
+  },
+  {
+    "slug": "rumus-fluida-kontinuitas",
+    "title": "Persamaan Kontinuitas Fluida",
+    "category": "fisika",
+    "summary": "Menyatakan hasil kali luas penampang dan kecepatan aliran fluida tak termampatkan bernilai tetap.",
+    "tags": [
+      "fluida",
+      "kontinuitas",
+      "aliran"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "A_1 v_1 = A_2 v_2",
+      "description": "Untuk aliran tunak dan fluida tak termampatkan, debit fluida di setiap penampang sama. Akibatnya, kecepatan aliran bertambah ketika luas penampang pipa menyempit.",
+      "variables": [
+        {
+          "symbol": "A1",
+          "meaning": "luas penampang pertama",
+          "unit": "m²"
+        },
+        {
+          "symbol": "v1",
+          "meaning": "kecepatan aliran di penampang pertama",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "A2",
+          "meaning": "luas penampang kedua",
+          "unit": "m²"
+        },
+        {
+          "symbol": "v2",
+          "meaning": "kecepatan aliran di penampang kedua",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Air mengalir dengan $v_1 = 2\\text{ m/s}$ pada pipa berluas $A_1 = 0.05\\text{ m}^2$ lalu masuk pipa $A_2 = 0.01\\text{ m}^2$: $v_2 = \\frac{0.05 \\cdot 2}{0.01} = 10\\text{ m/s}$."
+    }
+  },
+  {
+    "slug": "rumus-fluida-bernoulli",
+    "title": "Persamaan Bernoulli",
+    "category": "fisika",
+    "summary": "Menghubungkan tekanan, kecepatan, dan ketinggian aliran fluida ideal pada dua titik sepanjang garis arus.",
+    "tags": [
+      "fluida",
+      "bernoulli",
+      "aliran"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P + \\frac{1}{2}\\rho v^2 + \\rho g h = \\text{konstan}",
+      "description": "Persamaan Bernoulli berlaku untuk aliran tunak, tak termampatkan, dan tanpa gesekan. Jumlah tekanan statis, tekanan kinetik, dan tekanan potensial per satuan volume bernilai tetap di sepanjang garis arus.",
+      "variables": [
+        {
+          "symbol": "P",
+          "meaning": "tekanan statis",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "massa jenis fluida",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "v",
+          "meaning": "kecepatan aliran",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "g",
+          "meaning": "percepatan gravitasi",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "h",
+          "meaning": "ketinggian titik acuan",
+          "unit": "m"
+        }
+      ],
+      "example": "Pada pipa mendatar, $P_1 = 100\\text{ kPa}$, $v_1 = 2\\text{ m/s}$, $v_2 = 6\\text{ m/s}$, dan $\\rho = 1000\\text{ kg/m}^3$: $P_2 = 100000 + \\frac{1}{2} \\cdot 1000 \\cdot (2^2 - 6^2) = 84000\\text{ Pa}$."
+    }
+  },
+  {
+    "slug": "rumus-termodinamika-konversi-suhu-kelvin",
+    "title": "Konversi Celsius ke Kelvin",
+    "category": "fisika",
+    "summary": "Mengubah suhu berskala Celsius menjadi suhu mutlak berskala Kelvin dengan menambahkan 273,15.",
+    "tags": [
+      "termodinamika",
+      "suhu",
+      "kelvin"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T = t + 273.15",
+      "description": "Skala Kelvin adalah skala suhu mutlak yang titik nolnya berada pada nol mutlak. Untuk mengubah suhu Celsius ke Kelvin, tambahkan 273,15 pada nilai suhu Celsius.",
+      "variables": [
+        {
+          "symbol": "T",
+          "meaning": "suhu mutlak",
+          "unit": "K"
+        },
+        {
+          "symbol": "t",
+          "meaning": "suhu Celsius",
+          "unit": "°C"
+        }
+      ],
+      "example": "Air bersuhu $27^\\circ\\text{C}$ setara dengan $T = 27 + 273.15 = 300.15\\text{ K}$, yang biasa dibulatkan menjadi $300\\text{ K}$."
+    }
+  },
+  {
+    "slug": "rumus-termodinamika-pemuaian-panjang",
+    "title": "Pemuaian Panjang Zat Padat",
+    "category": "fisika",
+    "summary": "Menghitung pertambahan panjang benda padat ketika suhunya naik sebesar delta T.",
+    "tags": [
+      "termodinamika",
+      "pemuaian",
+      "zat-padat"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\Delta L = L_0 \\alpha \\Delta T",
+      "description": "Pertambahan panjang benda padat sebanding dengan panjang mula-mula, koefisien muai panjang bahan, dan kenaikan suhu. Rumus ini berlaku untuk perubahan suhu yang tidak terlalu besar.",
+      "variables": [
+        {
+          "symbol": "ΔL",
+          "meaning": "pertambahan panjang",
+          "unit": "m"
+        },
+        {
+          "symbol": "L0",
+          "meaning": "panjang mula-mula",
+          "unit": "m"
+        },
+        {
+          "symbol": "α",
+          "meaning": "koefisien muai panjang",
+          "unit": "1/°C atau 1/K"
+        },
+        {
+          "symbol": "ΔT",
+          "meaning": "kenaikan suhu",
+          "unit": "°C atau K"
+        }
+      ],
+      "example": "Batang besi dengan panjang $L_0 = 2\\text{ m}$ dan $\\alpha = 1.2 \\times 10^{-5}/^\\circ\\text{C}$ dipanaskan $50^\\circ\\text{C}$: $\\Delta L = 2 \\cdot 1.2 \\times 10^{-5} \\cdot 50 = 1.2 \\times 10^{-3}\\text{ m} = 1.2\\text{ mm}$."
+    }
+  },
+  {
+    "slug": "rumus-termodinamika-kalor-sensible",
+    "title": "Kalor untuk Mengubah Suhu",
+    "category": "fisika",
+    "summary": "Menghitung kalor yang diperlukan untuk menaikkan suhu benda tanpa mengubah wujudnya.",
+    "tags": [
+      "termodinamika",
+      "kalor",
+      "kalor-sensible"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "Q = m c \\Delta T",
+      "description": "Kalor yang diserap atau dilepas benda sebanding dengan massa, kalor jenis zat, dan perubahan suhunya. Kalor jenis menunjukkan banyaknya kalor untuk menaikkan suhu satu kilogram zat sebesar satu derajat.",
+      "variables": [
+        {
+          "symbol": "Q",
+          "meaning": "kalor yang diserap atau dilepas",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa benda",
+          "unit": "kg"
+        },
+        {
+          "symbol": "c",
+          "meaning": "kalor jenis zat",
+          "unit": "J/(kg·°C)"
+        },
+        {
+          "symbol": "ΔT",
+          "meaning": "perubahan suhu",
+          "unit": "°C atau K"
+        }
+      ],
+      "example": "Mendidihkan $m = 2\\text{ kg}$ air dengan $c = 4200\\text{ J/(kg}\\cdot^\\circ\\text{C)}$ hingga suhunya naik $10^\\circ\\text{C}$ memerlukan $Q = 2 \\cdot 4200 \\cdot 10 = 84000\\text{ J}$."
+    }
+  },
+  {
+    "slug": "rumus-termodinamika-kalor-laten",
+    "title": "Kalor Laten",
+    "category": "fisika",
+    "summary": "Menghitung kalor yang diperlukan untuk mengubah wujud zat pada suhu tetap.",
+    "tags": [
+      "termodinamika",
+      "kalor",
+      "kalor-laten"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "Q = m L",
+      "description": "Kalor laten adalah kalor yang diserap atau dilepas selama perubahan wujud pada suhu konstan. Besarnya sebanding dengan massa zat dan kalor laten spesifik proses tersebut, seperti kalor lebur atau kalor uap.",
+      "variables": [
+        {
+          "symbol": "Q",
+          "meaning": "kalor laten",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa zat",
+          "unit": "kg"
+        },
+        {
+          "symbol": "L",
+          "meaning": "kalor laten spesifik",
+          "unit": "J/kg"
+        }
+      ],
+      "example": "Meleburkan $m = 0.5\\text{ kg}$ es dengan kalor lebur $L = 334000\\text{ J/kg}$ memerlukan $Q = 0.5 \\cdot 334000 = 167000\\text{ J}$."
+    }
+  },
+  {
+    "slug": "rumus-termodinamika-gas-ideal",
+    "title": "Persamaan Gas Ideal",
+    "category": "fisika",
+    "summary": "Menghubungkan tekanan, volume, jumlah mol, dan suhu mutlak suatu gas ideal.",
+    "tags": [
+      "termodinamika",
+      "gas-ideal",
+      "tekanan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P V = n R T",
+      "description": "Gas ideal memenuhi hubungan bahwa hasil kali tekanan dan volume sebanding dengan jumlah mol dan suhu mutlaknya. Konstanta gas R bernilai 8,314 J/(mol·K).",
+      "variables": [
+        {
+          "symbol": "P",
+          "meaning": "tekanan gas",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "V",
+          "meaning": "volume gas",
+          "unit": "m³"
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah mol gas",
+          "unit": "mol"
+        },
+        {
+          "symbol": "R",
+          "meaning": "konstanta gas ideal",
+          "unit": "J/(mol·K)"
+        },
+        {
+          "symbol": "T",
+          "meaning": "suhu mutlak gas",
+          "unit": "K"
+        }
+      ],
+      "example": "Gas $n = 2\\text{ mol}$ bersuhu $T = 300\\text{ K}$ menempati volume $V = 0.02\\text{ m}^3$: $P = \\frac{2 \\cdot 8.314 \\cdot 300}{0.02} = 249420\\text{ Pa}$."
+    }
+  },
+  {
+    "slug": "rumus-termodinamika-usaha-isobarik",
+    "title": "Usaha Gas pada Proses Isobarik",
+    "category": "fisika",
+    "summary": "Menghitung usaha yang dilakukan gas ketika memuai atau dimampatkan pada tekanan tetap.",
+    "tags": [
+      "termodinamika",
+      "usaha",
+      "isobarik"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "W = P \\Delta V",
+      "description": "Pada proses isobarik, tekanan gas dijaga tetap sehingga usaha gas sama dengan tekanan dikali perubahan volumenya. Usaha bernilai positif saat gas memuai dan negatif saat gas dimampatkan.",
+      "variables": [
+        {
+          "symbol": "W",
+          "meaning": "usaha gas",
+          "unit": "J"
+        },
+        {
+          "symbol": "P",
+          "meaning": "tekanan gas",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "ΔV",
+          "meaning": "perubahan volume gas",
+          "unit": "m³"
+        }
+      ],
+      "example": "Gas pada tekanan tetap $P = 2 \\times 10^5\\text{ Pa}$ memuai sehingga volumenya bertambah $\\Delta V = 0.01\\text{ m}^3$: $W = 2 \\times 10^5 \\cdot 0.01 = 2000\\text{ J}$."
+    }
+  },
+  {
+    "slug": "rumus-termodinamika-hukum-pertama",
+    "title": "Hukum I Termodinamika",
+    "category": "fisika",
+    "summary": "Menyatakan perubahan energi dalam gas sama dengan kalor yang masuk dikurangi usaha yang dilakukan gas.",
+    "tags": [
+      "termodinamika",
+      "hukum-pertama",
+      "energi-dalam"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\Delta U = Q - W",
+      "description": "Hukum I Termodinamika adalah pernyataan kekekalan energi untuk sistem termodinamika. Kalor yang masuk ke sistem digunakan untuk menambah energi dalam dan melakukan usaha terhadap lingkungan.",
+      "variables": [
+        {
+          "symbol": "ΔU",
+          "meaning": "perubahan energi dalam",
+          "unit": "J"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "kalor yang masuk ke sistem",
+          "unit": "J"
+        },
+        {
+          "symbol": "W",
+          "meaning": "usaha yang dilakukan sistem",
+          "unit": "J"
+        }
+      ],
+      "example": "Gas menyerap kalor $Q = 500\\text{ J}$ dan melakukan usaha $W = 200\\text{ J}$: $\\Delta U = 500 - 200 = 300\\text{ J}$."
+    }
+  },
+  {
+    "slug": "rumus-termodinamika-efisiensi-carnot",
+    "title": "Efisiensi Mesin Carnot",
+    "category": "fisika",
+    "summary": "Menghitung efisiensi maksimum mesin kalor yang bekerja antara reservoir panas dan reservoir dingin.",
+    "tags": [
+      "termodinamika",
+      "carnot",
+      "efisiensi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\eta = 1 - \\frac{T_c}{T_h}",
+      "description": "Efisiensi mesin Carnot merupakan batas efisiensi tertinggi mesin kalor yang beroperasi secara reversibel antara dua reservoir. Nilainya bergantung pada suhu mutlak reservoir dingin dan reservoir panas.",
+      "variables": [
+        {
+          "symbol": "η",
+          "meaning": "efisiensi mesin",
+          "unit": "tanpa satuan atau persen"
+        },
+        {
+          "symbol": "Tc",
+          "meaning": "suhu mutlak reservoir dingin",
+          "unit": "K"
+        },
+        {
+          "symbol": "Th",
+          "meaning": "suhu mutlak reservoir panas",
+          "unit": "K"
+        }
+      ],
+      "example": "Mesin Carnot bekerja antara $T_h = 600\\text{ K}$ dan $T_c = 300\\text{ K}$: $\\eta = 1 - \\frac{300}{600} = 0.5 = 50\\%$."
+    }
+  },
+  {
+    "slug": "rumus-getaran-periode-frekuensi",
+    "title": "Hubungan Periode dan Frekuensi Getaran",
+    "category": "fisika",
+    "summary": "Menghitung periode getaran dari frekuensi getaran atau sebaliknya.",
+    "tags": [
+      "getaran",
+      "periode",
+      "frekuensi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T = \\frac{1}{f}",
+      "description": "Periode adalah waktu yang diperlukan untuk satu getaran penuh, sedangkan frekuensi adalah jumlah getaran per detik. Keduanya saling berkebalikan.",
+      "variables": [
+        {
+          "symbol": "T",
+          "meaning": "periode getaran",
+          "unit": "s"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi getaran",
+          "unit": "Hz"
+        }
+      ],
+      "example": "Sumber getaran berfrekuensi $f = 50\\text{ Hz}$ memiliki periode $T = \\frac{1}{50} = 0.02\\text{ s}$."
+    }
+  },
+  {
+    "slug": "rumus-getaran-periode-pegas",
+    "title": "Periode Getaran Pegas",
+    "category": "fisika",
+    "summary": "Menghitung waktu satu getaran penuh sistem massa-pegas yang bergetar secara harmonik sederhana.",
+    "tags": [
+      "getaran",
+      "pegas",
+      "periode"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T = 2\\pi \\sqrt{\\frac{m}{k}}",
+      "description": "Periode getaran pegas bergantung pada massa beban dan konstanta pegas, tetapi tidak bergantung pada amplitudo getaran. Massa yang lebih besar memperlambat getaran, sedangkan pegas yang lebih kaku mempercepatnya.",
+      "variables": [
+        {
+          "symbol": "T",
+          "meaning": "periode getaran",
+          "unit": "s"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa beban",
+          "unit": "kg"
+        },
+        {
+          "symbol": "k",
+          "meaning": "konstanta pegas",
+          "unit": "N/m"
+        }
+      ],
+      "example": "Beban $m = 0.5\\text{ kg}$ digantung pada pegas $k = 200\\text{ N/m}$: $T = 2\\pi \\sqrt{\\frac{0.5}{200}} = 2\\pi \\cdot 0.05 \\approx 0.314\\text{ s}$."
+    }
+  },
+  {
+    "slug": "rumus-getaran-periode-bandul",
+    "title": "Periode Ayunan Bandul Sederhana",
+    "category": "fisika",
+    "summary": "Menghitung periode ayunan kecil sebuah bandul sederhana dengan panjang tali L di medan gravitasi g.",
+    "tags": [
+      "getaran",
+      "bandul",
+      "periode"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T = 2\\pi \\sqrt{\\frac{L}{g}}",
+      "description": "Untuk simpangan kecil, periode bandul sederhana bergantung pada panjang tali dan percepatan gravitasi. Periode tidak bergantung pada massa bandul maupun amplitudo ayunan.",
+      "variables": [
+        {
+          "symbol": "T",
+          "meaning": "periode ayunan",
+          "unit": "s"
+        },
+        {
+          "symbol": "L",
+          "meaning": "panjang tali bandul",
+          "unit": "m"
+        },
+        {
+          "symbol": "g",
+          "meaning": "percepatan gravitasi",
+          "unit": "m/s²"
+        }
+      ],
+      "example": "Bandul dengan panjang tali $L = 1\\text{ m}$ di tempat dengan $g = 9.8\\text{ m/s}^2$: $T = 2\\pi \\sqrt{\\frac{1}{9.8}} \\approx 2.01\\text{ s}$."
+    }
+  },
+  {
+    "slug": "rumus-getaran-simpangan-harmonik",
+    "title": "Simpangan Gerak Harmonik Sederhana",
+    "category": "fisika",
+    "summary": "Menghitung simpangan benda bergetar harmonik sederhana pada waktu t dengan amplitudo A dan frekuensi sudut omega.",
+    "tags": [
+      "getaran",
+      "gerak-harmonik",
+      "simpangan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "y = A \\sin(\\omega t)",
+      "description": "Jika benda mulai dari titik seimbang dan bergerak ke arah positif, simpangannya mengikuti fungsi sinus. Simpangan berubah bolak-balik antara positif dan negatif dengan nilai maksimum sebesar amplitudo.",
+      "variables": [
+        {
+          "symbol": "y",
+          "meaning": "simpangan getaran",
+          "unit": "m"
+        },
+        {
+          "symbol": "A",
+          "meaning": "amplitudo getaran",
+          "unit": "m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "frekuensi sudut getaran",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "t",
+          "meaning": "waktu",
+          "unit": "s"
+        }
+      ],
+      "example": "Benda bergetar dengan $A = 0.2\\text{ m}$ dan $\\omega = 2\\text{ rad/s}$; pada $t = 0.5\\text{ s}$: $y = 0.2 \\sin(2 \\cdot 0.5) = 0.2 \\sin(1) \\approx 0.168\\text{ m}$."
+    }
+  },
+  {
+    "slug": "rumus-gelombang-cepat-rambat",
+    "title": "Cepat Rambat Gelombang",
+    "category": "fisika",
+    "summary": "Menghitung kelajuan gelombang dari panjang gelombang dan frekuensinya.",
+    "tags": [
+      "gelombang",
+      "cepat-rambat",
+      "frekuensi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "v = \\lambda f",
+      "description": "Cepat rambat gelombang adalah jarak yang ditempuh gelombang setiap satuan waktu. Besarnya sama dengan panjang gelombang dikali frekuensi gelombang tersebut.",
+      "variables": [
+        {
+          "symbol": "v",
+          "meaning": "cepat rambat gelombang",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "panjang gelombang",
+          "unit": "m"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi gelombang",
+          "unit": "Hz"
+        }
+      ],
+      "example": "Gelombang dengan panjang gelombang $\\lambda = 2\\text{ m}$ dan frekuensi $f = 50\\text{ Hz}$ merambat dengan $v = 2 \\cdot 50 = 100\\text{ m/s}$."
+    }
+  },
+  {
+    "slug": "rumus-bunyi-intensitas",
+    "title": "Intensitas Bunyi",
+    "category": "fisika",
+    "summary": "Menghitung energi bunyi per satuan waktu per satuan luas bidang yang tegak lurus arah rambat.",
+    "tags": [
+      "bunyi",
+      "intensitas",
+      "gelombang"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I = \\frac{P}{A} = \\frac{P}{4\\pi r^2}",
+      "description": "Intensitas bunyi menyatakan daya bunyi yang melalui setiap satuan luas. Untuk sumber bunyi titik yang memancar ke segala arah, intensitasnya berkurang sebanding dengan kuadrat jarak dari sumber.",
+      "variables": [
+        {
+          "symbol": "I",
+          "meaning": "intensitas bunyi",
+          "unit": "W/m²"
+        },
+        {
+          "symbol": "P",
+          "meaning": "daya sumber bunyi",
+          "unit": "W"
+        },
+        {
+          "symbol": "A",
+          "meaning": "luas bidang tegak lurus arah rambat",
+          "unit": "m²"
+        },
+        {
+          "symbol": "r",
+          "meaning": "jarak dari sumber bunyi",
+          "unit": "m"
+        }
+      ],
+      "example": "Sumber bunyi berdaya $P = 2\\text{ W}$ memancar ke segala arah; pada jarak $r = 2\\text{ m}$: $I = \\frac{2}{4\\pi (2)^2} \\approx 0.0398\\text{ W/m}^2$."
+    }
+  },
+  {
+    "slug": "rumus-bunyi-taraf-intensitas",
+    "title": "Taraf Intensitas Bunyi",
+    "category": "fisika",
+    "summary": "Menghitung ukuran kenyaringan bunyi dalam desibel dari intensitas bunyi terhadap intensitas acuan.",
+    "tags": [
+      "bunyi",
+      "taraf-intensitas",
+      "desibel"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "TI = 10 \\log\\left(\\frac{I}{I_0}\\right)",
+      "description": "Taraf intensitas bunyi menyatakan perbandingan intensitas bunyi terhadap intensitas ambang pendengaran dalam skala logaritmik. Setiap kenaikan 10 dB berarti intensitas bunyi menjadi sepuluh kali lebih besar.",
+      "variables": [
+        {
+          "symbol": "TI",
+          "meaning": "taraf intensitas bunyi",
+          "unit": "dB"
+        },
+        {
+          "symbol": "I",
+          "meaning": "intensitas bunyi",
+          "unit": "W/m²"
+        },
+        {
+          "symbol": "I0",
+          "meaning": "intensitas acuan ambang pendengaran",
+          "unit": "W/m²"
+        }
+      ],
+      "example": "Bunyi berintensitas $I = 10^{-8}\\text{ W/m}^2$ dengan acuan $I_0 = 10^{-12}\\text{ W/m}^2$ memiliki taraf $TI = 10 \\log(10^4) = 40\\text{ dB}$."
+    }
+  },
+  {
+    "slug": "rumus-bunyi-efek-doppler",
+    "title": "Efek Doppler Bunyi",
+    "category": "fisika",
+    "summary": "Menghitung frekuensi bunyi yang terdengar pengamat ketika sumber bunyi dan pengamat bergerak relatif satu sama lain.",
+    "tags": [
+      "bunyi",
+      "efek-doppler",
+      "frekuensi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "f' = f \\frac{v \\pm v_p}{v \\mp v_s}",
+      "description": "Efek Doppler adalah perubahan frekuensi bunyi yang diterima pengamat akibat gerak relatif antara sumber dan pengamat. Frekuensi terdengar lebih tinggi saat saling mendekat dan lebih rendah saat saling menjauh.",
+      "variables": [
+        {
+          "symbol": "f'",
+          "meaning": "frekuensi yang didengar pengamat",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi sumber bunyi",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "v",
+          "meaning": "cepat rambat bunyi di udara",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "vp",
+          "meaning": "kecepatan pengamat",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "vs",
+          "meaning": "kecepatan sumber bunyi",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Sumber berfrekuensi $f = 500\\text{ Hz}$ mendekati pengamat diam dengan $v_s = 20\\text{ m/s}$ dan $v = 340\\text{ m/s}$: $f' = 500 \\cdot \\frac{340}{340 - 20} = 531.25\\text{ Hz}$."
+    }
+  },
+  {
+    "slug": "rumus-elektrostatika-gaya-coulomb",
+    "title": "Hukum Coulomb",
+    "category": "fisika",
+    "summary": "Menghitung besar gaya tarik atau gaya tolak listrik antara dua muatan titik yang terpisah pada jarak r.",
+    "tags": [
+      "elektrostatika",
+      "hukum-coulomb",
+      "muatan-listrik"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "F = k \\frac{|q_1 q_2|}{r^2}",
+      "description": "Gaya Coulomb antara dua muatan titik sebanding dengan hasil kali besar kedua muatan dan berbanding terbalik dengan kuadrat jarak antara keduanya. Muatan sejenis tolak-menolak, sedangkan muatan berlawanan jenis tarik-menarik.",
+      "variables": [
+        {
+          "symbol": "F",
+          "meaning": "besar gaya Coulomb",
+          "unit": "N"
+        },
+        {
+          "symbol": "k",
+          "meaning": "konstanta Coulomb",
+          "unit": "N·m²/C²"
+        },
+        {
+          "symbol": "q1",
+          "meaning": "besar muatan pertama",
+          "unit": "C"
+        },
+        {
+          "symbol": "q2",
+          "meaning": "besar muatan kedua",
+          "unit": "C"
+        },
+        {
+          "symbol": "r",
+          "meaning": "jarak antara kedua muatan",
+          "unit": "m"
+        }
+      ],
+      "example": "Dua muatan $q_1 = q_2 = 2 \\times 10^{-6}\\text{ C}$ terpisah $r = 0.1\\text{ m}$ dengan $k = 9 \\times 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2$: $F = 9 \\times 10^9 \\cdot \\frac{4 \\times 10^{-12}}{0.01} = 3.6\\text{ N}$."
+    }
+  },
+  {
+    "slug": "rumus-elektrostatika-medan-listrik-titik",
+    "title": "Kuat Medan Listrik Muatan Titik",
+    "category": "fisika",
+    "summary": "Menghitung besar kuat medan listrik pada jarak r dari sebuah muatan sumber Q.",
+    "tags": [
+      "elektrostatika",
+      "medan-listrik",
+      "muatan-listrik"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "E = k \\frac{Q}{r^2}",
+      "description": "Kuat medan listrik di suatu titik menyatakan gaya listrik per satuan muatan uji positif yang diletakkan di titik tersebut. Untuk muatan titik, kuat medan berkurang sebanding dengan kuadrat jarak dan arahnya menjauhi muatan positif.",
+      "variables": [
+        {
+          "symbol": "E",
+          "meaning": "kuat medan listrik",
+          "unit": "N/C atau V/m"
+        },
+        {
+          "symbol": "k",
+          "meaning": "konstanta Coulomb",
+          "unit": "N·m²/C²"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "besar muatan sumber",
+          "unit": "C"
+        },
+        {
+          "symbol": "r",
+          "meaning": "jarak titik dari muatan sumber",
+          "unit": "m"
+        }
+      ],
+      "example": "Muatan sumber $Q = 3 \\times 10^{-6}\\text{ C}$ ditinjau pada jarak $r = 0.3\\text{ m}$: $E = 9 \\times 10^9 \\cdot \\frac{3 \\times 10^{-6}}{(0.3)^2} = 3 \\times 10^5\\text{ N/C}$."
+    }
+  },
+  {
+    "slug": "rumus-elektrostatika-potensial-listrik",
+    "title": "Potensial Listrik Muatan Titik",
+    "category": "fisika",
+    "summary": "Menghitung potensial listrik pada jarak r dari sebuah muatan sumber Q terhadap titik acuan tak hingga.",
+    "tags": [
+      "elektrostatika",
+      "potensial-listrik",
+      "muatan-listrik"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V = k \\frac{Q}{r}",
+      "description": "Potensial listrik adalah energi potensial listrik per satuan muatan di suatu titik. Untuk muatan titik, potensial listrik berbanding terbalik dengan jarak dan bertanda sama dengan muatan sumbernya.",
+      "variables": [
+        {
+          "symbol": "V",
+          "meaning": "potensial listrik",
+          "unit": "V atau J/C"
+        },
+        {
+          "symbol": "k",
+          "meaning": "konstanta Coulomb",
+          "unit": "N·m²/C²"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "besar muatan sumber",
+          "unit": "C"
+        },
+        {
+          "symbol": "r",
+          "meaning": "jarak titik dari muatan sumber",
+          "unit": "m"
+        }
+      ],
+      "example": "Muatan $Q = 2 \\times 10^{-6}\\text{ C}$ menghasilkan potensial pada jarak $r = 0.2\\text{ m}$ sebesar $V = 9 \\times 10^9 \\cdot \\frac{2 \\times 10^{-6}}{0.2} = 90000\\text{ V}$."
+    }
+  },
+  {
+    "slug": "rumus-elektrostatika-kapasitansi",
+    "title": "Kapasitansi Kapasitor",
+    "category": "fisika",
+    "summary": "Menghitung kemampuan kapasitor menyimpan muatan untuk setiap volt beda potensial antar pelatnya.",
+    "tags": [
+      "elektrostatika",
+      "kapasitor",
+      "kapasitansi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "C = \\frac{Q}{V}",
+      "description": "Kapasitansi menyatakan banyaknya muatan yang tersimpan pada kapasitor per satuan beda potensial antara kedua pelatnya. Satuannya adalah farad, dan dalam praktik sering digunakan mikrofarad atau nanofarad.",
+      "variables": [
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi kapasitor",
+          "unit": "F"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "muatan yang tersimpan",
+          "unit": "C"
+        },
+        {
+          "symbol": "V",
+          "meaning": "beda potensial antar pelat",
+          "unit": "V"
+        }
+      ],
+      "example": "Kapasitor bermuatan $Q = 6 \\times 10^{-6}\\text{ C}$ pada beda potensial $V = 12\\text{ V}$ memiliki kapasitansi $C = \\frac{6 \\times 10^{-6}}{12} = 0.5\\ \\mu\\text{F}$."
+    }
+  },
+  {
+    "slug": "rumus-elektrostatika-energi-kapasitor",
+    "title": "Energi yang Tersimpan dalam Kapasitor",
+    "category": "fisika",
+    "summary": "Menghitung energi listrik yang tersimpan dalam kapasitor bermuatan pada beda potensial tertentu.",
+    "tags": [
+      "elektrostatika",
+      "kapasitor",
+      "energi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "E = \\frac{1}{2} C V^2",
+      "description": "Energi listrik tersimpan dalam medan listrik di antara pelat kapasitor. Besarnya sebanding dengan kapasitansi dan kuadrat beda potensial antar pelatnya.",
+      "variables": [
+        {
+          "symbol": "E",
+          "meaning": "energi yang tersimpan",
+          "unit": "J"
+        },
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi kapasitor",
+          "unit": "F"
+        },
+        {
+          "symbol": "V",
+          "meaning": "beda potensial antar pelat",
+          "unit": "V"
+        }
+      ],
+      "example": "Kapasitor $C = 2\\ \\mu\\text{F}$ diberi beda potensial $V = 100\\text{ V}$: $E = \\frac{1}{2} \\cdot 2 \\times 10^{-6} \\cdot 100^2 = 0.01\\text{ J}$."
+    }
+  },
+  {
+    "slug": "rumus-elektrostatika-kapasitor-pelat-sejajar",
+    "title": "Kapasitansi Kapasitor Pelat Sejajar",
+    "category": "fisika",
+    "summary": "Menghitung kapasitansi kapasitor pelat sejajar dari luas pelat, jarak antar pelat, dan permitivitas ruang hampa.",
+    "tags": [
+      "elektrostatika",
+      "kapasitor",
+      "pelat-sejajar"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "C = \\varepsilon_0 \\frac{A}{d}",
+      "description": "Untuk kapasitor pelat sejajar berisi udara atau ruang hampa, kapasitansi sebanding dengan luas pelat dan berbanding terbalik dengan jarak antar pelat. Jika di antara pelat diisi bahan dielektrik, hasilnya dikalikan permitivitas relatif bahan tersebut.",
+      "variables": [
+        {
+          "symbol": "C",
+          "meaning": "kapasitansi kapasitor",
+          "unit": "F"
+        },
+        {
+          "symbol": "ε0",
+          "meaning": "permitivitas ruang hampa",
+          "unit": "F/m"
+        },
+        {
+          "symbol": "A",
+          "meaning": "luas pelat",
+          "unit": "m²"
+        },
+        {
+          "symbol": "d",
+          "meaning": "jarak antar pelat",
+          "unit": "m"
+        }
+      ],
+      "example": "Kapasitor pelat sejajar dengan $A = 0.02\\text{ m}^2$, $d = 0.001\\text{ m}$, dan $\\varepsilon_0 = 8.85 \\times 10^{-12}\\text{ F/m}$: $C = 8.85 \\times 10^{-12} \\cdot \\frac{0.02}{0.001} = 1.77 \\times 10^{-10}\\text{ F}$."
+    }
+  },
+  {
+    "slug": "rumus-listrik-kuat-arus",
+    "title": "Kuat Arus Listrik",
+    "category": "fisika",
+    "summary": "Menghitung banyaknya muatan listrik yang mengalir melalui penampang penghantar per satuan waktu.",
+    "tags": [
+      "arus-searah",
+      "kuat-arus",
+      "muatan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I = \\frac{Q}{t}",
+      "description": "Kuat arus listrik menyatakan laju aliran muatan listrik melalui suatu penampang penghantar. Satu ampere setara dengan aliran satu coulomb muatan setiap detik.",
+      "variables": [
+        {
+          "symbol": "I",
+          "meaning": "kuat arus listrik",
+          "unit": "A"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "muatan listrik yang mengalir",
+          "unit": "C"
+        },
+        {
+          "symbol": "t",
+          "meaning": "selang waktu",
+          "unit": "s"
+        }
+      ],
+      "example": "Muatan $Q = 60\\text{ C}$ mengalir melalui kawat selama $t = 30\\text{ s}$, sehingga kuat arusnya $I = \\frac{60}{30} = 2\\text{ A}$."
+    }
+  },
+  {
+    "slug": "rumus-listrik-hukum-ohm",
+    "title": "Hukum Ohm",
+    "category": "fisika",
+    "summary": "Menghubungkan beda potensial, kuat arus, dan hambatan listrik pada suatu penghantar.",
+    "tags": [
+      "arus-searah",
+      "hukum-ohm",
+      "hambatan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "V = I R",
+      "description": "Pada penghantar ohmik bersuhu tetap, beda potensial antara kedua ujungnya sebanding dengan kuat arus yang mengalir. Tetapan pembandingnya adalah hambatan listrik penghantar tersebut.",
+      "variables": [
+        {
+          "symbol": "V",
+          "meaning": "beda potensial",
+          "unit": "V"
+        },
+        {
+          "symbol": "I",
+          "meaning": "kuat arus listrik",
+          "unit": "A"
+        },
+        {
+          "symbol": "R",
+          "meaning": "hambatan listrik",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Arus $I = 0.5\\text{ A}$ mengalir melalui hambatan $R = 20\\ \\Omega$, sehingga beda potensialnya $V = 0.5 \\cdot 20 = 10\\text{ V}$."
+    }
+  },
+  {
+    "slug": "rumus-listrik-hambatan-kawat",
+    "title": "Hambatan Kawat Penghantar",
+    "category": "fisika",
+    "summary": "Menghitung hambatan listrik sebuah kawat dari hambatan jenis, panjang, dan luas penampangnya.",
+    "tags": [
+      "arus-searah",
+      "hambatan",
+      "hambatan-jenis"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "R = \\rho \\frac{L}{A}",
+      "description": "Hambatan kawat sebanding dengan panjang kawat dan hambatan jenis bahannya, serta berbanding terbalik dengan luas penampang kawat. Kawat yang lebih panjang dan lebih tipis memiliki hambatan lebih besar.",
+      "variables": [
+        {
+          "symbol": "R",
+          "meaning": "hambatan kawat",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "hambatan jenis bahan kawat",
+          "unit": "Ω·m"
+        },
+        {
+          "symbol": "L",
+          "meaning": "panjang kawat",
+          "unit": "m"
+        },
+        {
+          "symbol": "A",
+          "meaning": "luas penampang kawat",
+          "unit": "m²"
+        }
+      ],
+      "example": "Kawat tembaga dengan $\\rho = 1.68 \\times 10^{-8}\\ \\Omega\\cdot\\text{m}$, $L = 100\\text{ m}$, dan $A = 1 \\times 10^{-6}\\text{ m}^2$ memiliki hambatan $R = 1.68\\ \\Omega$."
+    }
+  },
+  {
+    "slug": "rumus-listrik-daya-listrik",
+    "title": "Daya Listrik",
+    "category": "fisika",
+    "summary": "Menghitung laju penggunaan energi listrik pada suatu komponen dari beda potensial dan kuat arusnya.",
+    "tags": [
+      "arus-searah",
+      "daya-listrik",
+      "energi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "P = V I",
+      "description": "Daya listrik menyatakan energi listrik yang diubah menjadi bentuk energi lain setiap detik. Untuk komponen berhambatan R, daya juga dapat dihitung dengan I kuadrat R atau V kuadrat per R.",
+      "variables": [
+        {
+          "symbol": "P",
+          "meaning": "daya listrik",
+          "unit": "W"
+        },
+        {
+          "symbol": "V",
+          "meaning": "beda potensial",
+          "unit": "V"
+        },
+        {
+          "symbol": "I",
+          "meaning": "kuat arus listrik",
+          "unit": "A"
+        }
+      ],
+      "example": "Peralatan listrik bekerja pada $V = 220\\text{ V}$ dengan arus $I = 2\\text{ A}$, sehingga dayanya $P = 220 \\cdot 2 = 440\\text{ W}$."
+    }
+  },
+  {
+    "slug": "rumus-listrik-rangkaian-seri",
+    "title": "Hambatan Pengganti Rangkaian Seri",
+    "category": "fisika",
+    "summary": "Menghitung hambatan total tiga resistor atau lebih yang disusun berurutan dalam satu rangkaian seri.",
+    "tags": [
+      "arus-searah",
+      "rangkaian-seri",
+      "hambatan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "R_s = R_1 + R_2 + R_3",
+      "description": "Pada rangkaian seri, hambatan pengganti sama dengan jumlah seluruh hambatan yang tersusun berurutan. Arus yang melalui setiap hambatan sama besar, sedangkan beda potensial terbagi sebanding dengan besar masing-masing hambatan.",
+      "variables": [
+        {
+          "symbol": "Rs",
+          "meaning": "hambatan pengganti seri",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R1",
+          "meaning": "hambatan pertama",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R2",
+          "meaning": "hambatan kedua",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R3",
+          "meaning": "hambatan ketiga",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Tiga resistor $10\\ \\Omega$, $20\\ \\Omega$, dan $30\\ \\Omega$ disusun seri: $R_s = 10 + 20 + 30 = 60\\ \\Omega$."
+    }
+  },
+  {
+    "slug": "rumus-listrik-rangkaian-paralel",
+    "title": "Hambatan Pengganti Rangkaian Paralel Dua Resistor",
+    "category": "fisika",
+    "summary": "Menghitung hambatan total dua resistor yang dipasang paralel dengan beda potensial yang sama pada kedua cabang.",
+    "tags": [
+      "arus-searah",
+      "rangkaian-paralel",
+      "hambatan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{1}{R_p} = \\frac{1}{R_1} + \\frac{1}{R_2}",
+      "description": "Pada rangkaian paralel, kebalikan hambatan pengganti sama dengan jumlah kebalikan masing-masing hambatan. Hambatan pengganti paralel selalu lebih kecil daripada hambatan terkecil di antara cabang-cabangnya.",
+      "variables": [
+        {
+          "symbol": "Rp",
+          "meaning": "hambatan pengganti paralel",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R1",
+          "meaning": "hambatan cabang pertama",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R2",
+          "meaning": "hambatan cabang kedua",
+          "unit": "Ω"
+        }
+      ],
+      "example": "Resistor $R_1 = 6\\ \\Omega$ dan $R_2 = 3\\ \\Omega$ dipasang paralel: $\\frac{1}{R_p} = \\frac{1}{6} + \\frac{1}{3} = \\frac{1}{2}$, sehingga $R_p = 2\\ \\Omega$."
+    }
+  },
+  {
+    "slug": "rumus-magnet-gaya-lorentz",
+    "title": "Gaya Lorentz pada Muatan Bergerak",
+    "category": "fisika",
+    "summary": "Menghitung gaya magnet yang dialami muatan listrik yang bergerak dalam medan magnet homogen.",
+    "tags": [
+      "magnet",
+      "gaya-lorentz",
+      "muatan-bergerak"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "F = q v B \\sin\\theta",
+      "description": "Muatan listrik yang bergerak dalam medan magnet mengalami gaya Lorentz yang arahnya tegak lurus terhadap kecepatan dan medan magnet. Gaya bernilai maksimum saat kecepatan tegak lurus medan dan nol saat keduanya sejajar.",
+      "variables": [
+        {
+          "symbol": "F",
+          "meaning": "besar gaya Lorentz",
+          "unit": "N"
+        },
+        {
+          "symbol": "q",
+          "meaning": "besar muatan listrik",
+          "unit": "C"
+        },
+        {
+          "symbol": "v",
+          "meaning": "kecepatan muatan",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "B",
+          "meaning": "kuat medan magnet",
+          "unit": "T"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "sudut antara v dan B",
+          "unit": "radian atau derajat"
+        }
+      ],
+      "example": "Elektron dengan $q = 1.6 \\times 10^{-19}\\text{ C}$ bergerak $v = 10^6\\text{ m/s}$ tegak lurus medan $B = 0.5\\text{ T}$: $F = 1.6 \\times 10^{-19} \\cdot 10^6 \\cdot 0.5 \\cdot \\sin 90^\\circ = 8 \\times 10^{-14}\\text{ N}$."
+    }
+  },
+  {
+    "slug": "rumus-magnet-gaya-kawat-berarus",
+    "title": "Gaya Magnet pada Kawat Berarus",
+    "category": "fisika",
+    "summary": "Menghitung gaya magnet yang bekerja pada kawat lurus berarus listrik di dalam medan magnet seragam.",
+    "tags": [
+      "magnet",
+      "gaya-lorentz",
+      "kawat-berarus"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "F = B I L \\sin\\theta",
+      "description": "Kawat berarus dalam medan magnet mengalami gaya magnet yang sebanding dengan kuat medan, arus, panjang kawat, dan sinus sudut antara kawat dan medan. Gaya terbesar terjadi saat kawat tegak lurus medan magnet.",
+      "variables": [
+        {
+          "symbol": "F",
+          "meaning": "besar gaya magnet",
+          "unit": "N"
+        },
+        {
+          "symbol": "B",
+          "meaning": "kuat medan magnet",
+          "unit": "T"
+        },
+        {
+          "symbol": "I",
+          "meaning": "kuat arus pada kawat",
+          "unit": "A"
+        },
+        {
+          "symbol": "L",
+          "meaning": "panjang kawat dalam medan",
+          "unit": "m"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "sudut antara kawat dan B",
+          "unit": "radian atau derajat"
+        }
+      ],
+      "example": "Kawat panjang $L = 2\\text{ m}$ berarus $I = 5\\text{ A}$ berada tegak lurus medan $B = 0.2\\text{ T}$: $F = 0.2 \\cdot 5 \\cdot 2 \\cdot \\sin 90^\\circ = 2\\text{ N}$."
+    }
+  },
+  {
+    "slug": "rumus-magnet-medan-kawat-lurus",
+    "title": "Medan Magnet di Sekitar Kawat Lurus Berarus",
+    "category": "fisika",
+    "summary": "Menghitung kuat medan magnet pada jarak r dari sebuah kawat lurus panjang yang dialiri arus I.",
+    "tags": [
+      "magnet",
+      "kawat-lurus",
+      "medan-magnet"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "B = \\frac{\\mu_0 I}{2\\pi r}",
+      "description": "Kawat lurus panjang berarus menghasilkan medan magnet berbentuk lingkaran konsentris di sekelilingnya. Besar medan magnet berkurang sebanding dengan jarak dari kawat dan sebanding dengan kuat arusnya.",
+      "variables": [
+        {
+          "symbol": "B",
+          "meaning": "kuat medan magnet",
+          "unit": "T"
+        },
+        {
+          "symbol": "μ0",
+          "meaning": "permeabilitas ruang hampa",
+          "unit": "T·m/A"
+        },
+        {
+          "symbol": "I",
+          "meaning": "kuat arus kawat",
+          "unit": "A"
+        },
+        {
+          "symbol": "r",
+          "meaning": "jarak tegak lurus dari kawat",
+          "unit": "m"
+        }
+      ],
+      "example": "Kawat dialiri arus $I = 10\\text{ A}$; pada jarak $r = 0.05\\text{ m}$: $B = \\frac{4\\pi \\times 10^{-7} \\cdot 10}{2\\pi \\cdot 0.05} = 4 \\times 10^{-5}\\text{ T}$."
+    }
+  },
+  {
+    "slug": "rumus-magnet-solenoida",
+    "title": "Medan Magnet Solenoida",
+    "category": "fisika",
+    "summary": "Menghitung kuat medan magnet di bagian tengah solenoida berarus dengan N lilitan dan panjang L.",
+    "tags": [
+      "magnet",
+      "solenoida",
+      "medan-magnet"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "B = \\frac{\\mu_0 N I}{L}",
+      "description": "Di bagian tengah solenoida yang cukup panjang, medan magnetnya hampir seragam dan sejajar dengan sumbu solenoida. Besarnya bergantung pada jumlah lilitan per satuan panjang dan kuat arus yang mengalir.",
+      "variables": [
+        {
+          "symbol": "B",
+          "meaning": "kuat medan magnet",
+          "unit": "T"
+        },
+        {
+          "symbol": "μ0",
+          "meaning": "permeabilitas ruang hampa",
+          "unit": "T·m/A"
+        },
+        {
+          "symbol": "N",
+          "meaning": "jumlah lilitan",
+          "unit": "lilitan"
+        },
+        {
+          "symbol": "I",
+          "meaning": "kuat arus listrik",
+          "unit": "A"
+        },
+        {
+          "symbol": "L",
+          "meaning": "panjang solenoida",
+          "unit": "m"
+        }
+      ],
+      "example": "Solenoida dengan $N = 1000$ lilitan, panjang $L = 0.5\\text{ m}$, dan arus $I = 2\\text{ A}$: $B = \\frac{4\\pi \\times 10^{-7} \\cdot 1000 \\cdot 2}{0.5} \\approx 5.03 \\times 10^{-3}\\text{ T}$."
+    }
+  },
+  {
+    "slug": "rumus-induksi-ggl-gerak",
+    "title": "GGL Induksi Gerak",
+    "category": "fisika",
+    "summary": "Menghitung gaya gerak listrik induksi yang timbul pada penghantar yang bergerak tegak lurus medan magnet.",
+    "tags": [
+      "induksi",
+      "ggl-induksi",
+      "medan-magnet"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\varepsilon = B L v",
+      "description": "Penghantar yang digerakkan memotong garis-garis medan magnet menimbulkan beda potensial induksi di antara ujung-ujungnya. GGL induksi sebanding dengan kuat medan, panjang penghantar, dan kecepatannya bila ketiganya saling tegak lurus.",
+      "variables": [
+        {
+          "symbol": "ε",
+          "meaning": "gaya gerak listrik induksi",
+          "unit": "V"
+        },
+        {
+          "symbol": "B",
+          "meaning": "kuat medan magnet",
+          "unit": "T"
+        },
+        {
+          "symbol": "L",
+          "meaning": "panjang penghantar yang memotong medan",
+          "unit": "m"
+        },
+        {
+          "symbol": "v",
+          "meaning": "kecepatan gerak penghantar",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Penghantar sepanjang $L = 0.4\\text{ m}$ digerakkan dengan $v = 5\\text{ m/s}$ tegak lurus medan $B = 0.5\\text{ T}$: $\\varepsilon = 0.5 \\cdot 0.4 \\cdot 5 = 1\\text{ V}$."
+    }
+  },
+  {
+    "slug": "rumus-induksi-hukum-faraday",
+    "title": "Hukum Induksi Faraday",
+    "category": "fisika",
+    "summary": "Menghitung gaya gerak listrik induksi pada kumparan akibat perubahan fluks magnetik terhadap waktu.",
+    "tags": [
+      "induksi",
+      "hukum-faraday",
+      "fluks-magnetik"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\varepsilon = -N \\frac{\\Delta \\Phi}{\\Delta t}",
+      "description": "GGL induksi pada kumparan sebanding dengan laju perubahan fluks magnetik yang menembus kumparan dan jumlah lilitannya. Tanda negatif menyatakan arah arus induksi yang menentang perubahan fluks sesuai hukum Lenz.",
+      "variables": [
+        {
+          "symbol": "ε",
+          "meaning": "gaya gerak listrik induksi",
+          "unit": "V"
+        },
+        {
+          "symbol": "N",
+          "meaning": "jumlah lilitan kumparan",
+          "unit": "lilitan"
+        },
+        {
+          "symbol": "ΔΦ",
+          "meaning": "perubahan fluks magnetik",
+          "unit": "Wb"
+        },
+        {
+          "symbol": "Δt",
+          "meaning": "selang waktu perubahan fluks",
+          "unit": "s"
+        }
+      ],
+      "example": "Kumparan $N = 100$ lilitan mengalami perubahan fluks $\\Delta\\Phi = 0.02\\text{ Wb}$ selama $\\Delta t = 0.1\\text{ s}$, sehingga besar GGL induksinya $\\left|\\varepsilon\\right| = 100 \\cdot \\frac{0.02}{0.1} = 20\\text{ V}$."
+    }
+  },
+  {
+    "slug": "rumus-induksi-fluks-magnetik",
+    "title": "Fluks Magnetik",
+    "category": "fisika",
+    "summary": "Menghitung jumlah garis medan magnet yang menembus suatu bidang seluas A dengan sudut tertentu.",
+    "tags": [
+      "induksi",
+      "fluks-magnetik",
+      "medan-magnet"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\Phi = B A \\cos\\theta",
+      "description": "Fluks magnetik menyatakan banyaknya garis medan magnet yang menembus suatu bidang. Nilainya maksimum saat medan magnet tegak lurus bidang dan nol saat medan magnet sejajar bidang.",
+      "variables": [
+        {
+          "symbol": "Φ",
+          "meaning": "fluks magnetik",
+          "unit": "Wb"
+        },
+        {
+          "symbol": "B",
+          "meaning": "kuat medan magnet",
+          "unit": "T"
+        },
+        {
+          "symbol": "A",
+          "meaning": "luas bidang",
+          "unit": "m²"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "sudut antara medan magnet dan garis normal bidang",
+          "unit": "radian atau derajat"
+        }
+      ],
+      "example": "Bidang seluas $A = 0.2\\text{ m}^2$ ditembus medan $B = 0.5\\text{ T}$ yang membentuk sudut $60^\\circ$ terhadap normal bidang: $\\Phi = 0.5 \\cdot 0.2 \\cdot \\cos 60^\\circ = 0.05\\text{ Wb}$."
+    }
+  },
+  {
+    "slug": "rumus-induksi-transformator-ideal",
+    "title": "Hubungan Tegangan dan Lilitan Transformator",
+    "category": "fisika",
+    "summary": "Menghitung tegangan sekunder transformator ideal dari tegangan primer dan perbandingan jumlah lilitan.",
+    "tags": [
+      "induksi",
+      "transformator",
+      "tegangan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{V_p}{V_s} = \\frac{N_p}{N_s}",
+      "description": "Pada transformator ideal, perbandingan tegangan primer dan sekunder sama dengan perbandingan jumlah lilitan primer dan sekunder. Transformator step-down memiliki lilitan sekunder lebih sedikit sehingga tegangan sekunder lebih rendah.",
+      "variables": [
+        {
+          "symbol": "Vp",
+          "meaning": "tegangan primer",
+          "unit": "V"
+        },
+        {
+          "symbol": "Vs",
+          "meaning": "tegangan sekunder",
+          "unit": "V"
+        },
+        {
+          "symbol": "Np",
+          "meaning": "jumlah lilitan primer",
+          "unit": "lilitan"
+        },
+        {
+          "symbol": "Ns",
+          "meaning": "jumlah lilitan sekunder",
+          "unit": "lilitan"
+        }
+      ],
+      "example": "Transformator dengan $V_p = 220\\text{ V}$, $N_p = 1100$ lilitan, dan $N_s = 110$ lilitan menghasilkan $V_s = 220 \\cdot \\frac{110}{1100} = 22\\text{ V}$."
+    }
+  },
+  {
+    "slug": "rumus-optik-hukum-snell",
+    "title": "Hukum Snell Pembiasan Cahaya",
+    "category": "fisika",
+    "summary": "Menghubungkan indeks bias dan sudut datang dengan indeks bias dan sudut bias saat cahaya melewati batas dua medium.",
+    "tags": [
+      "optik",
+      "pembiasan",
+      "hukum-snell"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2",
+      "description": "Hukum Snell menyatakan bahwa hasil kali indeks bias medium dengan sinus sudut berkas cahaya terhadap garis normal bernilai tetap saat cahaya berpindah medium. Cahaya yang masuk ke medium lebih rapat akan dibiaskan mendekati garis normal.",
+      "variables": [
+        {
+          "symbol": "n1",
+          "meaning": "indeks bias medium pertama",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "θ1",
+          "meaning": "sudut datang",
+          "unit": "radian atau derajat"
+        },
+        {
+          "symbol": "n2",
+          "meaning": "indeks bias medium kedua",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "θ2",
+          "meaning": "sudut bias",
+          "unit": "radian atau derajat"
+        }
+      ],
+      "example": "Cahaya datang dari udara ($n_1 = 1$) dengan sudut $30^\\circ$ ke kaca ($n_2 = 1.5$): $1 \\cdot \\sin 30^\\circ = 1.5 \\sin\\theta_2$, sehingga $\\sin\\theta_2 = 0.333$ dan $\\theta_2 \\approx 19.5^\\circ$."
+    }
+  },
+  {
+    "slug": "rumus-optik-indeks-bias",
+    "title": "Indeks Bias Mutlak Medium",
+    "category": "fisika",
+    "summary": "Menghitung perbandingan cepat rambat cahaya di ruang hampa terhadap cepat rambat cahaya di dalam medium.",
+    "tags": [
+      "optik",
+      "indeks-bias",
+      "cahaya"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n = \\frac{c}{v}",
+      "description": "Indeks bias mutlak suatu medium menyatakan seberapa besar cahaya diperlambat ketika masuk ke medium tersebut dibandingkan di ruang hampa. Medium yang lebih rapat optis memiliki indeks bias lebih besar dan cepat rambat cahaya lebih kecil.",
+      "variables": [
+        {
+          "symbol": "n",
+          "meaning": "indeks bias mutlak medium",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "c",
+          "meaning": "cepat rambat cahaya di ruang hampa",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v",
+          "meaning": "cepat rambat cahaya dalam medium",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Cahaya merambat dalam medium dengan $v = 2 \\times 10^8\\text{ m/s}$ dan $c = 3 \\times 10^8\\text{ m/s}$: $n = \\frac{3 \\times 10^8}{2 \\times 10^8} = 1.5$."
+    }
+  },
+  {
+    "slug": "rumus-optik-persamaan-cermin",
+    "title": "Persamaan Cermin Lengkung",
+    "category": "fisika",
+    "summary": "Menghubungkan jarak fokus, jarak benda, dan jarak bayangan pada cermin cekung atau cembung.",
+    "tags": [
+      "optik",
+      "cermin",
+      "pemantulan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{1}{f} = \\frac{1}{s} + \\frac{1}{s'}",
+      "description": "Persamaan cermin lengkung berlaku dengan aturan tanda tertentu untuk cermin cekung dan cembung. Cermin cekung memiliki jarak fokus positif, sedangkan cermin cembung memiliki jarak fokus negatif.",
+      "variables": [
+        {
+          "symbol": "f",
+          "meaning": "jarak fokus cermin",
+          "unit": "cm atau m"
+        },
+        {
+          "symbol": "s",
+          "meaning": "jarak benda ke cermin",
+          "unit": "cm atau m"
+        },
+        {
+          "symbol": "s'",
+          "meaning": "jarak bayangan ke cermin",
+          "unit": "cm atau m"
+        }
+      ],
+      "example": "Cermin cekung berjarak fokus $f = 10\\text{ cm}$ mengamati benda pada $s = 30\\text{ cm}$: $\\frac{1}{s'} = \\frac{1}{10} - \\frac{1}{30} = \\frac{1}{15}$, sehingga $s' = 15\\text{ cm}$."
+    }
+  },
+  {
+    "slug": "rumus-optik-lensa-tipis",
+    "title": "Persamaan Lensa Tipis",
+    "category": "fisika",
+    "summary": "Menghubungkan jarak fokus, jarak benda, dan jarak bayangan pada lensa cembung atau lensa cekung tipis.",
+    "tags": [
+      "optik",
+      "lensa",
+      "pembiasan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\frac{1}{f} = \\frac{1}{s} + \\frac{1}{s'}",
+      "description": "Persamaan lensa tipis digunakan untuk menentukan letak bayangan yang dibentuk lensa cembung maupun cekung. Lensa cembung memiliki jarak fokus positif, sedangkan lensa cekung memiliki jarak fokus negatif.",
+      "variables": [
+        {
+          "symbol": "f",
+          "meaning": "jarak fokus lensa",
+          "unit": "cm atau m"
+        },
+        {
+          "symbol": "s",
+          "meaning": "jarak benda ke lensa",
+          "unit": "cm atau m"
+        },
+        {
+          "symbol": "s'",
+          "meaning": "jarak bayangan ke lensa",
+          "unit": "cm atau m"
+        }
+      ],
+      "example": "Lensa cembung berjarak fokus $f = 15\\text{ cm}$ diberi benda pada $s = 30\\text{ cm}$: $\\frac{1}{s'} = \\frac{1}{15} - \\frac{1}{30} = \\frac{1}{30}$, sehingga $s' = 30\\text{ cm}$."
+    }
+  },
+  {
+    "slug": "rumus-optik-perbesaran-bayangan",
+    "title": "Perbesaran Bayangan",
+    "category": "fisika",
+    "summary": "Menghitung faktor pembesaran bayangan dari perbandingan jarak bayangan dan jarak benda atau tinggi bayangan dan tinggi benda.",
+    "tags": [
+      "optik",
+      "perbesaran",
+      "bayangan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "M = \\left|\\frac{s'}{s}\\right| = \\frac{h'}{h}",
+      "description": "Perbesaran bayangan menyatakan perbandingan ukuran bayangan terhadap ukuran benda. Nilai mutlak digunakan untuk menyatakan besar perbesaran, sedangkan tanda pada perhitungan menunjukkan bayangan tegak atau terbalik.",
+      "variables": [
+        {
+          "symbol": "M",
+          "meaning": "perbesaran bayangan",
+          "unit": "tanpa satuan"
+        },
+        {
+          "symbol": "s",
+          "meaning": "jarak benda",
+          "unit": "cm atau m"
+        },
+        {
+          "symbol": "s'",
+          "meaning": "jarak bayangan",
+          "unit": "cm atau m"
+        },
+        {
+          "symbol": "h",
+          "meaning": "tinggi benda",
+          "unit": "cm atau m"
+        },
+        {
+          "symbol": "h'",
+          "meaning": "tinggi bayangan",
+          "unit": "cm atau m"
+        }
+      ],
+      "example": "Bayangan terbentuk pada $s' = 15\\text{ cm}$ dari benda berjarak $s = 30\\text{ cm}$ dengan tinggi $h = 4\\text{ cm}$: $M = \\frac{15}{30} = 0.5$, sehingga $h' = 0.5 \\cdot 4 = 2\\text{ cm}$."
+    }
+  },
+  {
+    "slug": "rumus-optik-celah-ganda-young",
+    "title": "Jarak Terang Gelap Percobaan Celah Ganda Young",
+    "category": "fisika",
+    "summary": "Menghitung posisi garis terang ke-m pada percobaan interferensi celah ganda Young.",
+    "tags": [
+      "optik",
+      "interferensi",
+      "celah-ganda"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "y = \\frac{m \\lambda L}{d}",
+      "description": "Pada percobaan celah ganda Young, gelombang cahaya dari kedua celah berinterferensi sehingga terbentuk pola terang dan gelap pada layar. Posisi garis terang orde ke-m sebanding dengan panjang gelombang, jarak layar, dan orde, serta berbanding terbalik dengan jarak antar celah.",
+      "variables": [
+        {
+          "symbol": "y",
+          "meaning": "jarak garis terang dari terang pusat",
+          "unit": "m"
+        },
+        {
+          "symbol": "m",
+          "meaning": "orde interferensi",
+          "unit": "bilangan bulat"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "panjang gelombang cahaya",
+          "unit": "m"
+        },
+        {
+          "symbol": "L",
+          "meaning": "jarak celah ke layar",
+          "unit": "m"
+        },
+        {
+          "symbol": "d",
+          "meaning": "jarak antara kedua celah",
+          "unit": "m"
+        }
+      ],
+      "example": "Celah ganda berjarak $d = 5 \\times 10^{-5}\\text{ m}$ disinari cahaya $\\lambda = 5 \\times 10^{-7}\\text{ m}$ dengan layar $L = 2\\text{ m}$. Garis terang orde $m = 2$ berada pada $y = \\frac{2 \\cdot 5 \\times 10^{-7} \\cdot 2}{5 \\times 10^{-5}} = 0.04\\text{ m} = 4\\text{ cm}$."
+    }
+  },
+  {
+    "slug": "rumus-modern-energi-foton",
+    "title": "Energi Foton",
+    "category": "fisika",
+    "summary": "Menghitung energi satu foton cahaya dari frekuensinya melalui konstanta Planck.",
+    "tags": [
+      "fisika-modern",
+      "foton",
+      "kuantum"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "E = h f",
+      "description": "Energi foton terkuantisasi dan sebanding dengan frekuensi gelombang elektromagnetiknya. Konstanta Planck h bernilai 6,626 kali 10 pangkat negatif 34 J·s, sehingga energi foton biasanya dinyatakan dalam joule atau elektronvolt.",
+      "variables": [
+        {
+          "symbol": "E",
+          "meaning": "energi foton",
+          "unit": "J atau eV"
+        },
+        {
+          "symbol": "h",
+          "meaning": "konstanta Planck",
+          "unit": "J·s"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi foton",
+          "unit": "Hz"
+        }
+      ],
+      "example": "Foton berfrekuensi $f = 5 \\times 10^{14}\\text{ Hz}$ memiliki energi $E = 6.626 \\times 10^{-34} \\cdot 5 \\times 10^{14} = 3.313 \\times 10^{-19}\\text{ J} \\approx 2.07\\text{ eV}$."
+    }
+  },
+  {
+    "slug": "rumus-modern-panjang-gelombang-de-broglie",
+    "title": "Panjang Gelombang de Broglie",
+    "category": "fisika",
+    "summary": "Menghitung panjang gelombang materi yang diasosiasikan dengan partikel bermassa yang bergerak.",
+    "tags": [
+      "fisika-modern",
+      "de-broglie",
+      "dualisme-gelombang"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\lambda = \\frac{h}{m v}",
+      "description": "Menurut hipotesis de Broglie, setiap partikel yang bergerak memiliki sifat gelombang dengan panjang gelombang sebanding dengan konstanta Planck dan berbanding terbalik dengan momentumnya. Untuk benda makroskopik panjang gelombangnya terlalu kecil untuk teramati.",
+      "variables": [
+        {
+          "symbol": "λ",
+          "meaning": "panjang gelombang de Broglie",
+          "unit": "m"
+        },
+        {
+          "symbol": "h",
+          "meaning": "konstanta Planck",
+          "unit": "J·s"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa partikel",
+          "unit": "kg"
+        },
+        {
+          "symbol": "v",
+          "meaning": "kecepatan partikel",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Elektron bermassa $m = 9.11 \\times 10^{-31}\\text{ kg}$ bergerak dengan $v = 2 \\times 10^6\\text{ m/s}$: $\\lambda = \\frac{6.626 \\times 10^{-34}}{9.11 \\times 10^{-31} \\cdot 2 \\times 10^6} \\approx 3.64 \\times 10^{-10}\\text{ m}$."
+    }
+  },
+  {
+    "slug": "rumus-modern-efek-fotolistrik",
+    "title": "Energi Kinetik Maksimum Efek Fotolistrik",
+    "category": "fisika",
+    "summary": "Menghitung energi kinetik maksimum fotoelektron dari energi foton datang dikurangi fungsi kerja logam.",
+    "tags": [
+      "fisika-modern",
+      "efek-fotolistrik",
+      "foton"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "E_k = h f - W_0",
+      "description": "Elektron terlepas dari permukaan logam jika energi foton datang lebih besar daripada fungsi kerja logam tersebut. Kelebihan energi foton menjadi energi kinetik maksimum fotoelektron, sedangkan fungsi kerja bergantung pada jenis logam.",
+      "variables": [
+        {
+          "symbol": "Ek",
+          "meaning": "energi kinetik maksimum fotoelektron",
+          "unit": "J atau eV"
+        },
+        {
+          "symbol": "h",
+          "meaning": "konstanta Planck",
+          "unit": "J·s"
+        },
+        {
+          "symbol": "f",
+          "meaning": "frekuensi cahaya datang",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "W0",
+          "meaning": "fungsi kerja logam",
+          "unit": "J atau eV"
+        }
+      ],
+      "example": "Cahaya berfrekuensi $f = 10^{15}\\text{ Hz}$ mengenai logam berfungsi kerja $W_0 = 2.14\\text{ eV}$. Dengan $h f \\approx 4.14\\text{ eV}$, $E_k \\approx 4.14 - 2.14 = 2.00\\text{ eV}$."
+    }
+  },
+  {
+    "slug": "rumus-modern-kesetaraan-massa-energi",
+    "title": "Kesetaraan Massa dan Energi",
+    "category": "fisika",
+    "summary": "Menghitung energi yang setara dengan sejumlah massa menurut teori relativitas khusus Einstein.",
+    "tags": [
+      "fisika-modern",
+      "relativitas",
+      "massa-energi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "E = m c^2",
+      "description": "Menurut relativitas khusus, massa dan energi adalah dua bentuk yang setara. Perubahan massa sekecil apa pun setara dengan energi yang sangat besar karena cepat rambat cahaya dikuadratkan.",
+      "variables": [
+        {
+          "symbol": "E",
+          "meaning": "energi setara massa",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "meaning": "massa benda",
+          "unit": "kg"
+        },
+        {
+          "symbol": "c",
+          "meaning": "cepat rambat cahaya di ruang hampa",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Massa $m = 1\\text{ g} = 10^{-3}\\text{ kg}$ setara dengan energi $E = 10^{-3} \\cdot (3 \\times 10^8)^2 = 9 \\times 10^{13}\\text{ J}$."
+    }
+  },
+  {
+    "slug": "rumus-modern-dilatasi-waktu",
+    "title": "Dilatasi Waktu Relativistik",
+    "category": "fisika",
+    "summary": "Menghitung selang waktu yang diukur pengamat diam terhadap selang waktu proper yang diukur oleh pengamat bergerak bersama peristiwa.",
+    "tags": [
+      "fisika-modern",
+      "relativitas",
+      "dilatasi-waktu"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\Delta t = \\frac{\\Delta t_0}{\\sqrt{1 - \\frac{v^2}{c^2}}}",
+      "description": "Jam yang bergerak relatif terhadap pengamat berjalan lebih lambat dibandingkan jam pengamat tersebut. Selang waktu proper diukur pada kerangka diam terhadap peristiwa, sedangkan pengamat lain mengukur selang waktu yang lebih panjang.",
+      "variables": [
+        {
+          "symbol": "Δt",
+          "meaning": "selang waktu pada kerangka pengamat",
+          "unit": "s"
+        },
+        {
+          "symbol": "Δt0",
+          "meaning": "selang waktu proper",
+          "unit": "s"
+        },
+        {
+          "symbol": "v",
+          "meaning": "kecepatan relatif kerangka",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "c",
+          "meaning": "cepat rambat cahaya di ruang hampa",
+          "unit": "m/s"
+        }
+      ],
+      "example": "Peristiwa berlangsung $4\\text{ s}$ pada kerangka diam sebuah pesawat yang bergerak dengan $v = 0.6c$. Pengamat di bumi mengukur $\\Delta t = \\frac{4}{\\sqrt{1 - 0.6^2}} = \\frac{4}{0.8} = 5\\text{ s}$."
+    }
+  }
+]

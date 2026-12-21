@@ -1,0 +1,5554 @@
+[
+  {
+    "slug": "soal-komputer-aritmetika-biner-001",
+    "title": "Aritmetika biner dan two's complement (1)",
+    "category": "komputer",
+    "summary": "Latihan aritmetika biner dan two's complement: Hasil penjumlahan biner 10011 + 110 dalam basis 2 adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "aritmetika-biner",
+      "biner",
+      "twos-complement",
+      "overflow"
+    ],
+    "metadata": {
+      "question": "Hasil penjumlahan biner 10011 + 110 dalam basis 2 adalah ...",
+      "options": [
+        "11001",
+        "11000",
+        "25",
+        "10011110",
+        "11010"
+      ],
+      "answer": 0,
+      "explanation": "Jumlahkan nilai desimalnya lebih dulu: 19 + 6 = 25. Kemudian ubah 25 ke biner sehingga diperoleh 11001. Menempelkan kedua pola bit tanpa menjumlahkan bukan operasi penjumlahan.",
+      "topic": "aritmetika-biner",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-aritmetika-biner-002",
+    "title": "Aritmetika biner dan two's complement (2)",
+    "category": "komputer",
+    "summary": "Latihan aritmetika biner dan two's complement: Hasil pengurangan biner 101001 - 111 adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "aritmetika-biner",
+      "biner",
+      "twos-complement",
+      "overflow"
+    ],
+    "metadata": {
+      "question": "Hasil pengurangan biner 101001 - 111 adalah ...",
+      "options": [
+        "34",
+        "110000",
+        "100010",
+        "100011",
+        "100001"
+      ],
+      "answer": 2,
+      "explanation": "Kurangkan dalam desimal: 41 - 7 = 34. Konversi 34 ke basis 2 menghasilkan 100010.",
+      "topic": "aritmetika-biner",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-aritmetika-biner-003",
+    "title": "Aritmetika biner dan two's complement (3)",
+    "category": "komputer",
+    "summary": "Latihan aritmetika biner dan two's complement: Representasi two's complement 8 bit dari bilangan -44 adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "aritmetika-biner",
+      "biner",
+      "twos-complement",
+      "overflow"
+    ],
+    "metadata": {
+      "question": "Representasi two's complement 8 bit dari bilangan -44 adalah ...",
+      "options": [
+        "11010101",
+        "11010100",
+        "11010011",
+        "00101100"
+      ],
+      "answer": 1,
+      "explanation": "Tulis 44 dalam 8 bit, balik semua bitnya (menjadi 11010011), lalu tambahkan 1. Hasilnya 11010100, yang memang bernilai -44 dalam two's complement.",
+      "topic": "aritmetika-biner",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-aritmetika-biner-004",
+    "title": "Aritmetika biner dan two's complement (4)",
+    "category": "komputer",
+    "summary": "Latihan aritmetika biner dan two's complement: Pola bit 11101001 dibaca sebagai bilangan bertanda two's complement 8 bit. Nilai desimalnya adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "aritmetika-biner",
+      "biner",
+      "twos-complement",
+      "overflow"
+    ],
+    "metadata": {
+      "question": "Pola bit 11101001 dibaca sebagai bilangan bertanda two's complement 8 bit. Nilai desimalnya adalah ...",
+      "options": [
+        "233",
+        "23",
+        "-22",
+        "-24",
+        "-23"
+      ],
+      "answer": 4,
+      "explanation": "Bit paling kiri bernilai 1, sehingga bilangan negatif. Kurangkan 2^8 dengan nilai unsigned-nya: 233 - 256 = -23. Membaca pola itu sebagai unsigned memberi 233, bukan nilai bertanda.",
+      "topic": "aritmetika-biner",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-aritmetika-biner-005",
+    "title": "Aritmetika biner dan two's complement (5)",
+    "category": "komputer",
+    "summary": "Latihan aritmetika biner dan two's complement: Dalam aritmetika two's complement 8 bit, 11011000 + 00010111 menghasilkan pola bit ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "aritmetika-biner",
+      "biner",
+      "twos-complement",
+      "overflow"
+    ],
+    "metadata": {
+      "question": "Dalam aritmetika two's complement 8 bit, 11011000 + 00010111 menghasilkan pola bit ...",
+      "options": [
+        "11101110",
+        "11110000",
+        "00111111",
+        "11101111",
+        "11011000"
+      ],
+      "answer": 3,
+      "explanation": "Pola 11011000 mewakili -40 dan 00010111 mewakili 23. Jumlahnya -17, yang dalam 8 bit ditulis 11101111.",
+      "topic": "aritmetika-biner",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-aritmetika-biner-006",
+    "title": "Aritmetika biner dan two's complement (6)",
+    "category": "komputer",
+    "summary": "Latihan aritmetika biner dan two's complement: Berapa banyak bit bernilai 1 pada representasi biner 8 bit dari bilangan 153? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "aritmetika-biner",
+      "biner",
+      "twos-complement",
+      "overflow"
+    ],
+    "metadata": {
+      "question": "Berapa banyak bit bernilai 1 pada representasi biner 8 bit dari bilangan 153?",
+      "options": [
+        "4",
+        "5",
+        "8",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Representasi 8 bit dari 153 adalah 10011001. Menghitung bit yang bernilai 1 menghasilkan 4 bit.",
+      "topic": "aritmetika-biner",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-aritmetika-biner-007",
+    "title": "Aritmetika biner dan two's complement (7)",
+    "category": "komputer",
+    "summary": "Latihan aritmetika biner dan two's complement: Hasil operasi bitwise shift left 3 << 2 adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "aritmetika-biner",
+      "biner",
+      "twos-complement",
+      "overflow"
+    ],
+    "metadata": {
+      "question": "Hasil operasi bitwise shift left 3 << 2 adalah ...",
+      "options": [
+        "12",
+        "24",
+        "6",
+        "13",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "Shift left sebanyak 2 posisi sama dengan mengalikan dengan 2^2 = 4. Jadi 3 x 4 = 12.",
+      "topic": "aritmetika-biner",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-aritmetika-biner-008",
+    "title": "Aritmetika biner dan two's complement (8)",
+    "category": "komputer",
+    "summary": "Latihan aritmetika biner dan two's complement: Bilangan terkecil (paling negatif) yang dapat direpresentasikan dalam format two's complement 4 bit adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "aritmetika-biner",
+      "biner",
+      "twos-complement",
+      "overflow"
+    ],
+    "metadata": {
+      "question": "Bilangan terkecil (paling negatif) yang dapat direpresentasikan dalam format two's complement 4 bit adalah ...",
+      "options": [
+        "8",
+        "-8",
+        "-7",
+        "-16"
+      ],
+      "answer": 1,
+      "explanation": "Rentang two's complement 4 bit adalah -2^3 sampai 2^3 - 1. Batas bawahnya -8, sedangkan batas atasnya 7.",
+      "topic": "aritmetika-biner",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-aritmetika-biner-009",
+    "title": "Aritmetika biner dan two's complement (9)",
+    "category": "komputer",
+    "summary": "Latihan aritmetika biner dan two's complement: Dua bilangan 8 bit unsigned 183 dan 108 dijumlahkan pada register 8 bit. Nilai yang tersimpan di register (carry diabaikan) adalah… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "aritmetika-biner",
+      "biner",
+      "twos-complement",
+      "overflow"
+    ],
+    "metadata": {
+      "question": "Dua bilangan 8 bit unsigned 183 dan 108 dijumlahkan pada register 8 bit. Nilai yang tersimpan di register (carry diabaikan) adalah ...",
+      "options": [
+        "291",
+        "220",
+        "35",
+        "36"
+      ],
+      "answer": 2,
+      "explanation": "Jumlah sebenarnya 183 + 108 = 291. Karena melebihi 255, terjadi carry out. Nilai 8 bit yang tersisa adalah 291 - 256 = 35.",
+      "topic": "aritmetika-biner",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-aritmetika-biner-010",
+    "title": "Aritmetika biner dan two's complement (10)",
+    "category": "komputer",
+    "summary": "Latihan aritmetika biner dan two's complement: Representasi two's complement 4 bit dari bilangan -3 adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "aritmetika-biner",
+      "biner",
+      "twos-complement",
+      "overflow"
+    ],
+    "metadata": {
+      "question": "Representasi two's complement 4 bit dari bilangan -3 adalah ...",
+      "options": [
+        "1101",
+        "1110",
+        "1100",
+        "0011",
+        "1011"
+      ],
+      "answer": 0,
+      "explanation": "Dengan lebar 4 bit, balik bit dari 0011 menjadi 1100, lalu tambah 1 sehingga diperoleh 1101. Pola ini bernilai -3.",
+      "topic": "aritmetika-biner",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-arsitektur-cpu-001",
+    "title": "Kinerja dan arsitektur CPU (1)",
+    "category": "komputer",
+    "summary": "Latihan kinerja dan arsitektur cpu: Program berisi 10 juta instruksi dijalankan pada CPU 1 GHz dengan CPI 3. Waktu eksekusinya adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "arsitektur-cpu",
+      "cpi",
+      "amdahl",
+      "clock"
+    ],
+    "metadata": {
+      "question": "Program berisi 10 juta instruksi dijalankan pada CPU 1 GHz dengan CPI 3. Waktu eksekusinya adalah ...",
+      "options": [
+        "60 ms",
+        "30000 mikrodetik",
+        "30 ms",
+        "15 ms"
+      ],
+      "answer": 2,
+      "explanation": "Waktu = jumlah instruksi x CPI / frekuensi. Jumlah instruksi 10 juta = 10.000.000, sehingga waktu = (10.000.000 x 3) / (1 x 10^9) = 0.03 detik atau 30 ms.",
+      "topic": "arsitektur-cpu",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-arsitektur-cpu-002",
+    "title": "Kinerja dan arsitektur CPU (2)",
+    "category": "komputer",
+    "summary": "Latihan kinerja dan arsitektur cpu: Sebuah program terdiri atas tiga kelas instruksi: 27 juta instruksi CPI 2, 36 juta instruksi CPI 3, dan 25 juta instruksi CPI 3. C… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "arsitektur-cpu",
+      "cpi",
+      "amdahl",
+      "clock"
+    ],
+    "metadata": {
+      "question": "Sebuah program terdiri atas tiga kelas instruksi: 27 juta instruksi CPI 2, 36 juta instruksi CPI 3, dan 25 juta instruksi CPI 3. CPI rata-ratanya adalah ...",
+      "options": [
+        "2.67",
+        "3.19",
+        "5.39",
+        "3",
+        "2.69"
+      ],
+      "answer": 4,
+      "explanation": "CPI rata-rata = total siklus / total instruksi = (27 x 2 + 36 x 3 + 25 x 3) / 88 = 237 / 88 = 2.69. Rata-rata biasa antar-CPI mengabaikan jumlah instruksi tiap kelas.",
+      "topic": "arsitektur-cpu",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-arsitektur-cpu-003",
+    "title": "Kinerja dan arsitektur CPU (3)",
+    "category": "komputer",
+    "summary": "Latihan kinerja dan arsitektur cpu: Sebanyak 60% waktu program dapat dipercepat dan sisanya tetap. Jika bagian yang dipercepat dijalankan pada 16 prosesor, speedup me… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "arsitektur-cpu",
+      "cpi",
+      "amdahl",
+      "clock"
+    ],
+    "metadata": {
+      "question": "Sebanyak 60% waktu program dapat dipercepat dan sisanya tetap. Jika bagian yang dipercepat dijalankan pada 16 prosesor, speedup menurut hukum Amdahl adalah ...",
+      "options": [
+        "2.5x",
+        "2.29x",
+        "2.39x",
+        "16x",
+        "9.6x"
+      ],
+      "answer": 1,
+      "explanation": "Amdahl: speedup = 1 / ((1 - p) + p/n) = 1 / (0.4 + 0.037) = 2.29. Speedup tidak pernah melebihi 1/(1-p) = 2.5.",
+      "topic": "arsitektur-cpu",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-arsitektur-cpu-004",
+    "title": "Kinerja dan arsitektur CPU (4)",
+    "category": "komputer",
+    "summary": "Latihan kinerja dan arsitektur cpu: Prosesor berfrekuensi 2.000 MHz dengan CPI rata-rata 2.5 memiliki kinerja sekitar ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "arsitektur-cpu",
+      "cpi",
+      "amdahl",
+      "clock"
+    ],
+    "metadata": {
+      "question": "Prosesor berfrekuensi 2.000 MHz dengan CPI rata-rata 2.5 memiliki kinerja sekitar ...",
+      "options": [
+        "800 MIPS",
+        "2000 MIPS",
+        "5000 MIPS",
+        "0.8 MIPS",
+        "400 MIPS"
+      ],
+      "answer": 0,
+      "explanation": "MIPS = frekuensi / (CPI x 10^6) = 2.000 x 10^6 / (2.5 x 10^6) = 800.",
+      "topic": "arsitektur-cpu",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-arsitektur-cpu-005",
+    "title": "Kinerja dan arsitektur CPU (5)",
+    "category": "komputer",
+    "summary": "Latihan kinerja dan arsitektur cpu: Eksekusi 5 juta instruksi dengan CPI 1.5 membutuhkan berapa siklus clock? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "arsitektur-cpu",
+      "cpi",
+      "amdahl",
+      "clock"
+    ],
+    "metadata": {
+      "question": "Eksekusi 5 juta instruksi dengan CPI 1.5 membutuhkan berapa siklus clock?",
+      "options": [
+        "3.333.333 siklus",
+        "8 siklus",
+        "5.000.000 siklus",
+        "15.000.000 siklus",
+        "7.500.000 siklus"
+      ],
+      "answer": 4,
+      "explanation": "Jumlah siklus = jumlah instruksi x CPI = 5.000.000 x 1.5 = 7.500.000 siklus.",
+      "topic": "arsitektur-cpu",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-arsitektur-cpu-006",
+    "title": "Kinerja dan arsitektur CPU (6)",
+    "category": "komputer",
+    "summary": "Latihan kinerja dan arsitektur cpu: Sebuah optimasi menurunkan CPI dari 5 menjadi 2.5 tanpa mengubah jumlah instruksi. Speedup yang diperoleh adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "arsitektur-cpu",
+      "cpi",
+      "amdahl",
+      "clock"
+    ],
+    "metadata": {
+      "question": "Sebuah optimasi menurunkan CPI dari 5 menjadi 2.5 tanpa mengubah jumlah instruksi. Speedup yang diperoleh adalah ...",
+      "options": [
+        "0.5x",
+        "4x",
+        "5x",
+        "2.5x",
+        "2x"
+      ],
+      "answer": 4,
+      "explanation": "Waktu berbanding lurus dengan CPI, sehingga speedup = CPI lama / CPI baru = 5 / 2.5 = 2.",
+      "topic": "arsitektur-cpu",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-arsitektur-cpu-007",
+    "title": "Kinerja dan arsitektur CPU (7)",
+    "category": "komputer",
+    "summary": "Latihan kinerja dan arsitektur cpu: Jika 80% waktu program dapat dipercepat tanpa batas dan 20% sisanya tidak dapat dipercepat, berapa speedup maksimum teoretis? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "arsitektur-cpu",
+      "cpi",
+      "amdahl",
+      "clock"
+    ],
+    "metadata": {
+      "question": "Jika 80% waktu program dapat dipercepat tanpa batas dan 20% sisanya tidak dapat dipercepat, berapa speedup maksimum teoretis?",
+      "options": [
+        "2.5x",
+        "5x",
+        "10x",
+        "20x",
+        "1.25x"
+      ],
+      "answer": 1,
+      "explanation": "Saat bagian yang dipercepat menjadi sangat cepat, speedup dibatasi 1 / fraksi yang tidak dapat dipercepat = 1 / 0.2 = 5.",
+      "topic": "arsitektur-cpu",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-arsitektur-cpu-008",
+    "title": "Kinerja dan arsitektur CPU (8)",
+    "category": "komputer",
+    "summary": "Latihan kinerja dan arsitektur cpu: CPU berjalan pada frekuensi 2 GHz. Panjang satu periode clock-nya adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "arsitektur-cpu",
+      "cpi",
+      "amdahl",
+      "clock"
+    ],
+    "metadata": {
+      "question": "CPU berjalan pada frekuensi 2 GHz. Panjang satu periode clock-nya adalah ...",
+      "options": [
+        "1 ns",
+        "0.25 ns",
+        "500 ns",
+        "0.5 ns",
+        "2 ns"
+      ],
+      "answer": 3,
+      "explanation": "Periode = 1 / frekuensi = 1 / (2 x 10^9) detik = 0.5 x 10^-9 detik atau 0.5 ns.",
+      "topic": "arsitektur-cpu",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-arsitektur-cpu-009",
+    "title": "Kinerja dan arsitektur CPU (9)",
+    "category": "komputer",
+    "summary": "Latihan kinerja dan arsitektur cpu: Pipeline 8 tahap mengeksekusi 100 instruksi. Dibanding eksekusi non-pipeline yang memakai 8 siklus per instruksi, speedup idealnya… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "arsitektur-cpu",
+      "cpi",
+      "amdahl",
+      "clock"
+    ],
+    "metadata": {
+      "question": "Pipeline 8 tahap mengeksekusi 100 instruksi. Dibanding eksekusi non-pipeline yang memakai 8 siklus per instruksi, speedup idealnya adalah ...",
+      "options": [
+        "4x",
+        "7.48x",
+        "8x",
+        "14.95x",
+        "100x"
+      ],
+      "answer": 1,
+      "explanation": "Non-pipeline: 8 x 100 = 800 siklus. Pipeline: 8 + (100 - 1) = 107 siklus. Speedup = 800 / 107 = 7.48.",
+      "topic": "arsitektur-cpu",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-arsitektur-cpu-010",
+    "title": "Kinerja dan arsitektur CPU (10)",
+    "category": "komputer",
+    "summary": "Latihan kinerja dan arsitektur cpu: Sebuah program selesai dalam 5 ms pada CPU 2 GHz dengan CPI 4. Jumlah instruksi yang dieksekusi sekitar ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "arsitektur-cpu",
+      "cpi",
+      "amdahl",
+      "clock"
+    ],
+    "metadata": {
+      "question": "Sebuah program selesai dalam 5 ms pada CPU 2 GHz dengan CPI 4. Jumlah instruksi yang dieksekusi sekitar ...",
+      "options": [
+        "10 juta instruksi",
+        "5 juta instruksi",
+        "2.5 juta instruksi",
+        "0.63 juta instruksi"
+      ],
+      "answer": 2,
+      "explanation": "Jumlah instruksi = waktu x frekuensi / CPI = 5 x 10^-3 x 2 x 10^9 / 4 = 2500000 instruksi atau 2.5 juta instruksi.",
+      "topic": "arsitektur-cpu",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-basis-data-relasional-001",
+    "title": "Basis data relasional (1)",
+    "category": "komputer",
+    "summary": "Latihan basis data relasional: Tabel A memiliki 5 baris dan tabel B memiliki 11 baris. Berapa baris hasil CROSS JOIN kedua tabel? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "basis-data-relasional",
+      "sql",
+      "join",
+      "kunci"
+    ],
+    "metadata": {
+      "question": "Tabel A memiliki 5 baris dan tabel B memiliki 11 baris. Berapa baris hasil CROSS JOIN kedua tabel?",
+      "options": [
+        "55 baris",
+        "11 baris",
+        "27 baris",
+        "5 baris",
+        "16 baris"
+      ],
+      "answer": 0,
+      "explanation": "CROSS JOIN memasangkan setiap baris A dengan setiap baris B, sehingga hasilnya 5 x 11 = 55 baris.",
+      "topic": "basis-data-relasional",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-basis-data-relasional-002",
+    "title": "Basis data relasional (2)",
+    "category": "komputer",
+    "summary": "Latihan basis data relasional: Tabel A berisi 24 baris dan B berisi 26 baris. Setiap baris A berpasangan tepat satu baris B pada kolom kunci. Berapa baris hasil Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "basis-data-relasional",
+      "sql",
+      "join",
+      "kunci"
+    ],
+    "metadata": {
+      "question": "Tabel A berisi 24 baris dan B berisi 26 baris. Setiap baris A berpasangan tepat satu baris B pada kolom kunci. Berapa baris hasil INNER JOIN?",
+      "options": [
+        "624 baris",
+        "23 baris",
+        "24 baris",
+        "26 baris",
+        "50 baris"
+      ],
+      "answer": 2,
+      "explanation": "Karena relasinya satu-ke-satu, setiap baris A menghasilkan tepat satu baris gabungan, sehingga hasilnya 24 baris.",
+      "topic": "basis-data-relasional",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-basis-data-relasional-003",
+    "title": "Basis data relasional (3)",
+    "category": "komputer",
+    "summary": "Latihan basis data relasional: Tabel A memiliki 6 kolom dan tabel B memiliki 5 kolom, keduanya memiliki kolom kunci id yang sama. Berapa jumlah kolom hasil A JOI… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "basis-data-relasional",
+      "sql",
+      "join",
+      "kunci"
+    ],
+    "metadata": {
+      "question": "Tabel A memiliki 6 kolom dan tabel B memiliki 5 kolom, keduanya memiliki kolom kunci id yang sama. Berapa jumlah kolom hasil A JOIN B USING (id)?",
+      "options": [
+        "30 kolom",
+        "10 kolom",
+        "11 kolom",
+        "6 kolom",
+        "9 kolom"
+      ],
+      "answer": 1,
+      "explanation": "JOIN USING menggabungkan kolom id sehingga hanya muncul sekali: 6 + 5 - 1 = 10 kolom.",
+      "topic": "basis-data-relasional",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-basis-data-relasional-004",
+    "title": "Basis data relasional (4)",
+    "category": "komputer",
+    "summary": "Latihan basis data relasional: Tabel berisi 1.542 baris. Query dengan klausa WHERE menyaring sekitar 20% baris. Berapa perkiraan baris hasilnya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "basis-data-relasional",
+      "sql",
+      "join",
+      "kunci"
+    ],
+    "metadata": {
+      "question": "Tabel berisi 1.542 baris. Query dengan klausa WHERE menyaring sekitar 20% baris. Berapa perkiraan baris hasilnya?",
+      "options": [
+        "308 baris",
+        "154 baris",
+        "1.234 baris",
+        "77 baris",
+        "1.542 baris"
+      ],
+      "answer": 0,
+      "explanation": "Klausa WHERE menyaring baris sehingga yang lolos adalah 20% dari 1.542 baris. Baris hasil = 20% x 1.542 = 308 baris.",
+      "topic": "basis-data-relasional",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-basis-data-relasional-005",
+    "title": "Basis data relasional (5)",
+    "category": "komputer",
+    "summary": "Latihan basis data relasional: Tabel mahasiswa memiliki 121 baris dengan 22 nilai kota yang berbeda (banyak duplikat). Berapa baris hasil SELECT DISTINCT kota FR… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "basis-data-relasional",
+      "sql",
+      "join",
+      "kunci"
+    ],
+    "metadata": {
+      "question": "Tabel mahasiswa memiliki 121 baris dengan 22 nilai kota yang berbeda (banyak duplikat). Berapa baris hasil SELECT DISTINCT kota FROM mahasiswa?",
+      "options": [
+        "121 baris",
+        "22 baris",
+        "44 baris",
+        "1 baris",
+        "99 baris"
+      ],
+      "answer": 1,
+      "explanation": "DISTINCT membuang duplikat, sehingga jumlah baris sama dengan jumlah nilai kota unik, yaitu 22.",
+      "topic": "basis-data-relasional",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-basis-data-relasional-006",
+    "title": "Basis data relasional (6)",
+    "category": "komputer",
+    "summary": "Latihan basis data relasional: Query SELECT jurusan, COUNT(*) FROM mahasiswa GROUP BY jurusan dijalankan pada tabel berisi 405 baris. Jika terdapat 11 jurusan be… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "basis-data-relasional",
+      "sql",
+      "join",
+      "kunci"
+    ],
+    "metadata": {
+      "question": "Query SELECT jurusan, COUNT(*) FROM mahasiswa GROUP BY jurusan dijalankan pada tabel berisi 405 baris. Jika terdapat 11 jurusan berbeda, berapa baris hasilnya?",
+      "options": [
+        "22 baris",
+        "11 baris",
+        "36 baris",
+        "405 baris",
+        "1 baris"
+      ],
+      "answer": 1,
+      "explanation": "GROUP BY menghasilkan satu baris per grup. Karena ada 11 jurusan berbeda, hasilnya 11 baris, masing-masing berisi jumlah anggotanya.",
+      "topic": "basis-data-relasional",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-basis-data-relasional-007",
+    "title": "Basis data relasional (7)",
+    "category": "komputer",
+    "summary": "Latihan basis data relasional: Tabel A berisi 50 baris dan B berisi 93 baris. Sebanyak 9 baris A tidak memiliki pasangan di B, sisanya berpasangan tepat satu. Be… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "basis-data-relasional",
+      "sql",
+      "join",
+      "kunci"
+    ],
+    "metadata": {
+      "question": "Tabel A berisi 50 baris dan B berisi 93 baris. Sebanyak 9 baris A tidak memiliki pasangan di B, sisanya berpasangan tepat satu. Berapa baris hasil A LEFT JOIN B?",
+      "options": [
+        "50 baris",
+        "93 baris",
+        "41 baris",
+        "4.650 baris",
+        "59 baris"
+      ],
+      "answer": 0,
+      "explanation": "LEFT JOIN mempertahankan semua baris tabel kiri. Baris tanpa pasangan tetap muncul dengan nilai NULL, sehingga totalnya tetap 50 baris.",
+      "topic": "basis-data-relasional",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-basis-data-relasional-008",
+    "title": "Basis data relasional (8)",
+    "category": "komputer",
+    "summary": "Latihan basis data relasional: Tiga tabel masing-masing berisi 6, 7, dan 5 baris digabung dengan CROSS JOIN. Berapa baris hasilnya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "basis-data-relasional",
+      "sql",
+      "join",
+      "kunci"
+    ],
+    "metadata": {
+      "question": "Tiga tabel masing-masing berisi 6, 7, dan 5 baris digabung dengan CROSS JOIN. Berapa baris hasilnya?",
+      "options": [
+        "105 baris",
+        "47 baris",
+        "18 baris",
+        "210 baris",
+        "42 baris"
+      ],
+      "answer": 3,
+      "explanation": "CROSS JOIN tiga tabel mengalikan kardinalitasnya: 6 x 7 x 5 = 210 baris.",
+      "topic": "basis-data-relasional",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-basis-data-relasional-009",
+    "title": "Basis data relasional (9)",
+    "category": "komputer",
+    "summary": "Latihan basis data relasional: Tabel A berisi 51 baris. Setiap baris A cocok dengan tepat 3 baris pada tabel B. Berapa baris hasil INNER JOIN A dan B? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "basis-data-relasional",
+      "sql",
+      "join",
+      "kunci"
+    ],
+    "metadata": {
+      "question": "Tabel A berisi 51 baris. Setiap baris A cocok dengan tepat 3 baris pada tabel B. Berapa baris hasil INNER JOIN A dan B?",
+      "options": [
+        "54 baris",
+        "3 baris",
+        "306 baris",
+        "153 baris",
+        "51 baris"
+      ],
+      "answer": 3,
+      "explanation": "Relasi satu-ke-3 membuat setiap baris A menghasilkan 3 baris gabungan, sehingga totalnya 51 x 3 = 153 baris.",
+      "topic": "basis-data-relasional",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-basis-data-relasional-010",
+    "title": "Basis data relasional (10)",
+    "category": "komputer",
+    "summary": "Latihan basis data relasional: Sebuah relasi memiliki 1 atribut multinilai (repeating group). Setelah dinormalisasi ke bentuk normal pertama (1NF), berapa tabel Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "basis-data-relasional",
+      "sql",
+      "join",
+      "kunci"
+    ],
+    "metadata": {
+      "question": "Sebuah relasi memiliki 1 atribut multinilai (repeating group). Setelah dinormalisasi ke bentuk normal pertama (1NF), berapa tabel yang dihasilkan?",
+      "options": [
+        "4 tabel",
+        "2 tabel",
+        "1 tabel",
+        "3 tabel"
+      ],
+      "answer": 1,
+      "explanation": "1NF memindahkan setiap atribut multinilai ke tabel terpisah. Satu tabel induk ditambah 1 tabel untuk atribut multinilai menghasilkan 2 tabel.",
+      "topic": "basis-data-relasional",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-graf-001",
+    "title": "Teori graf (1)",
+    "category": "komputer",
+    "summary": "Latihan teori graf: Graf lengkap tak berarah K 4 memiliki 4 simpul. Berapa jumlah sisinya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "graf",
+      "dijkstra",
+      "spanning-tree"
+    ],
+    "metadata": {
+      "question": "Graf lengkap tak berarah K_4 memiliki 4 simpul. Berapa jumlah sisinya?",
+      "options": [
+        "6",
+        "12",
+        "3",
+        "16",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Setiap simpul terhubung ke 3 simpul lain. Karena sisi tak berarah dihitung sekali, jumlah sisi = 4 x 3 / 2 = 6.",
+      "topic": "graf",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-graf-002",
+    "title": "Teori graf (2)",
+    "category": "komputer",
+    "summary": "Latihan teori graf: Sebuah graf tak berarah memiliki total derajat seluruh simpul sebesar 28. Berapa jumlah sisi graf tersebut? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "graf",
+      "dijkstra",
+      "spanning-tree"
+    ],
+    "metadata": {
+      "question": "Sebuah graf tak berarah memiliki total derajat seluruh simpul sebesar 28. Berapa jumlah sisi graf tersebut?",
+      "options": [
+        "28 sisi",
+        "15 sisi",
+        "7 sisi",
+        "14 sisi"
+      ],
+      "answer": 3,
+      "explanation": "Handshaking lemma: jumlah derajat = 2 x jumlah sisi. Maka jumlah sisi = 28 / 2 = 14.",
+      "topic": "graf",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-graf-003",
+    "title": "Teori graf (3)",
+    "category": "komputer",
+    "summary": "Latihan teori graf: Sebuah graf terhubung memiliki 35 simpul. Berapa jumlah sisi minimum agar graf tersebut tetap terhubung (spanning tree)? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "graf",
+      "dijkstra",
+      "spanning-tree"
+    ],
+    "metadata": {
+      "question": "Sebuah graf terhubung memiliki 35 simpul. Berapa jumlah sisi minimum agar graf tersebut tetap terhubung (spanning tree)?",
+      "options": [
+        "36 sisi",
+        "35 sisi",
+        "34 sisi",
+        "33 sisi",
+        "595 sisi"
+      ],
+      "answer": 2,
+      "explanation": "Spanning tree adalah graf terhubung dengan sisi paling sedikit, yaitu n - 1 sisi = 35 - 1 = 34.",
+      "topic": "graf",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-graf-004",
+    "title": "Teori graf (4)",
+    "category": "komputer",
+    "summary": "Latihan teori graf: Berapa derajat maksimum sebuah simpul pada graf lengkap K 17? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "graf",
+      "dijkstra",
+      "spanning-tree"
+    ],
+    "metadata": {
+      "question": "Berapa derajat maksimum sebuah simpul pada graf lengkap K_17?",
+      "options": [
+        "15",
+        "16",
+        "17",
+        "136",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Pada graf lengkap setiap simpul terhubung ke semua 16 simpul lainnya, sehingga derajat maksimumnya 16.",
+      "topic": "graf",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-graf-005",
+    "title": "Teori graf (5)",
+    "category": "komputer",
+    "summary": "Latihan teori graf: Graf memiliki sisi A-B (11), A-C (14), B-D (3), C-D (10), dan B-C (6). Berapa panjang jalur terpendek dari A ke D? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "graf",
+      "dijkstra",
+      "spanning-tree"
+    ],
+    "metadata": {
+      "question": "Graf memiliki sisi A-B (11), A-C (14), B-D (3), C-D (10), dan B-C (6). Berapa panjang jalur terpendek dari A ke D?",
+      "options": [
+        "25",
+        "14",
+        "24",
+        "23",
+        "27"
+      ],
+      "answer": 1,
+      "explanation": "Bandingkan semua kemungkinan jalur: A-B-D = 14, A-C-D = 24, A-B-C-D = 27, A-C-B-D = 23. Jalur terpendeknya 14.",
+      "topic": "graf",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-graf-006",
+    "title": "Teori graf (6)",
+    "category": "komputer",
+    "summary": "Latihan teori graf: Graf bipartit lengkap K 13,6 memiliki 13 simpul di satu partisi dan 6 simpul di partisi lain. Berapa jumlah sisinya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "graf",
+      "dijkstra",
+      "spanning-tree"
+    ],
+    "metadata": {
+      "question": "Graf bipartit lengkap K_13,6 memiliki 13 simpul di satu partisi dan 6 simpul di partisi lain. Berapa jumlah sisinya?",
+      "options": [
+        "19",
+        "156",
+        "78",
+        "93",
+        "39"
+      ],
+      "answer": 2,
+      "explanation": "Setiap simpul di partisi pertama terhubung ke semua simpul di partisi kedua, sehingga jumlah sisi = 13 x 6 = 78.",
+      "topic": "graf",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-graf-007",
+    "title": "Teori graf (7)",
+    "category": "komputer",
+    "summary": "Latihan teori graf: Sebuah graf memiliki 30 simpul. Berapa banyak entri matriks ketetanggaan (adjacency matrix) yang menyusunnya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "graf",
+      "dijkstra",
+      "spanning-tree"
+    ],
+    "metadata": {
+      "question": "Sebuah graf memiliki 30 simpul. Berapa banyak entri matriks ketetanggaan (adjacency matrix) yang menyusunnya?",
+      "options": [
+        "900",
+        "435",
+        "60",
+        "870",
+        "30"
+      ],
+      "answer": 0,
+      "explanation": "Matriks ketetanggaan berukuran n x n, sehingga untuk 30 simpul terdapat 30 x 30 = 900 entri.",
+      "topic": "graf",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-graf-008",
+    "title": "Teori graf (8)",
+    "category": "komputer",
+    "summary": "Latihan teori graf: Graf lengkap K 16 akan diubah menjadi sebuah pohon rentang (spanning tree) dengan hanya menghapus sisi. Berapa sisi yang harus dih… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "graf",
+      "dijkstra",
+      "spanning-tree"
+    ],
+    "metadata": {
+      "question": "Graf lengkap K_16 akan diubah menjadi sebuah pohon rentang (spanning tree) dengan hanya menghapus sisi. Berapa sisi yang harus dihapus?",
+      "options": [
+        "16 sisi",
+        "105 sisi",
+        "53 sisi",
+        "120 sisi",
+        "15 sisi"
+      ],
+      "answer": 1,
+      "explanation": "K_16 memiliki 120 sisi, sedangkan spanning tree membutuhkan 15 sisi. Sisi yang dihapus = 120 - 15 = 105.",
+      "topic": "graf",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-graf-009",
+    "title": "Teori graf (9)",
+    "category": "komputer",
+    "summary": "Latihan teori graf: Sebuah pohon memiliki 36 simpul. Berapa jumlah derajat seluruh simpulnya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "graf",
+      "dijkstra",
+      "spanning-tree"
+    ],
+    "metadata": {
+      "question": "Sebuah pohon memiliki 36 simpul. Berapa jumlah derajat seluruh simpulnya?",
+      "options": [
+        "140",
+        "69",
+        "70",
+        "35",
+        "36"
+      ],
+      "answer": 2,
+      "explanation": "Pohon dengan 36 simpul memiliki 35 sisi. Menurut handshaking lemma, jumlah derajat = 2 x 35 = 70.",
+      "topic": "graf",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-graf-010",
+    "title": "Teori graf (10)",
+    "category": "komputer",
+    "summary": "Latihan teori graf: Graf lengkap K 6 akan diubah menjadi graf bipartit lengkap K 3,3 dengan menghapus sisi. Berapa sisi yang harus dihapus? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "graf",
+      "dijkstra",
+      "spanning-tree"
+    ],
+    "metadata": {
+      "question": "Graf lengkap K_6 akan diubah menjadi graf bipartit lengkap K_3,3 dengan menghapus sisi. Berapa sisi yang harus dihapus?",
+      "options": [
+        "6",
+        "3",
+        "9",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "K_6 memiliki 15 sisi, sedangkan K_3,3 memiliki 9 sisi. Sisi yang dihapus = 15 - 9 = 6.",
+      "topic": "graf",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-keamanan-siber-001",
+    "title": "Dasar keamanan siber (1)",
+    "category": "komputer",
+    "summary": "Latihan dasar keamanan siber: Password terdiri atas 6 karakter yang dipilih dari 10 simbol berbeda. Berapa ukuran ruang kunci (keyspace) yang mungkin? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "keamanan-siber",
+      "kriptografi",
+      "brute-force",
+      "paritas"
+    ],
+    "metadata": {
+      "question": "Password terdiri atas 6 karakter yang dipilih dari 10 simbol berbeda. Berapa ukuran ruang kunci (keyspace) yang mungkin?",
+      "options": [
+        "60.466.176",
+        "1.000.000",
+        "60",
+        "100.000",
+        "10.000.000"
+      ],
+      "answer": 1,
+      "explanation": "Setiap posisi punya 10 pilihan, sehingga totalnya 10^6 = 1.000.000 kemungkinan.",
+      "topic": "keamanan-siber",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-keamanan-siber-002",
+    "title": "Dasar keamanan siber (2)",
+    "category": "komputer",
+    "summary": "Latihan dasar keamanan siber: Ruang kunci berisi 10.000.000 kemungkinan dan penyerang menguji 10.000 tebakan per detik. Berapa waktu untuk mencoba seluruh ruang… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "keamanan-siber",
+      "kriptografi",
+      "brute-force",
+      "paritas"
+    ],
+    "metadata": {
+      "question": "Ruang kunci berisi 10.000.000 kemungkinan dan penyerang menguji 10.000 tebakan per detik. Berapa waktu untuk mencoba seluruh ruang kunci?",
+      "options": [
+        "17 detik",
+        "1.000 detik",
+        "2.000 detik",
+        "10.000 detik",
+        "100.000.000.000 detik"
+      ],
+      "answer": 1,
+      "explanation": "Waktu = jumlah kemungkinan / laju tebakan = 10.000.000 / 10.000 = 1.000 detik.",
+      "topic": "keamanan-siber",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-keamanan-siber-003",
+    "title": "Dasar keamanan siber (3)",
+    "category": "komputer",
+    "summary": "Latihan dasar keamanan siber: Password 7 karakter dari 26 simbol memiliki entropi sekitar ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "keamanan-siber",
+      "kriptografi",
+      "brute-force",
+      "paritas"
+    ],
+    "metadata": {
+      "question": "Password 7 karakter dari 26 simbol memiliki entropi sekitar ...",
+      "options": [
+        "7 bit",
+        "9.9 bit",
+        "32.9 bit",
+        "4.7 bit",
+        "65.8 bit"
+      ],
+      "answer": 2,
+      "explanation": "Entropi = panjang x log2(jumlah simbol) = 7 x log2(26) = 7 x 4.7 = 32.9 bit. Memakai log basis 10 memberi angka yang jauh lebih kecil.",
+      "topic": "keamanan-siber",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-keamanan-siber-004",
+    "title": "Dasar keamanan siber (4)",
+    "category": "komputer",
+    "summary": "Latihan dasar keamanan siber: Sebuah byte memiliki representasi biner 11110010. Berapa bit paritas genap (even parity) yang harus ditambahkan? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "keamanan-siber",
+      "kriptografi",
+      "brute-force",
+      "paritas"
+    ],
+    "metadata": {
+      "question": "Sebuah byte memiliki representasi biner 11110010. Berapa bit paritas genap (even parity) yang harus ditambahkan?",
+      "options": [
+        "1",
+        "5",
+        "3",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Byte tersebut memuat 5 bit bernilai 1. Pada even parity, total bit 1 harus genap, sehingga bit paritas = 1.",
+      "topic": "keamanan-siber",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-keamanan-siber-005",
+    "title": "Dasar keamanan siber (5)",
+    "category": "komputer",
+    "summary": "Latihan dasar keamanan siber: Fungsi hash menghasilkan keluaran 256 bit. Berapa banyak nilai hash berbeda yang mungkin dihasilkan? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "keamanan-siber",
+      "kriptografi",
+      "brute-force",
+      "paritas"
+    ],
+    "metadata": {
+      "question": "Fungsi hash menghasilkan keluaran 256 bit. Berapa banyak nilai hash berbeda yang mungkin dihasilkan?",
+      "options": [
+        "256",
+        "2^257",
+        "2^256",
+        "256^2",
+        "2^255"
+      ],
+      "answer": 2,
+      "explanation": "Setiap bit menggandakan jumlah kemungkinan keluaran, sehingga 256 bit menghasilkan 2^256 nilai hash berbeda.",
+      "topic": "keamanan-siber",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-keamanan-siber-006",
+    "title": "Dasar keamanan siber (6)",
+    "category": "komputer",
+    "summary": "Latihan dasar keamanan siber: Operasi XOR antara nilai 103 dan 68 menghasilkan ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "keamanan-siber",
+      "kriptografi",
+      "brute-force",
+      "paritas"
+    ],
+    "metadata": {
+      "question": "Operasi XOR antara nilai 103 dan 68 menghasilkan ...",
+      "options": [
+        "68",
+        "171",
+        "35",
+        "103"
+      ],
+      "answer": 2,
+      "explanation": "XOR memberi 1 hanya bila kedua bit berbeda. Untuk 01100111 XOR 01000100 hasilnya 00100011 atau 35 desimal.",
+      "topic": "keamanan-siber",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-keamanan-siber-007",
+    "title": "Dasar keamanan siber (7)",
+    "category": "komputer",
+    "summary": "Latihan dasar keamanan siber: Pesan dienkripsi dengan Caesar cipher pergeseran 19 huruf. Huruf cipher L bila didekripsi menjadi huruf ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "keamanan-siber",
+      "kriptografi",
+      "brute-force",
+      "paritas"
+    ],
+    "metadata": {
+      "question": "Pesan dienkripsi dengan Caesar cipher pergeseran 19 huruf. Huruf cipher L bila didekripsi menjadi huruf ...",
+      "options": [
+        "T",
+        "S",
+        "W",
+        "U",
+        "V"
+      ],
+      "answer": 1,
+      "explanation": "Dekripsi menggeser mundur 19 huruf dari L, sehingga diperoleh S.",
+      "topic": "keamanan-siber",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-keamanan-siber-008",
+    "title": "Dasar keamanan siber (8)",
+    "category": "komputer",
+    "summary": "Latihan dasar keamanan siber: Ruang kunci berisi 100.000.000 kemungkinan dan penyerang menguji 10.000 tebakan per detik. Berapa waktu rata-rata untuk menemukan Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "keamanan-siber",
+      "kriptografi",
+      "brute-force",
+      "paritas"
+    ],
+    "metadata": {
+      "question": "Ruang kunci berisi 100.000.000 kemungkinan dan penyerang menguji 10.000 tebakan per detik. Berapa waktu rata-rata untuk menemukan kunci (setengah ruang kunci)?",
+      "options": [
+        "83 detik",
+        "10.000 detik",
+        "20.000 detik",
+        "5.000 detik"
+      ],
+      "answer": 3,
+      "explanation": "Rata-rata kunci ditemukan setelah menelusuri separuh ruang kunci: 100.000.000 / 2 / 10.000 = 5.000 detik.",
+      "topic": "keamanan-siber",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-keamanan-siber-009",
+    "title": "Dasar keamanan siber (9)",
+    "category": "komputer",
+    "summary": "Latihan dasar keamanan siber: Autentikasi dua faktor memakai password 6 huruf (26 pilihan) dan OTP 6 digit. Berapa total kombinasi yang harus dicoba penyerang? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "keamanan-siber",
+      "kriptografi",
+      "brute-force",
+      "paritas"
+    ],
+    "metadata": {
+      "question": "Autentikasi dua faktor memakai password 6 huruf (26 pilihan) dan OTP 6 digit. Berapa total kombinasi yang harus dicoba penyerang?",
+      "options": [
+        "308.915.776",
+        "8.031.810.176",
+        "1.000.000",
+        "308.915.776.000.000",
+        "309.915.776"
+      ],
+      "answer": 3,
+      "explanation": "Kedua faktor dikalikan: 26^6 x 10^6 = 308.915.776 x 1.000.000 = 308.915.776.000.000 kombinasi.",
+      "topic": "keamanan-siber",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-keamanan-siber-010",
+    "title": "Dasar keamanan siber (10)",
+    "category": "komputer",
+    "summary": "Latihan dasar keamanan siber: Ruang kunci sebesar 2 40 dan penyerang menguji 1.000 kunci per detik. Berapa tahun waktu yang dibutuhkan untuk mencoba seluruh rua… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "keamanan-siber",
+      "kriptografi",
+      "brute-force",
+      "paritas"
+    ],
+    "metadata": {
+      "question": "Ruang kunci sebesar 2^40 dan penyerang menguji 1.000 kunci per detik. Berapa tahun waktu yang dibutuhkan untuk mencoba seluruh ruang kunci (1 tahun = 31.536.000 detik)?",
+      "options": [
+        "1099511627.8 tahun",
+        "12725.8 tahun",
+        "3486.5 tahun",
+        "34.9 tahun",
+        "17.4 tahun"
+      ],
+      "answer": 3,
+      "explanation": "Waktu = 2^40 / 1.000 detik = 1.099.511.628 detik, lalu dibagi 31.536.000 menjadi 34.9 tahun.",
+      "topic": "keamanan-siber",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-kompleksitas-algoritma-001",
+    "title": "Kompleksitas algoritma (1)",
+    "category": "komputer",
+    "summary": "Latihan kompleksitas algoritma: Fungsi biaya algoritma dinyatakan sebagai f(n) = 7n 2 + 20n + 2. Notasi Big-O yang tepat adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "kompleksitas-algoritma",
+      "big-o",
+      "analisis-algoritma",
+      "loop"
+    ],
+    "metadata": {
+      "question": "Fungsi biaya algoritma dinyatakan sebagai f(n) = 7n^2 + 20n + 2. Notasi Big-O yang tepat adalah ...",
+      "options": [
+        "O(n^3)",
+        "O(1)",
+        "O(n^2)",
+        "O(n log n)",
+        "O(n)"
+      ],
+      "answer": 2,
+      "explanation": "Suku dengan laju pertumbuhan terbesar mendominasi untuk n besar, yaitu 7n^2. Konstanta dan suku berderajat lebih rendah diabaikan sehingga f(n) = O(n^2).",
+      "topic": "kompleksitas-algoritma",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-kompleksitas-algoritma-002",
+    "title": "Kompleksitas algoritma (2)",
+    "category": "komputer",
+    "summary": "Latihan kompleksitas algoritma: Dua loop bersarang masing-masing berjalan dari 1 sampai 77. Berapa total iterasi badan loop terdalam? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "kompleksitas-algoritma",
+      "big-o",
+      "analisis-algoritma",
+      "loop"
+    ],
+    "metadata": {
+      "question": "Dua loop bersarang masing-masing berjalan dari 1 sampai 77. Berapa total iterasi badan loop terdalam?",
+      "options": [
+        "154",
+        "5.929",
+        "2.926",
+        "77",
+        "462"
+      ],
+      "answer": 1,
+      "explanation": "Loop luar berjalan 77 kali dan untuk setiap iterasinya loop dalam berjalan 77 kali, sehingga totalnya 77 x 77 = 5.929 iterasi.",
+      "topic": "kompleksitas-algoritma",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-kompleksitas-algoritma-003",
+    "title": "Kompleksitas algoritma (3)",
+    "category": "komputer",
+    "summary": "Latihan kompleksitas algoritma: Sebuah algoritma menjalankan dua loop berurutan (bukan bersarang), masing-masing dari 1 sampai 280. Berapa total iterasi? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "kompleksitas-algoritma",
+      "big-o",
+      "analisis-algoritma",
+      "loop"
+    ],
+    "metadata": {
+      "question": "Sebuah algoritma menjalankan dua loop berurutan (bukan bersarang), masing-masing dari 1 sampai 280. Berapa total iterasi?",
+      "options": [
+        "280",
+        "282",
+        "560",
+        "78.400",
+        "140"
+      ],
+      "answer": 2,
+      "explanation": "Karena loop berurutan, iterasinya dijumlahkan: 280 + 280 = 560 iterasi, bukan dikalikan.",
+      "topic": "kompleksitas-algoritma",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-kompleksitas-algoritma-004",
+    "title": "Kompleksitas algoritma (4)",
+    "category": "komputer",
+    "summary": "Latihan kompleksitas algoritma: Loop berikut dijalankan: while (n > 1) n = n / 2; . Jika nilai awal n = 64, berapa kali badan loop dieksekusi? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "kompleksitas-algoritma",
+      "big-o",
+      "analisis-algoritma",
+      "loop"
+    ],
+    "metadata": {
+      "question": "Loop berikut dijalankan: while (n > 1) { n = n / 2; }. Jika nilai awal n = 64, berapa kali badan loop dieksekusi?",
+      "options": [
+        "32 kali",
+        "7 kali",
+        "6 kali",
+        "5 kali",
+        "64 kali"
+      ],
+      "answer": 2,
+      "explanation": "Nilai n menjadi 64/2, 64/4, dan seterusnya hingga 1. Banyak eksekusi = log2 64 = 6.",
+      "topic": "kompleksitas-algoritma",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-kompleksitas-algoritma-005",
+    "title": "Kompleksitas algoritma (5)",
+    "category": "komputer",
+    "summary": "Latihan kompleksitas algoritma: Manakah fungsi pertumbuhan berikut yang paling cepat meningkat ketika n menjadi sangat besar? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "kompleksitas-algoritma",
+      "big-o",
+      "analisis-algoritma",
+      "loop"
+    ],
+    "metadata": {
+      "question": "Manakah fungsi pertumbuhan berikut yang paling cepat meningkat ketika n menjadi sangat besar?",
+      "options": [
+        "2^n",
+        "n^3",
+        "n^2",
+        "n log n"
+      ],
+      "answer": 0,
+      "explanation": "Fungsi eksponensial 2^n melampaui semua fungsi polinomial dan n log n untuk n yang cukup besar, sehingga 2^n tumbuh paling cepat.",
+      "topic": "kompleksitas-algoritma",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-kompleksitas-algoritma-006",
+    "title": "Kompleksitas algoritma (6)",
+    "category": "komputer",
+    "summary": "Latihan kompleksitas algoritma: Fungsi biaya algoritma adalah f(n) = 7n log n + 14n. Notasi Big-O-nya adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "kompleksitas-algoritma",
+      "big-o",
+      "analisis-algoritma",
+      "loop"
+    ],
+    "metadata": {
+      "question": "Fungsi biaya algoritma adalah f(n) = 7n log n + 14n. Notasi Big-O-nya adalah ...",
+      "options": [
+        "O(1)",
+        "O(n log n)",
+        "O(log n)",
+        "O(n)",
+        "O(n^2)"
+      ],
+      "answer": 1,
+      "explanation": "Untuk n besar, suku 7n log n tumbuh lebih cepat daripada 14n, sehingga suku linear diabaikan dan f(n) = O(n log n).",
+      "topic": "kompleksitas-algoritma",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-kompleksitas-algoritma-007",
+    "title": "Kompleksitas algoritma (7)",
+    "category": "komputer",
+    "summary": "Latihan kompleksitas algoritma: Algoritma berkompleksitas O(n log n) memproses 1.024 data. Berapa perkiraan jumlah operasi dasar (log basis 2)? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "kompleksitas-algoritma",
+      "big-o",
+      "analisis-algoritma",
+      "loop"
+    ],
+    "metadata": {
+      "question": "Algoritma berkompleksitas O(n log n) memproses 1.024 data. Berapa perkiraan jumlah operasi dasar (log basis 2)?",
+      "options": [
+        "10.240",
+        "1.024",
+        "1.048.576",
+        "5.120",
+        "2.048"
+      ],
+      "answer": 0,
+      "explanation": "Jumlah operasi = n x log2 n = 1.024 x 10 = 10.240.",
+      "topic": "kompleksitas-algoritma",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-kompleksitas-algoritma-008",
+    "title": "Kompleksitas algoritma (8)",
+    "category": "komputer",
+    "summary": "Latihan kompleksitas algoritma: Fungsi biaya f(n) = 3n + 7 memiliki kompleksitas waktu ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "kompleksitas-algoritma",
+      "big-o",
+      "analisis-algoritma",
+      "loop"
+    ],
+    "metadata": {
+      "question": "Fungsi biaya f(n) = 3n + 7 memiliki kompleksitas waktu ...",
+      "options": [
+        "O(1)",
+        "O(n log n)",
+        "O(log n)",
+        "O(n)",
+        "O(n^2)"
+      ],
+      "answer": 3,
+      "explanation": "Suku dominan adalah 3n, sedangkan konstanta 7 diabaikan. Karena itu f(n) = O(n).",
+      "topic": "kompleksitas-algoritma",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-kompleksitas-algoritma-009",
+    "title": "Kompleksitas algoritma (9)",
+    "category": "komputer",
+    "summary": "Latihan kompleksitas algoritma: Fungsi biaya algoritma adalah f(n) = n 2 + 2 n. Notasi Big-O yang tepat adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "kompleksitas-algoritma",
+      "big-o",
+      "analisis-algoritma",
+      "loop"
+    ],
+    "metadata": {
+      "question": "Fungsi biaya algoritma adalah f(n) = n^2 + 2^n. Notasi Big-O yang tepat adalah ...",
+      "options": [
+        "O(n^2)",
+        "O(n log n)",
+        "O(2^n)",
+        "O(n^3)",
+        "O(n)"
+      ],
+      "answer": 2,
+      "explanation": "Untuk n besar, 2^n tumbuh jauh lebih cepat daripada n^2, sehingga suku eksponensial mendominasi dan f(n) = O(2^n).",
+      "topic": "kompleksitas-algoritma",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-kompleksitas-algoritma-010",
+    "title": "Kompleksitas algoritma (10)",
+    "category": "komputer",
+    "summary": "Latihan kompleksitas algoritma: Loop luar berjalan i = 1 sampai 18, dan loop dalam berjalan j = 1 sampai i. Berapa total iterasi yang terjadi? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "kompleksitas-algoritma",
+      "big-o",
+      "analisis-algoritma",
+      "loop"
+    ],
+    "metadata": {
+      "question": "Loop luar berjalan i = 1 sampai 18, dan loop dalam berjalan j = 1 sampai i. Berapa total iterasi yang terjadi?",
+      "options": [
+        "18",
+        "153",
+        "36",
+        "324",
+        "171"
+      ],
+      "answer": 4,
+      "explanation": "Total iterasi = 1 + 2 + ... + 18 = 18 x (18 + 1) / 2 = 171.",
+      "topic": "kompleksitas-algoritma",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-komputasi-awan-001",
+    "title": "Komputasi awan (1)",
+    "category": "komputer",
+    "summary": "Latihan komputasi awan: Layanan awan menjalankan 4 instance dengan tarif 0.12 USD per instance per jam selama 30 hari (720 jam). Berapa biaya totalnya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "komputasi-awan",
+      "cloud",
+      "biaya",
+      "availability"
+    ],
+    "metadata": {
+      "question": "Layanan awan menjalankan 4 instance dengan tarif 0.12 USD per instance per jam selama 30 hari (720 jam). Berapa biaya totalnya?",
+      "options": [
+        "172.8 USD",
+        "691.2 USD",
+        "86.4 USD",
+        "345.6 USD",
+        "0.48 USD"
+      ],
+      "answer": 3,
+      "explanation": "Biaya = jumlah instance x jam x tarif = 4 x 720 x 0.12 = 345.6 USD.",
+      "topic": "komputasi-awan",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-komputasi-awan-002",
+    "title": "Komputasi awan (2)",
+    "category": "komputer",
+    "summary": "Latihan komputasi awan: Layanan awan menawarkan ketersediaan 4 sembilan (9999% uptime). Berapa perkiraan downtime maksimum per tahun (1 tahun = 525.600 me… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "komputasi-awan",
+      "cloud",
+      "biaya",
+      "availability"
+    ],
+    "metadata": {
+      "question": "Layanan awan menawarkan ketersediaan 4 sembilan (9999% uptime). Berapa perkiraan downtime maksimum per tahun (1 tahun = 525.600 menit)?",
+      "options": [
+        "3153.6 menit",
+        "525.6 menit",
+        "52.56 menit",
+        "0.88 menit",
+        "105.12 menit"
+      ],
+      "answer": 2,
+      "explanation": "Downtime = (100% - 9999%) x 525.600 menit = 525.600 / 10^4 = 52.56 menit per tahun.",
+      "topic": "komputasi-awan",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-komputasi-awan-003",
+    "title": "Komputasi awan (3)",
+    "category": "komputer",
+    "summary": "Latihan komputasi awan: Aplikasi melakukan 49 panggilan API berurutan, masing-masing memakan round-trip time 40 ms, ditambah 10 ms pemrosesan lokal. Berap… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "komputasi-awan",
+      "cloud",
+      "biaya",
+      "availability"
+    ],
+    "metadata": {
+      "question": "Aplikasi melakukan 49 panggilan API berurutan, masing-masing memakan round-trip time 40 ms, ditambah 10 ms pemrosesan lokal. Berapa total latensinya?",
+      "options": [
+        "3.940 ms",
+        "1.960 ms",
+        "50 ms",
+        "1.970 ms",
+        "985 ms"
+      ],
+      "answer": 3,
+      "explanation": "Total latensi = 49 x 40 ms + 10 ms = 1.960 + 10 = 1.970 ms.",
+      "topic": "komputasi-awan",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-komputasi-awan-004",
+    "title": "Komputasi awan (4)",
+    "category": "komputer",
+    "summary": "Latihan komputasi awan: Biaya bulanan layanan adalah 100 USD untuk 5 juta permintaan. Berapa biaya rata-rata per satu juta permintaan? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "komputasi-awan",
+      "cloud",
+      "biaya",
+      "availability"
+    ],
+    "metadata": {
+      "question": "Biaya bulanan layanan adalah 100 USD untuk 5 juta permintaan. Berapa biaya rata-rata per satu juta permintaan?",
+      "options": [
+        "20 USD",
+        "10 USD",
+        "100 USD",
+        "40 USD",
+        "5 USD"
+      ],
+      "answer": 0,
+      "explanation": "Biaya per juta permintaan = 100 USD / 5 juta = 20 USD.",
+      "topic": "komputasi-awan",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-komputasi-awan-005",
+    "title": "Komputasi awan (5)",
+    "category": "komputer",
+    "summary": "Latihan komputasi awan: Auto-scaling menjalankan rata-rata 8 instance selama 457 jam dalam sebulan dengan tarif 0.15 USD per instance per jam. Berapa biay… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "komputasi-awan",
+      "cloud",
+      "biaya",
+      "availability"
+    ],
+    "metadata": {
+      "question": "Auto-scaling menjalankan rata-rata 8 instance selama 457 jam dalam sebulan dengan tarif 0.15 USD per instance per jam. Berapa biaya bulanannya?",
+      "options": [
+        "274.2 USD",
+        "1.2 USD",
+        "1096.8 USD",
+        "68.55 USD",
+        "548.4 USD"
+      ],
+      "answer": 4,
+      "explanation": "Total jam-instance = 8 instance x 457 jam = 3.656 jam-instance. Dikalikan tarif 0.15 USD menjadi 548.4 USD.",
+      "topic": "komputasi-awan",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-komputasi-awan-006",
+    "title": "Komputasi awan (6)",
+    "category": "komputer",
+    "summary": "Latihan komputasi awan: Sebuah layanan mentransfer 1.000 GB data keluar dengan tarif 0.12 USD per GB. Berapa biaya transfer data tersebut? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "komputasi-awan",
+      "cloud",
+      "biaya",
+      "availability"
+    ],
+    "metadata": {
+      "question": "Sebuah layanan mentransfer 1.000 GB data keluar dengan tarif 0.12 USD per GB. Berapa biaya transfer data tersebut?",
+      "options": [
+        "240 USD",
+        "1 USD",
+        "60 USD",
+        "120 USD",
+        "1200 USD"
+      ],
+      "answer": 3,
+      "explanation": "Biaya = volume data x tarif = 1.000 GB x 0.12 USD = 120 USD.",
+      "topic": "komputasi-awan",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-komputasi-awan-007",
+    "title": "Komputasi awan (7)",
+    "category": "komputer",
+    "summary": "Latihan komputasi awan: Sebuah layanan bergantung pada dua komponen yang dipasang seri, masing-masing memiliki ketersediaan 0.999 dan 0.99. Berapa keterse… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "komputasi-awan",
+      "cloud",
+      "biaya",
+      "availability"
+    ],
+    "metadata": {
+      "question": "Sebuah layanan bergantung pada dua komponen yang dipasang seri, masing-masing memiliki ketersediaan 0.999 dan 0.99. Berapa ketersediaan gabungan layanan tersebut?",
+      "options": [
+        "98.901%",
+        "99.9%",
+        "99.999%",
+        "99.45%",
+        "49.4505%"
+      ],
+      "answer": 0,
+      "explanation": "Komponen seri harus sama-sama tersedia, sehingga ketersediaan gabungan = 0.999 x 0.99 = 0.98901 atau 98.901%.",
+      "topic": "komputasi-awan",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-komputasi-awan-008",
+    "title": "Komputasi awan (8)",
+    "category": "komputer",
+    "summary": "Latihan komputasi awan: Sebuah layanan memakai dua instance redundan paralel, masing-masing tersedia 99%. Layanan gagal hanya jika keduanya gagal. Berapa Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "komputasi-awan",
+      "cloud",
+      "biaya",
+      "availability"
+    ],
+    "metadata": {
+      "question": "Sebuah layanan memakai dua instance redundan paralel, masing-masing tersedia 99%. Layanan gagal hanya jika keduanya gagal. Berapa ketersediaan layanan?",
+      "options": [
+        "98.01%",
+        "99.9999%",
+        "99%",
+        "49.995%",
+        "99.99%"
+      ],
+      "answer": 4,
+      "explanation": "Peluang kedua instance gagal bersamaan = (1 - 0.99)^2 = 0.0001. Ketersediaan layanan = 1 - 0.0001 = 0.9999 atau 99.99%.",
+      "topic": "komputasi-awan",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-komputasi-awan-009",
+    "title": "Komputasi awan (9)",
+    "category": "komputer",
+    "summary": "Latihan komputasi awan: Biaya on-demand sebuah server adalah 800 USD per bulan. Dengan reserved instance, biaya turun 30%. Berapa biaya bulanan reserved i… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "komputasi-awan",
+      "cloud",
+      "biaya",
+      "availability"
+    ],
+    "metadata": {
+      "question": "Biaya on-demand sebuah server adalah 800 USD per bulan. Dengan reserved instance, biaya turun 30%. Berapa biaya bulanan reserved instance tersebut?",
+      "options": [
+        "560 USD",
+        "800 USD",
+        "280 USD",
+        "240 USD",
+        "1120 USD"
+      ],
+      "answer": 0,
+      "explanation": "Penghematan = 30% x 800 = 240 USD, sehingga biaya reserved = 800 - 240 = 560 USD.",
+      "topic": "komputasi-awan",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-komputasi-awan-010",
+    "title": "Komputasi awan (10)",
+    "category": "komputer",
+    "summary": "Latihan komputasi awan: Satu instance server web mampu melayani 50 permintaan per detik. Jika dijalankan 10 instance, berapa throughput total sistem? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "komputasi-awan",
+      "cloud",
+      "biaya",
+      "availability"
+    ],
+    "metadata": {
+      "question": "Satu instance server web mampu melayani 50 permintaan per detik. Jika dijalankan 10 instance, berapa throughput total sistem?",
+      "options": [
+        "100 permintaan/detik",
+        "60 permintaan/detik",
+        "500 permintaan/detik",
+        "250 permintaan/detik"
+      ],
+      "answer": 2,
+      "explanation": "Throughput total = 50 permintaan/detik x 10 instance = 500 permintaan/detik.",
+      "topic": "komputasi-awan",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-manajemen-memori-001",
+    "title": "Manajemen memori dan paging (1)",
+    "category": "komputer",
+    "summary": "Latihan manajemen memori dan paging: Sebuah proses berukuran 64 KB dijalankan pada sistem dengan ukuran halaman 8 KB. Berapa halaman yang dialokasikan? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "manajemen-memori",
+      "paging",
+      "page-fault",
+      "tlb"
+    ],
+    "metadata": {
+      "question": "Sebuah proses berukuran 64 KB dijalankan pada sistem dengan ukuran halaman 8 KB. Berapa halaman yang dialokasikan?",
+      "options": [
+        "4 halaman",
+        "8 halaman",
+        "64 halaman",
+        "9 halaman",
+        "16 halaman"
+      ],
+      "answer": 1,
+      "explanation": "Jumlah halaman = ukuran proses / ukuran halaman = 64 KB / 8 KB = 8 halaman.",
+      "topic": "manajemen-memori",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-manajemen-memori-002",
+    "title": "Manajemen memori dan paging (2)",
+    "category": "komputer",
+    "summary": "Latihan manajemen memori dan paging: Tabel halaman memiliki 2.048 entri dan setiap entri berukuran 4 byte. Ukuran tabel halaman tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "manajemen-memori",
+      "paging",
+      "page-fault",
+      "tlb"
+    ],
+    "metadata": {
+      "question": "Tabel halaman memiliki 2.048 entri dan setiap entri berukuran 4 byte. Ukuran tabel halaman tersebut adalah ...",
+      "options": [
+        "1.024 byte",
+        "8 byte",
+        "16.384 byte",
+        "8.192 byte",
+        "2.048 byte"
+      ],
+      "answer": 3,
+      "explanation": "Ukuran tabel = jumlah entri x ukuran entri = 2.048 x 4 = 8.192 byte.",
+      "topic": "manajemen-memori",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-manajemen-memori-003",
+    "title": "Manajemen memori dan paging (3)",
+    "category": "komputer",
+    "summary": "Latihan manajemen memori dan paging: Dari 2.000 akses memori, terjadi 33 page fault. Berapa page fault rate-nya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "manajemen-memori",
+      "paging",
+      "page-fault",
+      "tlb"
+    ],
+    "metadata": {
+      "question": "Dari 2.000 akses memori, terjadi 33 page fault. Berapa page fault rate-nya?",
+      "options": [
+        "98.35%",
+        "0.017",
+        "3.3%",
+        "0.83%",
+        "1.65%"
+      ],
+      "answer": 4,
+      "explanation": "Page fault rate = 33 / 2.000 = 0.0165 atau 1.65%.",
+      "topic": "manajemen-memori",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-manajemen-memori-004",
+    "title": "Manajemen memori dan paging (4)",
+    "category": "komputer",
+    "summary": "Latihan manajemen memori dan paging: Sistem memakai TLB dengan hit ratio 95%, waktu akses TLB 20 ns, dan waktu akses memori 200 ns. Effective memory access time-nya ad… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "manajemen-memori",
+      "paging",
+      "page-fault",
+      "tlb"
+    ],
+    "metadata": {
+      "question": "Sistem memakai TLB dengan hit ratio 95%, waktu akses TLB 20 ns, dan waktu akses memori 200 ns. Effective memory access time-nya adalah ...",
+      "options": [
+        "460 ns",
+        "230 ns",
+        "200 ns",
+        "220 ns",
+        "420 ns"
+      ],
+      "answer": 1,
+      "explanation": "EMAT = h(t + m) + (1 - h)(t + 2m) = 0.95(20 + 200) + 0.05(20 + 400) = 230 ns.",
+      "topic": "manajemen-memori",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-manajemen-memori-005",
+    "title": "Manajemen memori dan paging (5)",
+    "category": "komputer",
+    "summary": "Latihan manajemen memori dan paging: Memori fisik 64 MB dibagi menjadi frame berukuran 4 KB. Berapa jumlah frame yang tersedia? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "manajemen-memori",
+      "paging",
+      "page-fault",
+      "tlb"
+    ],
+    "metadata": {
+      "question": "Memori fisik 64 MB dibagi menjadi frame berukuran 4 KB. Berapa jumlah frame yang tersedia?",
+      "options": [
+        "16.384 frame",
+        "16.385 frame",
+        "32.768 frame",
+        "65.536 frame",
+        "8.192 frame"
+      ],
+      "answer": 0,
+      "explanation": "64 MB = 65.536 KB. Jumlah frame = 65.536 / 4 = 16.384 frame.",
+      "topic": "manajemen-memori",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-manajemen-memori-006",
+    "title": "Manajemen memori dan paging (6)",
+    "category": "komputer",
+    "summary": "Latihan manajemen memori dan paging: Ukuran halaman pada sistem paging adalah 1 KB. Berapa bit yang dibutuhkan untuk field offset? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "manajemen-memori",
+      "paging",
+      "page-fault",
+      "tlb"
+    ],
+    "metadata": {
+      "question": "Ukuran halaman pada sistem paging adalah 1 KB. Berapa bit yang dibutuhkan untuk field offset?",
+      "options": [
+        "11 bit",
+        "9 bit",
+        "20 bit",
+        "10 bit"
+      ],
+      "answer": 3,
+      "explanation": "1 KB = 1.024 byte = 2^10. Karena ada 2^10 posisi byte dalam satu halaman, offset membutuhkan 10 bit.",
+      "topic": "manajemen-memori",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-manajemen-memori-007",
+    "title": "Manajemen memori dan paging (7)",
+    "category": "komputer",
+    "summary": "Latihan manajemen memori dan paging: Ruang alamat virtual sebuah proses berukuran 4 MB. Berapa bit yang dibutuhkan untuk mengalamati seluruh ruang tersebut? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "manajemen-memori",
+      "paging",
+      "page-fault",
+      "tlb"
+    ],
+    "metadata": {
+      "question": "Ruang alamat virtual sebuah proses berukuran 4 MB. Berapa bit yang dibutuhkan untuk mengalamati seluruh ruang tersebut?",
+      "options": [
+        "24 bit",
+        "22 bit",
+        "26 bit",
+        "23 bit",
+        "21 bit"
+      ],
+      "answer": 1,
+      "explanation": "4 MB = 4 x 2^20 byte = 2^22 byte. Jumlah bit alamat = log2(2^22) = 22 bit.",
+      "topic": "manajemen-memori",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-manajemen-memori-008",
+    "title": "Manajemen memori dan paging (8)",
+    "category": "komputer",
+    "summary": "Latihan manajemen memori dan paging: Proses berukuran 47 KB ditempatkan pada halaman berukuran 16 KB. Berapa fragmentasi internal pada halaman terakhir? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "manajemen-memori",
+      "paging",
+      "page-fault",
+      "tlb"
+    ],
+    "metadata": {
+      "question": "Proses berukuran 47 KB ditempatkan pada halaman berukuran 16 KB. Berapa fragmentasi internal pada halaman terakhir?",
+      "options": [
+        "17 KB",
+        "47 KB",
+        "15 KB",
+        "16 KB",
+        "1 KB"
+      ],
+      "answer": 4,
+      "explanation": "Halaman terakhir terpakai 15 KB dari 16 KB, sehingga sisa yang terbuang = 16 - 15 = 1 KB.",
+      "topic": "manajemen-memori",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-manajemen-memori-009",
+    "title": "Manajemen memori dan paging (9)",
+    "category": "komputer",
+    "summary": "Latihan manajemen memori dan paging: Ruang alamat virtual 2 GB dipetakan dengan halaman berukuran 8 KB dalam satu tabel halaman satu tingkat. Berapa entri yang dibutuh… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "manajemen-memori",
+      "paging",
+      "page-fault",
+      "tlb"
+    ],
+    "metadata": {
+      "question": "Ruang alamat virtual 2 GB dipetakan dengan halaman berukuran 8 KB dalam satu tabel halaman satu tingkat. Berapa entri yang dibutuhkan?",
+      "options": [
+        "2.048",
+        "263.168",
+        "262.144",
+        "524.288",
+        "131.072"
+      ],
+      "answer": 2,
+      "explanation": "Jumlah halaman virtual = 2 GB / 8 KB = 2 x 2^30 / (8 x 1024) = 262.144 entri.",
+      "topic": "manajemen-memori",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-manajemen-memori-010",
+    "title": "Manajemen memori dan paging (10)",
+    "category": "komputer",
+    "summary": "Latihan manajemen memori dan paging: Waktu akses memori 200 ns, page fault rate 0.1%, dan waktu penanganan page fault 10 ms. Effective access time-nya adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "manajemen-memori",
+      "paging",
+      "page-fault",
+      "tlb"
+    ],
+    "metadata": {
+      "question": "Waktu akses memori 200 ns, page fault rate 0.1%, dan waktu penanganan page fault 10 ms. Effective access time-nya adalah ...",
+      "options": [
+        "20400 ns",
+        "200 ns",
+        "5100 ns",
+        "10000000 ns",
+        "10200 ns"
+      ],
+      "answer": 4,
+      "explanation": "EAT = (1 - p) x mem + p x fault = 0.999 x 200 + 0.001 x 10.000.000 = 10200 ns.",
+      "topic": "manajemen-memori",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-klasifikasi-001",
+    "title": "Metrik klasifikasi machine learning (1)",
+    "category": "komputer",
+    "summary": "Latihan metrik klasifikasi machine learning: Confusion matrix menghasilkan TP = 51, FP = 27, FN = 29, dan TN = 86. Akurasi modelnya adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-klasifikasi",
+      "confusion-matrix",
+      "precision",
+      "recall"
+    ],
+    "metadata": {
+      "question": "Confusion matrix menghasilkan TP = 51, FP = 27, FN = 29, dan TN = 86. Akurasi modelnya adalah ...",
+      "options": [
+        "35.49%",
+        "63.75%",
+        "29.02%",
+        "70.98%",
+        "65.38%"
+      ],
+      "answer": 3,
+      "explanation": "Akurasi = (TP + TN) / total = (51 + 86) / 193 = 0.7098 atau 70.98%.",
+      "topic": "ml-klasifikasi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-klasifikasi-002",
+    "title": "Metrik klasifikasi machine learning (2)",
+    "category": "komputer",
+    "summary": "Latihan metrik klasifikasi machine learning: Model menghasilkan TP = 46, FP = 15, FN = 43, dan TN = 75. Precision model tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-klasifikasi",
+      "confusion-matrix",
+      "precision",
+      "recall"
+    ],
+    "metadata": {
+      "question": "Model menghasilkan TP = 46, FP = 15, FN = 43, dan TN = 75. Precision model tersebut adalah ...",
+      "options": [
+        "83.33%",
+        "75.41%",
+        "67.6%",
+        "37.7%",
+        "51.69%"
+      ],
+      "answer": 1,
+      "explanation": "Precision = TP / (TP + FP) = 46 / (46 + 15) = 0.7541 atau 75.41%.",
+      "topic": "ml-klasifikasi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-klasifikasi-003",
+    "title": "Metrik klasifikasi machine learning (3)",
+    "category": "komputer",
+    "summary": "Latihan metrik klasifikasi machine learning: Confusion matrix suatu model berisi TP = 31, FP = 18, FN = 25, dan TN = 69. Recall (sensitivitas) model adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-klasifikasi",
+      "confusion-matrix",
+      "precision",
+      "recall"
+    ],
+    "metadata": {
+      "question": "Confusion matrix suatu model berisi TP = 31, FP = 18, FN = 25, dan TN = 69. Recall (sensitivitas) model adalah ...",
+      "options": [
+        "63.27%",
+        "79.31%",
+        "69.93%",
+        "55.36%",
+        "27.68%"
+      ],
+      "answer": 3,
+      "explanation": "Recall = TP / (TP + FN) = 31 / (31 + 25) = 0.5536 atau 55.36%.",
+      "topic": "ml-klasifikasi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-klasifikasi-004",
+    "title": "Metrik klasifikasi machine learning (4)",
+    "category": "komputer",
+    "summary": "Latihan metrik klasifikasi machine learning: Dengan TP = 59, FP = 19, FN = 52, dan TN = 81, berapa F1-score model tersebut? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-klasifikasi",
+      "confusion-matrix",
+      "precision",
+      "recall"
+    ],
+    "metadata": {
+      "question": "Dengan TP = 59, FP = 19, FN = 52, dan TN = 81, berapa F1-score model tersebut?",
+      "options": [
+        "62.43%",
+        "53.15%",
+        "75.64%",
+        "64.4%",
+        "66.35%"
+      ],
+      "answer": 0,
+      "explanation": "F1 = 2TP / (2TP + FP + FN) = 118 / (118 + 19 + 52) = 0.6243 atau 62.43%. Rata-rata biasa precision dan recall bukan F1.",
+      "topic": "ml-klasifikasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-klasifikasi-005",
+    "title": "Metrik klasifikasi machine learning (5)",
+    "category": "komputer",
+    "summary": "Latihan metrik klasifikasi machine learning: Sebuah model memiliki TN = 67, FP = 58, TP = 51, dan FN = 17. Specificity model adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-klasifikasi",
+      "confusion-matrix",
+      "precision",
+      "recall"
+    ],
+    "metadata": {
+      "question": "Sebuah model memiliki TN = 67, FP = 58, TP = 51, dan FN = 17. Specificity model adalah ...",
+      "options": [
+        "75%",
+        "53.6%",
+        "61.14%",
+        "26.8%",
+        "46.79%"
+      ],
+      "answer": 1,
+      "explanation": "Specificity = TN / (TN + FP) = 67 / (67 + 58) = 0.536 atau 53.6%.",
+      "topic": "ml-klasifikasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-klasifikasi-006",
+    "title": "Metrik klasifikasi machine learning (6)",
+    "category": "komputer",
+    "summary": "Latihan metrik klasifikasi machine learning: Confusion matrix berisi TP = 38, FP = 31, FN = 48, dan TN = 41. Error rate model adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-klasifikasi",
+      "confusion-matrix",
+      "precision",
+      "recall"
+    ],
+    "metadata": {
+      "question": "Confusion matrix berisi TP = 38, FP = 31, FN = 48, dan TN = 41. Error rate model adalah ...",
+      "options": [
+        "100%",
+        "50%",
+        "25%",
+        "43.06%"
+      ],
+      "answer": 1,
+      "explanation": "Error rate = (FP + FN) / total = (31 + 48) / 158 = 0.5 atau 50%.",
+      "topic": "ml-klasifikasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-klasifikasi-007",
+    "title": "Metrik klasifikasi machine learning (7)",
+    "category": "komputer",
+    "summary": "Latihan metrik klasifikasi machine learning: Model memprediksi positif pada 31 kasus yang benar-benar positif dan 30 kasus yang sebenarnya negatif. Berapa jumlah prediksi posi… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-klasifikasi",
+      "confusion-matrix",
+      "precision",
+      "recall"
+    ],
+    "metadata": {
+      "question": "Model memprediksi positif pada 31 kasus yang benar-benar positif dan 30 kasus yang sebenarnya negatif. Berapa jumlah prediksi positif yang dibuat model?",
+      "options": [
+        "31",
+        "61",
+        "111",
+        "49",
+        "50"
+      ],
+      "answer": 1,
+      "explanation": "Semua prediksi positif terdiri atas true positive dan false positive: 31 + 30 = 61.",
+      "topic": "ml-klasifikasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-klasifikasi-008",
+    "title": "Metrik klasifikasi machine learning (8)",
+    "category": "komputer",
+    "summary": "Latihan metrik klasifikasi machine learning: Model diuji pada 200 data dan memprediksi benar 160 data. Akurasi model tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-klasifikasi",
+      "confusion-matrix",
+      "precision",
+      "recall"
+    ],
+    "metadata": {
+      "question": "Model diuji pada 200 data dan memprediksi benar 160 data. Akurasi model tersebut adalah ...",
+      "options": [
+        "40%",
+        "85%",
+        "20%",
+        "80%",
+        "400%"
+      ],
+      "answer": 3,
+      "explanation": "Akurasi = prediksi benar / total data = 160 / 200 = 0.8 atau 80%.",
+      "topic": "ml-klasifikasi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-klasifikasi-009",
+    "title": "Metrik klasifikasi machine learning (9)",
+    "category": "komputer",
+    "summary": "Latihan metrik klasifikasi machine learning: Sebuah model memiliki precision 80% dan recall 65%. F1-score-nya adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-klasifikasi",
+      "confusion-matrix",
+      "precision",
+      "recall"
+    ],
+    "metadata": {
+      "question": "Sebuah model memiliki precision 80% dan recall 65%. F1-score-nya adalah ...",
+      "options": [
+        "80%",
+        "72.5%",
+        "71.72%",
+        "35.86%",
+        "65%"
+      ],
+      "answer": 2,
+      "explanation": "F1 = 2 x P x R / (P + R) = 2 x 80 x 65 / (80 + 65) = 71.72%. Rata-rata aritmetika 72.5% bukan F1 karena F1 adalah rata-rata harmonik.",
+      "topic": "ml-klasifikasi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-klasifikasi-010",
+    "title": "Metrik klasifikasi machine learning (10)",
+    "category": "komputer",
+    "summary": "Latihan metrik klasifikasi machine learning: Model memiliki TP = 22, FP = 57, FN = 41, dan TN = 83. Balanced accuracy model adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-klasifikasi",
+      "confusion-matrix",
+      "precision",
+      "recall"
+    ],
+    "metadata": {
+      "question": "Model memiliki TP = 22, FP = 57, FN = 41, dan TN = 83. Balanced accuracy model adalah ...",
+      "options": [
+        "51.72%",
+        "23.55%",
+        "47.1%",
+        "34.92%",
+        "59.29%"
+      ],
+      "answer": 2,
+      "explanation": "Balanced accuracy = (recall + specificity) / 2 = (34.92 + 59.29) / 2 = 47.1%.",
+      "topic": "ml-klasifikasi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-regresi-001",
+    "title": "Metrik regresi machine learning (1)",
+    "category": "komputer",
+    "summary": "Latihan metrik regresi machine learning: Model regresi menghasilkan residual -6, 3, -8, 8 pada empat data uji. Mean Squared Error (MSE) model adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-regresi",
+      "mse",
+      "mae",
+      "train-test-split"
+    ],
+    "metadata": {
+      "question": "Model regresi menghasilkan residual -6, 3, -8, 8 pada empat data uji. Mean Squared Error (MSE) model adalah ...",
+      "options": [
+        "6.58",
+        "86.5",
+        "43.25",
+        "173",
+        "6.25"
+      ],
+      "answer": 2,
+      "explanation": "Kuadratkan tiap residual (36, 9, 64, 64), jumlahkan menjadi 173, lalu bagi 4 sehingga MSE = 43.25.",
+      "topic": "ml-regresi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-regresi-002",
+    "title": "Metrik regresi machine learning (2)",
+    "category": "komputer",
+    "summary": "Latihan metrik regresi machine learning: Residual sebuah model regresi pada empat data adalah -12, 11, -10, 10. Mean Absolute Error (MAE) model tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-regresi",
+      "mse",
+      "mae",
+      "train-test-split"
+    ],
+    "metadata": {
+      "question": "Residual sebuah model regresi pada empat data adalah -12, 11, -10, 10. Mean Absolute Error (MAE) model tersebut adalah ...",
+      "options": [
+        "116.25",
+        "21.5",
+        "43",
+        "10.75",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "Ambil nilai absolut tiap residual (12, 11, 10, 10), jumlahkan menjadi 43, lalu bagi 4 sehingga MAE = 10.75.",
+      "topic": "ml-regresi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-regresi-003",
+    "title": "Metrik regresi machine learning (3)",
+    "category": "komputer",
+    "summary": "Latihan metrik regresi machine learning: Empat residual model adalah -3, 4, -4, 2. Root Mean Squared Error (RMSE) model tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-regresi",
+      "mse",
+      "mae",
+      "train-test-split"
+    ],
+    "metadata": {
+      "question": "Empat residual model adalah -3, 4, -4, 2. Root Mean Squared Error (RMSE) model tersebut adalah ...",
+      "options": [
+        "6.71",
+        "11.25",
+        "3.25",
+        "3.35",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "MSE = (9 + 16 + 16 + 4) / 4 = 11.25. RMSE = akar MSE = 3.35.",
+      "topic": "ml-regresi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-regresi-004",
+    "title": "Metrik regresi machine learning (4)",
+    "category": "komputer",
+    "summary": "Latihan metrik regresi machine learning: Dataset berisi 5.000 data dibagi dengan komposisi 80% data latih dan 20% data uji. Berapa jumlah data uji? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-regresi",
+      "mse",
+      "mae",
+      "train-test-split"
+    ],
+    "metadata": {
+      "question": "Dataset berisi 5.000 data dibagi dengan komposisi 80% data latih dan 20% data uji. Berapa jumlah data uji?",
+      "options": [
+        "5.000",
+        "20",
+        "1.000",
+        "4.000",
+        "500"
+      ],
+      "answer": 2,
+      "explanation": "Porsi data uji adalah 20% dari keseluruhan dataset. Data uji = 20% x 5.000 = 1.000 data, sisanya 4.000 data untuk latih.",
+      "topic": "ml-regresi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-regresi-005",
+    "title": "Metrik regresi machine learning (5)",
+    "category": "komputer",
+    "summary": "Latihan metrik regresi machine learning: Sebanyak 2.000 data dibagi menjadi data latih dan data uji dengan porsi uji 15%. Berapa jumlah data latih? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-regresi",
+      "mse",
+      "mae",
+      "train-test-split"
+    ],
+    "metadata": {
+      "question": "Sebanyak 2.000 data dibagi menjadi data latih dan data uji dengan porsi uji 15%. Berapa jumlah data latih?",
+      "options": [
+        "850",
+        "300",
+        "2.000",
+        "1.700",
+        "1.985"
+      ],
+      "answer": 3,
+      "explanation": "Data uji = 15% x 2.000 = 300. Data latih = 2.000 - 300 = 1.700.",
+      "topic": "ml-regresi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-regresi-006",
+    "title": "Metrik regresi machine learning (6)",
+    "category": "komputer",
+    "summary": "Latihan metrik regresi machine learning: Nilai aktual sebuah data adalah 57 dan prediksi modelnya 77. Residual (error) data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-regresi",
+      "mse",
+      "mae",
+      "train-test-split"
+    ],
+    "metadata": {
+      "question": "Nilai aktual sebuah data adalah 57 dan prediksi modelnya 77. Residual (error) data tersebut adalah ...",
+      "options": [
+        "134",
+        "57",
+        "20",
+        "-20",
+        "77"
+      ],
+      "answer": 3,
+      "explanation": "Residual = nilai aktual - nilai prediksi = 57 - 77 = -20.",
+      "topic": "ml-regresi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-regresi-007",
+    "title": "Metrik regresi machine learning (7)",
+    "category": "komputer",
+    "summary": "Latihan metrik regresi machine learning: Model regresi memiliki Sum of Squared Errors (SSE) = 33 dan Sum of Squares Total (SST) = 268. Nilai R-squared-nya adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-regresi",
+      "mse",
+      "mae",
+      "train-test-split"
+    ],
+    "metadata": {
+      "question": "Model regresi memiliki Sum of Squared Errors (SSE) = 33 dan Sum of Squares Total (SST) = 268. Nilai R-squared-nya adalah ...",
+      "options": [
+        "0.123",
+        "1.754",
+        "-7.121",
+        "0.877"
+      ],
+      "answer": 3,
+      "explanation": "R-squared mengukur proporsi varians yang dijelaskan model: R^2 = 1 - SSE/SST = 1 - 33/268 = 0.877.",
+      "topic": "ml-regresi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-regresi-008",
+    "title": "Metrik regresi machine learning (8)",
+    "category": "komputer",
+    "summary": "Latihan metrik regresi machine learning: Gradient descent memperbarui bobot w = 8 dengan learning rate 0.1 dan gradien 15. Bobot baru hasil satu langkah adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-regresi",
+      "mse",
+      "mae",
+      "train-test-split"
+    ],
+    "metadata": {
+      "question": "Gradient descent memperbarui bobot w = 8 dengan learning rate 0.1 dan gradien 15. Bobot baru hasil satu langkah adalah ...",
+      "options": [
+        "6.5",
+        "9.5",
+        "0.8",
+        "-7",
+        "1.5"
+      ],
+      "answer": 0,
+      "explanation": "Aturan pembaruan: w_baru = w - learning rate x gradien = 8 - 0.1 x 15 = 6.5.",
+      "topic": "ml-regresi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-regresi-009",
+    "title": "Metrik regresi machine learning (9)",
+    "category": "komputer",
+    "summary": "Latihan metrik regresi machine learning: Model regresi linear memiliki persamaan y = 7 + 8x. Berapa prediksi nilai y untuk x = 12? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-regresi",
+      "mse",
+      "mae",
+      "train-test-split"
+    ],
+    "metadata": {
+      "question": "Model regresi linear memiliki persamaan y = 7 + 8x. Berapa prediksi nilai y untuk x = 12?",
+      "options": [
+        "68",
+        "27",
+        "103",
+        "19",
+        "96"
+      ],
+      "answer": 2,
+      "explanation": "Substitusi x = 12: y = 7 + 8 x 12 = 7 + 96 = 103.",
+      "topic": "ml-regresi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-ml-regresi-010",
+    "title": "Metrik regresi machine learning (10)",
+    "category": "komputer",
+    "summary": "Latihan metrik regresi machine learning: Nilai aktual 80 dan hasil prediksi 97. Berapa persentase error absolut (absolute percentage error) prediksi tersebut? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ml-regresi",
+      "mse",
+      "mae",
+      "train-test-split"
+    ],
+    "metadata": {
+      "question": "Nilai aktual 80 dan hasil prediksi 97. Berapa persentase error absolut (absolute percentage error) prediksi tersebut?",
+      "options": [
+        "42.5%",
+        "10.63%",
+        "78.75%",
+        "17%",
+        "21.25%"
+      ],
+      "answer": 4,
+      "explanation": "Error absolut = |80 - 97| = 17. Persentasenya = 17 / 80 x 100% = 21.25%.",
+      "topic": "ml-regresi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penjadwalan-proses-001",
+    "title": "Penjadwalan proses sistem operasi (1)",
+    "category": "komputer",
+    "summary": "Latihan penjadwalan proses sistem operasi: Tiga proses datang bersamaan pada waktu 0 dengan burst time P1 = 8 ms, P2 = 6 ms, dan P3 = 4 ms. Dengan penjadwalan FCFS, rata-rat… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penjadwalan-proses",
+      "fcfs",
+      "sjf",
+      "round-robin"
+    ],
+    "metadata": {
+      "question": "Tiga proses datang bersamaan pada waktu 0 dengan burst time P1 = 8 ms, P2 = 6 ms, dan P3 = 4 ms. Dengan penjadwalan FCFS, rata-rata waiting time adalah ...",
+      "options": [
+        "13.33 ms",
+        "8.33 ms",
+        "6 ms",
+        "14.67 ms",
+        "7.33 ms"
+      ],
+      "answer": 4,
+      "explanation": "FCFS: P1 menunggu 0 ms, P2 menunggu 8 ms, P3 menunggu 14 ms. Rata-rata = (0 + 8 + 14) / 3 = 7.33 ms. Nilai 13.33 ms adalah rata-rata turnaround, bukan waiting time.",
+      "topic": "penjadwalan-proses",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penjadwalan-proses-002",
+    "title": "Penjadwalan proses sistem operasi (2)",
+    "category": "komputer",
+    "summary": "Latihan penjadwalan proses sistem operasi: Tiga proses tiba pada waktu 0 dengan burst time P1 = 4 ms, P2 = 10 ms, dan P3 = 7 ms dijadwalkan FCFS. Rata-rata turnaround time a… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penjadwalan-proses",
+      "fcfs",
+      "sjf",
+      "round-robin"
+    ],
+    "metadata": {
+      "question": "Tiga proses tiba pada waktu 0 dengan burst time P1 = 4 ms, P2 = 10 ms, dan P3 = 7 ms dijadwalkan FCFS. Rata-rata turnaround time adalah ...",
+      "options": [
+        "13 ms",
+        "12 ms",
+        "26 ms",
+        "6 ms",
+        "7 ms"
+      ],
+      "answer": 0,
+      "explanation": "Turnaround = waktu selesai - waktu datang. P1 = 4, P2 = 14, P3 = 21. Rata-rata = (4 + 14 + 21) / 3 = 13 ms.",
+      "topic": "penjadwalan-proses",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penjadwalan-proses-003",
+    "title": "Penjadwalan proses sistem operasi (3)",
+    "category": "komputer",
+    "summary": "Latihan penjadwalan proses sistem operasi: Tiga proses tiba bersamaan dengan burst time 4 ms, 4 ms, dan 5 ms. Dengan SJF non-preemptive, rata-rata waiting time adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penjadwalan-proses",
+      "fcfs",
+      "sjf",
+      "round-robin"
+    ],
+    "metadata": {
+      "question": "Tiga proses tiba bersamaan dengan burst time 4 ms, 4 ms, dan 5 ms. Dengan SJF non-preemptive, rata-rata waiting time adalah ...",
+      "options": [
+        "5 ms",
+        "4 ms",
+        "4.33 ms",
+        "8 ms"
+      ],
+      "answer": 1,
+      "explanation": "SJF mengurutkan burst terpendek lebih dulu: 4, 4, 5. Waiting time = 0, 4, 8. Rata-rata = 4 ms.",
+      "topic": "penjadwalan-proses",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penjadwalan-proses-004",
+    "title": "Penjadwalan proses sistem operasi (4)",
+    "category": "komputer",
+    "summary": "Latihan penjadwalan proses sistem operasi: Tiga proses datang pada waktu 0 dengan burst time 9 ms, 9 ms, dan 11 ms dijadwalkan SJF. Rata-rata turnaround time adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penjadwalan-proses",
+      "fcfs",
+      "sjf",
+      "round-robin"
+    ],
+    "metadata": {
+      "question": "Tiga proses datang pada waktu 0 dengan burst time 9 ms, 9 ms, dan 11 ms dijadwalkan SJF. Rata-rata turnaround time adalah ...",
+      "options": [
+        "18.67 ms",
+        "9.67 ms",
+        "37.33 ms",
+        "17.67 ms"
+      ],
+      "answer": 0,
+      "explanation": "Urutan SJF: 9, 9, 11. Turnaround = 9, 18, 29. Rata-rata = 18.67 ms.",
+      "topic": "penjadwalan-proses",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penjadwalan-proses-005",
+    "title": "Penjadwalan proses sistem operasi (5)",
+    "category": "komputer",
+    "summary": "Latihan penjadwalan proses sistem operasi: Proses P1, P2, P3 tiba pada waktu 0, 1, dan 2 ms dengan burst time 11, 7, dan 5 ms. Dengan FCFS, rata-rata waiting time adalah ...… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penjadwalan-proses",
+      "fcfs",
+      "sjf",
+      "round-robin"
+    ],
+    "metadata": {
+      "question": "Proses P1, P2, P3 tiba pada waktu 0, 1, dan 2 ms dengan burst time 11, 7, dan 5 ms. Dengan FCFS, rata-rata waiting time adalah ...",
+      "options": [
+        "8.67 ms",
+        "9.17 ms",
+        "17.33 ms",
+        "9.67 ms",
+        "7.67 ms"
+      ],
+      "answer": 0,
+      "explanation": "FCFS: P1 mulai 0, P2 mulai 11, P3 mulai 18. Waiting = start - arrival, yaitu 0, 10, dan 16. Rata-rata = 26 / 3 = 8.67 ms.",
+      "topic": "penjadwalan-proses",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penjadwalan-proses-006",
+    "title": "Penjadwalan proses sistem operasi (6)",
+    "category": "komputer",
+    "summary": "Latihan penjadwalan proses sistem operasi: Empat proses tiba bersamaan dengan burst time P1 = 3 ms, P2 = 5 ms, P3 = 7 ms, dan P4 = 9 ms. Pada SJF non-preemptive, proses yang… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penjadwalan-proses",
+      "fcfs",
+      "sjf",
+      "round-robin"
+    ],
+    "metadata": {
+      "question": "Empat proses tiba bersamaan dengan burst time P1 = 3 ms, P2 = 5 ms, P3 = 7 ms, dan P4 = 9 ms. Pada SJF non-preemptive, proses yang dieksekusi paling akhir adalah ...",
+      "options": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "answer": 3,
+      "explanation": "SJF mengeksekusi burst terpendek lebih dulu. Burst terbesar adalah 9 ms milik P4, sehingga proses itu dieksekusi paling akhir.",
+      "topic": "penjadwalan-proses",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penjadwalan-proses-007",
+    "title": "Penjadwalan proses sistem operasi (7)",
+    "category": "komputer",
+    "summary": "Latihan penjadwalan proses sistem operasi: Tiga proses dengan burst time 7, 5, dan 5 ms dijadwalkan round robin dengan quantum 3 ms. Berapa banyak potongan waktu (time slice… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penjadwalan-proses",
+      "fcfs",
+      "sjf",
+      "round-robin"
+    ],
+    "metadata": {
+      "question": "Tiga proses dengan burst time 7, 5, dan 5 ms dijadwalkan round robin dengan quantum 3 ms. Berapa banyak potongan waktu (time slice) yang dijalankan sampai semua selesai?",
+      "options": [
+        "6 potongan",
+        "17 potongan",
+        "8 potongan",
+        "7 potongan",
+        "9 potongan"
+      ],
+      "answer": 3,
+      "explanation": "Tiap proses membutuhkan ceil(burst / quantum) potongan: ceil(7/3) = 3, ceil(5/3) = 2, ceil(5/3) = 2. Totalnya 7 potongan.",
+      "topic": "penjadwalan-proses",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penjadwalan-proses-008",
+    "title": "Penjadwalan proses sistem operasi (8)",
+    "category": "komputer",
+    "summary": "Latihan penjadwalan proses sistem operasi: Sebuah sistem menyelesaikan 16 proses dalam 8 detik. Throughput sistem tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penjadwalan-proses",
+      "fcfs",
+      "sjf",
+      "round-robin"
+    ],
+    "metadata": {
+      "question": "Sebuah sistem menyelesaikan 16 proses dalam 8 detik. Throughput sistem tersebut adalah ...",
+      "options": [
+        "4 proses/detik",
+        "16 proses/detik",
+        "2 proses/detik",
+        "0.5 proses/detik",
+        "128 proses/detik"
+      ],
+      "answer": 2,
+      "explanation": "Throughput = jumlah proses / waktu = 16 / 8 = 2 proses per detik.",
+      "topic": "penjadwalan-proses",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penjadwalan-proses-009",
+    "title": "Penjadwalan proses sistem operasi (9)",
+    "category": "komputer",
+    "summary": "Latihan penjadwalan proses sistem operasi: Dalam interval 237 ms, CPU sibuk mengeksekusi proses selama 89 ms dan sisanya idle. Utilisasi CPU adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penjadwalan-proses",
+      "fcfs",
+      "sjf",
+      "round-robin"
+    ],
+    "metadata": {
+      "question": "Dalam interval 237 ms, CPU sibuk mengeksekusi proses selama 89 ms dan sisanya idle. Utilisasi CPU adalah ...",
+      "options": [
+        "18.8%",
+        "42.6%",
+        "37.6%",
+        "0.376",
+        "62.4%"
+      ],
+      "answer": 2,
+      "explanation": "Utilisasi = waktu sibuk / total waktu x 100% = 89 / 237 x 100% = 37.6%.",
+      "topic": "penjadwalan-proses",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penjadwalan-proses-010",
+    "title": "Penjadwalan proses sistem operasi (10)",
+    "category": "komputer",
+    "summary": "Latihan penjadwalan proses sistem operasi: Tiga proses tiba bersamaan dengan burst time 11, 9, dan 3 ms dijadwalkan SJF. Berapa waiting time proses dengan burst terbesar? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penjadwalan-proses",
+      "fcfs",
+      "sjf",
+      "round-robin"
+    ],
+    "metadata": {
+      "question": "Tiga proses tiba bersamaan dengan burst time 11, 9, dan 3 ms dijadwalkan SJF. Berapa waiting time proses dengan burst terbesar?",
+      "options": [
+        "23 ms",
+        "11 ms",
+        "14 ms",
+        "12 ms"
+      ],
+      "answer": 3,
+      "explanation": "Pada SJF, proses terbesar dieksekusi terakhir sehingga menunggu total burst dua proses lainnya: 23 - 11 = 12 ms.",
+      "topic": "penjadwalan-proses",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penyimpanan-disk-001",
+    "title": "Penyimpanan disk dan RAID (1)",
+    "category": "komputer",
+    "summary": "Latihan penyimpanan disk dan raid: RAID 5 dibangun dari 3 disk berkapasitas 4 TB setiap disk. Satu disk dipakai untuk paritas. Berapa kapasitas efektifnya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penyimpanan-disk",
+      "raid",
+      "disk",
+      "iops"
+    ],
+    "metadata": {
+      "question": "RAID 5 dibangun dari 3 disk berkapasitas 4 TB setiap disk. Satu disk dipakai untuk paritas. Berapa kapasitas efektifnya?",
+      "options": [
+        "16 TB",
+        "8 TB",
+        "5 TB",
+        "4 TB",
+        "12 TB"
+      ],
+      "answer": 1,
+      "explanation": "RAID 5 menyisihkan kapasitas satu disk untuk paritas, sehingga kapasitas efektif = (3 - 1) x 4 = 8 TB.",
+      "topic": "penyimpanan-disk",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penyimpanan-disk-002",
+    "title": "Penyimpanan disk dan RAID (2)",
+    "category": "komputer",
+    "summary": "Latihan penyimpanan disk dan raid: RAID 1 (mirroring) menggunakan 4 disk berkapasitas 2 TB per disk. Berapa kapasitas efektif yang dapat dipakai? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penyimpanan-disk",
+      "raid",
+      "disk",
+      "iops"
+    ],
+    "metadata": {
+      "question": "RAID 1 (mirroring) menggunakan 4 disk berkapasitas 2 TB per disk. Berapa kapasitas efektif yang dapat dipakai?",
+      "options": [
+        "5 TB",
+        "8 TB",
+        "4 TB",
+        "2 TB",
+        "6 TB"
+      ],
+      "answer": 2,
+      "explanation": "RAID 1 mencerminkan setiap disk ke pasangannya, sehingga kapasitas efektif = (4 / 2) x 2 = 4 TB.",
+      "topic": "penyimpanan-disk",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penyimpanan-disk-003",
+    "title": "Penyimpanan disk dan RAID (3)",
+    "category": "komputer",
+    "summary": "Latihan penyimpanan disk dan raid: RAID 0 (striping) menggabungkan 2 disk berkapasitas 2 TB per disk tanpa redundansi. Berapa kapasitas efektifnya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penyimpanan-disk",
+      "raid",
+      "disk",
+      "iops"
+    ],
+    "metadata": {
+      "question": "RAID 0 (striping) menggabungkan 2 disk berkapasitas 2 TB per disk tanpa redundansi. Berapa kapasitas efektifnya?",
+      "options": [
+        "6 TB",
+        "2 TB",
+        "8 TB",
+        "4 TB"
+      ],
+      "answer": 3,
+      "explanation": "RAID 0 memakai seluruh kapasitas semua disk: 2 x 2 = 4 TB.",
+      "topic": "penyimpanan-disk",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penyimpanan-disk-004",
+    "title": "Penyimpanan disk dan RAID (4)",
+    "category": "komputer",
+    "summary": "Latihan penyimpanan disk dan raid: Sebuah operasi baca disk membutuhkan waktu seek 8 ms, rotational latency 5 ms, dan transfer 3 ms. Berapa total waktu aksesnya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penyimpanan-disk",
+      "raid",
+      "disk",
+      "iops"
+    ],
+    "metadata": {
+      "question": "Sebuah operasi baca disk membutuhkan waktu seek 8 ms, rotational latency 5 ms, dan transfer 3 ms. Berapa total waktu aksesnya?",
+      "options": [
+        "3 ms",
+        "8 ms",
+        "13 ms",
+        "16 ms",
+        "32 ms"
+      ],
+      "answer": 3,
+      "explanation": "Total waktu akses = seek + rotational latency + transfer = 8 + 5 + 3 = 16 ms.",
+      "topic": "penyimpanan-disk",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penyimpanan-disk-005",
+    "title": "Penyimpanan disk dan RAID (5)",
+    "category": "komputer",
+    "summary": "Latihan penyimpanan disk dan raid: Hard disk berputar pada 15.000 RPM. Berapa rotational latency rata-ratanya (setengah waktu satu putaran)? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penyimpanan-disk",
+      "raid",
+      "disk",
+      "iops"
+    ],
+    "metadata": {
+      "question": "Hard disk berputar pada 15.000 RPM. Berapa rotational latency rata-ratanya (setengah waktu satu putaran)?",
+      "options": [
+        "15 ms",
+        "2 ms",
+        "1 ms",
+        "4 ms"
+      ],
+      "answer": 1,
+      "explanation": "Satu putaran = 60 / 15.000 detik = 4 ms. Rata-rata setengah putaran = 2 ms.",
+      "topic": "penyimpanan-disk",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penyimpanan-disk-006",
+    "title": "Penyimpanan disk dan RAID (6)",
+    "category": "komputer",
+    "summary": "Latihan penyimpanan disk dan raid: Berkas berukuran 50 MB ditransfer dari disk dengan kecepatan transfer berkelanjutan 200 MB/detik. Berapa waktu transfernya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penyimpanan-disk",
+      "raid",
+      "disk",
+      "iops"
+    ],
+    "metadata": {
+      "question": "Berkas berukuran 50 MB ditransfer dari disk dengan kecepatan transfer berkelanjutan 200 MB/detik. Berapa waktu transfernya?",
+      "options": [
+        "0.5 detik",
+        "0.125 detik",
+        "10000 detik",
+        "0.25 detik",
+        "2 detik"
+      ],
+      "answer": 3,
+      "explanation": "Waktu transfer = ukuran / kecepatan = 50 MB / 200 MB/detik = 0.25 detik.",
+      "topic": "penyimpanan-disk",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penyimpanan-disk-007",
+    "title": "Penyimpanan disk dan RAID (7)",
+    "category": "komputer",
+    "summary": "Latihan penyimpanan disk dan raid: Waktu akses rata-rata sebuah SSD adalah 0.1 ms. Berapa IOPS (operasi I/O per detik) maksimumnya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penyimpanan-disk",
+      "raid",
+      "disk",
+      "iops"
+    ],
+    "metadata": {
+      "question": "Waktu akses rata-rata sebuah SSD adalah 0.1 ms. Berapa IOPS (operasi I/O per detik) maksimumnya?",
+      "options": [
+        "5.000 IOPS",
+        "100.000 IOPS",
+        "10.000 IOPS",
+        "100 IOPS",
+        "20.000 IOPS"
+      ],
+      "answer": 2,
+      "explanation": "IOPS = 1 / waktu akses (detik) = 1000 / 0.1 = 10.000 operasi per detik.",
+      "topic": "penyimpanan-disk",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penyimpanan-disk-008",
+    "title": "Penyimpanan disk dan RAID (8)",
+    "category": "komputer",
+    "summary": "Latihan penyimpanan disk dan raid: RAID 6 dibangun dari 4 disk berkapasitas 8 TB per disk. RAID 6 menyimpan dua blok paritas. Berapa kapasitas efektifnya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penyimpanan-disk",
+      "raid",
+      "disk",
+      "iops"
+    ],
+    "metadata": {
+      "question": "RAID 6 dibangun dari 4 disk berkapasitas 8 TB per disk. RAID 6 menyimpan dua blok paritas. Berapa kapasitas efektifnya?",
+      "options": [
+        "16 TB",
+        "24 TB",
+        "32 TB",
+        "8 TB"
+      ],
+      "answer": 0,
+      "explanation": "RAID 6 menyisihkan kapasitas dua disk untuk paritas, sehingga kapasitas efektif = (4 - 2) x 8 = 16 TB.",
+      "topic": "penyimpanan-disk",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penyimpanan-disk-009",
+    "title": "Penyimpanan disk dan RAID (9)",
+    "category": "komputer",
+    "summary": "Latihan penyimpanan disk dan raid: Penyedia cloud mengenakan biaya 50 USD per TB penyimpanan per bulan. Berapa biaya bulanan untuk 10 TB? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penyimpanan-disk",
+      "raid",
+      "disk",
+      "iops"
+    ],
+    "metadata": {
+      "question": "Penyedia cloud mengenakan biaya 50 USD per TB penyimpanan per bulan. Berapa biaya bulanan untuk 10 TB?",
+      "options": [
+        "60 USD",
+        "500 USD",
+        "250 USD",
+        "50 USD",
+        "1.000 USD"
+      ],
+      "answer": 1,
+      "explanation": "Biaya = 10 TB x 50 USD/TB = 500 USD per bulan.",
+      "topic": "penyimpanan-disk",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-penyimpanan-disk-010",
+    "title": "Penyimpanan disk dan RAID (10)",
+    "category": "komputer",
+    "summary": "Latihan penyimpanan disk dan raid: RAID 5 dibangun dari 6 disk dengan ukuran identik. Berapa persen kapasitas mentah yang dapat dipakai sebagai kapasitas efektif? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "penyimpanan-disk",
+      "raid",
+      "disk",
+      "iops"
+    ],
+    "metadata": {
+      "question": "RAID 5 dibangun dari 6 disk dengan ukuran identik. Berapa persen kapasitas mentah yang dapat dipakai sebagai kapasitas efektif?",
+      "options": [
+        "66.67%",
+        "120%",
+        "41.67%",
+        "83.33%",
+        "16.67%"
+      ],
+      "answer": 3,
+      "explanation": "Dari 6 disk, 5 disk dipakai untuk data dan satu untuk paritas. Efisiensi = (6 - 1) / 6 x 100% = 83.33%.",
+      "topic": "penyimpanan-disk",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-representasi-data-001",
+    "title": "Representasi dan ukuran data (1)",
+    "category": "komputer",
+    "summary": "Latihan representasi dan ukuran data: Kapasitas RAM sebesar 4 GB dengan 1 GB = byte setara dengan berapa byte? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "representasi-data",
+      "memori",
+      "citra",
+      "audio"
+    ],
+    "metadata": {
+      "question": "Kapasitas RAM sebesar 4 GB dengan 1 GB = $2^{30}$ byte setara dengan berapa byte?",
+      "options": [
+        "4.000.000.000 byte",
+        "4.294.967.296 byte",
+        "4.194.304 byte",
+        "4.398.046.511.104 byte",
+        "536.870.912 byte"
+      ],
+      "answer": 1,
+      "explanation": "Kalikan 4 dengan $2^{30}$ = 1.073.741.824. Hasilnya 4.294.967.296 byte. Angka 4.000.000.000 muncul bila memakai kelipatan 10^9, bukan pangkat dua.",
+      "topic": "representasi-data",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-representasi-data-002",
+    "title": "Representasi dan ukuran data (2)",
+    "category": "komputer",
+    "summary": "Latihan representasi dan ukuran data: Sebuah prosesor memiliki bus alamat 32 bit. Berapa banyak alamat memori berbeda yang dapat dialamatkan? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "representasi-data",
+      "memori",
+      "citra",
+      "audio"
+    ],
+    "metadata": {
+      "question": "Sebuah prosesor memiliki bus alamat 32 bit. Berapa banyak alamat memori berbeda yang dapat dialamatkan?",
+      "options": [
+        "4.294.967.295",
+        "2.147.483.648",
+        "8.589.934.592",
+        "4.294.967.296",
+        "32.768"
+      ],
+      "answer": 3,
+      "explanation": "Setiap bit alamat menggandakan jumlah alamat, sehingga kapasitas ruang alamat adalah 2^32 = 4.294.967.296 alamat.",
+      "topic": "representasi-data",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-representasi-data-003",
+    "title": "Representasi dan ukuran data (3)",
+    "category": "komputer",
+    "summary": "Latihan representasi dan ukuran data: Citra berukuran 1280 x 480 piksel dengan kedalaman warna 32 bit per piksel disimpan tanpa kompresi. Ukurannya adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "representasi-data",
+      "memori",
+      "citra",
+      "audio"
+    ],
+    "metadata": {
+      "question": "Citra berukuran 1280 x 480 piksel dengan kedalaman warna 32 bit per piksel disimpan tanpa kompresi. Ukurannya adalah ...",
+      "options": [
+        "2400 KB",
+        "19200 KB",
+        "600 KB",
+        "300 KB",
+        "2457.6 KB"
+      ],
+      "answer": 0,
+      "explanation": "Jumlah piksel 1280 x 480 = 614.400. Total bit = 614.400 x 32 = 19.660.800 bit, lalu dibagi 8 menjadi 2.457.600 byte atau 2400 KB.",
+      "topic": "representasi-data",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-representasi-data-004",
+    "title": "Representasi dan ukuran data (4)",
+    "category": "komputer",
+    "summary": "Latihan representasi dan ukuran data: Rekaman audio PCM 13 detik dengan sampling rate 44.100 Hz, resolusi 8 bit, dan 2 kanal membutuhkan ruang sekitar ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "representasi-data",
+      "memori",
+      "citra",
+      "audio"
+    ],
+    "metadata": {
+      "question": "Rekaman audio PCM 13 detik dengan sampling rate 44.100 Hz, resolusi 8 bit, dan 2 kanal membutuhkan ruang sekitar ...",
+      "options": [
+        "1.15 MB",
+        "1.09 MB",
+        "0.55 MB",
+        "8.75 MB",
+        "0.08 MB"
+      ],
+      "answer": 1,
+      "explanation": "Byte per detik = 44.100 x 8 x 2 / 8 = 88.200 byte. Dikalikan 13 detik menjadi 1.146.600 byte atau 1.09 MB.",
+      "topic": "representasi-data",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-representasi-data-005",
+    "title": "Representasi dan ukuran data (5)",
+    "category": "komputer",
+    "summary": "Latihan representasi dan ukuran data: Memori fisik sebesar 16 GB dibagi menjadi frame berukuran 4 KB. Berapa jumlah frame yang tersedia? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "representasi-data",
+      "memori",
+      "citra",
+      "audio"
+    ],
+    "metadata": {
+      "question": "Memori fisik sebesar 16 GB dibagi menjadi frame berukuran 4 KB. Berapa jumlah frame yang tersedia?",
+      "options": [
+        "4.096 frame",
+        "16.384 frame",
+        "8.192 frame",
+        "4.097 frame",
+        "2.048 frame"
+      ],
+      "answer": 0,
+      "explanation": "Ubah 16 GB menjadi KB: 16 x 1024 x 1024 = 16.777.216 KB. Bagi dengan 4 KB sehingga diperoleh 4.096 frame.",
+      "topic": "representasi-data",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-representasi-data-006",
+    "title": "Representasi dan ukuran data (6)",
+    "category": "komputer",
+    "summary": "Latihan representasi dan ukuran data: Berkas berukuran 50 MB dikirim melalui jaringan berkecepatan 100 Mbps. Waktu transfer idealnya adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "representasi-data",
+      "memori",
+      "citra",
+      "audio"
+    ],
+    "metadata": {
+      "question": "Berkas berukuran 50 MB dikirim melalui jaringan berkecepatan 100 Mbps. Waktu transfer idealnya adalah ...",
+      "options": [
+        "32 detik",
+        "8 detik",
+        "0.5 detik",
+        "2 detik",
+        "4 detik"
+      ],
+      "answer": 4,
+      "explanation": "Ubah ukuran ke bit: 50 x 8 = 400 Mbit. Bagi dengan 100 Mbps menjadi 4 detik. Lupa mengalikan 8 akan memberi 0.5 detik.",
+      "topic": "representasi-data",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-representasi-data-007",
+    "title": "Representasi dan ukuran data (7)",
+    "category": "komputer",
+    "summary": "Latihan representasi dan ukuran data: Sebuah layar beresolusi 1920 x 480 piksel memiliki berapa piksel total? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "representasi-data",
+      "memori",
+      "citra",
+      "audio"
+    ],
+    "metadata": {
+      "question": "Sebuah layar beresolusi 1920 x 480 piksel memiliki berapa piksel total?",
+      "options": [
+        "921.600 piksel",
+        "460.800 piksel",
+        "2.400 piksel",
+        "2.764.800 piksel"
+      ],
+      "answer": 0,
+      "explanation": "Jumlah piksel adalah hasil kali lebar dan tinggi: 1920 x 480 = 921.600 piksel.",
+      "topic": "representasi-data",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-representasi-data-008",
+    "title": "Representasi dan ukuran data (8)",
+    "category": "komputer",
+    "summary": "Latihan representasi dan ukuran data: Sebuah dokumen teks berisi 1.536 karakter ASCII (1 karakter = 1 byte). Ukuran dokumen tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "representasi-data",
+      "memori",
+      "citra",
+      "audio"
+    ],
+    "metadata": {
+      "question": "Sebuah dokumen teks berisi 1.536 karakter ASCII (1 karakter = 1 byte). Ukuran dokumen tersebut adalah ...",
+      "options": [
+        "12 KB",
+        "1.54 KB",
+        "0.75 KB",
+        "0.19 KB",
+        "1.5 KB"
+      ],
+      "answer": 4,
+      "explanation": "Total byte = 1.536 byte. Bagi dengan 1024: 1.536 / 1024 = 1.5 KB.",
+      "topic": "representasi-data",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-representasi-data-009",
+    "title": "Representasi dan ukuran data (9)",
+    "category": "komputer",
+    "summary": "Latihan representasi dan ukuran data: Alamat basis sebuah array adalah 0x2000 dan setiap elemen berukuran 4 byte. Alamat elemen dengan indeks 4 (0-based) adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "representasi-data",
+      "memori",
+      "citra",
+      "audio"
+    ],
+    "metadata": {
+      "question": "Alamat basis sebuah array adalah 0x2000 dan setiap elemen berukuran 4 byte. Alamat elemen dengan indeks 4 (0-based) adalah ...",
+      "options": [
+        "0x2004",
+        "0x2014",
+        "0x2010",
+        "0x2020",
+        "0x200C"
+      ],
+      "answer": 2,
+      "explanation": "Alamat elemen = basis + indeks x ukuran elemen = 0x2000 + 4 x 4. Hasilnya 0x2010.",
+      "topic": "representasi-data",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-representasi-data-010",
+    "title": "Representasi dan ukuran data (10)",
+    "category": "komputer",
+    "summary": "Latihan representasi dan ukuran data: Citra dengan kedalaman warna 24 bit per piksel dapat merepresentasikan berapa warna berbeda? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "representasi-data",
+      "memori",
+      "citra",
+      "audio"
+    ],
+    "metadata": {
+      "question": "Citra dengan kedalaman warna 24 bit per piksel dapat merepresentasikan berapa warna berbeda?",
+      "options": [
+        "16.777.216 warna",
+        "6.144 warna",
+        "16.777.215 warna",
+        "8.388.608 warna",
+        "48 warna"
+      ],
+      "answer": 0,
+      "explanation": "Setiap bit menggandakan jumlah kombinasi, sehingga 24 bit memberi 2^24 = 16.777.216 warna.",
+      "topic": "representasi-data",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-searching-001",
+    "title": "Algoritma pencarian (1)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pencarian: Binary search dijalankan pada array terurut berisi 255 elemen. Berapa perbandingan maksimum yang diperlukan? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "searching",
+      "binary-search",
+      "linear-search",
+      "kompleksitas"
+    ],
+    "metadata": {
+      "question": "Binary search dijalankan pada array terurut berisi 255 elemen. Berapa perbandingan maksimum yang diperlukan?",
+      "options": [
+        "7 perbandingan",
+        "127 perbandingan",
+        "9 perbandingan",
+        "8 perbandingan"
+      ],
+      "answer": 3,
+      "explanation": "Setiap perbandingan memotong ruang pencarian menjadi separuh. Jumlah perbandingan maksimum = floor(log2 255) + 1 = 8.",
+      "topic": "searching",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-searching-002",
+    "title": "Algoritma pencarian (2)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pencarian: Array terurut berisi nilai 1 sampai 156. Binary search memeriksa elemen tengah terlebih dahulu. Elemen keberapa yang diperiksa per… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "searching",
+      "binary-search",
+      "linear-search",
+      "kompleksitas"
+    ],
+    "metadata": {
+      "question": "Array terurut berisi nilai 1 sampai 156. Binary search memeriksa elemen tengah terlebih dahulu. Elemen keberapa yang diperiksa pertama kali?",
+      "options": [
+        "Elemen ke-1",
+        "Elemen ke-77",
+        "Elemen ke-78",
+        "Elemen ke-79",
+        "Elemen ke-156"
+      ],
+      "answer": 2,
+      "explanation": "Indeks tengah = floor((1 + 156) / 2) = 78, sehingga elemen yang diperiksa pertama adalah elemen ke-78.",
+      "topic": "searching",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-searching-003",
+    "title": "Algoritma pencarian (3)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pencarian: Binary search mencari nilai 47 pada array terurut 1 sampai 63. Berapa perbandingan yang dilakukan sampai nilai ditemukan? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "searching",
+      "binary-search",
+      "linear-search",
+      "kompleksitas"
+    ],
+    "metadata": {
+      "question": "Binary search mencari nilai 47 pada array terurut 1 sampai 63. Berapa perbandingan yang dilakukan sampai nilai ditemukan?",
+      "options": [
+        "63 perbandingan",
+        "7 perbandingan",
+        "8 perbandingan",
+        "5 perbandingan",
+        "6 perbandingan"
+      ],
+      "answer": 4,
+      "explanation": "Pemeriksaan bergerak dari elemen tengah 32 dan mempersempit interval. Untuk target 47 dibutuhkan 6 perbandingan.",
+      "topic": "searching",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-searching-004",
+    "title": "Algoritma pencarian (4)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pencarian: Linear search mencari elemen yang tidak ada pada array 302 elemen. Berapa perbandingan pada kasus terburuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "searching",
+      "binary-search",
+      "linear-search",
+      "kompleksitas"
+    ],
+    "metadata": {
+      "question": "Linear search mencari elemen yang tidak ada pada array 302 elemen. Berapa perbandingan pada kasus terburuk?",
+      "options": [
+        "1 perbandingan",
+        "8 perbandingan",
+        "302 perbandingan",
+        "151 perbandingan",
+        "303 perbandingan"
+      ],
+      "answer": 2,
+      "explanation": "Karena elemen tidak ditemukan, linear search harus memeriksa seluruh 302 elemen satu per satu, sehingga kasus terburuknya 302 perbandingan.",
+      "topic": "searching",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-searching-005",
+    "title": "Algoritma pencarian (5)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pencarian: Pada array 192 elemen, berapa perbandingan rata-rata linear search bila setiap posisi memiliki peluang sama untuk dicari? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "searching",
+      "binary-search",
+      "linear-search",
+      "kompleksitas"
+    ],
+    "metadata": {
+      "question": "Pada array 192 elemen, berapa perbandingan rata-rata linear search bila setiap posisi memiliki peluang sama untuk dicari?",
+      "options": [
+        "192 perbandingan",
+        "7 perbandingan",
+        "96.5 perbandingan",
+        "96 perbandingan",
+        "95.5 perbandingan"
+      ],
+      "answer": 2,
+      "explanation": "Rata-rata perbandingan = (1 + 2 + ... + 192) / 192 = (192 + 1) / 2 = 96.5.",
+      "topic": "searching",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-searching-006",
+    "title": "Algoritma pencarian (6)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pencarian: Binary search pada array 1.024 elemen (pangkat dua) memotong ruang pencarian menjadi separuh setiap langkah. Berapa kali pemotonga… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "searching",
+      "binary-search",
+      "linear-search",
+      "kompleksitas"
+    ],
+    "metadata": {
+      "question": "Binary search pada array 1.024 elemen (pangkat dua) memotong ruang pencarian menjadi separuh setiap langkah. Berapa kali pemotongan sampai tersisa satu kandidat?",
+      "options": [
+        "11 kali",
+        "9 kali",
+        "20 kali",
+        "10 kali",
+        "512 kali"
+      ],
+      "answer": 3,
+      "explanation": "Setelah k pemotongan tersisa 1.024 / 2^k elemen. Tersisa satu kandidat saat 2^k = 1.024, yaitu k = log2 1.024 = 10.",
+      "topic": "searching",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-searching-007",
+    "title": "Algoritma pencarian (7)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pencarian: Binary search pada array 8.000 elemen telah melakukan dua kali pembelahan interval. Berapa kandidat elemen yang tersisa? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "searching",
+      "binary-search",
+      "linear-search",
+      "kompleksitas"
+    ],
+    "metadata": {
+      "question": "Binary search pada array 8.000 elemen telah melakukan dua kali pembelahan interval. Berapa kandidat elemen yang tersisa?",
+      "options": [
+        "8.000 elemen",
+        "1.000 elemen",
+        "2.667 elemen",
+        "4.000 elemen",
+        "2.000 elemen"
+      ],
+      "answer": 4,
+      "explanation": "Setiap pembelahan memotong kandidat menjadi separuh: setelah dua kali, sisa sekitar 8.000 / 4 = 2.000 elemen.",
+      "topic": "searching",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-searching-008",
+    "title": "Algoritma pencarian (8)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pencarian: Binary search pada array 1.024 elemen sudah mempersempit interval sebanyak 3 kali. Berapa kandidat yang masih mungkin? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "searching",
+      "binary-search",
+      "linear-search",
+      "kompleksitas"
+    ],
+    "metadata": {
+      "question": "Binary search pada array 1.024 elemen sudah mempersempit interval sebanyak 3 kali. Berapa kandidat yang masih mungkin?",
+      "options": [
+        "3 elemen",
+        "256 elemen",
+        "1.024 elemen",
+        "64 elemen",
+        "128 elemen"
+      ],
+      "answer": 4,
+      "explanation": "Sisa kandidat = ceil(1.024 / 2^3) = ceil(1.024 / 8) = 128 elemen.",
+      "topic": "searching",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-searching-009",
+    "title": "Algoritma pencarian (9)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pencarian: Array terurut berisi bilangan 1 sampai 15. Binary search mencari nilai 8. Berapa elemen yang diperiksa hingga nilai tersebut ditem… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "searching",
+      "binary-search",
+      "linear-search",
+      "kompleksitas"
+    ],
+    "metadata": {
+      "question": "Array terurut berisi bilangan 1 sampai 15. Binary search mencari nilai 8. Berapa elemen yang diperiksa hingga nilai tersebut ditemukan?",
+      "options": [
+        "2 elemen",
+        "1 elemen",
+        "4 elemen",
+        "3 elemen",
+        "0 elemen"
+      ],
+      "answer": 1,
+      "explanation": "Mulai dari elemen tengah, interval dipersempit setengahnya setiap langkah. Untuk menemukan 8 pada 1..15 diperlukan 1 pemeriksaan.",
+      "topic": "searching",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-searching-010",
+    "title": "Algoritma pencarian (10)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pencarian: Berapa kali pembelahan interval yang dibutuhkan binary search pada array 3.516 elemen agar tersisa satu kandidat? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "searching",
+      "binary-search",
+      "linear-search",
+      "kompleksitas"
+    ],
+    "metadata": {
+      "question": "Berapa kali pembelahan interval yang dibutuhkan binary search pada array 3.516 elemen agar tersisa satu kandidat?",
+      "options": [
+        "11 pembelahan",
+        "13 pembelahan",
+        "12 pembelahan",
+        "1.758 pembelahan"
+      ],
+      "answer": 2,
+      "explanation": "Jumlah pembelahan = ceil(log2 3.516) = 12, karena setelah 12 pembelahan ukuran interval menjadi 1.",
+      "topic": "searching",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-bilangan-001",
+    "title": "Konversi sistem bilangan (1)",
+    "category": "komputer",
+    "summary": "Latihan konversi sistem bilangan: Bilangan desimal 84 dikonversi ke basis 2. Hasil konversinya adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-bilangan",
+      "biner",
+      "heksadesimal",
+      "oktal"
+    ],
+    "metadata": {
+      "question": "Bilangan desimal 84 dikonversi ke basis 2. Hasil konversinya adalah ...",
+      "options": [
+        "10101000",
+        "1010100",
+        "1010011",
+        "124",
+        "1010101"
+      ],
+      "answer": 1,
+      "explanation": "Bagi 84 dengan 2 secara berulang, catat sisa setiap pembagian, lalu baca sisa dari yang terakhir sampai yang pertama. Rangkaian bit yang diperoleh adalah 1010100. Uji balik: bobot bit pada 1010100 dijumlahkan tepat 84.",
+      "topic": "sistem-bilangan",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-bilangan-002",
+    "title": "Konversi sistem bilangan (2)",
+    "category": "komputer",
+    "summary": "Latihan konversi sistem bilangan: Nilai desimal dari bilangan biner 1110011 adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-bilangan",
+      "biner",
+      "heksadesimal",
+      "oktal"
+    ],
+    "metadata": {
+      "question": "Nilai desimal dari bilangan biner 1110011 adalah ...",
+      "options": [
+        "114",
+        "230",
+        "117",
+        "115",
+        "116"
+      ],
+      "answer": 3,
+      "explanation": "Kalikan setiap bit dengan bobot posisinya (1, 2, 4, 8, ... dari kanan), lalu jumlahkan. Untuk 1110011 hasil penjumlahan bobotnya adalah 115.",
+      "topic": "sistem-bilangan",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-bilangan-003",
+    "title": "Konversi sistem bilangan (3)",
+    "category": "komputer",
+    "summary": "Latihan konversi sistem bilangan: Bilangan desimal 3475 jika ditulis dalam heksadesimal (basis 16) adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-bilangan",
+      "biner",
+      "heksadesimal",
+      "oktal"
+    ],
+    "metadata": {
+      "question": "Bilangan desimal 3475 jika ditulis dalam heksadesimal (basis 16) adalah ...",
+      "options": [
+        "D94",
+        "6623",
+        "110110010011",
+        "D93",
+        "D92"
+      ],
+      "answer": 3,
+      "explanation": "Bagi 3475 dengan 16 berulang kali, sisa 10 sampai 15 ditulis A sampai F. Sisa terakhir dibaca dari bawah ke atas menghasilkan D93.",
+      "topic": "sistem-bilangan",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-bilangan-004",
+    "title": "Konversi sistem bilangan (4)",
+    "category": "komputer",
+    "summary": "Latihan konversi sistem bilangan: Bilangan heksadesimal AC1 memiliki nilai desimal ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-bilangan",
+      "biner",
+      "heksadesimal",
+      "oktal"
+    ],
+    "metadata": {
+      "question": "Bilangan heksadesimal AC1 memiliki nilai desimal ...",
+      "options": [
+        "2754",
+        "2769",
+        "44048",
+        "2753",
+        "2737"
+      ],
+      "answer": 3,
+      "explanation": "Hitung AC1 sebagai jumlah digit dikali pangkat 16: digit paling kanan berbobot 16^0, berikutnya 16^1, dan seterusnya. Hasil akhirnya 2753.",
+      "topic": "sistem-bilangan",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-bilangan-005",
+    "title": "Konversi sistem bilangan (5)",
+    "category": "komputer",
+    "summary": "Latihan konversi sistem bilangan: Bilangan desimal 76 dinyatakan dalam basis 8 (oktal) menjadi ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-bilangan",
+      "biner",
+      "heksadesimal",
+      "oktal"
+    ],
+    "metadata": {
+      "question": "Bilangan desimal 76 dinyatakan dalam basis 8 (oktal) menjadi ...",
+      "options": [
+        "114",
+        "1001100",
+        "113",
+        "4C",
+        "115"
+      ],
+      "answer": 0,
+      "explanation": "Bagi 76 dengan 8 berulang kali dan catat sisanya (0 sampai 7). Membaca sisa dari bawah ke atas memberi 114.",
+      "topic": "sistem-bilangan",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-bilangan-006",
+    "title": "Konversi sistem bilangan (6)",
+    "category": "komputer",
+    "summary": "Latihan konversi sistem bilangan: Nilai desimal dari bilangan oktal 667 adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-bilangan",
+      "biner",
+      "heksadesimal",
+      "oktal"
+    ],
+    "metadata": {
+      "question": "Nilai desimal dari bilangan oktal 667 adalah ...",
+      "options": [
+        "667",
+        "431",
+        "439",
+        "440",
+        "447"
+      ],
+      "answer": 2,
+      "explanation": "Setiap digit 667 dikalikan pangkat 8 sesuai posisinya lalu dijumlahkan. Hasilnya 439. Membaca digit oktal seolah desimal (667) adalah kekeliruan yang sering terjadi.",
+      "topic": "sistem-bilangan",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-bilangan-007",
+    "title": "Konversi sistem bilangan (7)",
+    "category": "komputer",
+    "summary": "Latihan konversi sistem bilangan: Bilangan biner 8 bit 10001011 jika dikonversi ke heksadesimal adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-bilangan",
+      "biner",
+      "heksadesimal",
+      "oktal"
+    ],
+    "metadata": {
+      "question": "Bilangan biner 8 bit 10001011 jika dikonversi ke heksadesimal adalah ...",
+      "options": [
+        "213",
+        "8A",
+        "8B",
+        "8C",
+        "139"
+      ],
+      "answer": 2,
+      "explanation": "Kelompokkan 10001011 menjadi dua kelompok 4 bit: 1000 dan 1011. Setiap kelompok 4 bit setara satu digit heksadesimal, sehingga hasilnya 8B.",
+      "topic": "sistem-bilangan",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-bilangan-008",
+    "title": "Konversi sistem bilangan (8)",
+    "category": "komputer",
+    "summary": "Latihan konversi sistem bilangan: Bilangan heksadesimal 27 jika ditulis dalam biner 8 bit adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-bilangan",
+      "biner",
+      "heksadesimal",
+      "oktal"
+    ],
+    "metadata": {
+      "question": "Bilangan heksadesimal 27 jika ditulis dalam biner 8 bit adalah ...",
+      "options": [
+        "00100111",
+        "00100110",
+        "100111",
+        "00101000",
+        "47"
+      ],
+      "answer": 0,
+      "explanation": "Ubah tiap digit 27 menjadi 4 bit: digit pertama dan kedua masing-masing dipetakan ke pola 4 bit. Gabungan keduanya adalah 00100111.",
+      "topic": "sistem-bilangan",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-bilangan-009",
+    "title": "Konversi sistem bilangan (9)",
+    "category": "komputer",
+    "summary": "Latihan konversi sistem bilangan: Bilangan oktal 21 dinyatakan dalam biner 6 bit menjadi ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-bilangan",
+      "biner",
+      "heksadesimal",
+      "oktal"
+    ],
+    "metadata": {
+      "question": "Bilangan oktal 21 dinyatakan dalam biner 6 bit menjadi ...",
+      "options": [
+        "11",
+        "10001",
+        "21",
+        "010001",
+        "010010"
+      ],
+      "answer": 3,
+      "explanation": "Setiap digit oktal mewakili tepat 3 bit. Digit 2 menjadi 010 dan digit 1 menjadi 001, sehingga gabungannya 010001.",
+      "topic": "sistem-bilangan",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-bilangan-010",
+    "title": "Konversi sistem bilangan (10)",
+    "category": "komputer",
+    "summary": "Latihan konversi sistem bilangan: Bilangan biner 12 bit 001110011010 sama dengan heksadesimal ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-bilangan",
+      "biner",
+      "heksadesimal",
+      "oktal"
+    ],
+    "metadata": {
+      "question": "Bilangan biner 12 bit 001110011010 sama dengan heksadesimal ...",
+      "options": [
+        "39A",
+        "39B",
+        "399",
+        "1632",
+        "922"
+      ],
+      "answer": 0,
+      "explanation": "Pecah 001110011010 menjadi tiga kelompok 4 bit: 0011, 1001, dan 1010. Tiap kelompok menjadi satu digit heksadesimal, hasilnya 39A.",
+      "topic": "sistem-bilangan",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-tertanam-001",
+    "title": "Sistem tertanam dan IoT (1)",
+    "category": "komputer",
+    "summary": "Latihan sistem tertanam dan iot: Sebuah sensor bekerja pada tegangan 3.3 V, menarik arus 90 mA, selama 5 detik. Berapa energi yang dikonsumsinya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-tertanam",
+      "iot",
+      "adc",
+      "daya"
+    ],
+    "metadata": {
+      "question": "Sebuah sensor bekerja pada tegangan 3.3 V, menarik arus 90 mA, selama 5 detik. Berapa energi yang dikonsumsinya?",
+      "options": [
+        "1485 mJ",
+        "297 mJ",
+        "742.5 mJ",
+        "2970 mJ",
+        "1485000 mJ"
+      ],
+      "answer": 0,
+      "explanation": "Daya = V x I = 3.3 V x 90 mA = 297 mW. Energi = daya x waktu = 297 mW x 5 s = 1485 mJ.",
+      "topic": "sistem-tertanam",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-tertanam-002",
+    "title": "Sistem tertanam dan IoT (2)",
+    "category": "komputer",
+    "summary": "Latihan sistem tertanam dan iot: Baterai berkapasitas 500 mAh memberi arus 20 mA secara konstan. Berapa lama baterai bertahan? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-tertanam",
+      "iot",
+      "adc",
+      "daya"
+    ],
+    "metadata": {
+      "question": "Baterai berkapasitas 500 mAh memberi arus 20 mA secara konstan. Berapa lama baterai bertahan?",
+      "options": [
+        "50 jam",
+        "25 jam",
+        "12.5 jam",
+        "0.04 jam",
+        "10000 jam"
+      ],
+      "answer": 1,
+      "explanation": "Lama pemakaian = kapasitas / arus = 500 mAh / 20 mA = 25 jam.",
+      "topic": "sistem-tertanam",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-tertanam-003",
+    "title": "Sistem tertanam dan IoT (3)",
+    "category": "komputer",
+    "summary": "Latihan sistem tertanam dan iot: Sinyal sensor memiliki frekuensi maksimum 100 Hz. Menurut teorema Nyquist, berapa sampling rate minimum agar sinyal dapat direkons… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-tertanam",
+      "iot",
+      "adc",
+      "daya"
+    ],
+    "metadata": {
+      "question": "Sinyal sensor memiliki frekuensi maksimum 100 Hz. Menurut teorema Nyquist, berapa sampling rate minimum agar sinyal dapat direkonstruksi?",
+      "options": [
+        "100 Hz",
+        "400 Hz",
+        "50 Hz",
+        "200 Hz",
+        "201 Hz"
+      ],
+      "answer": 3,
+      "explanation": "Teorema Nyquist mensyaratkan sampling rate minimal dua kali frekuensi maksimum: 2 x 100 = 200 Hz.",
+      "topic": "sistem-tertanam",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-tertanam-004",
+    "title": "Sistem tertanam dan IoT (4)",
+    "category": "komputer",
+    "summary": "Latihan sistem tertanam dan iot: ADC dengan resolusi 12 bit dapat menghasilkan berapa tingkat (level) digital berbeda? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-tertanam",
+      "iot",
+      "adc",
+      "daya"
+    ],
+    "metadata": {
+      "question": "ADC dengan resolusi 12 bit dapat menghasilkan berapa tingkat (level) digital berbeda?",
+      "options": [
+        "2.048",
+        "4.096",
+        "24",
+        "4.095",
+        "8.192"
+      ],
+      "answer": 1,
+      "explanation": "Setiap bit menggandakan jumlah level, sehingga 12 bit menghasilkan 2^12 = 4.096 level.",
+      "topic": "sistem-tertanam",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-tertanam-005",
+    "title": "Sistem tertanam dan IoT (5)",
+    "category": "komputer",
+    "summary": "Latihan sistem tertanam dan iot: ADC 10 bit memakai tegangan referensi 5 V. Berapa ukuran satu langkah kuantisasi (LSB) dalam milivolt? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-tertanam",
+      "iot",
+      "adc",
+      "daya"
+    ],
+    "metadata": {
+      "question": "ADC 10 bit memakai tegangan referensi 5 V. Berapa ukuran satu langkah kuantisasi (LSB) dalam milivolt?",
+      "options": [
+        "500 mV",
+        "2.44 mV",
+        "9.77 mV",
+        "4.88 mV"
+      ],
+      "answer": 3,
+      "explanation": "LSB = Vref / 2^10 = 5000 mV / 1.024 = 4.88 mV.",
+      "topic": "sistem-tertanam",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-tertanam-006",
+    "title": "Sistem tertanam dan IoT (6)",
+    "category": "komputer",
+    "summary": "Latihan sistem tertanam dan iot: Sensor diambil sampelnya dengan laju 100 Hz. Berapa jumlah sampel yang terkumpul dalam satu menit? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-tertanam",
+      "iot",
+      "adc",
+      "daya"
+    ],
+    "metadata": {
+      "question": "Sensor diambil sampelnya dengan laju 100 Hz. Berapa jumlah sampel yang terkumpul dalam satu menit?",
+      "options": [
+        "100",
+        "6.000",
+        "3.000",
+        "360.000"
+      ],
+      "answer": 1,
+      "explanation": "100 sampel per detik x 60 detik = 6.000 sampel per menit.",
+      "topic": "sistem-tertanam",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-tertanam-007",
+    "title": "Sistem tertanam dan IoT (7)",
+    "category": "komputer",
+    "summary": "Latihan sistem tertanam dan iot: Sensor menghasilkan 500 sampel per detik, masing-masing disimpan dalam 3 byte. Berapa laju data yang dihasilkan? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-tertanam",
+      "iot",
+      "adc",
+      "daya"
+    ],
+    "metadata": {
+      "question": "Sensor menghasilkan 500 sampel per detik, masing-masing disimpan dalam 3 byte. Berapa laju data yang dihasilkan?",
+      "options": [
+        "750 byte/detik",
+        "12.000 byte/detik",
+        "500 byte/detik",
+        "3.000 byte/detik",
+        "1.500 byte/detik"
+      ],
+      "answer": 4,
+      "explanation": "Laju data = jumlah sampel per detik x ukuran per sampel = 500 x 3 = 1.500 byte/detik.",
+      "topic": "sistem-tertanam",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-tertanam-008",
+    "title": "Sistem tertanam dan IoT (8)",
+    "category": "komputer",
+    "summary": "Latihan sistem tertanam dan iot: Perangkat IoT menarik arus 30 mA saat aktif dan 1 mA saat idle. Jika duty cycle-nya 50%, berapa arus rata-ratanya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-tertanam",
+      "iot",
+      "adc",
+      "daya"
+    ],
+    "metadata": {
+      "question": "Perangkat IoT menarik arus 30 mA saat aktif dan 1 mA saat idle. Jika duty cycle-nya 50%, berapa arus rata-ratanya?",
+      "options": [
+        "15.5 mA",
+        "31 mA",
+        "30 mA",
+        "15 mA"
+      ],
+      "answer": 0,
+      "explanation": "Arus rata-rata = 30 x 0.5 + 1 x 0.5 = 15 + 0.5 = 15.5 mA.",
+      "topic": "sistem-tertanam",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-tertanam-009",
+    "title": "Sistem tertanam dan IoT (9)",
+    "category": "komputer",
+    "summary": "Latihan sistem tertanam dan iot: ADC 12 bit dengan tegangan referensi 5 V memiliki error kuantisasi maksimum setengah LSB. Berapa nilai error tersebut dalam milivo… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-tertanam",
+      "iot",
+      "adc",
+      "daya"
+    ],
+    "metadata": {
+      "question": "ADC 12 bit dengan tegangan referensi 5 V memiliki error kuantisasi maksimum setengah LSB. Berapa nilai error tersebut dalam milivolt?",
+      "options": [
+        "1.221 mV",
+        "416.667 mV",
+        "0.61 mV",
+        "0.305 mV",
+        "2.441 mV"
+      ],
+      "answer": 2,
+      "explanation": "LSB = 5000 mV / 2^12, sehingga setengah LSB = 5000 mV / 2^13 = 0.61 mV.",
+      "topic": "sistem-tertanam",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sistem-tertanam-010",
+    "title": "Sistem tertanam dan IoT (10)",
+    "category": "komputer",
+    "summary": "Latihan sistem tertanam dan iot: Baterai berkapasitas 500 mAh memiliki tegangan nominal 3.7 V. Berapa energi yang tersimpan dalam satuan mWh? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sistem-tertanam",
+      "iot",
+      "adc",
+      "daya"
+    ],
+    "metadata": {
+      "question": "Baterai berkapasitas 500 mAh memiliki tegangan nominal 3.7 V. Berapa energi yang tersimpan dalam satuan mWh?",
+      "options": [
+        "1.85 mWh",
+        "500 mWh",
+        "503.7 mWh",
+        "3700 mWh",
+        "1850 mWh"
+      ],
+      "answer": 4,
+      "explanation": "Energi (mWh) = kapasitas (mAh) x tegangan (V) = 500 x 3.7 = 1850 mWh.",
+      "topic": "sistem-tertanam",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sorting-001",
+    "title": "Algoritma pengurutan (1)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pengurutan: Bubble sort dijalankan pada array berisi 24 elemen. Berapa jumlah perbandingan yang dilakukan? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sorting",
+      "bubble-sort",
+      "selection-sort",
+      "insertion-sort"
+    ],
+    "metadata": {
+      "question": "Bubble sort dijalankan pada array berisi 24 elemen. Berapa jumlah perbandingan yang dilakukan?",
+      "options": [
+        "24 perbandingan",
+        "276 perbandingan",
+        "552 perbandingan",
+        "275 perbandingan",
+        "576 perbandingan"
+      ],
+      "answer": 1,
+      "explanation": "Bubble sort membandingkan pasangan bersebelahan: pass pertama 23 perbandingan, pass kedua 22, dan seterusnya. Totalnya 1 + 2 + ... + 23 = 24 x 23 / 2 = 276.",
+      "topic": "sorting",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sorting-002",
+    "title": "Algoritma pengurutan (2)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pengurutan: Selection sort mengurutkan array 19 elemen. Berapa jumlah pertukaran (swap) maksimum yang mungkin terjadi? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sorting",
+      "bubble-sort",
+      "selection-sort",
+      "insertion-sort"
+    ],
+    "metadata": {
+      "question": "Selection sort mengurutkan array 19 elemen. Berapa jumlah pertukaran (swap) maksimum yang mungkin terjadi?",
+      "options": [
+        "20 swap",
+        "18 swap",
+        "17 swap",
+        "171 swap",
+        "19 swap"
+      ],
+      "answer": 1,
+      "explanation": "Selection sort memilih minimum pada setiap pass lalu menukarnya ke posisi yang benar. Ada 19 posisi, tetapi posisi terakhir otomatis benar, sehingga maksimum 18 swap.",
+      "topic": "sorting",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sorting-003",
+    "title": "Algoritma pengurutan (3)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pengurutan: Insertion sort menerima array 24 elemen yang sudah terurut menaik. Berapa perbandingan yang dilakukan pada kasus terbaik ini? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sorting",
+      "bubble-sort",
+      "selection-sort",
+      "insertion-sort"
+    ],
+    "metadata": {
+      "question": "Insertion sort menerima array 24 elemen yang sudah terurut menaik. Berapa perbandingan yang dilakukan pada kasus terbaik ini?",
+      "options": [
+        "22 perbandingan",
+        "23 perbandingan",
+        "276 perbandingan",
+        "24 perbandingan",
+        "25 perbandingan"
+      ],
+      "answer": 1,
+      "explanation": "Setiap elemen baru dibandingkan satu kali dengan elemen sebelumnya dan langsung berada di posisi benar, sehingga perbandingan hanya 23.",
+      "topic": "sorting",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sorting-004",
+    "title": "Algoritma pengurutan (4)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pengurutan: Array [24, 12, 15, 21, 29, 85] diproses satu pass bubble sort menaik. Hasil setelah satu pass adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sorting",
+      "bubble-sort",
+      "selection-sort",
+      "insertion-sort"
+    ],
+    "metadata": {
+      "question": "Array [24, 12, 15, 21, 29, 85] diproses satu pass bubble sort menaik. Hasil setelah satu pass adalah ...",
+      "options": [
+        "12, 24, 15, 21, 29, 85",
+        "12, 15, 21, 24, 29, 85",
+        "24, 12, 15, 21, 29, 85",
+        "24, 12, 15, 21, 85, 29"
+      ],
+      "answer": 1,
+      "explanation": "Satu pass bubble sort membandingkan setiap pasangan bersebelahan dari kiri dan menukarnya bila urutannya salah. Hasil pass pertama: 12, 15, 21, 24, 29, 85.",
+      "topic": "sorting",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sorting-005",
+    "title": "Algoritma pengurutan (5)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pengurutan: Array [49, 14, 53, 48, 83, 51] diproses satu pass selection sort menaik. Hasil setelah pass pertama adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sorting",
+      "bubble-sort",
+      "selection-sort",
+      "insertion-sort"
+    ],
+    "metadata": {
+      "question": "Array [49, 14, 53, 48, 83, 51] diproses satu pass selection sort menaik. Hasil setelah pass pertama adalah ...",
+      "options": [
+        "49, 14, 53, 48, 83, 51",
+        "14, 49, 53, 48, 83, 51",
+        "51, 83, 48, 53, 14, 49",
+        "14, 48, 49, 51, 53, 83",
+        "83, 14, 53, 48, 49, 51"
+      ],
+      "answer": 1,
+      "explanation": "Selection sort mencari elemen minimum (14) lalu menukarnya dengan elemen pertama. Hasilnya 14, 49, 53, 48, 83, 51.",
+      "topic": "sorting",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sorting-006",
+    "title": "Algoritma pengurutan (6)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pengurutan: Merge sort membagi array 8 elemen menjadi dua bagian sama besar secara rekursif. Berapa kedalaman (jumlah level) pembagiannya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sorting",
+      "bubble-sort",
+      "selection-sort",
+      "insertion-sort"
+    ],
+    "metadata": {
+      "question": "Merge sort membagi array 8 elemen menjadi dua bagian sama besar secara rekursif. Berapa kedalaman (jumlah level) pembagiannya?",
+      "options": [
+        "4 level",
+        "2 level",
+        "3 level",
+        "5 level"
+      ],
+      "answer": 2,
+      "explanation": "Setiap level membagi ukuran menjadi separuh, sehingga setelah k level tersisa n / 2^k elemen. Pembagian berhenti saat ukuran 1, yaitu k = ceil(log2 8) = 3.",
+      "topic": "sorting",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sorting-007",
+    "title": "Algoritma pengurutan (7)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pengurutan: Quick sort dengan pivot terburuk (array sudah terurut) memproses 100 elemen. Berapa perbandingan pada kasus terburuk? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sorting",
+      "bubble-sort",
+      "selection-sort",
+      "insertion-sort"
+    ],
+    "metadata": {
+      "question": "Quick sort dengan pivot terburuk (array sudah terurut) memproses 100 elemen. Berapa perbandingan pada kasus terburuk?",
+      "options": [
+        "664",
+        "1.329",
+        "10.000",
+        "100",
+        "4.950"
+      ],
+      "answer": 2,
+      "explanation": "Pivot terburuk membagi array menjadi 1 dan n - 1 elemen, sehingga rekurensinya T(n) = T(n - 1) + O(n). Total perbandingan orde n^2 = 100 x 100 = 10.000.",
+      "topic": "sorting",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sorting-008",
+    "title": "Algoritma pengurutan (8)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pengurutan: Bubble sort mengurutkan 11 elemen. Berapa perbandingan yang dilakukan pada pass ke-4? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sorting",
+      "bubble-sort",
+      "selection-sort",
+      "insertion-sort"
+    ],
+    "metadata": {
+      "question": "Bubble sort mengurutkan 11 elemen. Berapa perbandingan yang dilakukan pada pass ke-4?",
+      "options": [
+        "4 perbandingan",
+        "7 perbandingan",
+        "6 perbandingan",
+        "11 perbandingan",
+        "8 perbandingan"
+      ],
+      "answer": 1,
+      "explanation": "Setiap pass mengurangi satu perbandingan karena elemen terbesar sudah berada di posisi akhir. Pass ke-4 membandingkan 11 - 4 = 7 pasangan.",
+      "topic": "sorting",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sorting-009",
+    "title": "Algoritma pengurutan (9)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pengurutan: Insertion sort mengurutkan array [87, 97, 43, 37, 99, 38]. Berapa total pergeseran (shift) elemen yang terjadi? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sorting",
+      "bubble-sort",
+      "selection-sort",
+      "insertion-sort"
+    ],
+    "metadata": {
+      "question": "Insertion sort mengurutkan array [87, 97, 43, 37, 99, 38]. Berapa total pergeseran (shift) elemen yang terjadi?",
+      "options": [
+        "9 pergeseran",
+        "10 pergeseran",
+        "5 pergeseran",
+        "8 pergeseran",
+        "15 pergeseran"
+      ],
+      "answer": 0,
+      "explanation": "Setiap elemen yang lebih besar dari key digeser satu posisi ke kanan. Menghitung seluruh pergeseran pada array tersebut menghasilkan 9 pergeseran.",
+      "topic": "sorting",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sorting-010",
+    "title": "Algoritma pengurutan (10)",
+    "category": "komputer",
+    "summary": "Latihan algoritma pengurutan: Array 17 elemen sudah terurut menaik dan diurutkan dengan bubble sort yang memakai flag berhenti bila tidak ada pertukaran. Berapa… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sorting",
+      "bubble-sort",
+      "selection-sort",
+      "insertion-sort"
+    ],
+    "metadata": {
+      "question": "Array 17 elemen sudah terurut menaik dan diurutkan dengan bubble sort yang memakai flag berhenti bila tidak ada pertukaran. Berapa perbandingan yang dilakukan?",
+      "options": [
+        "17 perbandingan",
+        "136 perbandingan",
+        "15 perbandingan",
+        "18 perbandingan",
+        "16 perbandingan"
+      ],
+      "answer": 4,
+      "explanation": "Pass pertama membandingkan 16 pasangan tanpa satu pun pertukaran, sehingga flag langsung menghentikan algoritma. Total perbandingan 16.",
+      "topic": "sorting",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sql-agregasi-001",
+    "title": "Query SQL dan agregasi (1)",
+    "category": "komputer",
+    "summary": "Latihan query sql dan agregasi: Tabel nilai berisi baris 41, 42, 41, 14, 21 pada kolom nilai. Query SELECT SUM(nilai) FROM nilai menghasilkan ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sql-agregasi",
+      "sql",
+      "agregasi",
+      "query"
+    ],
+    "metadata": {
+      "question": "Tabel nilai berisi baris 41, 42, 41, 14, 21 pada kolom nilai. Query SELECT SUM(nilai) FROM nilai menghasilkan ...",
+      "options": [
+        "42",
+        "159",
+        "118",
+        "200",
+        "117"
+      ],
+      "answer": 1,
+      "explanation": "SUM menjumlahkan seluruh baris: 41 + 42 + 41 + 14 + 21 = 159.",
+      "topic": "sql-agregasi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sql-agregasi-002",
+    "title": "Query SQL dan agregasi (2)",
+    "category": "komputer",
+    "summary": "Latihan query sql dan agregasi: Kolom nilai berisi 10, 20, 22, 18, 10. Query SELECT AVG(nilai) FROM nilai menghasilkan ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sql-agregasi",
+      "sql",
+      "agregasi",
+      "query"
+    ],
+    "metadata": {
+      "question": "Kolom nilai berisi 10, 20, 22, 18, 10. Query SELECT AVG(nilai) FROM nilai menghasilkan ...",
+      "options": [
+        "22",
+        "32",
+        "16",
+        "17",
+        "80"
+      ],
+      "answer": 2,
+      "explanation": "AVG = jumlah seluruh nilai / banyak baris = 80 / 5 = 16.",
+      "topic": "sql-agregasi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sql-agregasi-003",
+    "title": "Query SQL dan agregasi (3)",
+    "category": "komputer",
+    "summary": "Latihan query sql dan agregasi: Tabel berisi enam baris dengan nilai 15, 25, 45, 42, 44, 39. Query SELECT COUNT(*) FROM t WHERE nilai > 40 menghasilkan ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sql-agregasi",
+      "sql",
+      "agregasi",
+      "query"
+    ],
+    "metadata": {
+      "question": "Tabel berisi enam baris dengan nilai 15, 25, 45, 42, 44, 39. Query SELECT COUNT(*) FROM t WHERE nilai > 40 menghasilkan ...",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Hanya baris dengan nilai lebih besar dari 40 yang dihitung. Baris tersebut berjumlah 3.",
+      "topic": "sql-agregasi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sql-agregasi-004",
+    "title": "Query SQL dan agregasi (4)",
+    "category": "komputer",
+    "summary": "Latihan query sql dan agregasi: Kolom nilai berisi 30, 62, 33, 93. Query SELECT MAX(nilai) - MIN(nilai) FROM t menghasilkan ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sql-agregasi",
+      "sql",
+      "agregasi",
+      "query"
+    ],
+    "metadata": {
+      "question": "Kolom nilai berisi 30, 62, 33, 93. Query SELECT MAX(nilai) - MIN(nilai) FROM t menghasilkan ...",
+      "options": [
+        "30",
+        "68",
+        "218",
+        "63",
+        "93"
+      ],
+      "answer": 3,
+      "explanation": "Nilai maksimum 93 dan minimum 30, sehingga selisihnya 63.",
+      "topic": "sql-agregasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sql-agregasi-005",
+    "title": "Query SQL dan agregasi (5)",
+    "category": "komputer",
+    "summary": "Latihan query sql dan agregasi: Query SELECT kategori, COUNT(*) FROM produk GROUP BY kategori dijalankan pada tabel 562 baris. Jika ada 5 kategori berbeda, berapa… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sql-agregasi",
+      "sql",
+      "agregasi",
+      "query"
+    ],
+    "metadata": {
+      "question": "Query SELECT kategori, COUNT(*) FROM produk GROUP BY kategori dijalankan pada tabel 562 baris. Jika ada 5 kategori berbeda, berapa baris hasilnya?",
+      "options": [
+        "112 baris",
+        "5 baris",
+        "10 baris",
+        "1 baris",
+        "562 baris"
+      ],
+      "answer": 1,
+      "explanation": "GROUP BY meringkas satu baris per kategori. Karena ada 5 kategori, hasilnya 5 baris.",
+      "topic": "sql-agregasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sql-agregasi-006",
+    "title": "Query SQL dan agregasi (6)",
+    "category": "komputer",
+    "summary": "Latihan query sql dan agregasi: Empat kategori memiliki total penjualan A=306, B=232, C=153, D=136. Query dengan GROUP BY kategori HAVING SUM(penjualan) > 200 men… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sql-agregasi",
+      "sql",
+      "agregasi",
+      "query"
+    ],
+    "metadata": {
+      "question": "Empat kategori memiliki total penjualan A=306, B=232, C=153, D=136. Query dengan GROUP BY kategori HAVING SUM(penjualan) > 200 mengembalikan berapa baris?",
+      "options": [
+        "1 baris",
+        "4 baris",
+        "2 baris",
+        "3 baris"
+      ],
+      "answer": 2,
+      "explanation": "HAVING menyaring grup setelah agregasi. Grup dengan total di atas 200 berjumlah 2, sehingga hasilnya 2 baris.",
+      "topic": "sql-agregasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sql-agregasi-007",
+    "title": "Query SQL dan agregasi (7)",
+    "category": "komputer",
+    "summary": "Latihan query sql dan agregasi: Hasil SELECT nim FROM A berisi 143 baris dan SELECT nim FROM B berisi 194 baris. Sebanyak 100 baris muncul di kedua hasil. Berapa Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sql-agregasi",
+      "sql",
+      "agregasi",
+      "query"
+    ],
+    "metadata": {
+      "question": "Hasil SELECT nim FROM A berisi 143 baris dan SELECT nim FROM B berisi 194 baris. Sebanyak 100 baris muncul di kedua hasil. Berapa baris hasil UNION (tanpa duplikat)?",
+      "options": [
+        "337 baris",
+        "237 baris",
+        "437 baris",
+        "143 baris",
+        "100 baris"
+      ],
+      "answer": 1,
+      "explanation": "UNION membuang duplikat, sehingga hasilnya |A| + |B| - irisan = 143 + 194 - 100 = 237 baris.",
+      "topic": "sql-agregasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sql-agregasi-008",
+    "title": "Query SQL dan agregasi (8)",
+    "category": "komputer",
+    "summary": "Latihan query sql dan agregasi: Tabel A berisi 194 baris dan tabel B berisi 126 baris. Sebanyak 75 baris identik muncul di keduanya. Berapa baris hasil SELECT * F… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sql-agregasi",
+      "sql",
+      "agregasi",
+      "query"
+    ],
+    "metadata": {
+      "question": "Tabel A berisi 194 baris dan tabel B berisi 126 baris. Sebanyak 75 baris identik muncul di keduanya. Berapa baris hasil SELECT * FROM A INTERSECT SELECT * FROM B?",
+      "options": [
+        "245 baris",
+        "320 baris",
+        "126 baris",
+        "75 baris",
+        "194 baris"
+      ],
+      "answer": 3,
+      "explanation": "INTERSECT hanya mengambil baris yang ada di kedua hasil, yaitu sebanyak 75 baris.",
+      "topic": "sql-agregasi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sql-agregasi-009",
+    "title": "Query SQL dan agregasi (9)",
+    "category": "komputer",
+    "summary": "Latihan query sql dan agregasi: Tabel A berisi 105 baris dan B berisi 50 baris, dengan 37 baris yang sama di keduanya. Berapa baris hasil A EXCEPT B? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sql-agregasi",
+      "sql",
+      "agregasi",
+      "query"
+    ],
+    "metadata": {
+      "question": "Tabel A berisi 105 baris dan B berisi 50 baris, dengan 37 baris yang sama di keduanya. Berapa baris hasil A EXCEPT B?",
+      "options": [
+        "37 baris",
+        "155 baris",
+        "68 baris",
+        "142 baris",
+        "105 baris"
+      ],
+      "answer": 2,
+      "explanation": "EXCEPT mengambil baris A yang tidak ada di B: 105 - 37 = 68 baris.",
+      "topic": "sql-agregasi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-sql-agregasi-010",
+    "title": "Query SQL dan agregasi (10)",
+    "category": "komputer",
+    "summary": "Latihan query sql dan agregasi: Kolom nilai berisi 40, 62, 82, 35. Query SELECT nilai FROM t ORDER BY nilai DESC LIMIT 1 menghasilkan ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "sql-agregasi",
+      "sql",
+      "agregasi",
+      "query"
+    ],
+    "metadata": {
+      "question": "Kolom nilai berisi 40, 62, 82, 35. Query SELECT nilai FROM t ORDER BY nilai DESC LIMIT 1 menghasilkan ...",
+      "options": [
+        "81",
+        "40",
+        "35",
+        "82"
+      ],
+      "answer": 3,
+      "explanation": "ORDER BY nilai DESC mengurutkan dari terbesar, dan LIMIT 1 mengambil baris pertama, yaitu nilai terbesar 82.",
+      "topic": "sql-agregasi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-struktur-data-001",
+    "title": "Operasi struktur data (1)",
+    "category": "komputer",
+    "summary": "Latihan operasi struktur data: Stack kosong dikenai operasi push(31), push(64), push(95), pop(), push(100), pop(). Nilai yang dikeluarkan pada operasi pop terakh… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "struktur-data",
+      "stack",
+      "queue",
+      "pohon-biner"
+    ],
+    "metadata": {
+      "question": "Stack kosong dikenai operasi push(31), push(64), push(95), pop(), push(100), pop(). Nilai yang dikeluarkan pada operasi pop terakhir adalah ...",
+      "options": [
+        "31",
+        "95",
+        "100",
+        "64"
+      ],
+      "answer": 2,
+      "explanation": "Setelah tiga push, isi stack dari bawah ke atas 31, 64, 95. Pop pertama mengeluarkan 95, lalu push(100) menaruhnya di puncak sehingga pop terakhir mengeluarkan 100.",
+      "topic": "struktur-data",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-struktur-data-002",
+    "title": "Operasi struktur data (2)",
+    "category": "komputer",
+    "summary": "Latihan operasi struktur data: Queue kosong dikenai enqueue(40), enqueue(59), enqueue(84), dequeue(), enqueue(129), dequeue(). Nilai yang keluar pada dequeue ked… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "struktur-data",
+      "stack",
+      "queue",
+      "pohon-biner"
+    ],
+    "metadata": {
+      "question": "Queue kosong dikenai enqueue(40), enqueue(59), enqueue(84), dequeue(), enqueue(129), dequeue(). Nilai yang keluar pada dequeue kedua adalah ...",
+      "options": [
+        "84",
+        "59",
+        "129",
+        "40",
+        "143"
+      ],
+      "answer": 1,
+      "explanation": "Queue bersifat FIFO. Dequeue pertama mengeluarkan 40, sehingga urutan depan menjadi 59, 84, 129. Dequeue kedua mengeluarkan 59.",
+      "topic": "struktur-data",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-struktur-data-003",
+    "title": "Operasi struktur data (3)",
+    "category": "komputer",
+    "summary": "Latihan operasi struktur data: Array dimulai pada alamat 4.000 dan setiap elemen berukuran 8 byte. Alamat elemen indeks 3 (0-based) adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "struktur-data",
+      "stack",
+      "queue",
+      "pohon-biner"
+    ],
+    "metadata": {
+      "question": "Array dimulai pada alamat 4.000 dan setiap elemen berukuran 8 byte. Alamat elemen indeks 3 (0-based) adalah ...",
+      "options": [
+        "4032",
+        "4024",
+        "4016",
+        "4003",
+        "4048"
+      ],
+      "answer": 1,
+      "explanation": "Alamat elemen = alamat basis + indeks x ukuran elemen = 4.000 + 3 x 8 = 4.024.",
+      "topic": "struktur-data",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-struktur-data-004",
+    "title": "Operasi struktur data (4)",
+    "category": "komputer",
+    "summary": "Latihan operasi struktur data: Singly linked list berisi 33 node. Berapa pointer next yang harus diikuti untuk mencapai node terakhir mulai dari head? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "struktur-data",
+      "stack",
+      "queue",
+      "pohon-biner"
+    ],
+    "metadata": {
+      "question": "Singly linked list berisi 33 node. Berapa pointer next yang harus diikuti untuk mencapai node terakhir mulai dari head?",
+      "options": [
+        "16",
+        "33",
+        "32",
+        "31",
+        "34"
+      ],
+      "answer": 2,
+      "explanation": "Dari node pertama ke node ke-33 dibutuhkan 33 - 1 = 32 perpindahan pointer, karena node pertama sudah merupakan posisi awal.",
+      "topic": "struktur-data",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-struktur-data-005",
+    "title": "Operasi struktur data (5)",
+    "category": "komputer",
+    "summary": "Latihan operasi struktur data: Pohon biner seimbang (setiap level terisi penuh kecuali mungkin level terakhir) memiliki 275 node. Tinggi minimum pohon tersebut d… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "struktur-data",
+      "stack",
+      "queue",
+      "pohon-biner"
+    ],
+    "metadata": {
+      "question": "Pohon biner seimbang (setiap level terisi penuh kecuali mungkin level terakhir) memiliki 275 node. Tinggi minimum pohon tersebut dalam satuan sisi adalah ...",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "Pohon biner dengan tinggi h maksimal memuat 2^(h+1) - 1 node. Untuk 275 node, tinggi minimum = floor(log2 275) = 8.",
+      "topic": "struktur-data",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-struktur-data-006",
+    "title": "Operasi struktur data (6)",
+    "category": "komputer",
+    "summary": "Latihan operasi struktur data: Berapa jumlah node maksimum pada pohon biner dengan tinggi 9 (tinggi dihitung dalam satuan sisi dari akar ke daun)? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "struktur-data",
+      "stack",
+      "queue",
+      "pohon-biner"
+    ],
+    "metadata": {
+      "question": "Berapa jumlah node maksimum pada pohon biner dengan tinggi 9 (tinggi dihitung dalam satuan sisi dari akar ke daun)?",
+      "options": [
+        "512",
+        "1.024",
+        "511",
+        "1.023",
+        "513"
+      ],
+      "answer": 3,
+      "explanation": "Pohon biner penuh dengan tinggi 9 sisi memiliki 10 level yang memuat 1 + 2 + 4 + ... + 2^9 = 2^(9 + 1) - 1 = 1.023 node.",
+      "topic": "struktur-data",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-struktur-data-007",
+    "title": "Operasi struktur data (7)",
+    "category": "komputer",
+    "summary": "Latihan operasi struktur data: Pohon biner penuh (full binary tree) memiliki 7 level. Berapa jumlah node daunnya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "struktur-data",
+      "stack",
+      "queue",
+      "pohon-biner"
+    ],
+    "metadata": {
+      "question": "Pohon biner penuh (full binary tree) memiliki 7 level. Berapa jumlah node daunnya?",
+      "options": [
+        "63",
+        "64",
+        "65",
+        "128",
+        "14"
+      ],
+      "answer": 1,
+      "explanation": "Pada pohon biner penuh setiap node internal punya dua anak, sehingga jumlah daun berlipat dua tiap level. Level terakhir (level ke-7) memuat 2^(7 - 1) = 64 daun.",
+      "topic": "struktur-data",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-struktur-data-008",
+    "title": "Operasi struktur data (8)",
+    "category": "komputer",
+    "summary": "Latihan operasi struktur data: Circular queue berkapasitas 16 elemen saat ini berisi 2 elemen. Berapa elemen lagi yang masih dapat ditambahkan? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "struktur-data",
+      "stack",
+      "queue",
+      "pohon-biner"
+    ],
+    "metadata": {
+      "question": "Circular queue berkapasitas 16 elemen saat ini berisi 2 elemen. Berapa elemen lagi yang masih dapat ditambahkan?",
+      "options": [
+        "15",
+        "18",
+        "16",
+        "14",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "Sisa ruang = kapasitas - isi = 16 - 2 = 14 elemen.",
+      "topic": "struktur-data",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-struktur-data-009",
+    "title": "Operasi struktur data (9)",
+    "category": "komputer",
+    "summary": "Latihan operasi struktur data: Stack kosong menerima 8 operasi push, lalu 2 operasi pop, kemudian 10 push dan 7 pop. Berapa elemen yang tersisa di stack? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "struktur-data",
+      "stack",
+      "queue",
+      "pohon-biner"
+    ],
+    "metadata": {
+      "question": "Stack kosong menerima 8 operasi push, lalu 2 operasi pop, kemudian 10 push dan 7 pop. Berapa elemen yang tersisa di stack?",
+      "options": [
+        "6",
+        "10",
+        "18",
+        "3",
+        "9"
+      ],
+      "answer": 4,
+      "explanation": "Hitung selisih bersih: 8 - 2 + 10 - 7 = 9 elemen tersisa.",
+      "topic": "struktur-data",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-struktur-data-010",
+    "title": "Operasi struktur data (10)",
+    "category": "komputer",
+    "summary": "Latihan operasi struktur data: Ekspresi postfix 5 5 + 8 * dievaluasi menggunakan stack. Hasil akhirnya adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "struktur-data",
+      "stack",
+      "queue",
+      "pohon-biner"
+    ],
+    "metadata": {
+      "question": "Ekspresi postfix 5 5 + 8 * dievaluasi menggunakan stack. Hasil akhirnya adalah ...",
+      "options": [
+        "18",
+        "33",
+        "80",
+        "90",
+        "45"
+      ],
+      "answer": 2,
+      "explanation": "Baca postfix dari kiri: push 5 dan 5, lalu operator + mengambil keduanya sehingga menghasilkan 10. Push 8, lalu operator * mengalikan 10 dengan 8 sehingga hasilnya 80.",
+      "topic": "struktur-data",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-teori-informasi-001",
+    "title": "Teori informasi dan pengkodean (1)",
+    "category": "komputer",
+    "summary": "Latihan teori informasi dan pengkodean: Berapa jumlah bit minimum yang dibutuhkan untuk menyandikan 142 simbol berbeda dengan kode biner panjang tetap? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "pengkodean",
+      "bit"
+    ],
+    "metadata": {
+      "question": "Berapa jumlah bit minimum yang dibutuhkan untuk menyandikan 142 simbol berbeda dengan kode biner panjang tetap?",
+      "options": [
+        "9 bit",
+        "8 bit",
+        "7 bit",
+        "10 bit",
+        "142 bit"
+      ],
+      "answer": 1,
+      "explanation": "Dengan b bit tersedia 2^b kode. Karena 2^7 < 142 <= 2^8, dibutuhkan b = ceil(log2 142) = 8 bit.",
+      "topic": "teori-informasi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-teori-informasi-002",
+    "title": "Teori informasi dan pengkodean (2)",
+    "category": "komputer",
+    "summary": "Latihan teori informasi dan pengkodean: Kode biner panjang tetap sebanyak 10 bit dapat merepresentasikan berapa simbol berbeda? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "pengkodean",
+      "bit"
+    ],
+    "metadata": {
+      "question": "Kode biner panjang tetap sebanyak 10 bit dapat merepresentasikan berapa simbol berbeda?",
+      "options": [
+        "1.024 simbol",
+        "1.023 simbol",
+        "512 simbol",
+        "20 simbol",
+        "2.048 simbol"
+      ],
+      "answer": 0,
+      "explanation": "Setiap bit punya dua kemungkinan, sehingga 10 bit menghasilkan 2^10 = 1.024 pola berbeda.",
+      "topic": "teori-informasi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-teori-informasi-003",
+    "title": "Teori informasi dan pengkodean (3)",
+    "category": "komputer",
+    "summary": "Latihan teori informasi dan pengkodean: Sebuah sumber menghasilkan 128 simbol yang equiprobable (peluangnya sama). Berapa entropi sumber tersebut? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "pengkodean",
+      "bit"
+    ],
+    "metadata": {
+      "question": "Sebuah sumber menghasilkan 128 simbol yang equiprobable (peluangnya sama). Berapa entropi sumber tersebut?",
+      "options": [
+        "6 bit/simbol",
+        "7 bit/simbol",
+        "8 bit/simbol",
+        "14 bit/simbol"
+      ],
+      "answer": 1,
+      "explanation": "Entropi sumber equiprobable dengan 128 simbol adalah log2 128 = 7 bit per simbol.",
+      "topic": "teori-informasi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-teori-informasi-004",
+    "title": "Teori informasi dan pengkodean (4)",
+    "category": "komputer",
+    "summary": "Latihan teori informasi dan pengkodean: Sumber biner menghasilkan simbol 1 dengan peluang 0.75 dan simbol 0 dengan peluang 0.25. Entropi sumber tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "pengkodean",
+      "bit"
+    ],
+    "metadata": {
+      "question": "Sumber biner menghasilkan simbol 1 dengan peluang 0.75 dan simbol 0 dengan peluang 0.25. Entropi sumber tersebut adalah ...",
+      "options": [
+        "0.811 bit",
+        "1.623 bit",
+        "0.406 bit",
+        "0.75 bit",
+        "0.189 bit"
+      ],
+      "answer": 0,
+      "explanation": "H = -p log2 p - (1-p) log2(1-p) = -0.75 log2 0.75 - 0.25 log2 0.25 = 0.811 bit.",
+      "topic": "teori-informasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-teori-informasi-005",
+    "title": "Teori informasi dan pengkodean (5)",
+    "category": "komputer",
+    "summary": "Latihan teori informasi dan pengkodean: Sebuah simbol memiliki peluang kemunculan 1/16. Berapa panjang kode minimum yang efisien untuk simbol tersebut? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "pengkodean",
+      "bit"
+    ],
+    "metadata": {
+      "question": "Sebuah simbol memiliki peluang kemunculan 1/16. Berapa panjang kode minimum yang efisien untuk simbol tersebut?",
+      "options": [
+        "8 bit",
+        "3 bit",
+        "16 bit",
+        "4 bit",
+        "5 bit"
+      ],
+      "answer": 3,
+      "explanation": "Menurut teori informasi, panjang kode ideal = -log2(p) = -log2(1/16) = 4 bit.",
+      "topic": "teori-informasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-teori-informasi-006",
+    "title": "Teori informasi dan pengkodean (6)",
+    "category": "komputer",
+    "summary": "Latihan teori informasi dan pengkodean: Pesan terdiri atas 200 simbol, masing-masing direpresentasikan dengan 8 bit. Berapa ukuran pesan tersebut dalam byte? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "pengkodean",
+      "bit"
+    ],
+    "metadata": {
+      "question": "Pesan terdiri atas 200 simbol, masing-masing direpresentasikan dengan 8 bit. Berapa ukuran pesan tersebut dalam byte?",
+      "options": [
+        "208 byte",
+        "400 byte",
+        "1.600 byte",
+        "100 byte",
+        "200 byte"
+      ],
+      "answer": 4,
+      "explanation": "Total bit = 200 x 8 = 1.600 bit. Dibagi 8 menjadi 200 byte.",
+      "topic": "teori-informasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-teori-informasi-007",
+    "title": "Teori informasi dan pengkodean (7)",
+    "category": "komputer",
+    "summary": "Latihan teori informasi dan pengkodean: Berapa bit minimum untuk memberi kode unik pada 20 huruf berbeda dengan panjang kode tetap? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "pengkodean",
+      "bit"
+    ],
+    "metadata": {
+      "question": "Berapa bit minimum untuk memberi kode unik pada 20 huruf berbeda dengan panjang kode tetap?",
+      "options": [
+        "20 bit",
+        "6 bit",
+        "4 bit",
+        "7 bit",
+        "5 bit"
+      ],
+      "answer": 4,
+      "explanation": "Butuh 2^b >= 20. Karena 2^4 < 20 <= 2^5, jumlah bit minimum adalah 5.",
+      "topic": "teori-informasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-teori-informasi-008",
+    "title": "Teori informasi dan pengkodean (8)",
+    "category": "komputer",
+    "summary": "Latihan teori informasi dan pengkodean: Sebanyak 121 simbol dikodekan dengan panjang tetap 8 bit. Berapa bit redundan per simbol dibanding kode minimumnya? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "pengkodean",
+      "bit"
+    ],
+    "metadata": {
+      "question": "Sebanyak 121 simbol dikodekan dengan panjang tetap 8 bit. Berapa bit redundan per simbol dibanding kode minimumnya?",
+      "options": [
+        "121 bit",
+        "7 bit",
+        "0 bit",
+        "1 bit",
+        "2 bit"
+      ],
+      "answer": 3,
+      "explanation": "Kode minimum = ceil(log2 121) = 7 bit. Dengan kode 8 bit, redundansinya = 8 - 7 = 1 bit per simbol.",
+      "topic": "teori-informasi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-teori-informasi-009",
+    "title": "Teori informasi dan pengkodean (9)",
+    "category": "komputer",
+    "summary": "Latihan teori informasi dan pengkodean: Sebuah pesan terdiri atas 117 simbol dan setiap simbol dikodekan dengan 4 bit. Berapa total bit yang dibutuhkan? Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "pengkodean",
+      "bit"
+    ],
+    "metadata": {
+      "question": "Sebuah pesan terdiri atas 117 simbol dan setiap simbol dikodekan dengan 4 bit. Berapa total bit yang dibutuhkan?",
+      "options": [
+        "121 bit",
+        "936 bit",
+        "468 bit",
+        "59 bit",
+        "117 bit"
+      ],
+      "answer": 2,
+      "explanation": "Total bit = jumlah simbol x panjang kode = 117 x 4 = 468 bit.",
+      "topic": "teori-informasi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-komputer-teori-informasi-010",
+    "title": "Teori informasi dan pengkodean (10)",
+    "category": "komputer",
+    "summary": "Latihan teori informasi dan pengkodean: Teks 2.464 karakter awalnya memakai 8 bit per karakter. Setelah dikompresi, rata-rata panjang kodenya 5 bit per karakter. Berapa b… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "teori-informasi",
+      "entropi",
+      "pengkodean",
+      "bit"
+    ],
+    "metadata": {
+      "question": "Teks 2.464 karakter awalnya memakai 8 bit per karakter. Setelah dikompresi, rata-rata panjang kodenya 5 bit per karakter. Berapa bit yang dihemat?",
+      "options": [
+        "12.320 bit",
+        "2.464 bit",
+        "924 bit",
+        "7.392 bit",
+        "59.136 bit"
+      ],
+      "answer": 3,
+      "explanation": "Penghematan per karakter = 8 - 5 = 3 bit. Total penghematan = 2.464 x 3 = 7.392 bit.",
+      "topic": "teori-informasi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  }
+]

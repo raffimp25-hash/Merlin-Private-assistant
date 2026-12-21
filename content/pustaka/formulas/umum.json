@@ -1,0 +1,1332 @@
+[
+  {
+    "slug": "rumus-slovin-ukuran-sampel",
+    "title": "Ukuran Sampel Rumus Slovin",
+    "category": "umum",
+    "summary": "Memperkirakan ukuran sampel minimal dari populasi berhingga dengan batas toleransi kesalahan tertentu.",
+    "tags": [
+      "umum",
+      "statistika",
+      "sampling",
+      "riset"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n = \\frac{N}{1 + N e^2}",
+      "description": "Rumus Slovin membagi ukuran populasi N dengan (1 + N e^2), dengan e adalah batas toleransi kesalahan. Hasilnya biasanya dibulatkan ke atas; rumus ini mengasumsikan populasi berhingga dan pengambilan sampel acak sederhana.",
+      "variables": [
+        {
+          "symbol": "n",
+          "meaning": "ukuran sampel yang dibutuhkan",
+          "unit": "responden"
+        },
+        {
+          "symbol": "N",
+          "meaning": "jumlah anggota populasi",
+          "unit": "orang"
+        },
+        {
+          "symbol": "e",
+          "meaning": "batas toleransi kesalahan sebagai desimal",
+          "unit": ""
+        }
+      ],
+      "example": "Untuk populasi $N = 200$ dan toleransi $e = 0{,}05$, $n = 200 / (1 + 200 \\times 0{,}05^2) = 200 / 1{,}5 \\approx 133{,}33$, dibulatkan menjadi $134$ responden."
+    }
+  },
+  {
+    "slug": "rumus-ukuran-sampel-proporsi-cochran",
+    "title": "Ukuran Sampel Proporsi Cochran",
+    "category": "umum",
+    "summary": "Menghitung ukuran sampel untuk memperkirakan proporsi populasi dengan tingkat kepercayaan dan margin kesalahan tertentu.",
+    "tags": [
+      "umum",
+      "statistika",
+      "sampling",
+      "proporsi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n_0 = \\frac{z^2 p(1-p)}{e^2}",
+      "description": "Ukuran sampel awal untuk estimasi proporsi bergantung pada nilai kritis z, perkiraan proporsi p, dan margin kesalahan e. Jika proporsi belum diketahui, p = 0,5 memberi ukuran sampel paling konservatif.",
+      "variables": [
+        {
+          "symbol": "n_0",
+          "meaning": "ukuran sampel awal sebelum koreksi populasi",
+          "unit": "responden"
+        },
+        {
+          "symbol": "z",
+          "meaning": "nilai kritis distribusi normal untuk tingkat kepercayaan",
+          "unit": ""
+        },
+        {
+          "symbol": "p",
+          "meaning": "perkiraan proporsi populasi (0 sampai 1)",
+          "unit": ""
+        },
+        {
+          "symbol": "e",
+          "meaning": "margin kesalahan yang diinginkan",
+          "unit": ""
+        }
+      ],
+      "example": "Dengan kepercayaan $95\\%$ ($z = 1{,}96$), $p = 0{,}5$, dan $e = 0{,}05$: $n_0 = 1{,}96^2 \\times 0{,}25 / 0{,}05^2 = 384{,}16$, dibulatkan menjadi $385$ responden."
+    }
+  },
+  {
+    "slug": "rumus-koreksi-populasi-terbatas-sampel",
+    "title": "Koreksi Populasi Terbatas untuk Ukuran Sampel",
+    "category": "umum",
+    "summary": "Menyesuaikan ukuran sampel awal ketika populasi berhingga dan sampel yang diambil merupakan bagian cukup besar dari populasi.",
+    "tags": [
+      "umum",
+      "statistika",
+      "sampling",
+      "populasi-terbatas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n = \\frac{n_0}{1 + \\frac{n_0 - 1}{N}}",
+      "description": "Koreksi populasi terbatas memperkecil ukuran sampel awal n0 apabila populasinya kecil dibandingkan n0. Jika N sangat besar, penyebut mendekati 1 sehingga hasilnya hampir sama dengan n0.",
+      "variables": [
+        {
+          "symbol": "n",
+          "meaning": "ukuran sampel setelah koreksi",
+          "unit": "responden"
+        },
+        {
+          "symbol": "n_0",
+          "meaning": "ukuran sampel awal tanpa koreksi",
+          "unit": "responden"
+        },
+        {
+          "symbol": "N",
+          "meaning": "jumlah anggota populasi",
+          "unit": "orang"
+        }
+      ],
+      "example": "Dengan $n_0 = 385$ dan populasi $N = 1000$: $n = 385 / (1 + 384/1000) = 385 / 1{,}384 \\approx 278{,}18$, dibulatkan menjadi $279$ responden."
+    }
+  },
+  {
+    "slug": "rumus-margin-of-error-proporsi",
+    "title": "Margin of Error Estimasi Proporsi",
+    "category": "umum",
+    "summary": "Menghitung setengah lebar selang kepercayaan untuk estimasi proporsi dari ukuran sampel dan tingkat keyakinan.",
+    "tags": [
+      "umum",
+      "statistika",
+      "margin-of-error",
+      "proporsi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "e = z \\sqrt{\\frac{p(1-p)}{n}}",
+      "description": "Margin of error adalah nilai kritis z dikali galat baku proporsi. Untuk tingkat kepercayaan 95 persen digunakan z sekitar 1,96; semakin besar sampel n, semakin kecil margin of error yang diperoleh.",
+      "variables": [
+        {
+          "symbol": "e",
+          "meaning": "margin of error sebagai proporsi",
+          "unit": ""
+        },
+        {
+          "symbol": "z",
+          "meaning": "nilai kritis normal sesuai tingkat kepercayaan",
+          "unit": ""
+        },
+        {
+          "symbol": "p",
+          "meaning": "proporsi yang diamati atau diperkirakan",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "ukuran sampel",
+          "unit": "responden"
+        }
+      ],
+      "example": "Untuk $p = 0{,}5$, $n = 400$, dan $z = 1{,}96$: $e = 1{,}96 \\sqrt{0{,}25 / 400} = 1{,}96 \\times 0{,}025 = 0{,}049$ atau $4{,}9\\%$."
+    }
+  },
+  {
+    "slug": "rumus-interval-kepercayaan-rata-rata-z",
+    "title": "Interval Kepercayaan Rata-Rata (Sigma Diketahui)",
+    "category": "umum",
+    "summary": "Membentuk selang kepercayaan untuk rata-rata populasi ketika simpangan baku populasi diketahui dan sampel berukuran memadai.",
+    "tags": [
+      "umum",
+      "statistika",
+      "interval-kepercayaan",
+      "rata-rata"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\bar{x} \\pm z \\frac{\\sigma}{\\sqrt{n}}",
+      "description": "Selang kepercayaan dibentuk dari rata-rata sampel ditambah atau dikurangi nilai kritis z dikali galat baku sigma dibagi akar n. Jika sigma populasi tidak diketahui dan sampel kecil, z diganti nilai kritis distribusi t.",
+      "variables": [
+        {
+          "symbol": "\\bar{x}",
+          "meaning": "rata-rata sampel",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "z",
+          "meaning": "nilai kritis normal untuk tingkat kepercayaan",
+          "unit": ""
+        },
+        {
+          "symbol": "\\sigma",
+          "meaning": "simpangan baku populasi",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "n",
+          "meaning": "ukuran sampel",
+          "unit": "pengamatan"
+        }
+      ],
+      "example": "Untuk $\\bar{x} = 72$, $\\sigma = 10$, $n = 100$, dan $z = 1{,}96$: margin $= 1{,}96 \\times 10 / 10 = 1{,}96$, sehingga selang kepercayaan $95\\%$ adalah $[70{,}04;\\ 73{,}96]$."
+    }
+  },
+  {
+    "slug": "rumus-interval-kepercayaan-proporsi",
+    "title": "Interval Kepercayaan Proporsi",
+    "category": "umum",
+    "summary": "Membentuk selang kepercayaan untuk proporsi populasi berdasarkan proporsi sampel dan ukuran sampel.",
+    "tags": [
+      "umum",
+      "statistika",
+      "interval-kepercayaan",
+      "proporsi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\hat{p} \\pm z \\sqrt{\\frac{\\hat{p}(1-\\hat{p})}{n}}",
+      "description": "Selang kepercayaan proporsi berpusat pada proporsi sampel p-topi dan selebar z dikali galat baku proporsi. Pendekatan normal ini memadai bila jumlah keberhasilan dan kegagalan dalam sampel masing-masing cukup besar.",
+      "variables": [
+        {
+          "symbol": "\\hat{p}",
+          "meaning": "proporsi keberhasilan dalam sampel",
+          "unit": ""
+        },
+        {
+          "symbol": "z",
+          "meaning": "nilai kritis normal untuk tingkat kepercayaan",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "ukuran sampel",
+          "unit": "responden"
+        }
+      ],
+      "example": "Untuk $\\hat{p} = 0{,}6$, $n = 400$, dan $z = 1{,}96$: galat baku $= \\sqrt{0{,}24/400} \\approx 0{,}0245$, margin $\\approx 0{,}0480$, sehingga selang $95\\%$ adalah $[0{,}552;\\ 0{,}648]$."
+    }
+  },
+  {
+    "slug": "rumus-standard-error-rata-rata-sampel",
+    "title": "Galat Baku Rata-Rata Sampel",
+    "category": "umum",
+    "summary": "Menghitung simpangan baku distribusi sampel rata-rata dari simpangan baku sampel dan ukuran sampel.",
+    "tags": [
+      "umum",
+      "statistika",
+      "standard-error",
+      "rata-rata"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "SE = \\frac{s}{\\sqrt{n}}",
+      "description": "Galat baku rata-rata mengukur seberapa jauh rata-rata sampel biasanya menyimpang dari rata-rata populasi. Nilainya adalah simpangan baku sampel s dibagi akar ukuran sampel n dan menjadi dasar perhitungan margin of error.",
+      "variables": [
+        {
+          "symbol": "SE",
+          "meaning": "galat baku rata-rata sampel",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "s",
+          "meaning": "simpangan baku sampel",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "n",
+          "meaning": "ukuran sampel",
+          "unit": "pengamatan"
+        }
+      ],
+      "example": "Sampel dengan $s = 12$ dan $n = 36$ memiliki galat baku $SE = 12 / \\sqrt{36} = 12/6 = 2$ satuan."
+    }
+  },
+  {
+    "slug": "rumus-skor-z-standardisasi-data",
+    "title": "Skor Z (Standardisasi Nilai)",
+    "category": "umum",
+    "summary": "Mengubah nilai mentah menjadi skor terstandardisasi yang menyatakan jaraknya dari rata-rata dalam satuan simpangan baku.",
+    "tags": [
+      "umum",
+      "statistika",
+      "skor-z",
+      "standardisasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "z = \\frac{x - \\mu}{\\sigma}",
+      "description": "Skor z menunjukkan berapa banyak simpangan baku sebuah nilai berada di atas atau di bawah rata-rata populasi. Standardisasi ini memungkinkan perbandingan nilai dari skala yang berbeda.",
+      "variables": [
+        {
+          "symbol": "z",
+          "meaning": "skor z atau skor standar",
+          "unit": "simpangan baku"
+        },
+        {
+          "symbol": "x",
+          "meaning": "nilai mentah yang diukur",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "\\mu",
+          "meaning": "rata-rata populasi atau acuan",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "\\sigma",
+          "meaning": "simpangan baku populasi atau acuan",
+          "unit": "satuan data"
+        }
+      ],
+      "example": "Nilai $x = 80$ dari distribusi dengan $\\mu = 70$ dan $\\sigma = 5$ memiliki skor $z = (80 - 70)/5 = 2$, artinya dua simpangan baku di atas rata-rata."
+    }
+  },
+  {
+    "slug": "rumus-skor-t-persentil",
+    "title": "Konversi Skor Z ke Skor T",
+    "category": "umum",
+    "summary": "Mengubah skor z menjadi skor T yang memiliki rata-rata 50 dan simpangan baku 10 agar lebih mudah dibaca.",
+    "tags": [
+      "umum",
+      "statistika",
+      "skor-t",
+      "psikometri"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "T = 50 + 10z",
+      "description": "Skor T adalah transformasi linear skor z dengan rata-rata 50 dan simpangan baku 10. Jika digunakan skala dengan rata-rata 500 dan simpangan baku 100, rumusnya menjadi 500 + 100z.",
+      "variables": [
+        {
+          "symbol": "T",
+          "meaning": "skor T dengan rata-rata 50",
+          "unit": "poin"
+        },
+        {
+          "symbol": "z",
+          "meaning": "skor z",
+          "unit": "simpangan baku"
+        }
+      ],
+      "example": "Skor $z = 1{,}5$ setara dengan $T = 50 + 10 \\times 1{,}5 = 65$ pada skala skor T."
+    }
+  },
+  {
+    "slug": "rumus-indeks-persen-skala-likert",
+    "title": "Indeks Persentase Skala Likert",
+    "category": "umum",
+    "summary": "Mengubah total skor jawaban responden pada butir skala Likert menjadi indeks persentase terhadap skor maksimum.",
+    "tags": [
+      "umum",
+      "statistika",
+      "skala-likert",
+      "kuesioner"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I = \\frac{\\sum_{i=1}^{N} x_i}{N \\cdot s_{\\max}} \\times 100\\%",
+      "description": "Indeks persentase membandingkan jumlah skor responden pada satu butir dengan skor maksimum yang mungkin. Untuk indeks gabungan beberapa butir, hitung indeks tiap butir lalu rata-ratakan.",
+      "variables": [
+        {
+          "symbol": "I",
+          "meaning": "indeks persentase skor butir",
+          "unit": "%"
+        },
+        {
+          "symbol": "x_i",
+          "meaning": "skor responden ke-i pada butir tersebut",
+          "unit": "poin"
+        },
+        {
+          "symbol": "N",
+          "meaning": "jumlah responden",
+          "unit": "orang"
+        },
+        {
+          "symbol": "s_{\\max}",
+          "meaning": "skor tertinggi pada skala Likert",
+          "unit": "poin"
+        }
+      ],
+      "example": "Satu butir skala 1 sampai 5 dijawab $40$ responden dengan total skor $148$, maka $I = 148 / (40 \\times 5) \\times 100\\% = 74\\%$."
+    }
+  },
+  {
+    "slug": "rumus-sturges-jumlah-kelas",
+    "title": "Banyak Kelas Interval Menurut Sturges",
+    "category": "umum",
+    "summary": "Menentukan jumlah kelas yang wajar untuk menyusun tabel distribusi frekuensi dari banyak data pengamatan.",
+    "tags": [
+      "umum",
+      "statistika",
+      "distribusi-frekuensi",
+      "sturges"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "k = \\left\\lceil 1 + 3{,}322 \\log_{10} n \\right\\rceil",
+      "description": "Aturan Sturges memberi perkiraan banyak kelas interval yang tidak terlalu banyak dan tidak terlalu sedikit. Nilai dihitung dari logaritma basis 10 jumlah data n, lalu dibulatkan ke atas ke bilangan bulat terdekat.",
+      "variables": [
+        {
+          "symbol": "k",
+          "meaning": "jumlah kelas interval",
+          "unit": "kelas"
+        },
+        {
+          "symbol": "n",
+          "meaning": "banyak data pengamatan",
+          "unit": "data"
+        }
+      ],
+      "example": "Untuk $n = 100$ data: $k = \\lceil 1 + 3{,}322 \\times \\log_{10}(100) \\rceil = \\lceil 1 + 6{,}644 \\rceil = \\lceil 7{,}644 \\rceil = 8$ kelas."
+    }
+  },
+  {
+    "slug": "rumus-panjang-interval-kelas-data",
+    "title": "Panjang Interval Kelas Data Berkelompok",
+    "category": "umum",
+    "summary": "Menghitung lebar setiap kelas pada tabel distribusi frekuensi dari rentang data dan jumlah kelas yang dipilih.",
+    "tags": [
+      "umum",
+      "statistika",
+      "distribusi-frekuensi",
+      "kelas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "c = \\frac{x_{\\max} - x_{\\min}}{k}",
+      "description": "Panjang interval kelas adalah selisih data terbesar dan terkecil dibagi banyak kelas k. Dalam penyusunan tabel praktis, nilai c sering dibulatkan ke atas agar seluruh data tercakup.",
+      "variables": [
+        {
+          "symbol": "c",
+          "meaning": "panjang atau lebar interval kelas",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "x_{\\max}",
+          "meaning": "nilai data terbesar",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "x_{\\min}",
+          "meaning": "nilai data terkecil",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "k",
+          "meaning": "jumlah kelas interval",
+          "unit": "kelas"
+        }
+      ],
+      "example": "Data dengan nilai terkecil $45$ dan terbesar $95$ yang dikelompokkan ke dalam $k = 8$ kelas memiliki panjang interval $c = (95 - 45)/8 = 6{,}25$."
+    }
+  },
+  {
+    "slug": "rumus-koefisien-variasi-sampel",
+    "title": "Koefisien Variasi",
+    "category": "umum",
+    "summary": "Mengukur sebaran relatif data sebagai persentase dari simpangan baku terhadap rata-rata.",
+    "tags": [
+      "umum",
+      "statistika",
+      "variabilitas",
+      "koefisien-variasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "CV = \\frac{s}{\\bar{x}} \\times 100\\%",
+      "description": "Koefisien variasi adalah simpangan baku dibagi rata-rata, dinyatakan dalam persen. Ukuran ini memungkinkan perbandingan keragaman antar kelompok data yang satuan atau skala rata-ratanya berbeda.",
+      "variables": [
+        {
+          "symbol": "CV",
+          "meaning": "koefisien variasi",
+          "unit": "%"
+        },
+        {
+          "symbol": "s",
+          "meaning": "simpangan baku sampel",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "\\bar{x}",
+          "meaning": "rata-rata sampel",
+          "unit": "satuan data"
+        }
+      ],
+      "example": "Data dengan rata-rata $\\bar{x} = 50$ dan simpangan baku $s = 8$ memiliki $CV = 8/50 \\times 100\\% = 16\\%$."
+    }
+  },
+  {
+    "slug": "rumus-cronbach-alpha-reliabilitas",
+    "title": "Koefisien Reliabilitas Cronbach Alpha",
+    "category": "umum",
+    "summary": "Mengukur konsistensi internal sekumpulan butir kuesioner atau tes dari varians butir dan varians skor total.",
+    "tags": [
+      "umum",
+      "statistika",
+      "reliabilitas",
+      "kuesioner"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\alpha = \\frac{k}{k-1}\\left(1 - \\frac{\\sum_{i=1}^{k} \\sigma_i^2}{\\sigma_t^2}\\right)",
+      "description": "Cronbach alpha membandingkan jumlah varians tiap butir dengan varians skor total. Nilai yang mendekati 1 menunjukkan konsistensi internal tinggi; nilai di atas 0,70 lazim dianggap memadai untuk instrumen penelitian.",
+      "variables": [
+        {
+          "symbol": "\\alpha",
+          "meaning": "koefisien reliabilitas Cronbach alpha",
+          "unit": ""
+        },
+        {
+          "symbol": "k",
+          "meaning": "jumlah butir instrumen",
+          "unit": "butir"
+        },
+        {
+          "symbol": "\\sigma_i^2",
+          "meaning": "varians skor butir ke-i",
+          "unit": ""
+        },
+        {
+          "symbol": "\\sigma_t^2",
+          "meaning": "varians skor total",
+          "unit": ""
+        }
+      ],
+      "example": "Instrumen $k = 5$ butir dengan jumlah varians butir $8$ dan varians skor total $20$ memiliki $\\alpha = (5/4)(1 - 8/20) = 1{,}25 \\times 0{,}6 = 0{,}75$."
+    }
+  },
+  {
+    "slug": "rumus-spearman-brown-reliabilitas",
+    "title": "Koreksi Reliabilitas Spearman-Brown",
+    "category": "umum",
+    "summary": "Memperkirakan reliabilitas instrumen setelah panjang tes diubah dua kali dari korelasi dua bagian paralel.",
+    "tags": [
+      "umum",
+      "statistika",
+      "reliabilitas",
+      "spearman-brown"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "r_{tt} = \\frac{2r}{1 + r}",
+      "description": "Rumus Spearman-Brown memperkirakan reliabilitas versi tes yang panjangnya dua kali semula berdasarkan korelasi r antara dua belahan yang setara. Nilai r dapat berupa korelasi belah ganjil-genap atau dua bentuk paralel.",
+      "variables": [
+        {
+          "symbol": "r_{tt}",
+          "meaning": "perkiraan reliabilitas instrumen yang diperpanjang dua kali",
+          "unit": ""
+        },
+        {
+          "symbol": "r",
+          "meaning": "korelasi antara dua belahan atau bentuk paralel",
+          "unit": ""
+        }
+      ],
+      "example": "Jika korelasi dua belahan paralel $r = 0{,}6$, reliabilitas setelah dikoreksi adalah $r_{tt} = 2 \\times 0{,}6 / (1 + 0{,}6) = 1{,}2/1{,}6 = 0{,}75$."
+    }
+  },
+  {
+    "slug": "rumus-koefisien-determinasi-regresi",
+    "title": "Koefisien Determinasi R Kuadrat",
+    "category": "umum",
+    "summary": "Menghitung proporsi variasi variabel terikat yang dapat dijelaskan oleh model regresi.",
+    "tags": [
+      "umum",
+      "statistika",
+      "regresi",
+      "r-kuadrat"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "R^2 = 1 - \\frac{SS_{\\mathrm{res}}}{SS_{\\mathrm{tot}}}",
+      "description": "Koefisien determinasi membandingkan jumlah kuadrat residual dengan jumlah kuadrat total. Nilainya berkisar dari 0 sampai 1 dan menunjukkan porsi keragaman variabel terikat yang dijelaskan oleh model.",
+      "variables": [
+        {
+          "symbol": "R^2",
+          "meaning": "koefisien determinasi",
+          "unit": ""
+        },
+        {
+          "symbol": "SS_{\\mathrm{res}}",
+          "meaning": "jumlah kuadrat residual",
+          "unit": ""
+        },
+        {
+          "symbol": "SS_{\\mathrm{tot}}",
+          "meaning": "jumlah kuadrat total",
+          "unit": ""
+        }
+      ],
+      "example": "Model regresi dengan $SS_{\\mathrm{res}} = 40$ dan $SS_{\\mathrm{tot}} = 200$ memiliki $R^2 = 1 - 40/200 = 0{,}8$, artinya $80\\%$ variasi terjelaskan."
+    }
+  },
+  {
+    "slug": "rumus-kemiringan-regresi-linear-sederhana",
+    "title": "Kemiringan Garis Regresi Linear Sederhana",
+    "category": "umum",
+    "summary": "Menghitung kemiringan garis regresi least squares yang menyatakan perubahan rata-rata variabel y untuk setiap kenaikan satu satuan x.",
+    "tags": [
+      "umum",
+      "statistika",
+      "regresi",
+      "kemiringan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "b = \\frac{\\sum_{i=1}^{n} (x_i - \\bar{x})(y_i - \\bar{y})}{\\sum_{i=1}^{n} (x_i - \\bar{x})^2}",
+      "description": "Kemiringan regresi adalah jumlah hasil kali simpangan x dan y dibagi jumlah kuadrat simpangan x. Nilai positif berarti y cenderung naik seiring x, nilai negatif berarti sebaliknya.",
+      "variables": [
+        {
+          "symbol": "b",
+          "meaning": "kemiringan garis regresi",
+          "unit": "satuan y per satuan x"
+        },
+        {
+          "symbol": "x_i",
+          "meaning": "nilai variabel bebas ke-i",
+          "unit": "satuan x"
+        },
+        {
+          "symbol": "y_i",
+          "meaning": "nilai variabel terikat ke-i",
+          "unit": "satuan y"
+        },
+        {
+          "symbol": "\\bar{x}",
+          "meaning": "rata-rata variabel bebas",
+          "unit": "satuan x"
+        },
+        {
+          "symbol": "\\bar{y}",
+          "meaning": "rata-rata variabel terikat",
+          "unit": "satuan y"
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah pasangan data",
+          "unit": "pengamatan"
+        }
+      ],
+      "example": "Untuk data $x = (1, 2, 3, 4, 5)$ dan $y = (2, 4, 5, 4, 5)$: $\\bar{x} = 3$, $\\bar{y} = 4$, pembilang $= 6$, penyebut $= 10$, sehingga $b = 6/10 = 0{,}6$."
+    }
+  },
+  {
+    "slug": "rumus-intersep-regresi-linear-sederhana",
+    "title": "Intersep Garis Regresi Linear Sederhana",
+    "category": "umum",
+    "summary": "Menghitung titik potong sumbu y dari garis regresi yang melalui titik rata-rata data dan memiliki kemiringan tertentu.",
+    "tags": [
+      "umum",
+      "statistika",
+      "regresi",
+      "intersep"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "a = \\bar{y} - b\\bar{x}",
+      "description": "Intersep regresi adalah nilai perkiraan y ketika x sama dengan nol. Garis regresi least squares selalu melewati titik (x-bar, y-bar), sehingga intersep dapat dihitung dari kemiringan b dan kedua rata-rata.",
+      "variables": [
+        {
+          "symbol": "a",
+          "meaning": "intersep garis regresi pada sumbu y",
+          "unit": "satuan y"
+        },
+        {
+          "symbol": "\\bar{y}",
+          "meaning": "rata-rata variabel terikat",
+          "unit": "satuan y"
+        },
+        {
+          "symbol": "b",
+          "meaning": "kemiringan garis regresi",
+          "unit": "satuan y per satuan x"
+        },
+        {
+          "symbol": "\\bar{x}",
+          "meaning": "rata-rata variabel bebas",
+          "unit": "satuan x"
+        }
+      ],
+      "example": "Dengan $\\bar{y} = 4$, $b = 0{,}6$, dan $\\bar{x} = 3$, intersepnya $a = 4 - 0{,}6 \\times 3 = 2{,}2$, sehingga $\\hat{y} = 2{,}2 + 0{,}6x$."
+    }
+  },
+  {
+    "slug": "rumus-standard-error-estimasi-regresi",
+    "title": "Galat Baku Estimasi Regresi",
+    "category": "umum",
+    "summary": "Menghitung simpangan baku residual sebagai ukuran ketepatan prediksi model regresi terhadap data.",
+    "tags": [
+      "umum",
+      "statistika",
+      "regresi",
+      "standard-error"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "SEE = \\sqrt{\\frac{\\sum_{i=1}^{n} (y_i - \\hat{y}_i)^2}{n - 2}}",
+      "description": "Galat baku estimasi adalah akar dari jumlah kuadrat residual dibagi derajat kebebasan n - 2. Nilainya menunjukkan seberapa jauh nilai aktual cenderung menyimpang dari nilai yang diprediksi garis regresi.",
+      "variables": [
+        {
+          "symbol": "SEE",
+          "meaning": "galat baku estimasi regresi",
+          "unit": "satuan y"
+        },
+        {
+          "symbol": "y_i",
+          "meaning": "nilai aktual variabel terikat ke-i",
+          "unit": "satuan y"
+        },
+        {
+          "symbol": "\\hat{y}_i",
+          "meaning": "nilai prediksi regresi untuk pengamatan ke-i",
+          "unit": "satuan y"
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah pengamatan",
+          "unit": "pengamatan"
+        }
+      ],
+      "example": "Regresi dari $n = 10$ pengamatan dengan jumlah kuadrat residual $48$ memiliki $SEE = \\sqrt{48/(10-2)} = \\sqrt{6} \\approx 2{,}45$ satuan."
+    }
+  },
+  {
+    "slug": "rumus-cohen-d-effect-size",
+    "title": "Ukuran Efek Cohen d",
+    "category": "umum",
+    "summary": "Menghitung besar perbedaan dua rata-rata kelompok dalam satuan simpangan baku gabungan untuk penelitian eksperimen.",
+    "tags": [
+      "umum",
+      "statistika",
+      "effect-size",
+      "eksperimen"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "d = \\frac{\\bar{x}_1 - \\bar{x}_2}{\\sqrt{\\frac{(n_1-1)s_1^2 + (n_2-1)s_2^2}{n_1 + n_2 - 2}}}",
+      "description": "Cohen d adalah selisih dua rata-rata kelompok dibagi simpangan baku gabungan. Nilai sekitar 0,2 lazim disebut efek kecil, 0,5 sedang, dan 0,8 besar, sehingga ukuran ini melengkapi uji signifikansi.",
+      "variables": [
+        {
+          "symbol": "d",
+          "meaning": "ukuran efek Cohen d",
+          "unit": "simpangan baku"
+        },
+        {
+          "symbol": "\\bar{x}_1",
+          "meaning": "rata-rata kelompok pertama",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "\\bar{x}_2",
+          "meaning": "rata-rata kelompok kedua",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "n_1",
+          "meaning": "jumlah anggota kelompok pertama",
+          "unit": "orang"
+        },
+        {
+          "symbol": "n_2",
+          "meaning": "jumlah anggota kelompok kedua",
+          "unit": "orang"
+        },
+        {
+          "symbol": "s_1",
+          "meaning": "simpangan baku kelompok pertama",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "s_2",
+          "meaning": "simpangan baku kelompok kedua",
+          "unit": "satuan data"
+        }
+      ],
+      "example": "Kelompok $n_1 = n_2 = 25$ dengan $\\bar{x}_1 = 85$, $s_1 = 6$ dan $\\bar{x}_2 = 80$, $s_2 = 8$: varians gabungan $= 50$, $d = 5/\\sqrt{50} \\approx 0{,}71$ (efek sedang)."
+    }
+  },
+  {
+    "slug": "rumus-indeks-efisiensi-output-input",
+    "title": "Indeks Efisiensi Output terhadap Input",
+    "category": "umum",
+    "summary": "Menghitung persentase efisiensi dengan membandingkan hasil atau keluaran yang dicapai terhadap sumber daya yang digunakan.",
+    "tags": [
+      "umum",
+      "efisiensi",
+      "rasio",
+      "produktivitas"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "E = \\frac{Q_{\\mathrm{out}}}{Q_{\\mathrm{in}}} \\times 100\\%",
+      "description": "Efisiensi adalah rasio keluaran terhadap masukan yang dinyatakan dalam persen. Nilai 100 persen berarti seluruh masukan berhasil dikonversi menjadi keluaran tanpa kehilangan, sedangkan nilai di bawah 100 persen menunjukkan adanya susut.",
+      "variables": [
+        {
+          "symbol": "E",
+          "meaning": "indeks efisiensi",
+          "unit": "%"
+        },
+        {
+          "symbol": "Q_{\\mathrm{out}}",
+          "meaning": "jumlah keluaran atau hasil",
+          "unit": "satuan output"
+        },
+        {
+          "symbol": "Q_{\\mathrm{in}}",
+          "meaning": "jumlah masukan atau sumber daya",
+          "unit": "satuan input"
+        }
+      ],
+      "example": "Usaha menghasilkan $720$ unit produk dengan masukan $900$ unit bahan memiliki efisiensi $E = (720/900) \\times 100\\% = 80\\%$."
+    }
+  },
+  {
+    "slug": "rumus-roi-return-on-investment",
+    "title": "Return on Investment (ROI)",
+    "category": "umum",
+    "summary": "Menghitung persentase keuntungan relatif terhadap biaya investasi yang dikeluarkan dalam suatu kegiatan atau proyek.",
+    "tags": [
+      "umum",
+      "keuangan",
+      "roi",
+      "investasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathrm{ROI} = \\frac{M - B}{B} \\times 100\\%",
+      "description": "ROI membandingkan selisih manfaat kotor dan biaya dengan biaya awal, lalu dinyatakan dalam persen. Nilai positif berarti kegiatan menghasilkan manfaat lebih besar daripada biaya yang dikeluarkan.",
+      "variables": [
+        {
+          "symbol": "\\mathrm{ROI}",
+          "meaning": "tingkat pengembalian investasi",
+          "unit": "%"
+        },
+        {
+          "symbol": "M",
+          "meaning": "total manfaat atau penerimaan yang diperoleh",
+          "unit": "rupiah"
+        },
+        {
+          "symbol": "B",
+          "meaning": "total biaya investasi",
+          "unit": "rupiah"
+        }
+      ],
+      "example": "Kegiatan dengan biaya $B = \\text{Rp}1.000.000$ dan manfaat $M = \\text{Rp}1.500.000$ memiliki $\\mathrm{ROI} = (1.500.000 - 1.000.000)/1.000.000 \\times 100\\% = 50\\%$."
+    }
+  },
+  {
+    "slug": "rumus-titik-impas-unit",
+    "title": "Titik Impas (BEP) dalam Unit",
+    "category": "umum",
+    "summary": "Menghitung jumlah unit penjualan minimum agar penerimaan menutup seluruh biaya tetap dan biaya variabel.",
+    "tags": [
+      "umum",
+      "keuangan",
+      "bep",
+      "usaha"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathrm{BEP} = \\frac{FC}{P - VC}",
+      "description": "Titik impas unit adalah biaya tetap dibagi margin kontribusi per unit, yaitu harga jual dikurangi biaya variabel per unit. Pada jumlah unit tersebut laba sama dengan nol dan setiap unit berikutnya mulai memberi laba.",
+      "variables": [
+        {
+          "symbol": "\\mathrm{BEP}",
+          "meaning": "jumlah unit pada titik impas",
+          "unit": "unit"
+        },
+        {
+          "symbol": "FC",
+          "meaning": "total biaya tetap",
+          "unit": "rupiah"
+        },
+        {
+          "symbol": "P",
+          "meaning": "harga jual per unit",
+          "unit": "rupiah/unit"
+        },
+        {
+          "symbol": "VC",
+          "meaning": "biaya variabel per unit",
+          "unit": "rupiah/unit"
+        }
+      ],
+      "example": "Biaya tetap $FC = \\text{Rp}8.000.000$, harga jual $P = \\text{Rp}50.000$ per unit, dan biaya variabel $VC = \\text{Rp}30.000$ per unit menghasilkan $\\mathrm{BEP} = 8.000.000/(50.000-30.000) = 400$ unit."
+    }
+  },
+  {
+    "slug": "rumus-konversi-kecepatan-kmj-ke-ms",
+    "title": "Konversi Kecepatan km/jam ke m/s",
+    "category": "umum",
+    "summary": "Mengubah satuan kecepatan dari kilometer per jam menjadi meter per detik dengan membagi tiga koma enam.",
+    "tags": [
+      "umum",
+      "konversi-satuan",
+      "kecepatan",
+      "fisika-terapan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "v_{\\mathrm{m/s}} = \\frac{v_{\\mathrm{km/jam}}}{3{,}6}",
+      "description": "Satu kilometer sama dengan 1000 meter dan satu jam sama dengan 3600 detik, sehingga 1 km/jam setara dengan 1000/3600 atau 1/3,6 m/s. Untuk konversi sebaliknya, kalikan nilai m/s dengan 3,6.",
+      "variables": [
+        {
+          "symbol": "v_{\\mathrm{m/s}}",
+          "meaning": "kecepatan dalam meter per detik",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v_{\\mathrm{km/jam}}",
+          "meaning": "kecepatan dalam kilometer per jam",
+          "unit": "km/jam"
+        }
+      ],
+      "example": "Kendaraan berkecepatan $v_{\\mathrm{km/jam}} = 90$ km/jam setara dengan $v_{\\mathrm{m/s}} = 90 / 3{,}6 = 25$ m/s."
+    }
+  },
+  {
+    "slug": "rumus-cagr-pertumbuhan-majemuk",
+    "title": "Laju Pertumbuhan Tahunan Majemuk (CAGR)",
+    "category": "umum",
+    "summary": "Menghitung laju pertumbuhan tahunan rata-rata yang menghubungkan nilai awal dan nilai akhir selama beberapa periode.",
+    "tags": [
+      "umum",
+      "keuangan",
+      "pertumbuhan",
+      "cagr"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathrm{CAGR} = \\left(\\frac{V_t}{V_0}\\right)^{\\frac{1}{t}} - 1",
+      "description": "CAGR adalah tingkat pertumbuhan konstan per periode yang membawa nilai awal V0 mencapai nilai akhir Vt dalam t periode. Ukuran ini meredam naik turunnya pertumbuhan antarperiode.",
+      "variables": [
+        {
+          "symbol": "\\mathrm{CAGR}",
+          "meaning": "laju pertumbuhan majemuk per periode",
+          "unit": ""
+        },
+        {
+          "symbol": "V_t",
+          "meaning": "nilai akhir pada periode ke-t",
+          "unit": "satuan nilai"
+        },
+        {
+          "symbol": "V_0",
+          "meaning": "nilai awal",
+          "unit": "satuan nilai"
+        },
+        {
+          "symbol": "t",
+          "meaning": "jumlah periode pertumbuhan",
+          "unit": "periode"
+        }
+      ],
+      "example": "Nilai yang tumbuh dari $V_0 = 100$ menjadi $V_t = 121$ dalam $t = 2$ tahun memiliki $\\mathrm{CAGR} = (121/100)^{1/2} - 1 = 1{,}1 - 1 = 0{,}1$ atau $10\\%$ per tahun."
+    }
+  },
+  {
+    "slug": "rumus-waktu-penggandaan-investasi",
+    "title": "Waktu Penggandaan Nilai (Doubling Time)",
+    "category": "umum",
+    "summary": "Menghitung lama waktu yang diperlukan suatu nilai bertumbuh majemuk sampai menjadi dua kali lipat.",
+    "tags": [
+      "umum",
+      "keuangan",
+      "pertumbuhan",
+      "waktu-penggandaan"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "t_2 = \\frac{\\ln 2}{\\ln(1 + r)}",
+      "description": "Waktu penggandaan diperoleh dari persamaan (1 + r) pangkat t2 sama dengan 2. Logaritma natural dipakai karena pertumbuhan majemuk bersifat eksponensial; pendekatan populernya adalah aturan 72, yaitu 72 dibagi persentase laju.",
+      "variables": [
+        {
+          "symbol": "t_2",
+          "meaning": "waktu yang diperlukan untuk menggandakan nilai",
+          "unit": "tahun"
+        },
+        {
+          "symbol": "r",
+          "meaning": "laju pertumbuhan majemuk per periode sebagai desimal",
+          "unit": ""
+        }
+      ],
+      "example": "Pada laju $r = 8\\% = 0{,}08$ per tahun, $t_2 = \\ln 2 / \\ln(1{,}08) \\approx 0{,}6931 / 0{,}0770 \\approx 9{,}01$ tahun."
+    }
+  },
+  {
+    "slug": "rumus-future-value-bunga-majemuk",
+    "title": "Nilai Masa Depan (Future Value)",
+    "category": "umum",
+    "summary": "Menghitung nilai sejumlah uang setelah beberapa periode bila dibungakan majemuk dengan laju tetap.",
+    "tags": [
+      "umum",
+      "keuangan",
+      "bunga-majemuk",
+      "future-value"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "FV = PV(1 + r)^n",
+      "description": "Nilai masa depan adalah nilai sekarang dikali faktor (1 + r) pangkat n. Bunga berbunga membuat pertumbuhannya eksponensial; semakin besar r atau n, semakin besar pula selisihnya terhadap nilai awal.",
+      "variables": [
+        {
+          "symbol": "FV",
+          "meaning": "nilai masa depan",
+          "unit": "rupiah"
+        },
+        {
+          "symbol": "PV",
+          "meaning": "nilai sekarang atau modal awal",
+          "unit": "rupiah"
+        },
+        {
+          "symbol": "r",
+          "meaning": "laju bunga per periode sebagai desimal",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah periode pembungaan",
+          "unit": "periode"
+        }
+      ],
+      "example": "Modal $PV = \\text{Rp}10.000.000$ dengan bunga $r = 6\\%$ per tahun selama $n = 5$ tahun menjadi $FV = 10.000.000 \\times (1{,}06)^5 \\approx \\text{Rp}13.382.255{,}78$."
+    }
+  },
+  {
+    "slug": "rumus-present-value-nilai-sekarang",
+    "title": "Nilai Sekarang (Present Value)",
+    "category": "umum",
+    "summary": "Menghitung nilai kini dari sejumlah uang yang akan diterima atau dibayar pada masa depan dengan laju diskonto tertentu.",
+    "tags": [
+      "umum",
+      "keuangan",
+      "diskonto",
+      "present-value"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "PV = \\frac{FV}{(1 + r)^n}",
+      "description": "Nilai sekarang adalah nilai masa depan dibagi (1 + r) pangkat n. Proses ini disebut pendiskontoan dan menunjukkan berapa nilai uang masa depan bila dinyatakan dalam daya beli atau nilai investasi hari ini.",
+      "variables": [
+        {
+          "symbol": "PV",
+          "meaning": "nilai sekarang",
+          "unit": "rupiah"
+        },
+        {
+          "symbol": "FV",
+          "meaning": "nilai yang akan diterima di masa depan",
+          "unit": "rupiah"
+        },
+        {
+          "symbol": "r",
+          "meaning": "laju diskonto per periode sebagai desimal",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "meaning": "jumlah periode sampai penerimaan",
+          "unit": "periode"
+        }
+      ],
+      "example": "Nilai $FV = \\text{Rp}100.000.000$ yang akan diterima $n = 3$ tahun lagi dengan diskonto $r = 10\\%$ per tahun memiliki $PV = 100.000.000/(1{,}1)^3 \\approx \\text{Rp}75.131.480{,}09$."
+    }
+  },
+  {
+    "slug": "rumus-normalisasi-min-max-data",
+    "title": "Normalisasi Min-Max",
+    "category": "umum",
+    "summary": "Menskalakan data numerik ke rentang nol sampai satu berdasarkan nilai minimum dan maksimum dalam kumpulan data.",
+    "tags": [
+      "umum",
+      "statistika",
+      "normalisasi",
+      "skala-data"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "x' = \\frac{x - x_{\\min}}{x_{\\max} - x_{\\min}}",
+      "description": "Normalisasi min-max memetakan nilai x ke rentang 0 sampai 1. Nilai terkecil menjadi 0, nilai terbesar menjadi 1, dan nilai di antaranya tersebar proporsional; rumus ini peka terhadap nilai pencilan.",
+      "variables": [
+        {
+          "symbol": "x'",
+          "meaning": "nilai setelah dinormalisasi",
+          "unit": ""
+        },
+        {
+          "symbol": "x",
+          "meaning": "nilai asli yang dinormalisasi",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "x_{\\min}",
+          "meaning": "nilai terkecil dalam kumpulan data",
+          "unit": "satuan data"
+        },
+        {
+          "symbol": "x_{\\max}",
+          "meaning": "nilai terbesar dalam kumpulan data",
+          "unit": "satuan data"
+        }
+      ],
+      "example": "Untuk data dengan $x_{\\min} = 40$ dan $x_{\\max} = 90$, nilai $x = 70$ menjadi $x' = (70 - 40)/(90 - 40) = 30/50 = 0{,}6$."
+    }
+  },
+  {
+    "slug": "rumus-indeks-harga-laspeyres",
+    "title": "Indeks Harga Laspeyres",
+    "category": "umum",
+    "summary": "Menghitung perubahan harga sekelompok barang dengan kuantitas tahun dasar sebagai pembanding tetap.",
+    "tags": [
+      "umum",
+      "ekonomi",
+      "indeks-harga",
+      "laspeyres"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "I_L = \\frac{\\sum p_t q_0}{\\sum p_0 q_0} \\times 100",
+      "description": "Indeks Laspeyres membandingkan total nilai belanja sekeranjang barang pada harga periode sekarang dengan total nilai belanja keranjang yang sama pada harga periode dasar. Kuantitas q0 dipertahankan tetap.",
+      "variables": [
+        {
+          "symbol": "I_L",
+          "meaning": "indeks harga Laspeyres",
+          "unit": ""
+        },
+        {
+          "symbol": "p_t",
+          "meaning": "harga barang pada periode sekarang",
+          "unit": "rupiah"
+        },
+        {
+          "symbol": "p_0",
+          "meaning": "harga barang pada periode dasar",
+          "unit": "rupiah"
+        },
+        {
+          "symbol": "q_0",
+          "meaning": "kuantitas barang pada periode dasar",
+          "unit": "unit"
+        }
+      ],
+      "example": "Dua barang dengan $p_0 = (10, 20)$, $q_0 = (100, 50)$, dan $p_t = (12, 25)$ menghasilkan $I_L = (12 \\times 100 + 25 \\times 50)/(10 \\times 100 + 20 \\times 50) \\times 100 = 2450/2000 \\times 100 = 122{,}5$."
+    }
+  },
+  {
+    "slug": "rumus-rasio-odds-tabel-2x2",
+    "title": "Rasio Odds Tabel 2x2",
+    "category": "umum",
+    "summary": "Menghitung ukuran asosiasi antara dua variabel kategori dari frekuensi empat sel tabel kontingensi dua kali dua.",
+    "tags": [
+      "umum",
+      "statistika",
+      "epidemiologi",
+      "rasio-odds"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "OR = \\frac{a \\cdot d}{b \\cdot c}",
+      "description": "Rasio odds membandingkan odds paparan pada kelompok kasus terhadap odds paparan pada kelompok kontrol. Nilai 1 berarti tidak ada asosiasi, nilai di atas 1 berarti paparan berhubungan dengan kejadian, dan nilai di bawah 1 berarti bersifat protektif.",
+      "variables": [
+        {
+          "symbol": "OR",
+          "meaning": "rasio odds",
+          "unit": ""
+        },
+        {
+          "symbol": "a",
+          "meaning": "frekuensi kasus yang terpapar",
+          "unit": "orang"
+        },
+        {
+          "symbol": "b",
+          "meaning": "frekuensi kasus yang tidak terpapar",
+          "unit": "orang"
+        },
+        {
+          "symbol": "c",
+          "meaning": "frekuensi kontrol yang terpapar",
+          "unit": "orang"
+        },
+        {
+          "symbol": "d",
+          "meaning": "frekuensi kontrol yang tidak terpapar",
+          "unit": "orang"
+        }
+      ],
+      "example": "Tabel dengan $a = 30$, $b = 10$, $c = 20$, dan $d = 40$ memiliki $OR = (30 \\times 40)/(10 \\times 20) = 1200/200 = 6$."
+    }
+  },
+  {
+    "slug": "rumus-akurasi-uji-diagnostik",
+    "title": "Akurasi Uji Diagnostik",
+    "category": "umum",
+    "summary": "Menghitung proporsi keputusan benar dari sebuah tes atau model klasifikasi biner terhadap seluruh kasus yang diperiksa.",
+    "tags": [
+      "umum",
+      "statistika",
+      "klasifikasi",
+      "akurasi"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathrm{Akurasi} = \\frac{TP + TN}{TP + TN + FP + FN}",
+      "description": "Akurasi adalah jumlah positif benar dan negatif benar dibagi seluruh kasus. Ukuran ini mudah dipahami tetapi dapat menyesatkan pada data yang sangat tidak seimbang sehingga perlu dilengkapi sensitivitas dan spesifisitas.",
+      "variables": [
+        {
+          "symbol": "TP",
+          "meaning": "positif benar (true positive)",
+          "unit": "kasus"
+        },
+        {
+          "symbol": "TN",
+          "meaning": "negatif benar (true negative)",
+          "unit": "kasus"
+        },
+        {
+          "symbol": "FP",
+          "meaning": "positif palsu (false positive)",
+          "unit": "kasus"
+        },
+        {
+          "symbol": "FN",
+          "meaning": "negatif palsu (false negative)",
+          "unit": "kasus"
+        }
+      ],
+      "example": "Hasil pengujian dengan $TP = 85$, $TN = 90$, $FP = 10$, dan $FN = 15$ memiliki akurasi $(85 + 90)/(85 + 90 + 10 + 15) = 175/200 = 0{,}875$ atau $87{,}5\\%$."
+    }
+  },
+  {
+    "slug": "rumus-f1-score-klasifikasi",
+    "title": "F1-Score Klasifikasi Biner",
+    "category": "umum",
+    "summary": "Menghitung rata-rata harmonik presisi dan recall untuk menilai keseimbangan kinerja model klasifikasi pada kelas positif.",
+    "tags": [
+      "umum",
+      "statistika",
+      "klasifikasi",
+      "f1-score"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "F_1 = \\frac{2TP}{2TP + FP + FN}",
+      "description": "F1-score adalah rata-rata harmonik presisi TP/(TP+FP) dan recall TP/(TP+FN). Nilainya tinggi hanya jika presisi dan recall keduanya tinggi, sehingga cocok untuk data tidak seimbang.",
+      "variables": [
+        {
+          "symbol": "F_1",
+          "meaning": "F1-score kelas positif",
+          "unit": ""
+        },
+        {
+          "symbol": "TP",
+          "meaning": "positif benar (true positive)",
+          "unit": "kasus"
+        },
+        {
+          "symbol": "FP",
+          "meaning": "positif palsu (false positive)",
+          "unit": "kasus"
+        },
+        {
+          "symbol": "FN",
+          "meaning": "negatif palsu (false negative)",
+          "unit": "kasus"
+        }
+      ],
+      "example": "Model dengan $TP = 80$, $FP = 20$, dan $FN = 10$ memperoleh $F_1 = 2 \\times 80 / (160 + 20 + 10) = 160/190 \\approx 0{,}842$."
+    }
+  },
+  {
+    "slug": "rumus-koreksi-dropout-ukuran-sampel",
+    "title": "Koreksi Dropout Ukuran Sampel",
+    "category": "umum",
+    "summary": "Memperbesar ukuran sampel rencana untuk mengantisipasi responden yang drop out atau data yang tidak lengkap.",
+    "tags": [
+      "umum",
+      "statistika",
+      "sampling",
+      "dropout"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "n' = \\frac{n}{1 - d}",
+      "description": "Jika ukuran sampel minimal yang dibutuhkan untuk analisis adalah n dan proporsi responden yang diperkirakan drop out adalah d, maka jumlah yang harus direkrut adalah n dibagi (1 - d). Hasilnya dibulatkan ke atas ke bilangan bulat.",
+      "variables": [
+        {
+          "symbol": "n'",
+          "meaning": "ukuran sampel yang harus direkrut",
+          "unit": "responden"
+        },
+        {
+          "symbol": "n",
+          "meaning": "ukuran sampel minimal untuk analisis",
+          "unit": "responden"
+        },
+        {
+          "symbol": "d",
+          "meaning": "perkiraan proporsi dropout (0 sampai 1)",
+          "unit": ""
+        }
+      ],
+      "example": "Target analisis $n = 120$ responden dengan perkiraan dropout $d = 20\\%$ memerlukan rekrutan $n' = 120/(1 - 0{,}2) = 150$ responden."
+    }
+  },
+  {
+    "slug": "rumus-skor-sus-usability",
+    "title": "Skor System Usability Scale (SUS)",
+    "category": "umum",
+    "summary": "Menghitung skor kegunaan sistem berskala 0 sampai 100 dari sepuluh butir kuesioner SUS yang diisi pengguna.",
+    "tags": [
+      "umum",
+      "evaluasi",
+      "usability",
+      "sus"
+    ],
+    "content": "",
+    "metadata": {
+      "latex": "\\mathrm{SUS} = \\left[(\\Sigma_{\\mathrm{ganjil}} - 5) + (25 - \\Sigma_{\\mathrm{genap}})\\right] \\times 2{,}5",
+      "description": "Kuesioner SUS berisi sepuluh pernyataan berskala 1 sampai 5. Untuk butir ganjil kontribusinya adalah skor dikurangi 1, untuk butir genap kontribusinya 5 dikurangi skor; jumlah kontribusi kemudian dikali 2,5.",
+      "variables": [
+        {
+          "symbol": "\\mathrm{SUS}",
+          "meaning": "skor kegunaan sistem (0 sampai 100)",
+          "unit": "poin"
+        },
+        {
+          "symbol": "\\Sigma_{\\mathrm{ganjil}}",
+          "meaning": "jumlah skor mentah lima butir ganjil (1, 3, 5, 7, 9)",
+          "unit": "poin"
+        },
+        {
+          "symbol": "\\Sigma_{\\mathrm{genap}}",
+          "meaning": "jumlah skor mentah lima butir genap (2, 4, 6, 8, 10)",
+          "unit": "poin"
+        }
+      ],
+      "example": "Responden dengan jumlah skor butir ganjil $\\Sigma_{\\mathrm{ganjil}} = 18$ dan butir genap $\\Sigma_{\\mathrm{genap}} = 8$ memperoleh $\\mathrm{SUS} = [(18 - 5) + (25 - 8)] \\times 2{,}5 = 30 \\times 2{,}5 = 75$."
+    }
+  }
+]

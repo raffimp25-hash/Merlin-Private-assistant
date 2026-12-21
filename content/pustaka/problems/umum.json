@@ -1,0 +1,2782 @@
+[
+  {
+    "slug": "soal-umum-estimasi-waktu-belajar-001",
+    "title": "Estimasi total waktu belajar (1)",
+    "category": "umum",
+    "summary": "Latihan estimasi total waktu belajar: Untuk persiapan kuis mingguan, kamu membagi rencana belajar menjadi 4 topik. Setiap topik dialokasikan 30 menit, ditambah 40 menit… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "estimasi-waktu-belajar",
+      "manajemen-waktu",
+      "estimasi",
+      "belajar"
+    ],
+    "metadata": {
+      "question": "Untuk persiapan kuis mingguan, kamu membagi rencana belajar menjadi 4 topik. Setiap topik dialokasikan 30 menit, ditambah 40 menit untuk latihan soal. Total waktu belajar yang direncanakan adalah ...",
+      "options": [
+        "280 menit",
+        "120 menit",
+        "190 menit",
+        "130 menit",
+        "160 menit"
+      ],
+      "answer": 4,
+      "explanation": "Waktu untuk seluruh topik = 4 x 30 = 120 menit. Tambahkan latihan soal: 120 + 40 = 160 menit.",
+      "topic": "estimasi-waktu-belajar",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-estimasi-waktu-belajar-002",
+    "title": "Estimasi total waktu belajar (2)",
+    "category": "umum",
+    "summary": "Latihan estimasi total waktu belajar: Untuk persiapan ujian tengah semester, kamu membagi rencana belajar menjadi 5 topik. Setiap topik dialokasikan 45 menit, ditambah Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "estimasi-waktu-belajar",
+      "manajemen-waktu",
+      "estimasi",
+      "belajar"
+    ],
+    "metadata": {
+      "question": "Untuk persiapan ujian tengah semester, kamu membagi rencana belajar menjadi 5 topik. Setiap topik dialokasikan 45 menit, ditambah 45 menit untuk latihan soal. Total waktu belajar yang direncanakan adalah ...",
+      "options": [
+        "240 menit",
+        "300 menit",
+        "450 menit",
+        "225 menit",
+        "270 menit"
+      ],
+      "answer": 4,
+      "explanation": "Waktu untuk seluruh topik = 5 x 45 = 225 menit. Tambahkan latihan soal: 225 + 45 = 270 menit.",
+      "topic": "estimasi-waktu-belajar",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-estimasi-waktu-belajar-003",
+    "title": "Estimasi total waktu belajar (3)",
+    "category": "umum",
+    "summary": "Latihan estimasi total waktu belajar: Untuk persiapan ujian akhir semester, kamu membagi rencana belajar menjadi 6 topik. Setiap topik dialokasikan 30 menit, ditambah 2… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "estimasi-waktu-belajar",
+      "manajemen-waktu",
+      "estimasi",
+      "belajar"
+    ],
+    "metadata": {
+      "question": "Untuk persiapan ujian akhir semester, kamu membagi rencana belajar menjadi 6 topik. Setiap topik dialokasikan 30 menit, ditambah 20 menit untuk latihan soal. Total waktu belajar yang direncanakan adalah ...",
+      "options": [
+        "300 menit",
+        "170 menit",
+        "200 menit",
+        "180 menit",
+        "230 menit"
+      ],
+      "answer": 2,
+      "explanation": "Waktu untuk seluruh topik = 6 x 30 = 180 menit. Tambahkan latihan soal: 180 + 20 = 200 menit.",
+      "topic": "estimasi-waktu-belajar",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-estimasi-waktu-belajar-004",
+    "title": "Estimasi total waktu belajar (4)",
+    "category": "umum",
+    "summary": "Latihan estimasi total waktu belajar: Untuk persiapan presentasi kelompok, kamu membagi rencana belajar menjadi 7 topik. Setiap topik dialokasikan 45 menit, ditambah 30… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "estimasi-waktu-belajar",
+      "manajemen-waktu",
+      "estimasi",
+      "belajar"
+    ],
+    "metadata": {
+      "question": "Untuk persiapan presentasi kelompok, kamu membagi rencana belajar menjadi 7 topik. Setiap topik dialokasikan 45 menit, ditambah 30 menit untuk latihan soal. Total waktu belajar yang direncanakan adalah ...",
+      "options": [
+        "690 menit",
+        "375 menit",
+        "525 menit",
+        "345 menit",
+        "315 menit"
+      ],
+      "answer": 3,
+      "explanation": "Waktu untuk seluruh topik = 7 x 45 = 315 menit. Tambahkan latihan soal: 315 + 30 = 345 menit.",
+      "topic": "estimasi-waktu-belajar",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-estimasi-waktu-belajar-005",
+    "title": "Estimasi total waktu belajar (5)",
+    "category": "umum",
+    "summary": "Latihan estimasi total waktu belajar: Untuk persiapan praktikum laboratorium, kamu membagi rencana belajar menjadi 4 topik. Setiap topik dialokasikan 45 menit, ditambah… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "estimasi-waktu-belajar",
+      "manajemen-waktu",
+      "estimasi",
+      "belajar"
+    ],
+    "metadata": {
+      "question": "Untuk persiapan praktikum laboratorium, kamu membagi rencana belajar menjadi 4 topik. Setiap topik dialokasikan 45 menit, ditambah 45 menit untuk latihan soal. Total waktu belajar yang direncanakan adalah ...",
+      "options": [
+        "360 menit",
+        "225 menit",
+        "255 menit",
+        "195 menit",
+        "180 menit"
+      ],
+      "answer": 1,
+      "explanation": "Waktu untuk seluruh topik = 4 x 45 = 180 menit. Tambahkan latihan soal: 180 + 45 = 225 menit.",
+      "topic": "estimasi-waktu-belajar",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-estimasi-waktu-belajar-006",
+    "title": "Estimasi total waktu belajar (6)",
+    "category": "umum",
+    "summary": "Latihan estimasi total waktu belajar: Untuk persiapan lomba karya tulis, kamu membagi rencana belajar menjadi 5 topik. Setiap topik dialokasikan 30 menit, ditambah 30 m… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "estimasi-waktu-belajar",
+      "manajemen-waktu",
+      "estimasi",
+      "belajar"
+    ],
+    "metadata": {
+      "question": "Untuk persiapan lomba karya tulis, kamu membagi rencana belajar menjadi 5 topik. Setiap topik dialokasikan 30 menit, ditambah 30 menit untuk latihan soal. Total waktu belajar yang direncanakan adalah ...",
+      "options": [
+        "150 menit",
+        "300 menit",
+        "360 menit",
+        "180 menit",
+        "210 menit"
+      ],
+      "answer": 3,
+      "explanation": "Waktu untuk seluruh topik = 5 x 30 = 150 menit. Tambahkan latihan soal: 150 + 30 = 180 menit.",
+      "topic": "estimasi-waktu-belajar",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-estimasi-waktu-belajar-007",
+    "title": "Estimasi total waktu belajar (7)",
+    "category": "umum",
+    "summary": "Latihan estimasi total waktu belajar: Untuk persiapan sidang proposal, kamu membagi rencana belajar menjadi 6 topik. Setiap topik dialokasikan 60 menit, ditambah 20 men… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "estimasi-waktu-belajar",
+      "manajemen-waktu",
+      "estimasi",
+      "belajar"
+    ],
+    "metadata": {
+      "question": "Untuk persiapan sidang proposal, kamu membagi rencana belajar menjadi 6 topik. Setiap topik dialokasikan 60 menit, ditambah 20 menit untuk latihan soal. Total waktu belajar yang direncanakan adalah ...",
+      "options": [
+        "350 menit",
+        "380 menit",
+        "360 menit",
+        "480 menit",
+        "410 menit"
+      ],
+      "answer": 1,
+      "explanation": "Waktu untuk seluruh topik = 6 x 60 = 360 menit. Tambahkan latihan soal: 360 + 20 = 380 menit.",
+      "topic": "estimasi-waktu-belajar",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-estimasi-waktu-belajar-008",
+    "title": "Estimasi total waktu belajar (8)",
+    "category": "umum",
+    "summary": "Latihan estimasi total waktu belajar: Untuk persiapan seminar hasil, kamu membagi rencana belajar menjadi 7 topik. Setiap topik dialokasikan 30 menit, ditambah 45 menit… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "estimasi-waktu-belajar",
+      "manajemen-waktu",
+      "estimasi",
+      "belajar"
+    ],
+    "metadata": {
+      "question": "Untuk persiapan seminar hasil, kamu membagi rencana belajar menjadi 7 topik. Setiap topik dialokasikan 30 menit, ditambah 45 menit untuk latihan soal. Total waktu belajar yang direncanakan adalah ...",
+      "options": [
+        "225 menit",
+        "285 menit",
+        "525 menit",
+        "255 menit",
+        "210 menit"
+      ],
+      "answer": 3,
+      "explanation": "Waktu untuk seluruh topik = 7 x 30 = 210 menit. Tambahkan latihan soal: 210 + 45 = 255 menit.",
+      "topic": "estimasi-waktu-belajar",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-estimasi-waktu-belajar-009",
+    "title": "Estimasi total waktu belajar (9)",
+    "category": "umum",
+    "summary": "Latihan estimasi total waktu belajar: Untuk persiapan ujian sertifikasi, kamu membagi rencana belajar menjadi 4 topik. Setiap topik dialokasikan 60 menit, ditambah 40 m… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "estimasi-waktu-belajar",
+      "manajemen-waktu",
+      "estimasi",
+      "belajar"
+    ],
+    "metadata": {
+      "question": "Untuk persiapan ujian sertifikasi, kamu membagi rencana belajar menjadi 4 topik. Setiap topik dialokasikan 60 menit, ditambah 40 menit untuk latihan soal. Total waktu belajar yang direncanakan adalah ...",
+      "options": [
+        "280 menit",
+        "400 menit",
+        "250 menit",
+        "310 menit",
+        "240 menit"
+      ],
+      "answer": 0,
+      "explanation": "Waktu untuk seluruh topik = 4 x 60 = 240 menit. Tambahkan latihan soal: 240 + 40 = 280 menit.",
+      "topic": "estimasi-waktu-belajar",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-estimasi-waktu-belajar-010",
+    "title": "Estimasi total waktu belajar (10)",
+    "category": "umum",
+    "summary": "Latihan estimasi total waktu belajar: Untuk persiapan review materi semester, kamu membagi rencana belajar menjadi 5 topik. Setiap topik dialokasikan 45 menit, ditambah… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "estimasi-waktu-belajar",
+      "manajemen-waktu",
+      "estimasi",
+      "belajar"
+    ],
+    "metadata": {
+      "question": "Untuk persiapan review materi semester, kamu membagi rencana belajar menjadi 5 topik. Setiap topik dialokasikan 45 menit, ditambah 45 menit untuk latihan soal. Total waktu belajar yang direncanakan adalah ...",
+      "options": [
+        "225 menit",
+        "270 menit",
+        "240 menit",
+        "450 menit",
+        "300 menit"
+      ],
+      "answer": 1,
+      "explanation": "Waktu untuk seluruh topik = 5 x 45 = 225 menit. Tambahkan latihan soal: 225 + 45 = 270 menit.",
+      "topic": "estimasi-waktu-belajar",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-galat-relatif-001",
+    "title": "Galat relatif pengukuran (1)",
+    "category": "umum",
+    "summary": "Latihan galat relatif pengukuran: Nilai sebenarnya sebuah besaran adalah 100. Hasil pengukuran alat mencatat 102. Galat relatif pengukuran tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "galat-relatif",
+      "pengukuran",
+      "galat",
+      "ketelitian"
+    ],
+    "metadata": {
+      "question": "Nilai sebenarnya sebuah besaran adalah 100. Hasil pengukuran alat mencatat 102. Galat relatif pengukuran tersebut adalah ...",
+      "options": [
+        "1.96%",
+        "1%",
+        "2%",
+        "7%",
+        "4%"
+      ],
+      "answer": 2,
+      "explanation": "Galat absolut = hasil ukur - nilai benar = 102 - 100 = 2. Galat relatif = $\\frac{\\text{galat}}{\\text{nilai benar}} \\times 100\\% = \\frac{2}{100} \\times 100\\% = 2\\%$.",
+      "topic": "galat-relatif",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-galat-relatif-002",
+    "title": "Galat relatif pengukuran (2)",
+    "category": "umum",
+    "summary": "Latihan galat relatif pengukuran: Nilai sebenarnya sebuah besaran adalah 200. Hasil pengukuran alat mencatat 208. Galat relatif pengukuran tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "galat-relatif",
+      "pengukuran",
+      "galat",
+      "ketelitian"
+    ],
+    "metadata": {
+      "question": "Nilai sebenarnya sebuah besaran adalah 200. Hasil pengukuran alat mencatat 208. Galat relatif pengukuran tersebut adalah ...",
+      "options": [
+        "2%",
+        "9%",
+        "3.85%",
+        "8%",
+        "4%"
+      ],
+      "answer": 4,
+      "explanation": "Galat absolut = hasil ukur - nilai benar = 208 - 200 = 8. Galat relatif = $\\frac{\\text{galat}}{\\text{nilai benar}} \\times 100\\% = \\frac{8}{200} \\times 100\\% = 4\\%$.",
+      "topic": "galat-relatif",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-galat-relatif-003",
+    "title": "Galat relatif pengukuran (3)",
+    "category": "umum",
+    "summary": "Latihan galat relatif pengukuran: Nilai sebenarnya sebuah besaran adalah 100. Hasil pengukuran alat mencatat 105. Galat relatif pengukuran tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "galat-relatif",
+      "pengukuran",
+      "galat",
+      "ketelitian"
+    ],
+    "metadata": {
+      "question": "Nilai sebenarnya sebuah besaran adalah 100. Hasil pengukuran alat mencatat 105. Galat relatif pengukuran tersebut adalah ...",
+      "options": [
+        "10%",
+        "95%",
+        "2.5%",
+        "5%",
+        "4.76%"
+      ],
+      "answer": 3,
+      "explanation": "Galat absolut = hasil ukur - nilai benar = 105 - 100 = 5. Galat relatif = $\\frac{\\text{galat}}{\\text{nilai benar}} \\times 100\\% = \\frac{5}{100} \\times 100\\% = 5\\%$.",
+      "topic": "galat-relatif",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-galat-relatif-004",
+    "title": "Galat relatif pengukuran (4)",
+    "category": "umum",
+    "summary": "Latihan galat relatif pengukuran: Nilai sebenarnya sebuah besaran adalah 400. Hasil pengukuran alat mencatat 432. Galat relatif pengukuran tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "galat-relatif",
+      "pengukuran",
+      "galat",
+      "ketelitian"
+    ],
+    "metadata": {
+      "question": "Nilai sebenarnya sebuah besaran adalah 400. Hasil pengukuran alat mencatat 432. Galat relatif pengukuran tersebut adalah ...",
+      "options": [
+        "4%",
+        "7.41%",
+        "8%",
+        "13%",
+        "16%"
+      ],
+      "answer": 2,
+      "explanation": "Galat absolut = hasil ukur - nilai benar = 432 - 400 = 32. Galat relatif = $\\frac{\\text{galat}}{\\text{nilai benar}} \\times 100\\% = \\frac{32}{400} \\times 100\\% = 8\\%$.",
+      "topic": "galat-relatif",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-galat-relatif-005",
+    "title": "Galat relatif pengukuran (5)",
+    "category": "umum",
+    "summary": "Latihan galat relatif pengukuran: Nilai sebenarnya sebuah besaran adalah 500. Hasil pengukuran alat mencatat 550. Galat relatif pengukuran tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "galat-relatif",
+      "pengukuran",
+      "galat",
+      "ketelitian"
+    ],
+    "metadata": {
+      "question": "Nilai sebenarnya sebuah besaran adalah 500. Hasil pengukuran alat mencatat 550. Galat relatif pengukuran tersebut adalah ...",
+      "options": [
+        "9.09%",
+        "15%",
+        "20%",
+        "10%",
+        "5%"
+      ],
+      "answer": 3,
+      "explanation": "Galat absolut = hasil ukur - nilai benar = 550 - 500 = 50. Galat relatif = $\\frac{\\text{galat}}{\\text{nilai benar}} \\times 100\\% = \\frac{50}{500} \\times 100\\% = 10\\%$.",
+      "topic": "galat-relatif",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-galat-relatif-006",
+    "title": "Galat relatif pengukuran (6)",
+    "category": "umum",
+    "summary": "Latihan galat relatif pengukuran: Nilai sebenarnya sebuah besaran adalah 100. Hasil pengukuran alat mencatat 115. Galat relatif pengukuran tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "galat-relatif",
+      "pengukuran",
+      "galat",
+      "ketelitian"
+    ],
+    "metadata": {
+      "question": "Nilai sebenarnya sebuah besaran adalah 100. Hasil pengukuran alat mencatat 115. Galat relatif pengukuran tersebut adalah ...",
+      "options": [
+        "20%",
+        "15%",
+        "30%",
+        "13.04%",
+        "7.5%"
+      ],
+      "answer": 1,
+      "explanation": "Galat absolut = hasil ukur - nilai benar = 115 - 100 = 15. Galat relatif = $\\frac{\\text{galat}}{\\text{nilai benar}} \\times 100\\% = \\frac{15}{100} \\times 100\\% = 15\\%$.",
+      "topic": "galat-relatif",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-galat-relatif-007",
+    "title": "Galat relatif pengukuran (7)",
+    "category": "umum",
+    "summary": "Latihan galat relatif pengukuran: Nilai sebenarnya sebuah besaran adalah 200. Hasil pengukuran alat mencatat 240. Galat relatif pengukuran tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "galat-relatif",
+      "pengukuran",
+      "galat",
+      "ketelitian"
+    ],
+    "metadata": {
+      "question": "Nilai sebenarnya sebuah besaran adalah 200. Hasil pengukuran alat mencatat 240. Galat relatif pengukuran tersebut adalah ...",
+      "options": [
+        "40%",
+        "20%",
+        "25%",
+        "10%",
+        "16.67%"
+      ],
+      "answer": 1,
+      "explanation": "Galat absolut = hasil ukur - nilai benar = 240 - 200 = 40. Galat relatif = $\\frac{\\text{galat}}{\\text{nilai benar}} \\times 100\\% = \\frac{40}{200} \\times 100\\% = 20\\%$.",
+      "topic": "galat-relatif",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-galat-relatif-008",
+    "title": "Galat relatif pengukuran (8)",
+    "category": "umum",
+    "summary": "Latihan galat relatif pengukuran: Nilai sebenarnya sebuah besaran adalah 400. Hasil pengukuran alat mencatat 500. Galat relatif pengukuran tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "galat-relatif",
+      "pengukuran",
+      "galat",
+      "ketelitian"
+    ],
+    "metadata": {
+      "question": "Nilai sebenarnya sebuah besaran adalah 400. Hasil pengukuran alat mencatat 500. Galat relatif pengukuran tersebut adalah ...",
+      "options": [
+        "25%",
+        "30%",
+        "50%",
+        "12.5%",
+        "20%"
+      ],
+      "answer": 0,
+      "explanation": "Galat absolut = hasil ukur - nilai benar = 500 - 400 = 100. Galat relatif = $\\frac{\\text{galat}}{\\text{nilai benar}} \\times 100\\% = \\frac{100}{400} \\times 100\\% = 25\\%$.",
+      "topic": "galat-relatif",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-galat-relatif-009",
+    "title": "Galat relatif pengukuran (9)",
+    "category": "umum",
+    "summary": "Latihan galat relatif pengukuran: Nilai sebenarnya sebuah besaran adalah 400. Hasil pengukuran alat mencatat 420. Galat relatif pengukuran tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "galat-relatif",
+      "pengukuran",
+      "galat",
+      "ketelitian"
+    ],
+    "metadata": {
+      "question": "Nilai sebenarnya sebuah besaran adalah 400. Hasil pengukuran alat mencatat 420. Galat relatif pengukuran tersebut adalah ...",
+      "options": [
+        "5%",
+        "10%",
+        "4.76%",
+        "95%",
+        "2.5%"
+      ],
+      "answer": 0,
+      "explanation": "Galat absolut = hasil ukur - nilai benar = 420 - 400 = 20. Galat relatif = $\\frac{\\text{galat}}{\\text{nilai benar}} \\times 100\\% = \\frac{20}{400} \\times 100\\% = 5\\%$.",
+      "topic": "galat-relatif",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-galat-relatif-010",
+    "title": "Galat relatif pengukuran (10)",
+    "category": "umum",
+    "summary": "Latihan galat relatif pengukuran: Nilai sebenarnya sebuah besaran adalah 200. Hasil pengukuran alat mencatat 220. Galat relatif pengukuran tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "galat-relatif",
+      "pengukuran",
+      "galat",
+      "ketelitian"
+    ],
+    "metadata": {
+      "question": "Nilai sebenarnya sebuah besaran adalah 200. Hasil pengukuran alat mencatat 220. Galat relatif pengukuran tersebut adalah ...",
+      "options": [
+        "9.09%",
+        "10%",
+        "15%",
+        "5%",
+        "20%"
+      ],
+      "answer": 1,
+      "explanation": "Galat absolut = hasil ukur - nilai benar = 220 - 200 = 20. Galat relatif = $\\frac{\\text{galat}}{\\text{nilai benar}} \\times 100\\% = \\frac{20}{200} \\times 100\\% = 10\\%$.",
+      "topic": "galat-relatif",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-indeks-prestasi-001",
+    "title": "Rata-rata nilai tertimbang (indeks prestasi) (1)",
+    "category": "umum",
+    "summary": "Latihan rata-rata nilai tertimbang (indeks prestasi): Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 2 sks bernilai 2, mata kuliah B 3 sks bernilai 3, dan mat… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "indeks-prestasi",
+      "statistika",
+      "nilai",
+      "tertimbang"
+    ],
+    "metadata": {
+      "question": "Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 2 sks bernilai 2, mata kuliah B 3 sks bernilai 3, dan mata kuliah C 4 sks bernilai 4. Indeks prestasi rata-rata tertimbang ketiga mata kuliah tersebut adalah ...",
+      "options": [
+        "9.67",
+        "3.22",
+        "2.72",
+        "3.72",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Jumlahkan hasil kali sks dan nilai: 2(2) + 3(3) + 4(4) = 29. Total sks = 2 + 3 + 4 = 9. Indeks prestasi = $\\frac{29}{9} = 3.22$.",
+      "topic": "indeks-prestasi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-indeks-prestasi-002",
+    "title": "Rata-rata nilai tertimbang (indeks prestasi) (2)",
+    "category": "umum",
+    "summary": "Latihan rata-rata nilai tertimbang (indeks prestasi): Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 2 sks bernilai 3, mata kuliah B 4 sks bernilai 4, dan mat… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "indeks-prestasi",
+      "statistika",
+      "nilai",
+      "tertimbang"
+    ],
+    "metadata": {
+      "question": "Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 2 sks bernilai 3, mata kuliah B 4 sks bernilai 4, dan mata kuliah C 3 sks bernilai 2. Indeks prestasi rata-rata tertimbang ketiga mata kuliah tersebut adalah ...",
+      "options": [
+        "3",
+        "3.61",
+        "2.61",
+        "3.11",
+        "9.33"
+      ],
+      "answer": 3,
+      "explanation": "Jumlahkan hasil kali sks dan nilai: 2(3) + 4(4) + 3(2) = 28. Total sks = 2 + 4 + 3 = 9. Indeks prestasi = $\\frac{28}{9} = 3.11$.",
+      "topic": "indeks-prestasi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-indeks-prestasi-003",
+    "title": "Rata-rata nilai tertimbang (indeks prestasi) (3)",
+    "category": "umum",
+    "summary": "Latihan rata-rata nilai tertimbang (indeks prestasi): Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 3 sks bernilai 4, mata kuliah B 2 sks bernilai 2, dan mat… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "indeks-prestasi",
+      "statistika",
+      "nilai",
+      "tertimbang"
+    ],
+    "metadata": {
+      "question": "Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 3 sks bernilai 4, mata kuliah B 2 sks bernilai 2, dan mata kuliah C 4 sks bernilai 3. Indeks prestasi rata-rata tertimbang ketiga mata kuliah tersebut adalah ...",
+      "options": [
+        "2.61",
+        "3",
+        "3.61",
+        "9.33",
+        "3.11"
+      ],
+      "answer": 4,
+      "explanation": "Jumlahkan hasil kali sks dan nilai: 3(4) + 2(2) + 4(3) = 28. Total sks = 3 + 2 + 4 = 9. Indeks prestasi = $\\frac{28}{9} = 3.11$.",
+      "topic": "indeks-prestasi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-indeks-prestasi-004",
+    "title": "Rata-rata nilai tertimbang (indeks prestasi) (4)",
+    "category": "umum",
+    "summary": "Latihan rata-rata nilai tertimbang (indeks prestasi): Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 3 sks bernilai 2, mata kuliah B 4 sks bernilai 3, dan mat… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "indeks-prestasi",
+      "statistika",
+      "nilai",
+      "tertimbang"
+    ],
+    "metadata": {
+      "question": "Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 3 sks bernilai 2, mata kuliah B 4 sks bernilai 3, dan mata kuliah C 2 sks bernilai 4. Indeks prestasi rata-rata tertimbang ketiga mata kuliah tersebut adalah ...",
+      "options": [
+        "2.89",
+        "3",
+        "3.39",
+        "8.67",
+        "2.39"
+      ],
+      "answer": 0,
+      "explanation": "Jumlahkan hasil kali sks dan nilai: 3(2) + 4(3) + 2(4) = 26. Total sks = 3 + 4 + 2 = 9. Indeks prestasi = $\\frac{26}{9} = 2.89$.",
+      "topic": "indeks-prestasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-indeks-prestasi-005",
+    "title": "Rata-rata nilai tertimbang (indeks prestasi) (5)",
+    "category": "umum",
+    "summary": "Latihan rata-rata nilai tertimbang (indeks prestasi): Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 4 sks bernilai 3, mata kuliah B 2 sks bernilai 4, dan mat… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "indeks-prestasi",
+      "statistika",
+      "nilai",
+      "tertimbang"
+    ],
+    "metadata": {
+      "question": "Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 4 sks bernilai 3, mata kuliah B 2 sks bernilai 4, dan mata kuliah C 3 sks bernilai 2. Indeks prestasi rata-rata tertimbang ketiga mata kuliah tersebut adalah ...",
+      "options": [
+        "2.89",
+        "3.39",
+        "8.67",
+        "3",
+        "2.39"
+      ],
+      "answer": 0,
+      "explanation": "Jumlahkan hasil kali sks dan nilai: 4(3) + 2(4) + 3(2) = 26. Total sks = 4 + 2 + 3 = 9. Indeks prestasi = $\\frac{26}{9} = 2.89$.",
+      "topic": "indeks-prestasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-indeks-prestasi-006",
+    "title": "Rata-rata nilai tertimbang (indeks prestasi) (6)",
+    "category": "umum",
+    "summary": "Latihan rata-rata nilai tertimbang (indeks prestasi): Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 4 sks bernilai 4, mata kuliah B 3 sks bernilai 2, dan mat… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "indeks-prestasi",
+      "statistika",
+      "nilai",
+      "tertimbang"
+    ],
+    "metadata": {
+      "question": "Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 4 sks bernilai 4, mata kuliah B 3 sks bernilai 2, dan mata kuliah C 2 sks bernilai 3. Indeks prestasi rata-rata tertimbang ketiga mata kuliah tersebut adalah ...",
+      "options": [
+        "3.11",
+        "2.61",
+        "3.61",
+        "3",
+        "9.33"
+      ],
+      "answer": 0,
+      "explanation": "Jumlahkan hasil kali sks dan nilai: 4(4) + 3(2) + 2(3) = 28. Total sks = 4 + 3 + 2 = 9. Indeks prestasi = $\\frac{28}{9} = 3.11$.",
+      "topic": "indeks-prestasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-indeks-prestasi-007",
+    "title": "Rata-rata nilai tertimbang (indeks prestasi) (7)",
+    "category": "umum",
+    "summary": "Latihan rata-rata nilai tertimbang (indeks prestasi): Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 3 sks bernilai 2, mata kuliah B 3 sks bernilai 3, dan mat… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "indeks-prestasi",
+      "statistika",
+      "nilai",
+      "tertimbang"
+    ],
+    "metadata": {
+      "question": "Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 3 sks bernilai 2, mata kuliah B 3 sks bernilai 3, dan mata kuliah C 4 sks bernilai 4. Indeks prestasi rata-rata tertimbang ketiga mata kuliah tersebut adalah ...",
+      "options": [
+        "3.6",
+        "10.33",
+        "2.6",
+        "3.1",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "Jumlahkan hasil kali sks dan nilai: 3(2) + 3(3) + 4(4) = 31. Total sks = 3 + 3 + 4 = 10. Indeks prestasi = $\\frac{31}{10} = 3.1$.",
+      "topic": "indeks-prestasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-indeks-prestasi-008",
+    "title": "Rata-rata nilai tertimbang (indeks prestasi) (8)",
+    "category": "umum",
+    "summary": "Latihan rata-rata nilai tertimbang (indeks prestasi): Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 2 sks bernilai 3, mata kuliah B 4 sks bernilai 4, dan mat… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "indeks-prestasi",
+      "statistika",
+      "nilai",
+      "tertimbang"
+    ],
+    "metadata": {
+      "question": "Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 2 sks bernilai 3, mata kuliah B 4 sks bernilai 4, dan mata kuliah C 4 sks bernilai 2. Indeks prestasi rata-rata tertimbang ketiga mata kuliah tersebut adalah ...",
+      "options": [
+        "3.5",
+        "3",
+        "10",
+        "4",
+        "2.5"
+      ],
+      "answer": 1,
+      "explanation": "Jumlahkan hasil kali sks dan nilai: 2(3) + 4(4) + 4(2) = 30. Total sks = 2 + 4 + 4 = 10. Indeks prestasi = $\\frac{30}{10} = 3$.",
+      "topic": "indeks-prestasi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-indeks-prestasi-009",
+    "title": "Rata-rata nilai tertimbang (indeks prestasi) (9)",
+    "category": "umum",
+    "summary": "Latihan rata-rata nilai tertimbang (indeks prestasi): Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 3 sks bernilai 4, mata kuliah B 4 sks bernilai 2, dan mat… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "indeks-prestasi",
+      "statistika",
+      "nilai",
+      "tertimbang"
+    ],
+    "metadata": {
+      "question": "Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 3 sks bernilai 4, mata kuliah B 4 sks bernilai 2, dan mata kuliah C 4 sks bernilai 3. Indeks prestasi rata-rata tertimbang ketiga mata kuliah tersebut adalah ...",
+      "options": [
+        "2.41",
+        "3",
+        "10.67",
+        "2.91",
+        "3.41"
+      ],
+      "answer": 3,
+      "explanation": "Jumlahkan hasil kali sks dan nilai: 3(4) + 4(2) + 4(3) = 32. Total sks = 3 + 4 + 4 = 11. Indeks prestasi = $\\frac{32}{11} = 2.91$.",
+      "topic": "indeks-prestasi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-indeks-prestasi-010",
+    "title": "Rata-rata nilai tertimbang (indeks prestasi) (10)",
+    "category": "umum",
+    "summary": "Latihan rata-rata nilai tertimbang (indeks prestasi): Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 2 sks bernilai 2, mata kuliah B 3 sks bernilai 3, dan mat… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "indeks-prestasi",
+      "statistika",
+      "nilai",
+      "tertimbang"
+    ],
+    "metadata": {
+      "question": "Tiga mata kuliah memiliki bobot dan nilai sebagai berikut: mata kuliah A 2 sks bernilai 2, mata kuliah B 3 sks bernilai 3, dan mata kuliah C 3 sks bernilai 4. Indeks prestasi rata-rata tertimbang ketiga mata kuliah tersebut adalah ...",
+      "options": [
+        "3.63",
+        "2.63",
+        "8.33",
+        "3",
+        "3.13"
+      ],
+      "answer": 4,
+      "explanation": "Jumlahkan hasil kali sks dan nilai: 2(2) + 3(3) + 3(4) = 25. Total sks = 2 + 3 + 3 = 8. Indeks prestasi = $\\frac{25}{8} = 3.13$.",
+      "topic": "indeks-prestasi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-konversi-kecepatan-data-001",
+    "title": "Konversi kecepatan data Mbps ke MB/s (1)",
+    "category": "umum",
+    "summary": "Latihan konversi kecepatan data mbps ke mb/s: Sebuah paket internet berkecepatan 8 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s. Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-kecepatan-data",
+      "konversi",
+      "data-digital",
+      "bandwidth"
+    ],
+    "metadata": {
+      "question": "Sebuah paket internet berkecepatan 8 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s.",
+      "options": [
+        "64 MB/s",
+        "1 MB/s",
+        "4 MB/s",
+        "2 MB/s",
+        "0.5 MB/s"
+      ],
+      "answer": 1,
+      "explanation": "Mbps berarti megabit per detik, sedangkan MB/s berarti megabyte per detik. Bagi dengan 8: 8 Mbps / 8 = 1 MB/s.",
+      "topic": "konversi-kecepatan-data",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-konversi-kecepatan-data-002",
+    "title": "Konversi kecepatan data Mbps ke MB/s (2)",
+    "category": "umum",
+    "summary": "Latihan konversi kecepatan data mbps ke mb/s: Sebuah paket internet berkecepatan 16 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s. Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-kecepatan-data",
+      "konversi",
+      "data-digital",
+      "bandwidth"
+    ],
+    "metadata": {
+      "question": "Sebuah paket internet berkecepatan 16 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s.",
+      "options": [
+        "2 MB/s",
+        "1 MB/s",
+        "4 MB/s",
+        "8 MB/s",
+        "128 MB/s"
+      ],
+      "answer": 0,
+      "explanation": "Mbps berarti megabit per detik, sedangkan MB/s berarti megabyte per detik. Bagi dengan 8: 16 Mbps / 8 = 2 MB/s.",
+      "topic": "konversi-kecepatan-data",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-konversi-kecepatan-data-003",
+    "title": "Konversi kecepatan data Mbps ke MB/s (3)",
+    "category": "umum",
+    "summary": "Latihan konversi kecepatan data mbps ke mb/s: Sebuah paket internet berkecepatan 24 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s. Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-kecepatan-data",
+      "konversi",
+      "data-digital",
+      "bandwidth"
+    ],
+    "metadata": {
+      "question": "Sebuah paket internet berkecepatan 24 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s.",
+      "options": [
+        "192 MB/s",
+        "1.5 MB/s",
+        "12 MB/s",
+        "6 MB/s",
+        "3 MB/s"
+      ],
+      "answer": 4,
+      "explanation": "Mbps berarti megabit per detik, sedangkan MB/s berarti megabyte per detik. Bagi dengan 8: 24 Mbps / 8 = 3 MB/s.",
+      "topic": "konversi-kecepatan-data",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-konversi-kecepatan-data-004",
+    "title": "Konversi kecepatan data Mbps ke MB/s (4)",
+    "category": "umum",
+    "summary": "Latihan konversi kecepatan data mbps ke mb/s: Sebuah paket internet berkecepatan 32 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s. Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-kecepatan-data",
+      "konversi",
+      "data-digital",
+      "bandwidth"
+    ],
+    "metadata": {
+      "question": "Sebuah paket internet berkecepatan 32 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s.",
+      "options": [
+        "2 MB/s",
+        "8 MB/s",
+        "16 MB/s",
+        "4 MB/s",
+        "256 MB/s"
+      ],
+      "answer": 3,
+      "explanation": "Mbps berarti megabit per detik, sedangkan MB/s berarti megabyte per detik. Bagi dengan 8: 32 Mbps / 8 = 4 MB/s.",
+      "topic": "konversi-kecepatan-data",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-konversi-kecepatan-data-005",
+    "title": "Konversi kecepatan data Mbps ke MB/s (5)",
+    "category": "umum",
+    "summary": "Latihan konversi kecepatan data mbps ke mb/s: Sebuah paket internet berkecepatan 40 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s. Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-kecepatan-data",
+      "konversi",
+      "data-digital",
+      "bandwidth"
+    ],
+    "metadata": {
+      "question": "Sebuah paket internet berkecepatan 40 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s.",
+      "options": [
+        "320 MB/s",
+        "20 MB/s",
+        "10 MB/s",
+        "5 MB/s",
+        "2.5 MB/s"
+      ],
+      "answer": 3,
+      "explanation": "Mbps berarti megabit per detik, sedangkan MB/s berarti megabyte per detik. Bagi dengan 8: 40 Mbps / 8 = 5 MB/s.",
+      "topic": "konversi-kecepatan-data",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-konversi-kecepatan-data-006",
+    "title": "Konversi kecepatan data Mbps ke MB/s (6)",
+    "category": "umum",
+    "summary": "Latihan konversi kecepatan data mbps ke mb/s: Sebuah paket internet berkecepatan 48 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s. Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-kecepatan-data",
+      "konversi",
+      "data-digital",
+      "bandwidth"
+    ],
+    "metadata": {
+      "question": "Sebuah paket internet berkecepatan 48 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s.",
+      "options": [
+        "6 MB/s",
+        "12 MB/s",
+        "384 MB/s",
+        "3 MB/s",
+        "24 MB/s"
+      ],
+      "answer": 0,
+      "explanation": "Mbps berarti megabit per detik, sedangkan MB/s berarti megabyte per detik. Bagi dengan 8: 48 Mbps / 8 = 6 MB/s.",
+      "topic": "konversi-kecepatan-data",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-konversi-kecepatan-data-007",
+    "title": "Konversi kecepatan data Mbps ke MB/s (7)",
+    "category": "umum",
+    "summary": "Latihan konversi kecepatan data mbps ke mb/s: Sebuah paket internet berkecepatan 64 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s. Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-kecepatan-data",
+      "konversi",
+      "data-digital",
+      "bandwidth"
+    ],
+    "metadata": {
+      "question": "Sebuah paket internet berkecepatan 64 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s.",
+      "options": [
+        "32 MB/s",
+        "8 MB/s",
+        "512 MB/s",
+        "16 MB/s",
+        "4 MB/s"
+      ],
+      "answer": 1,
+      "explanation": "Mbps berarti megabit per detik, sedangkan MB/s berarti megabyte per detik. Bagi dengan 8: 64 Mbps / 8 = 8 MB/s.",
+      "topic": "konversi-kecepatan-data",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-konversi-kecepatan-data-008",
+    "title": "Konversi kecepatan data Mbps ke MB/s (8)",
+    "category": "umum",
+    "summary": "Latihan konversi kecepatan data mbps ke mb/s: Sebuah paket internet berkecepatan 80 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s. Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-kecepatan-data",
+      "konversi",
+      "data-digital",
+      "bandwidth"
+    ],
+    "metadata": {
+      "question": "Sebuah paket internet berkecepatan 80 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s.",
+      "options": [
+        "10 MB/s",
+        "640 MB/s",
+        "5 MB/s",
+        "20 MB/s",
+        "40 MB/s"
+      ],
+      "answer": 0,
+      "explanation": "Mbps berarti megabit per detik, sedangkan MB/s berarti megabyte per detik. Bagi dengan 8: 80 Mbps / 8 = 10 MB/s.",
+      "topic": "konversi-kecepatan-data",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-konversi-kecepatan-data-009",
+    "title": "Konversi kecepatan data Mbps ke MB/s (9)",
+    "category": "umum",
+    "summary": "Latihan konversi kecepatan data mbps ke mb/s: Sebuah paket internet berkecepatan 96 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s. Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-kecepatan-data",
+      "konversi",
+      "data-digital",
+      "bandwidth"
+    ],
+    "metadata": {
+      "question": "Sebuah paket internet berkecepatan 96 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s.",
+      "options": [
+        "48 MB/s",
+        "6 MB/s",
+        "12 MB/s",
+        "24 MB/s",
+        "768 MB/s"
+      ],
+      "answer": 2,
+      "explanation": "Mbps berarti megabit per detik, sedangkan MB/s berarti megabyte per detik. Bagi dengan 8: 96 Mbps / 8 = 12 MB/s.",
+      "topic": "konversi-kecepatan-data",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-konversi-kecepatan-data-010",
+    "title": "Konversi kecepatan data Mbps ke MB/s (10)",
+    "category": "umum",
+    "summary": "Latihan konversi kecepatan data mbps ke mb/s: Sebuah paket internet berkecepatan 120 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s. Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "konversi-kecepatan-data",
+      "konversi",
+      "data-digital",
+      "bandwidth"
+    ],
+    "metadata": {
+      "question": "Sebuah paket internet berkecepatan 120 Mbps. Dengan ketentuan 1 byte = 8 bit, kecepatan paket tersebut setara dengan ... MB/s.",
+      "options": [
+        "7.5 MB/s",
+        "30 MB/s",
+        "60 MB/s",
+        "960 MB/s",
+        "15 MB/s"
+      ],
+      "answer": 4,
+      "explanation": "Mbps berarti megabit per detik, sedangkan MB/s berarti megabyte per detik. Bagi dengan 8: 120 Mbps / 8 = 15 MB/s.",
+      "topic": "konversi-kecepatan-data",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-persentase-peningkatan-001",
+    "title": "Persentase peningkatan nilai (1)",
+    "category": "umum",
+    "summary": "Latihan persentase peningkatan nilai: Sebuah nilai meningkat dari 40 menjadi 42. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "persentase-peningkatan",
+      "persentase",
+      "rasio",
+      "perubahan"
+    ],
+    "metadata": {
+      "question": "Sebuah nilai meningkat dari 40 menjadi 42. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ...",
+      "options": [
+        "95%",
+        "4.76%",
+        "10%",
+        "2.5%",
+        "5%"
+      ],
+      "answer": 4,
+      "explanation": "Selisih nilai = 42 - 40 = 2. Persentase peningkatan = $\\frac{2}{40} \\times 100\\% = 5\\%$. Pembagi yang dipakai adalah nilai awal, bukan nilai akhir.",
+      "topic": "persentase-peningkatan",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-persentase-peningkatan-002",
+    "title": "Persentase peningkatan nilai (2)",
+    "category": "umum",
+    "summary": "Latihan persentase peningkatan nilai: Sebuah nilai meningkat dari 50 menjadi 55. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "persentase-peningkatan",
+      "persentase",
+      "rasio",
+      "perubahan"
+    ],
+    "metadata": {
+      "question": "Sebuah nilai meningkat dari 50 menjadi 55. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ...",
+      "options": [
+        "90%",
+        "5%",
+        "20%",
+        "10%",
+        "9.09%"
+      ],
+      "answer": 3,
+      "explanation": "Selisih nilai = 55 - 50 = 5. Persentase peningkatan = $\\frac{5}{50} \\times 100\\% = 10\\%$. Pembagi yang dipakai adalah nilai awal, bukan nilai akhir.",
+      "topic": "persentase-peningkatan",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-persentase-peningkatan-003",
+    "title": "Persentase peningkatan nilai (3)",
+    "category": "umum",
+    "summary": "Latihan persentase peningkatan nilai: Sebuah nilai meningkat dari 80 menjadi 92. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "persentase-peningkatan",
+      "persentase",
+      "rasio",
+      "perubahan"
+    ],
+    "metadata": {
+      "question": "Sebuah nilai meningkat dari 80 menjadi 92. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ...",
+      "options": [
+        "85%",
+        "7.5%",
+        "30%",
+        "15%",
+        "13.04%"
+      ],
+      "answer": 3,
+      "explanation": "Selisih nilai = 92 - 80 = 12. Persentase peningkatan = $\\frac{12}{80} \\times 100\\% = 15\\%$. Pembagi yang dipakai adalah nilai awal, bukan nilai akhir.",
+      "topic": "persentase-peningkatan",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-persentase-peningkatan-004",
+    "title": "Persentase peningkatan nilai (4)",
+    "category": "umum",
+    "summary": "Latihan persentase peningkatan nilai: Sebuah nilai meningkat dari 100 menjadi 120. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "persentase-peningkatan",
+      "persentase",
+      "rasio",
+      "perubahan"
+    ],
+    "metadata": {
+      "question": "Sebuah nilai meningkat dari 100 menjadi 120. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ...",
+      "options": [
+        "40%",
+        "80%",
+        "16.67%",
+        "20%",
+        "10%"
+      ],
+      "answer": 3,
+      "explanation": "Selisih nilai = 120 - 100 = 20. Persentase peningkatan = $\\frac{20}{100} \\times 100\\% = 20\\%$. Pembagi yang dipakai adalah nilai awal, bukan nilai akhir.",
+      "topic": "persentase-peningkatan",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-persentase-peningkatan-005",
+    "title": "Persentase peningkatan nilai (5)",
+    "category": "umum",
+    "summary": "Latihan persentase peningkatan nilai: Sebuah nilai meningkat dari 120 menjadi 150. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "persentase-peningkatan",
+      "persentase",
+      "rasio",
+      "perubahan"
+    ],
+    "metadata": {
+      "question": "Sebuah nilai meningkat dari 120 menjadi 150. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ...",
+      "options": [
+        "75%",
+        "20%",
+        "50%",
+        "12.5%",
+        "25%"
+      ],
+      "answer": 4,
+      "explanation": "Selisih nilai = 150 - 120 = 30. Persentase peningkatan = $\\frac{30}{120} \\times 100\\% = 25\\%$. Pembagi yang dipakai adalah nilai awal, bukan nilai akhir.",
+      "topic": "persentase-peningkatan",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-persentase-peningkatan-006",
+    "title": "Persentase peningkatan nilai (6)",
+    "category": "umum",
+    "summary": "Latihan persentase peningkatan nilai: Sebuah nilai meningkat dari 150 menjadi 195. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "persentase-peningkatan",
+      "persentase",
+      "rasio",
+      "perubahan"
+    ],
+    "metadata": {
+      "question": "Sebuah nilai meningkat dari 150 menjadi 195. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ...",
+      "options": [
+        "15%",
+        "70%",
+        "23.08%",
+        "60%",
+        "30%"
+      ],
+      "answer": 4,
+      "explanation": "Selisih nilai = 195 - 150 = 45. Persentase peningkatan = $\\frac{45}{150} \\times 100\\% = 30\\%$. Pembagi yang dipakai adalah nilai awal, bukan nilai akhir.",
+      "topic": "persentase-peningkatan",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-persentase-peningkatan-007",
+    "title": "Persentase peningkatan nilai (7)",
+    "category": "umum",
+    "summary": "Latihan persentase peningkatan nilai: Sebuah nilai meningkat dari 200 menjadi 300. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "persentase-peningkatan",
+      "persentase",
+      "rasio",
+      "perubahan"
+    ],
+    "metadata": {
+      "question": "Sebuah nilai meningkat dari 200 menjadi 300. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ...",
+      "options": [
+        "100%",
+        "55%",
+        "33.33%",
+        "50%",
+        "25%"
+      ],
+      "answer": 3,
+      "explanation": "Selisih nilai = 300 - 200 = 100. Persentase peningkatan = $\\frac{100}{200} \\times 100\\% = 50\\%$. Pembagi yang dipakai adalah nilai awal, bukan nilai akhir.",
+      "topic": "persentase-peningkatan",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-persentase-peningkatan-008",
+    "title": "Persentase peningkatan nilai (8)",
+    "category": "umum",
+    "summary": "Latihan persentase peningkatan nilai: Sebuah nilai meningkat dari 250 menjadi 275. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "persentase-peningkatan",
+      "persentase",
+      "rasio",
+      "perubahan"
+    ],
+    "metadata": {
+      "question": "Sebuah nilai meningkat dari 250 menjadi 275. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ...",
+      "options": [
+        "20%",
+        "10%",
+        "5%",
+        "9.09%",
+        "90%"
+      ],
+      "answer": 1,
+      "explanation": "Selisih nilai = 275 - 250 = 25. Persentase peningkatan = $\\frac{25}{250} \\times 100\\% = 10\\%$. Pembagi yang dipakai adalah nilai awal, bukan nilai akhir.",
+      "topic": "persentase-peningkatan",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-persentase-peningkatan-009",
+    "title": "Persentase peningkatan nilai (9)",
+    "category": "umum",
+    "summary": "Latihan persentase peningkatan nilai: Sebuah nilai meningkat dari 300 menjadi 360. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "persentase-peningkatan",
+      "persentase",
+      "rasio",
+      "perubahan"
+    ],
+    "metadata": {
+      "question": "Sebuah nilai meningkat dari 300 menjadi 360. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ...",
+      "options": [
+        "20%",
+        "80%",
+        "40%",
+        "16.67%",
+        "10%"
+      ],
+      "answer": 0,
+      "explanation": "Selisih nilai = 360 - 300 = 60. Persentase peningkatan = $\\frac{60}{300} \\times 100\\% = 20\\%$. Pembagi yang dipakai adalah nilai awal, bukan nilai akhir.",
+      "topic": "persentase-peningkatan",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-persentase-peningkatan-010",
+    "title": "Persentase peningkatan nilai (10)",
+    "category": "umum",
+    "summary": "Latihan persentase peningkatan nilai: Sebuah nilai meningkat dari 400 menjadi 500. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "persentase-peningkatan",
+      "persentase",
+      "rasio",
+      "perubahan"
+    ],
+    "metadata": {
+      "question": "Sebuah nilai meningkat dari 400 menjadi 500. Persentase peningkatan nilai tersebut terhadap nilai awal adalah ...",
+      "options": [
+        "25%",
+        "20%",
+        "50%",
+        "12.5%",
+        "75%"
+      ],
+      "answer": 0,
+      "explanation": "Selisih nilai = 500 - 400 = 100. Persentase peningkatan = $\\frac{100}{400} \\times 100\\% = 25\\%$. Pembagi yang dipakai adalah nilai awal, bukan nilai akhir.",
+      "topic": "persentase-peningkatan",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-regresi-prediksi-001",
+    "title": "Prediksi nilai dari persamaan regresi linear (1)",
+    "category": "umum",
+    "summary": "Latihan prediksi nilai dari persamaan regresi linear: Persamaan garis regresi linear sederhana adalah . Nilai prediksi ketika adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "regresi-prediksi",
+      "regresi",
+      "statistika",
+      "prediksi"
+    ],
+    "metadata": {
+      "question": "Persamaan garis regresi linear sederhana adalah $\\hat{y} = 17 + 5x$. Nilai prediksi $\\hat{y}$ ketika $x = 9$ adalah ...",
+      "options": [
+        "67",
+        "85",
+        "62",
+        "57",
+        "45"
+      ],
+      "answer": 2,
+      "explanation": "Substitusikan $x = 9$ ke persamaan: $\\hat{y} = 17 + 5(9) = 17 + 45 = 62$. Konstanta 17 adalah intersep dan 5 adalah kemiringan garis regresi.",
+      "topic": "regresi-prediksi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-regresi-prediksi-002",
+    "title": "Prediksi nilai dari persamaan regresi linear (2)",
+    "category": "umum",
+    "summary": "Latihan prediksi nilai dari persamaan regresi linear: Persamaan garis regresi linear sederhana adalah . Nilai prediksi ketika adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "regresi-prediksi",
+      "regresi",
+      "statistika",
+      "prediksi"
+    ],
+    "metadata": {
+      "question": "Persamaan garis regresi linear sederhana adalah $\\hat{y} = 24 + 8x$. Nilai prediksi $\\hat{y}$ ketika $x = 14$ adalah ...",
+      "options": [
+        "112",
+        "192",
+        "128",
+        "144",
+        "136"
+      ],
+      "answer": 4,
+      "explanation": "Substitusikan $x = 14$ ke persamaan: $\\hat{y} = 24 + 8(14) = 24 + 112 = 136$. Konstanta 24 adalah intersep dan 8 adalah kemiringan garis regresi.",
+      "topic": "regresi-prediksi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-regresi-prediksi-003",
+    "title": "Prediksi nilai dari persamaan regresi linear (3)",
+    "category": "umum",
+    "summary": "Latihan prediksi nilai dari persamaan regresi linear: Persamaan garis regresi linear sederhana adalah . Nilai prediksi ketika adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "regresi-prediksi",
+      "regresi",
+      "statistika",
+      "prediksi"
+    ],
+    "metadata": {
+      "question": "Persamaan garis regresi linear sederhana adalah $\\hat{y} = 31 + 4x$. Nilai prediksi $\\hat{y}$ ketika $x = 19$ adalah ...",
+      "options": [
+        "76",
+        "103",
+        "111",
+        "124",
+        "107"
+      ],
+      "answer": 4,
+      "explanation": "Substitusikan $x = 19$ ke persamaan: $\\hat{y} = 31 + 4(19) = 31 + 76 = 107$. Konstanta 31 adalah intersep dan 4 adalah kemiringan garis regresi.",
+      "topic": "regresi-prediksi",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-regresi-prediksi-004",
+    "title": "Prediksi nilai dari persamaan regresi linear (4)",
+    "category": "umum",
+    "summary": "Latihan prediksi nilai dari persamaan regresi linear: Persamaan garis regresi linear sederhana adalah . Nilai prediksi ketika adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "regresi-prediksi",
+      "regresi",
+      "statistika",
+      "prediksi"
+    ],
+    "metadata": {
+      "question": "Persamaan garis regresi linear sederhana adalah $\\hat{y} = 38 + 7x$. Nilai prediksi $\\hat{y}$ ketika $x = 7$ adalah ...",
+      "options": [
+        "94",
+        "49",
+        "87",
+        "266",
+        "80"
+      ],
+      "answer": 2,
+      "explanation": "Substitusikan $x = 7$ ke persamaan: $\\hat{y} = 38 + 7(7) = 38 + 49 = 87$. Konstanta 38 adalah intersep dan 7 adalah kemiringan garis regresi.",
+      "topic": "regresi-prediksi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-regresi-prediksi-005",
+    "title": "Prediksi nilai dari persamaan regresi linear (5)",
+    "category": "umum",
+    "summary": "Latihan prediksi nilai dari persamaan regresi linear: Persamaan garis regresi linear sederhana adalah . Nilai prediksi ketika adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "regresi-prediksi",
+      "regresi",
+      "statistika",
+      "prediksi"
+    ],
+    "metadata": {
+      "question": "Persamaan garis regresi linear sederhana adalah $\\hat{y} = 45 + 3x$. Nilai prediksi $\\hat{y}$ ketika $x = 12$ adalah ...",
+      "options": [
+        "81",
+        "84",
+        "135",
+        "78",
+        "36"
+      ],
+      "answer": 0,
+      "explanation": "Substitusikan $x = 12$ ke persamaan: $\\hat{y} = 45 + 3(12) = 45 + 36 = 81$. Konstanta 45 adalah intersep dan 3 adalah kemiringan garis regresi.",
+      "topic": "regresi-prediksi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-regresi-prediksi-006",
+    "title": "Prediksi nilai dari persamaan regresi linear (6)",
+    "category": "umum",
+    "summary": "Latihan prediksi nilai dari persamaan regresi linear: Persamaan garis regresi linear sederhana adalah . Nilai prediksi ketika adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "regresi-prediksi",
+      "regresi",
+      "statistika",
+      "prediksi"
+    ],
+    "metadata": {
+      "question": "Persamaan garis regresi linear sederhana adalah $\\hat{y} = 12 + 6x$. Nilai prediksi $\\hat{y}$ ketika $x = 17$ adalah ...",
+      "options": [
+        "72",
+        "102",
+        "108",
+        "114",
+        "120"
+      ],
+      "answer": 3,
+      "explanation": "Substitusikan $x = 17$ ke persamaan: $\\hat{y} = 12 + 6(17) = 12 + 102 = 114$. Konstanta 12 adalah intersep dan 6 adalah kemiringan garis regresi.",
+      "topic": "regresi-prediksi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-regresi-prediksi-007",
+    "title": "Prediksi nilai dari persamaan regresi linear (7)",
+    "category": "umum",
+    "summary": "Latihan prediksi nilai dari persamaan regresi linear: Persamaan garis regresi linear sederhana adalah . Nilai prediksi ketika adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "regresi-prediksi",
+      "regresi",
+      "statistika",
+      "prediksi"
+    ],
+    "metadata": {
+      "question": "Persamaan garis regresi linear sederhana adalah $\\hat{y} = 19 + 2x$. Nilai prediksi $\\hat{y}$ ketika $x = 5$ adalah ...",
+      "options": [
+        "29",
+        "38",
+        "27",
+        "10",
+        "31"
+      ],
+      "answer": 0,
+      "explanation": "Substitusikan $x = 5$ ke persamaan: $\\hat{y} = 19 + 2(5) = 19 + 10 = 29$. Konstanta 19 adalah intersep dan 2 adalah kemiringan garis regresi.",
+      "topic": "regresi-prediksi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-regresi-prediksi-008",
+    "title": "Prediksi nilai dari persamaan regresi linear (8)",
+    "category": "umum",
+    "summary": "Latihan prediksi nilai dari persamaan regresi linear: Persamaan garis regresi linear sederhana adalah . Nilai prediksi ketika adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "regresi-prediksi",
+      "regresi",
+      "statistika",
+      "prediksi"
+    ],
+    "metadata": {
+      "question": "Persamaan garis regresi linear sederhana adalah $\\hat{y} = 26 + 5x$. Nilai prediksi $\\hat{y}$ ketika $x = 10$ adalah ...",
+      "options": [
+        "50",
+        "71",
+        "130",
+        "76",
+        "81"
+      ],
+      "answer": 3,
+      "explanation": "Substitusikan $x = 10$ ke persamaan: $\\hat{y} = 26 + 5(10) = 26 + 50 = 76$. Konstanta 26 adalah intersep dan 5 adalah kemiringan garis regresi.",
+      "topic": "regresi-prediksi",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-regresi-prediksi-009",
+    "title": "Prediksi nilai dari persamaan regresi linear (9)",
+    "category": "umum",
+    "summary": "Latihan prediksi nilai dari persamaan regresi linear: Persamaan garis regresi linear sederhana adalah . Nilai prediksi ketika adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "regresi-prediksi",
+      "regresi",
+      "statistika",
+      "prediksi"
+    ],
+    "metadata": {
+      "question": "Persamaan garis regresi linear sederhana adalah $\\hat{y} = 33 + 8x$. Nilai prediksi $\\hat{y}$ ketika $x = 15$ adalah ...",
+      "options": [
+        "264",
+        "153",
+        "120",
+        "161",
+        "145"
+      ],
+      "answer": 1,
+      "explanation": "Substitusikan $x = 15$ ke persamaan: $\\hat{y} = 33 + 8(15) = 33 + 120 = 153$. Konstanta 33 adalah intersep dan 8 adalah kemiringan garis regresi.",
+      "topic": "regresi-prediksi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-regresi-prediksi-010",
+    "title": "Prediksi nilai dari persamaan regresi linear (10)",
+    "category": "umum",
+    "summary": "Latihan prediksi nilai dari persamaan regresi linear: Persamaan garis regresi linear sederhana adalah . Nilai prediksi ketika adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "regresi-prediksi",
+      "regresi",
+      "statistika",
+      "prediksi"
+    ],
+    "metadata": {
+      "question": "Persamaan garis regresi linear sederhana adalah $\\hat{y} = 40 + 4x$. Nilai prediksi $\\hat{y}$ ketika $x = 20$ adalah ...",
+      "options": [
+        "80",
+        "160",
+        "116",
+        "124",
+        "120"
+      ],
+      "answer": 4,
+      "explanation": "Substitusikan $x = 20$ ke persamaan: $\\hat{y} = 40 + 4(20) = 40 + 80 = 120$. Konstanta 40 adalah intersep dan 4 adalah kemiringan garis regresi.",
+      "topic": "regresi-prediksi",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-simpangan-baku-001",
+    "title": "Simpangan baku sampel (1)",
+    "category": "umum",
+    "summary": "Latihan simpangan baku sampel: Data hasil pengamatan: 32, 32, 34, 36, 36. Simpangan baku sampel (menggunakan pembagi ) dari data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "simpangan-baku",
+      "statistika",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Data hasil pengamatan: 32, 32, 34, 36, 36. Simpangan baku sampel (menggunakan pembagi $n - 1$) dari data tersebut adalah ...",
+      "options": [
+        "8",
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explanation": "Rata-rata data adalah 34. Simpangan tiap data: -2, -2, 0, 2, 2. Jumlah kuadrat simpangan = 16. Varians sampel $s^2 = \\frac{16}{5 - 1} = 4$, sehingga simpangan baku sampel $s = \\sqrt{4} = 2$.",
+      "topic": "simpangan-baku",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-simpangan-baku-002",
+    "title": "Simpangan baku sampel (2)",
+    "category": "umum",
+    "summary": "Latihan simpangan baku sampel: Data hasil pengamatan: 34, 34, 38, 42, 42. Simpangan baku sampel (menggunakan pembagi ) dari data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "simpangan-baku",
+      "statistika",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Data hasil pengamatan: 34, 34, 38, 42, 42. Simpangan baku sampel (menggunakan pembagi $n - 1$) dari data tersebut adalah ...",
+      "options": [
+        "5",
+        "8",
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Rata-rata data adalah 38. Simpangan tiap data: -4, -4, 0, 4, 4. Jumlah kuadrat simpangan = 64. Varians sampel $s^2 = \\frac{64}{5 - 1} = 16$, sehingga simpangan baku sampel $s = \\sqrt{16} = 4$.",
+      "topic": "simpangan-baku",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-simpangan-baku-003",
+    "title": "Simpangan baku sampel (3)",
+    "category": "umum",
+    "summary": "Latihan simpangan baku sampel: Data hasil pengamatan: 36, 36, 42, 48, 48. Simpangan baku sampel (menggunakan pembagi ) dari data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "simpangan-baku",
+      "statistika",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Data hasil pengamatan: 36, 36, 42, 48, 48. Simpangan baku sampel (menggunakan pembagi $n - 1$) dari data tersebut adalah ...",
+      "options": [
+        "12",
+        "7",
+        "5",
+        "6",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "Rata-rata data adalah 42. Simpangan tiap data: -6, -6, 0, 6, 6. Jumlah kuadrat simpangan = 144. Varians sampel $s^2 = \\frac{144}{5 - 1} = 36$, sehingga simpangan baku sampel $s = \\sqrt{36} = 6$.",
+      "topic": "simpangan-baku",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-simpangan-baku-004",
+    "title": "Simpangan baku sampel (4)",
+    "category": "umum",
+    "summary": "Latihan simpangan baku sampel: Data hasil pengamatan: 38, 38, 46, 54, 54. Simpangan baku sampel (menggunakan pembagi ) dari data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "simpangan-baku",
+      "statistika",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Data hasil pengamatan: 38, 38, 46, 54, 54. Simpangan baku sampel (menggunakan pembagi $n - 1$) dari data tersebut adalah ...",
+      "options": [
+        "4",
+        "9",
+        "8",
+        "7",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "Rata-rata data adalah 46. Simpangan tiap data: -8, -8, 0, 8, 8. Jumlah kuadrat simpangan = 256. Varians sampel $s^2 = \\frac{256}{5 - 1} = 64$, sehingga simpangan baku sampel $s = \\sqrt{64} = 8$.",
+      "topic": "simpangan-baku",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-simpangan-baku-005",
+    "title": "Simpangan baku sampel (5)",
+    "category": "umum",
+    "summary": "Latihan simpangan baku sampel: Data hasil pengamatan: 48, 48, 50, 52, 52. Simpangan baku sampel (menggunakan pembagi ) dari data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "simpangan-baku",
+      "statistika",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Data hasil pengamatan: 48, 48, 50, 52, 52. Simpangan baku sampel (menggunakan pembagi $n - 1$) dari data tersebut adalah ...",
+      "options": [
+        "8",
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explanation": "Rata-rata data adalah 50. Simpangan tiap data: -2, -2, 0, 2, 2. Jumlah kuadrat simpangan = 16. Varians sampel $s^2 = \\frac{16}{5 - 1} = 4$, sehingga simpangan baku sampel $s = \\sqrt{4} = 2$.",
+      "topic": "simpangan-baku",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-simpangan-baku-006",
+    "title": "Simpangan baku sampel (6)",
+    "category": "umum",
+    "summary": "Latihan simpangan baku sampel: Data hasil pengamatan: 50, 50, 54, 58, 58. Simpangan baku sampel (menggunakan pembagi ) dari data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "simpangan-baku",
+      "statistika",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Data hasil pengamatan: 50, 50, 54, 58, 58. Simpangan baku sampel (menggunakan pembagi $n - 1$) dari data tersebut adalah ...",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Rata-rata data adalah 54. Simpangan tiap data: -4, -4, 0, 4, 4. Jumlah kuadrat simpangan = 64. Varians sampel $s^2 = \\frac{64}{5 - 1} = 16$, sehingga simpangan baku sampel $s = \\sqrt{16} = 4$.",
+      "topic": "simpangan-baku",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-simpangan-baku-007",
+    "title": "Simpangan baku sampel (7)",
+    "category": "umum",
+    "summary": "Latihan simpangan baku sampel: Data hasil pengamatan: 52, 52, 58, 64, 64. Simpangan baku sampel (menggunakan pembagi ) dari data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "simpangan-baku",
+      "statistika",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Data hasil pengamatan: 52, 52, 58, 64, 64. Simpangan baku sampel (menggunakan pembagi $n - 1$) dari data tersebut adalah ...",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "3",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Rata-rata data adalah 58. Simpangan tiap data: -6, -6, 0, 6, 6. Jumlah kuadrat simpangan = 144. Varians sampel $s^2 = \\frac{144}{5 - 1} = 36$, sehingga simpangan baku sampel $s = \\sqrt{36} = 6$.",
+      "topic": "simpangan-baku",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-simpangan-baku-008",
+    "title": "Simpangan baku sampel (8)",
+    "category": "umum",
+    "summary": "Latihan simpangan baku sampel: Data hasil pengamatan: 54, 54, 62, 70, 70. Simpangan baku sampel (menggunakan pembagi ) dari data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "simpangan-baku",
+      "statistika",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Data hasil pengamatan: 54, 54, 62, 70, 70. Simpangan baku sampel (menggunakan pembagi $n - 1$) dari data tersebut adalah ...",
+      "options": [
+        "4",
+        "8",
+        "9",
+        "16",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "Rata-rata data adalah 62. Simpangan tiap data: -8, -8, 0, 8, 8. Jumlah kuadrat simpangan = 256. Varians sampel $s^2 = \\frac{256}{5 - 1} = 64$, sehingga simpangan baku sampel $s = \\sqrt{64} = 8$.",
+      "topic": "simpangan-baku",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-simpangan-baku-009",
+    "title": "Simpangan baku sampel (9)",
+    "category": "umum",
+    "summary": "Latihan simpangan baku sampel: Data hasil pengamatan: 64, 64, 66, 68, 68. Simpangan baku sampel (menggunakan pembagi ) dari data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "simpangan-baku",
+      "statistika",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Data hasil pengamatan: 64, 64, 66, 68, 68. Simpangan baku sampel (menggunakan pembagi $n - 1$) dari data tersebut adalah ...",
+      "options": [
+        "1",
+        "2",
+        "8",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Rata-rata data adalah 66. Simpangan tiap data: -2, -2, 0, 2, 2. Jumlah kuadrat simpangan = 16. Varians sampel $s^2 = \\frac{16}{5 - 1} = 4$, sehingga simpangan baku sampel $s = \\sqrt{4} = 2$.",
+      "topic": "simpangan-baku",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-simpangan-baku-010",
+    "title": "Simpangan baku sampel (10)",
+    "category": "umum",
+    "summary": "Latihan simpangan baku sampel: Data hasil pengamatan: 66, 66, 70, 74, 74. Simpangan baku sampel (menggunakan pembagi ) dari data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "simpangan-baku",
+      "statistika",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Data hasil pengamatan: 66, 66, 70, 74, 74. Simpangan baku sampel (menggunakan pembagi $n - 1$) dari data tersebut adalah ...",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "8",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Rata-rata data adalah 70. Simpangan tiap data: -4, -4, 0, 4, 4. Jumlah kuadrat simpangan = 64. Varians sampel $s^2 = \\frac{64}{5 - 1} = 16$, sehingga simpangan baku sampel $s = \\sqrt{16} = 4$.",
+      "topic": "simpangan-baku",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-skala-likert-001",
+    "title": "Persentase skor skala Likert (1)",
+    "category": "umum",
+    "summary": "Latihan persentase skor skala likert: Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 16 dari skor maksimal… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "skala-likert",
+      "kuesioner",
+      "persentase"
+    ],
+    "metadata": {
+      "question": "Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 16 dari skor maksimal 25. Persentase skor responden tersebut adalah ...",
+      "options": [
+        "60%",
+        "68%",
+        "32%",
+        "16%",
+        "64%"
+      ],
+      "answer": 4,
+      "explanation": "Skor maksimal = 5 pernyataan x 5 = 25. Persentase skor = $\\frac{16}{25} \\times 100\\% = 64\\%$ dari skor ideal.",
+      "topic": "skala-likert",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-skala-likert-002",
+    "title": "Persentase skor skala Likert (2)",
+    "category": "umum",
+    "summary": "Latihan persentase skor skala likert: Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 17 dari skor maksimal… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "skala-likert",
+      "kuesioner",
+      "persentase"
+    ],
+    "metadata": {
+      "question": "Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 17 dari skor maksimal 25. Persentase skor responden tersebut adalah ...",
+      "options": [
+        "68%",
+        "72%",
+        "64%",
+        "34%",
+        "17%"
+      ],
+      "answer": 0,
+      "explanation": "Skor maksimal = 5 pernyataan x 5 = 25. Persentase skor = $\\frac{17}{25} \\times 100\\% = 68\\%$ dari skor ideal.",
+      "topic": "skala-likert",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-skala-likert-003",
+    "title": "Persentase skor skala Likert (3)",
+    "category": "umum",
+    "summary": "Latihan persentase skor skala likert: Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 18 dari skor maksimal… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "skala-likert",
+      "kuesioner",
+      "persentase"
+    ],
+    "metadata": {
+      "question": "Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 18 dari skor maksimal 25. Persentase skor responden tersebut adalah ...",
+      "options": [
+        "76%",
+        "72%",
+        "36%",
+        "68%",
+        "18%"
+      ],
+      "answer": 1,
+      "explanation": "Skor maksimal = 5 pernyataan x 5 = 25. Persentase skor = $\\frac{18}{25} \\times 100\\% = 72\\%$ dari skor ideal.",
+      "topic": "skala-likert",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-skala-likert-004",
+    "title": "Persentase skor skala Likert (4)",
+    "category": "umum",
+    "summary": "Latihan persentase skor skala likert: Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 19 dari skor maksimal… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "skala-likert",
+      "kuesioner",
+      "persentase"
+    ],
+    "metadata": {
+      "question": "Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 19 dari skor maksimal 25. Persentase skor responden tersebut adalah ...",
+      "options": [
+        "80%",
+        "38%",
+        "76%",
+        "19%",
+        "72%"
+      ],
+      "answer": 2,
+      "explanation": "Skor maksimal = 5 pernyataan x 5 = 25. Persentase skor = $\\frac{19}{25} \\times 100\\% = 76\\%$ dari skor ideal.",
+      "topic": "skala-likert",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-skala-likert-005",
+    "title": "Persentase skor skala Likert (5)",
+    "category": "umum",
+    "summary": "Latihan persentase skor skala likert: Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 20 dari skor maksimal… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "skala-likert",
+      "kuesioner",
+      "persentase"
+    ],
+    "metadata": {
+      "question": "Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 20 dari skor maksimal 25. Persentase skor responden tersebut adalah ...",
+      "options": [
+        "20%",
+        "76%",
+        "80%",
+        "40%",
+        "84%"
+      ],
+      "answer": 2,
+      "explanation": "Skor maksimal = 5 pernyataan x 5 = 25. Persentase skor = $\\frac{20}{25} \\times 100\\% = 80\\%$ dari skor ideal.",
+      "topic": "skala-likert",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-skala-likert-006",
+    "title": "Persentase skor skala Likert (6)",
+    "category": "umum",
+    "summary": "Latihan persentase skor skala likert: Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 21 dari skor maksimal… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "skala-likert",
+      "kuesioner",
+      "persentase"
+    ],
+    "metadata": {
+      "question": "Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 21 dari skor maksimal 25. Persentase skor responden tersebut adalah ...",
+      "options": [
+        "21%",
+        "84%",
+        "88%",
+        "42%",
+        "80%"
+      ],
+      "answer": 1,
+      "explanation": "Skor maksimal = 5 pernyataan x 5 = 25. Persentase skor = $\\frac{21}{25} \\times 100\\% = 84\\%$ dari skor ideal.",
+      "topic": "skala-likert",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-skala-likert-007",
+    "title": "Persentase skor skala Likert (7)",
+    "category": "umum",
+    "summary": "Latihan persentase skor skala likert: Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 22 dari skor maksimal… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "skala-likert",
+      "kuesioner",
+      "persentase"
+    ],
+    "metadata": {
+      "question": "Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 22 dari skor maksimal 25. Persentase skor responden tersebut adalah ...",
+      "options": [
+        "88%",
+        "22%",
+        "92%",
+        "84%",
+        "44%"
+      ],
+      "answer": 0,
+      "explanation": "Skor maksimal = 5 pernyataan x 5 = 25. Persentase skor = $\\frac{22}{25} \\times 100\\% = 88\\%$ dari skor ideal.",
+      "topic": "skala-likert",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-skala-likert-008",
+    "title": "Persentase skor skala Likert (8)",
+    "category": "umum",
+    "summary": "Latihan persentase skor skala likert: Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 23 dari skor maksimal… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "skala-likert",
+      "kuesioner",
+      "persentase"
+    ],
+    "metadata": {
+      "question": "Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 23 dari skor maksimal 25. Persentase skor responden tersebut adalah ...",
+      "options": [
+        "23%",
+        "92%",
+        "96%",
+        "46%",
+        "88%"
+      ],
+      "answer": 1,
+      "explanation": "Skor maksimal = 5 pernyataan x 5 = 25. Persentase skor = $\\frac{23}{25} \\times 100\\% = 92\\%$ dari skor ideal.",
+      "topic": "skala-likert",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-skala-likert-009",
+    "title": "Persentase skor skala Likert (9)",
+    "category": "umum",
+    "summary": "Latihan persentase skor skala likert: Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 24 dari skor maksimal… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "skala-likert",
+      "kuesioner",
+      "persentase"
+    ],
+    "metadata": {
+      "question": "Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 24 dari skor maksimal 25. Persentase skor responden tersebut adalah ...",
+      "options": [
+        "100%",
+        "92%",
+        "48%",
+        "96%",
+        "24%"
+      ],
+      "answer": 3,
+      "explanation": "Skor maksimal = 5 pernyataan x 5 = 25. Persentase skor = $\\frac{24}{25} \\times 100\\% = 96\\%$ dari skor ideal.",
+      "topic": "skala-likert",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-skala-likert-010",
+    "title": "Persentase skor skala Likert (10)",
+    "category": "umum",
+    "summary": "Latihan persentase skor skala likert: Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 25 dari skor maksimal… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "skala-likert",
+      "kuesioner",
+      "persentase"
+    ],
+    "metadata": {
+      "question": "Sebuah kuesioner berisi 5 pernyataan dengan skala Likert 1 sampai 5. Seorang responden memperoleh total skor 25 dari skor maksimal 25. Persentase skor responden tersebut adalah ...",
+      "options": [
+        "96%",
+        "100%",
+        "50%",
+        "104%",
+        "25%"
+      ],
+      "answer": 1,
+      "explanation": "Skor maksimal = 5 pernyataan x 5 = 25. Persentase skor = $\\frac{25}{25} \\times 100\\% = 100\\%$ dari skor ideal.",
+      "topic": "skala-likert",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-statistika-rata-rata-001",
+    "title": "Rata-rata aritmetika data tunggal (1)",
+    "category": "umum",
+    "summary": "Latihan rata-rata aritmetika data tunggal: Hasil pengukuran lima sampel adalah 41, 14, 49, 13, 58. Rata-rata aritmetika dari kelima data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "statistika-rata-rata",
+      "statistika",
+      "rata-rata",
+      "data"
+    ],
+    "metadata": {
+      "question": "Hasil pengukuran lima sampel adalah 41, 14, 49, 13, 58. Rata-rata aritmetika dari kelima data tersebut adalah ...",
+      "options": [
+        "34",
+        "70",
+        "175",
+        "35",
+        "36"
+      ],
+      "answer": 3,
+      "explanation": "Jumlahkan seluruh data: 41 + 14 + 49 + 13 + 58 = 175. Banyak data 5, sehingga rata-rata = $\\bar{x} = \\frac{175}{5} = 35$.",
+      "topic": "statistika-rata-rata",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-statistika-rata-rata-002",
+    "title": "Rata-rata aritmetika data tunggal (2)",
+    "category": "umum",
+    "summary": "Latihan rata-rata aritmetika data tunggal: Hasil pengukuran lima sampel adalah 39, 60, 20, 52, 40. Rata-rata aritmetika dari kelima data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "statistika-rata-rata",
+      "statistika",
+      "rata-rata",
+      "data"
+    ],
+    "metadata": {
+      "question": "Hasil pengukuran lima sampel adalah 39, 60, 20, 52, 40. Rata-rata aritmetika dari kelima data tersebut adalah ...",
+      "options": [
+        "43.2",
+        "211",
+        "84.4",
+        "41.2",
+        "42.2"
+      ],
+      "answer": 4,
+      "explanation": "Jumlahkan seluruh data: 39 + 60 + 20 + 52 + 40 = 211. Banyak data 5, sehingga rata-rata = $\\bar{x} = \\frac{211}{5} = 42.2$.",
+      "topic": "statistika-rata-rata",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-statistika-rata-rata-003",
+    "title": "Rata-rata aritmetika data tunggal (3)",
+    "category": "umum",
+    "summary": "Latihan rata-rata aritmetika data tunggal: Hasil pengukuran lima sampel adalah 14, 17, 56, 28, 26. Rata-rata aritmetika dari kelima data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "statistika-rata-rata",
+      "statistika",
+      "rata-rata",
+      "data"
+    ],
+    "metadata": {
+      "question": "Hasil pengukuran lima sampel adalah 14, 17, 56, 28, 26. Rata-rata aritmetika dari kelima data tersebut adalah ...",
+      "options": [
+        "56.4",
+        "28.2",
+        "141",
+        "29.2",
+        "27.2"
+      ],
+      "answer": 1,
+      "explanation": "Jumlahkan seluruh data: 14 + 17 + 56 + 28 + 26 = 141. Banyak data 5, sehingga rata-rata = $\\bar{x} = \\frac{141}{5} = 28.2$.",
+      "topic": "statistika-rata-rata",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-statistika-rata-rata-004",
+    "title": "Rata-rata aritmetika data tunggal (4)",
+    "category": "umum",
+    "summary": "Latihan rata-rata aritmetika data tunggal: Hasil pengukuran lima sampel adalah 36, 41, 30, 55, 21. Rata-rata aritmetika dari kelima data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "statistika-rata-rata",
+      "statistika",
+      "rata-rata",
+      "data"
+    ],
+    "metadata": {
+      "question": "Hasil pengukuran lima sampel adalah 36, 41, 30, 55, 21. Rata-rata aritmetika dari kelima data tersebut adalah ...",
+      "options": [
+        "183",
+        "35.6",
+        "36.6",
+        "73.2",
+        "37.6"
+      ],
+      "answer": 2,
+      "explanation": "Jumlahkan seluruh data: 36 + 41 + 30 + 55 + 21 = 183. Banyak data 5, sehingga rata-rata = $\\bar{x} = \\frac{183}{5} = 36.6$.",
+      "topic": "statistika-rata-rata",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-statistika-rata-rata-005",
+    "title": "Rata-rata aritmetika data tunggal (5)",
+    "category": "umum",
+    "summary": "Latihan rata-rata aritmetika data tunggal: Hasil pengukuran lima sampel adalah 14, 34, 37, 50, 30. Rata-rata aritmetika dari kelima data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "statistika-rata-rata",
+      "statistika",
+      "rata-rata",
+      "data"
+    ],
+    "metadata": {
+      "question": "Hasil pengukuran lima sampel adalah 14, 34, 37, 50, 30. Rata-rata aritmetika dari kelima data tersebut adalah ...",
+      "options": [
+        "66",
+        "32",
+        "33",
+        "165",
+        "34"
+      ],
+      "answer": 2,
+      "explanation": "Jumlahkan seluruh data: 14 + 34 + 37 + 50 + 30 = 165. Banyak data 5, sehingga rata-rata = $\\bar{x} = \\frac{165}{5} = 33$.",
+      "topic": "statistika-rata-rata",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-statistika-rata-rata-006",
+    "title": "Rata-rata aritmetika data tunggal (6)",
+    "category": "umum",
+    "summary": "Latihan rata-rata aritmetika data tunggal: Hasil pengukuran lima sampel adalah 46, 39, 56, 33, 56. Rata-rata aritmetika dari kelima data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "statistika-rata-rata",
+      "statistika",
+      "rata-rata",
+      "data"
+    ],
+    "metadata": {
+      "question": "Hasil pengukuran lima sampel adalah 46, 39, 56, 33, 56. Rata-rata aritmetika dari kelima data tersebut adalah ...",
+      "options": [
+        "45",
+        "47",
+        "46",
+        "92",
+        "230"
+      ],
+      "answer": 2,
+      "explanation": "Jumlahkan seluruh data: 46 + 39 + 56 + 33 + 56 = 230. Banyak data 5, sehingga rata-rata = $\\bar{x} = \\frac{230}{5} = 46$.",
+      "topic": "statistika-rata-rata",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-statistika-rata-rata-007",
+    "title": "Rata-rata aritmetika data tunggal (7)",
+    "category": "umum",
+    "summary": "Latihan rata-rata aritmetika data tunggal: Hasil pengukuran lima sampel adalah 25, 39, 24, 21, 60. Rata-rata aritmetika dari kelima data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "statistika-rata-rata",
+      "statistika",
+      "rata-rata",
+      "data"
+    ],
+    "metadata": {
+      "question": "Hasil pengukuran lima sampel adalah 25, 39, 24, 21, 60. Rata-rata aritmetika dari kelima data tersebut adalah ...",
+      "options": [
+        "32.8",
+        "34.8",
+        "67.6",
+        "33.8",
+        "169"
+      ],
+      "answer": 3,
+      "explanation": "Jumlahkan seluruh data: 25 + 39 + 24 + 21 + 60 = 169. Banyak data 5, sehingga rata-rata = $\\bar{x} = \\frac{169}{5} = 33.8$.",
+      "topic": "statistika-rata-rata",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-statistika-rata-rata-008",
+    "title": "Rata-rata aritmetika data tunggal (8)",
+    "category": "umum",
+    "summary": "Latihan rata-rata aritmetika data tunggal: Hasil pengukuran lima sampel adalah 48, 52, 21, 25, 28. Rata-rata aritmetika dari kelima data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "statistika-rata-rata",
+      "statistika",
+      "rata-rata",
+      "data"
+    ],
+    "metadata": {
+      "question": "Hasil pengukuran lima sampel adalah 48, 52, 21, 25, 28. Rata-rata aritmetika dari kelima data tersebut adalah ...",
+      "options": [
+        "33.8",
+        "174",
+        "69.6",
+        "34.8",
+        "35.8"
+      ],
+      "answer": 3,
+      "explanation": "Jumlahkan seluruh data: 48 + 52 + 21 + 25 + 28 = 174. Banyak data 5, sehingga rata-rata = $\\bar{x} = \\frac{174}{5} = 34.8$.",
+      "topic": "statistika-rata-rata",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-statistika-rata-rata-009",
+    "title": "Rata-rata aritmetika data tunggal (9)",
+    "category": "umum",
+    "summary": "Latihan rata-rata aritmetika data tunggal: Hasil pengukuran lima sampel adalah 29, 43, 32, 17, 60. Rata-rata aritmetika dari kelima data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "statistika-rata-rata",
+      "statistika",
+      "rata-rata",
+      "data"
+    ],
+    "metadata": {
+      "question": "Hasil pengukuran lima sampel adalah 29, 43, 32, 17, 60. Rata-rata aritmetika dari kelima data tersebut adalah ...",
+      "options": [
+        "181",
+        "72.4",
+        "37.2",
+        "36.2",
+        "35.2"
+      ],
+      "answer": 3,
+      "explanation": "Jumlahkan seluruh data: 29 + 43 + 32 + 17 + 60 = 181. Banyak data 5, sehingga rata-rata = $\\bar{x} = \\frac{181}{5} = 36.2$.",
+      "topic": "statistika-rata-rata",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-statistika-rata-rata-010",
+    "title": "Rata-rata aritmetika data tunggal (10)",
+    "category": "umum",
+    "summary": "Latihan rata-rata aritmetika data tunggal: Hasil pengukuran lima sampel adalah 31, 12, 46, 37, 53. Rata-rata aritmetika dari kelima data tersebut adalah ... Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "statistika-rata-rata",
+      "statistika",
+      "rata-rata",
+      "data"
+    ],
+    "metadata": {
+      "question": "Hasil pengukuran lima sampel adalah 31, 12, 46, 37, 53. Rata-rata aritmetika dari kelima data tersebut adalah ...",
+      "options": [
+        "36.8",
+        "35.8",
+        "179",
+        "34.8",
+        "71.6"
+      ],
+      "answer": 1,
+      "explanation": "Jumlahkan seluruh data: 31 + 12 + 46 + 37 + 53 = 179. Banyak data 5, sehingga rata-rata = $\\bar{x} = \\frac{179}{5} = 35.8$.",
+      "topic": "statistika-rata-rata",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-ukuran-sampel-slovin-001",
+    "title": "Ukuran sampel dengan rumus Slovin (1)",
+    "category": "umum",
+    "summary": "Latihan ukuran sampel dengan rumus slovin: Sebuah populasi berukuran 120 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan ( ), ukuran sampel minimal setelah dibu… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ukuran-sampel-slovin",
+      "statistika",
+      "slovin",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Sebuah populasi berukuran 120 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan $10\\%$ ($e = 0{,}1$), ukuran sampel minimal setelah dibulatkan ke atas adalah ...",
+      "options": [
+        "54",
+        "57",
+        "50",
+        "56",
+        "55"
+      ],
+      "answer": 4,
+      "explanation": "Rumus Slovin: $n = \\frac{N}{1 + Ne^2} = \\frac{120}{1 + 120(0.1)^2} = 54.55$. Karena ukuran sampel harus bilangan bulat dan mencukupi, hasilnya dibulatkan ke atas menjadi 55 responden.",
+      "topic": "ukuran-sampel-slovin",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-ukuran-sampel-slovin-002",
+    "title": "Ukuran sampel dengan rumus Slovin (2)",
+    "category": "umum",
+    "summary": "Latihan ukuran sampel dengan rumus slovin: Sebuah populasi berukuran 200 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan ( ), ukuran sampel minimal setelah dibu… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ukuran-sampel-slovin",
+      "statistika",
+      "slovin",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Sebuah populasi berukuran 200 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan $5\\%$ ($e = 0{,}05$), ukuran sampel minimal setelah dibulatkan ke atas adalah ...",
+      "options": [
+        "134",
+        "135",
+        "136",
+        "129",
+        "133"
+      ],
+      "answer": 0,
+      "explanation": "Rumus Slovin: $n = \\frac{N}{1 + Ne^2} = \\frac{200}{1 + 200(0.05)^2} = 133.33$. Karena ukuran sampel harus bilangan bulat dan mencukupi, hasilnya dibulatkan ke atas menjadi 134 responden.",
+      "topic": "ukuran-sampel-slovin",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-ukuran-sampel-slovin-003",
+    "title": "Ukuran sampel dengan rumus Slovin (3)",
+    "category": "umum",
+    "summary": "Latihan ukuran sampel dengan rumus slovin: Sebuah populasi berukuran 300 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan ( ), ukuran sampel minimal setelah dibu… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ukuran-sampel-slovin",
+      "statistika",
+      "slovin",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Sebuah populasi berukuran 300 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan $10\\%$ ($e = 0{,}1$), ukuran sampel minimal setelah dibulatkan ke atas adalah ...",
+      "options": [
+        "37",
+        "76",
+        "75",
+        "70",
+        "77"
+      ],
+      "answer": 2,
+      "explanation": "Rumus Slovin: $n = \\frac{N}{1 + Ne^2} = \\frac{300}{1 + 300(0.1)^2} = 75$. Karena ukuran sampel harus bilangan bulat dan mencukupi, hasilnya dibulatkan ke atas menjadi 75 responden.",
+      "topic": "ukuran-sampel-slovin",
+      "difficulty": "mudah",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-ukuran-sampel-slovin-004",
+    "title": "Ukuran sampel dengan rumus Slovin (4)",
+    "category": "umum",
+    "summary": "Latihan ukuran sampel dengan rumus slovin: Sebuah populasi berukuran 400 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan ( ), ukuran sampel minimal setelah dibu… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ukuran-sampel-slovin",
+      "statistika",
+      "slovin",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Sebuah populasi berukuran 400 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan $5\\%$ ($e = 0{,}05$), ukuran sampel minimal setelah dibulatkan ke atas adalah ...",
+      "options": [
+        "100",
+        "202",
+        "201",
+        "200",
+        "195"
+      ],
+      "answer": 3,
+      "explanation": "Rumus Slovin: $n = \\frac{N}{1 + Ne^2} = \\frac{400}{1 + 400(0.05)^2} = 200$. Karena ukuran sampel harus bilangan bulat dan mencukupi, hasilnya dibulatkan ke atas menjadi 200 responden.",
+      "topic": "ukuran-sampel-slovin",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-ukuran-sampel-slovin-005",
+    "title": "Ukuran sampel dengan rumus Slovin (5)",
+    "category": "umum",
+    "summary": "Latihan ukuran sampel dengan rumus slovin: Sebuah populasi berukuran 500 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan ( ), ukuran sampel minimal setelah dibu… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ukuran-sampel-slovin",
+      "statistika",
+      "slovin",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Sebuah populasi berukuran 500 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan $10\\%$ ($e = 0{,}1$), ukuran sampel minimal setelah dibulatkan ke atas adalah ...",
+      "options": [
+        "83",
+        "79",
+        "86",
+        "85",
+        "84"
+      ],
+      "answer": 4,
+      "explanation": "Rumus Slovin: $n = \\frac{N}{1 + Ne^2} = \\frac{500}{1 + 500(0.1)^2} = 83.33$. Karena ukuran sampel harus bilangan bulat dan mencukupi, hasilnya dibulatkan ke atas menjadi 84 responden.",
+      "topic": "ukuran-sampel-slovin",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-ukuran-sampel-slovin-006",
+    "title": "Ukuran sampel dengan rumus Slovin (6)",
+    "category": "umum",
+    "summary": "Latihan ukuran sampel dengan rumus slovin: Sebuah populasi berukuran 800 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan ( ), ukuran sampel minimal setelah dibu… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ukuran-sampel-slovin",
+      "statistika",
+      "slovin",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Sebuah populasi berukuran 800 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan $5\\%$ ($e = 0{,}05$), ukuran sampel minimal setelah dibulatkan ke atas adalah ...",
+      "options": [
+        "267",
+        "268",
+        "262",
+        "266",
+        "269"
+      ],
+      "answer": 0,
+      "explanation": "Rumus Slovin: $n = \\frac{N}{1 + Ne^2} = \\frac{800}{1 + 800(0.05)^2} = 266.67$. Karena ukuran sampel harus bilangan bulat dan mencukupi, hasilnya dibulatkan ke atas menjadi 267 responden.",
+      "topic": "ukuran-sampel-slovin",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-ukuran-sampel-slovin-007",
+    "title": "Ukuran sampel dengan rumus Slovin (7)",
+    "category": "umum",
+    "summary": "Latihan ukuran sampel dengan rumus slovin: Sebuah populasi berukuran 1.000 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan ( ), ukuran sampel minimal setelah di… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ukuran-sampel-slovin",
+      "statistika",
+      "slovin",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Sebuah populasi berukuran 1.000 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan $10\\%$ ($e = 0{,}1$), ukuran sampel minimal setelah dibulatkan ke atas adalah ...",
+      "options": [
+        "93",
+        "86",
+        "90",
+        "91",
+        "92"
+      ],
+      "answer": 3,
+      "explanation": "Rumus Slovin: $n = \\frac{N}{1 + Ne^2} = \\frac{1.000}{1 + 1.000(0.1)^2} = 90.91$. Karena ukuran sampel harus bilangan bulat dan mencukupi, hasilnya dibulatkan ke atas menjadi 91 responden.",
+      "topic": "ukuran-sampel-slovin",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-ukuran-sampel-slovin-008",
+    "title": "Ukuran sampel dengan rumus Slovin (8)",
+    "category": "umum",
+    "summary": "Latihan ukuran sampel dengan rumus slovin: Sebuah populasi berukuran 1.500 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan ( ), ukuran sampel minimal setelah di… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ukuran-sampel-slovin",
+      "statistika",
+      "slovin",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Sebuah populasi berukuran 1.500 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan $5\\%$ ($e = 0{,}05$), ukuran sampel minimal setelah dibulatkan ke atas adalah ...",
+      "options": [
+        "317",
+        "311",
+        "318",
+        "315",
+        "316"
+      ],
+      "answer": 4,
+      "explanation": "Rumus Slovin: $n = \\frac{N}{1 + Ne^2} = \\frac{1.500}{1 + 1.500(0.05)^2} = 315.79$. Karena ukuran sampel harus bilangan bulat dan mencukupi, hasilnya dibulatkan ke atas menjadi 316 responden.",
+      "topic": "ukuran-sampel-slovin",
+      "difficulty": "sedang",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-ukuran-sampel-slovin-009",
+    "title": "Ukuran sampel dengan rumus Slovin (9)",
+    "category": "umum",
+    "summary": "Latihan ukuran sampel dengan rumus slovin: Sebuah populasi berukuran 2.000 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan ( ), ukuran sampel minimal setelah di… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ukuran-sampel-slovin",
+      "statistika",
+      "slovin",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Sebuah populasi berukuran 2.000 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan $10\\%$ ($e = 0{,}1$), ukuran sampel minimal setelah dibulatkan ke atas adalah ...",
+      "options": [
+        "96",
+        "95",
+        "97",
+        "98",
+        "91"
+      ],
+      "answer": 0,
+      "explanation": "Rumus Slovin: $n = \\frac{N}{1 + Ne^2} = \\frac{2.000}{1 + 2.000(0.1)^2} = 95.24$. Karena ukuran sampel harus bilangan bulat dan mencukupi, hasilnya dibulatkan ke atas menjadi 96 responden.",
+      "topic": "ukuran-sampel-slovin",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  },
+  {
+    "slug": "soal-umum-ukuran-sampel-slovin-010",
+    "title": "Ukuran sampel dengan rumus Slovin (10)",
+    "category": "umum",
+    "summary": "Latihan ukuran sampel dengan rumus slovin: Sebuah populasi berukuran 3.000 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan ( ), ukuran sampel minimal setelah di… Lengkapi dengan pembahasan langkah demi langkah.",
+    "content": "",
+    "tags": [
+      "ukuran-sampel-slovin",
+      "statistika",
+      "slovin",
+      "sampel"
+    ],
+    "metadata": {
+      "question": "Sebuah populasi berukuran 3.000 orang akan diteliti. Dengan rumus Slovin dan taraf kesalahan $5\\%$ ($e = 0{,}05$), ukuran sampel minimal setelah dibulatkan ke atas adalah ...",
+      "options": [
+        "348",
+        "355",
+        "352",
+        "354",
+        "353"
+      ],
+      "answer": 4,
+      "explanation": "Rumus Slovin: $n = \\frac{N}{1 + Ne^2} = \\frac{3.000}{1 + 3.000(0.05)^2} = 352.94$. Karena ukuran sampel harus bilangan bulat dan mencukupi, hasilnya dibulatkan ke atas menjadi 353 responden.",
+      "topic": "ukuran-sampel-slovin",
+      "difficulty": "sulit",
+      "generated": true
+    }
+  }
+]

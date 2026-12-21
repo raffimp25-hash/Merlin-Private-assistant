@@ -1,0 +1,393 @@
+[
+  {
+    "slug": "riset-deteksi-anomali-energi-rumah-autoencoder-tepi",
+    "title": "Deteksi Anomali Konsumsi Listrik Rumah dari Data Meter Pintar dengan Autoencoder Ringan di Perangkat Tepi",
+    "category": "riset",
+    "summary": "Menguji autoencoder berukuran kecil untuk menandai lonjakan atau penurunan konsumsi listrik yang tidak wajar langsung dari data deret waktu meter pintar di gateway rumah.",
+    "content": "## Latar belakang\nMeter pintar menghasilkan deret konsumsi listrik beresolusi menit yang dapat dipakai mendeteksi beban abnormal, tetapi mengirim seluruh data mentah ke server menimbulkan beban jaringan dan risiko privasi. Autoencoder yang dipadatkan berpotensi belajar pola normal dan menandai penyimpangan langsung di gateway.\n\n## Pertanyaan riset\nSeberapa kecil arsitektur dan ukuran jendela waktu yang masih menghasilkan deteksi andal, dan bagaimana pengaruh ambang rekonstruksi terhadap jumlah alarm palsu?\n\n## Rencana metode\nData dikumpulkan dari meter rumah atau dataset terbuka, dibersihkan, lalu dinormalisasi per pelanggan. Model dilatih hanya pada periode normal, diuji dengan gangguan buatan seperti lonjakan beban, sensor macet, dan hari libur. Eksperimen membandingkan ukuran latent, fungsi aktivasi, dan ambang berbasis kuantil.\n\n## Luaran\nPrototipe layanan gateway, kurva trade-off antara sensitivitas dan alarm palsu, serta panduan pemilihan konfigurasi untuk rumah tangga dengan pola pemakaian berbeda.",
+    "tags": [
+      "iot",
+      "energi",
+      "anomaly-detection",
+      "edge-computing"
+    ],
+    "metadata": {
+      "area": "Teknologi Rekayasa Internet",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "eksperimen",
+        "prototipe"
+      ]
+    }
+  },
+  {
+    "slug": "riset-klasifikasi-kerusakan-motor-induksi-arus-stator",
+    "title": "Klasifikasi Dini Kerusakan Motor Induksi Tiga Fase dari Sinyal Arus Stator Berbasis Fitur Frekuensi",
+    "category": "riset",
+    "summary": "Menilai apakah fitur spektrum arus stator sederhana cukup untuk membedakan kondisi motor sehat dan motor dengan gangguan mekanis atau kelistrikan pada perangkat tertanam.",
+    "content": "## Latar belakang\nMotor induksi tiga fase banyak dipakai di lantai produksi, sehingga kerusakan yang terlambat diketahui menghentikan proses dan mahal untuk diperbaiki. Pemantauan arus stator menawarkan cara tidak invasif dibanding memasang sensor getaran pada setiap mesin.\n\n## Pertanyaan riset\nFitur apa pada spektrum arus stator yang paling memisahkan kerusakan bantalan, ketidakseimbangan fasa, dan batang rotor retak? Apakah klasifikasi tetap baik saat beban berubah?\n\n## Rencana metode\nRangkaian motor uji dengan beban terkendali dipakai untuk mengumpulkan sinyal arus pada beberapa kondisi dan tingkat beban. Sinyal disegmentasi lalu diubah ke domain frekuensi dengan FFT. Fitur amplitudo harmonik dan energi pita dibandingkan memakai k-nearest neighbors dan support vector machine. Evaluasi memakai validasi silang antarbeban agar tidak bocor data.\n\n## Luaran\nKatalog fitur, model klasifikasi ringan yang dapat ditanam di mikrokomputer, serta rekomendasi penempatan sensor dan laju cuplik untuk pemeliharaan prediktif skala laboratorium.",
+    "tags": [
+      "motor-induksi",
+      "arus-stator",
+      "fft",
+      "predictive-maintenance"
+    ],
+    "metadata": {
+      "area": "Elektro Industri",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "eksperimen",
+        "analisis sinyal"
+      ]
+    }
+  },
+  {
+    "slug": "riset-penjadwalan-beban-plts-atap-kampus",
+    "title": "Penjadwalan Beban Bergeser untuk Meningkatkan Swakonsumsi Listrik PLTS Atap Gedung Kampus",
+    "category": "riset",
+    "summary": "Menguji aturan penjadwalan sederhana untuk memindahkan beban pendingin dan pompa ke jam produksi surya puncak tanpa mengorbankan kenyamanan ruang.",
+    "content": "## Latar belakang\nGedung kampus dengan PLTS atap sering mengekspor listrik pada siang hari dan membeli listrik pada malam hari karena beban operasional tidak selaras dengan pola radiasi. Perbaikan tidak selalu memerlukan baterai; penggeseran waktu beban bisa menjadi langkah awal yang murah.\n\n## Pertanyaan riset\nSeberapa besar kenaikan swakonsumsi yang dapat dicapai dengan menggeser jadwal pendingin dan pompa, dan seberapa sensitif hasilnya terhadap ketidakpastian cuaca?\n\n## Rencana metode\nProfil beban gedung dan data radiasi dari sumber terbuka atau pencatatan logger disusun dalam simulasi per jam. Beberapa skenario penjadwalan berbasis aturan dibandingkan dengan jadwal tetap dan batas atas berbasis optimasi. Simulasi dijalankan dengan variasi hari cerah, berawan, dan hujan, lalu dianalisis penghematan biaya serta puncak impor.\n\n## Luaran\nModel simulasi terbuka, matriks skenario jadwal, serta rekomendasi aturan operasional yang dapat diuji pada gedung kampus atau bengkel.",
+    "tags": [
+      "energi-surya",
+      "plts-atap",
+      "manajemen-beban",
+      "simulasi"
+    ],
+    "metadata": {
+      "area": "Sistem Tenaga Listrik",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "simulasi",
+        "optimasi"
+      ]
+    }
+  },
+  {
+    "slug": "riset-monitoring-thd-panel-distribusi-esp32",
+    "title": "Pemantauan Total Harmonic Distortion Tegangan dan Arus Panel Distribusi Berbasis ESP32 dan Gateway Edge",
+    "category": "riset",
+    "summary": "Merancang penyaring sinyal dan rantai pencuplikan murah untuk menghitung THD pada panel tiga fasa, lalu membandingkan hasilnya dengan analyzer daya laboratorium.",
+    "content": "## Latar belakang\nBeban nonlinier seperti penggerak motor berkecepatan variabel dan catu daya sakelar meningkat di bengkel dan gedung, sehingga distorsi harmonik perlu dipantau agar transformator dan kapasitor tidak kelebihan beban. Analyzer daya komersial akurat tetapi mahal untuk pemantauan banyak titik.\n\n## Pertanyaan riset\nApakah kombinasi sensor tegangan-arus terisolasi, ESP32, dan perhitungan FFT di gateway dapat mencapai ketelitian yang layak untuk indikator peringatan dini dibandingkan alat referensi?\n\n## Rencana metode\nSinyal panel diturunkan dengan pembagi tegangan dan sensor arus, disaring anti-alias, lalu dicuplik dan dikirim ke gateway. Gateway menghitung spektrum, THD, dan komponen fundamental. Pengujian memakai beban linier, penyearah, dan motor dengan variasi beban; selisih pembacaan dihitung terhadap analyzer laboratorium.\n\n## Luaran\nSkema rangkaian antarmuka, firmware, evaluasi galat menurut orde harmonik, dan batas pemakaian yang disarankan untuk pemantauan kualitas daya berbiaya rendah.",
+    "tags": [
+      "thd",
+      "harmonisa",
+      "esp32",
+      "kualitas-daya",
+      "iot"
+    ],
+    "metadata": {
+      "area": "Elektronika Terapan",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "prototipe",
+        "pengujian"
+      ]
+    }
+  },
+  {
+    "slug": "riset-deteksi-cacat-permukaan-logam-kamera-tepi",
+    "title": "Deteksi Cacat Permukaan Pelat Logam dengan Kamera Murah dan Model Visi Terkuantisasi di Perangkat Tepi",
+    "category": "riset",
+    "summary": "Mengembangkan pipeline pencahayaan, augmentasi, dan kuantisasi model untuk mengenali goresan serta bercak pada pelat logam industri kecil tanpa kamera dan GPU mahal.",
+    "content": "## Latar belakang\nPemeriksaan mutu permukaan pelat masih banyak dilakukan manual sehingga hasilnya subjektif dan melelahkan. Kamera ponsel dan komputer papan tunggal sudah murah, tetapi tantangan nyatanya adalah pencahayaan yang tidak seragam dan keterbatasan memori perangkat.\n\n## Pertanyaan riset\nBagaimana rancangan pencahayaan miring dan augmentasi data memengaruhi ketahanan model saat diuji pada pelat dengan kilap berbeda? Berapa penurunan akurasi setelah kuantisasi?\n\n## Rencana metode\nContoh cacat dan non-cacat difoto dengan kotak pencahayaan buatan pada beberapa sudut. Foto dipecah menjadi potongan kecil, diberi augmentasi rotasi dan perubahan terang, lalu digunakan untuk melatih jaringan konvolusi ringan. Model dipangkas dan dikuantisasi, kemudian diukur latensi serta akurasinya di komputer papan tunggal.\n\n## Luaran\nPrototipe meja inspeksi, protokol pengambilan citra yang dapat direplikasi, laporan perbandingan model sebelum dan sesudah kuantisasi, serta contoh antarmuka penandaan hasil.",
+    "tags": [
+      "computer-vision",
+      "inspeksi-visual",
+      "edge-computing",
+      "kualitas-produksi"
+    ],
+    "metadata": {
+      "area": "Visi Komputer Industri",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "desain",
+        "eksperimen"
+      ]
+    }
+  },
+  {
+    "slug": "riset-deteksi-serangan-iot-random-forest",
+    "title": "Klasifikasi Serangan Jaringan IoT dengan Random Forest dan Seleksi Fitur Statistik Aliran",
+    "category": "riset",
+    "summary": "Membandingkan kombinasi fitur aliran trafik untuk membedakan serangan pemindaian, banjir paket, dan pengambilalihan perangkat pada jaringan sensor kampus.",
+    "content": "## Latar belakang\nPerangkat IoT sering memiliki firmware sederhana dan kata sandi bawaan, sehingga rentan dipindai dan dibanjiri paket. Deteksi berbasis aturan cepat dibuat tetapi mudah meleset ketika pola serangan berubah atau trafik normal sibuk.\n\n## Pertanyaan riset\nFitur statistik aliran mana yang paling berkontribusi pada klasifikasi serangan, dan berapa ukuran jendela waktu yang memberikan keseimbangan terbaik antara deteksi dini dan beban komputasi?\n\n## Rencana metode\nTrafik dari testbed berisi sensor, gateway, dan penyerang disadap pada beberapa skenario serangan terkendali. Aliran diringkas menjadi fitur seperti rasio paket, durasi, panjang rata-rata, dan periode antar-kedatangan. Random forest dilatih dengan validasi silang, lalu dianalisis kepentingan fitur dan matriks kebingungannya.\n\n## Luaran\nHimpunan fitur minimal, model ringan yang dapat dijalankan di perangkat tepi, dan pedoman pembuatan testbed serangan terkendali yang aman serta sah secara etika.",
+    "tags": [
+      "intrusion-detection",
+      "iot-security",
+      "random-forest",
+      "jaringan"
+    ],
+    "metadata": {
+      "area": "Keamanan Siber Terapan",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "eksperimen",
+        "pembelajaran-mesin"
+      ]
+    }
+  },
+  {
+    "slug": "riset-isolasi-perangkat-iot-vlan-nftables",
+    "title": "Isolasi Perangkat IoT Kampus melalui Segmentasi VLAN dan Kebijakan Firewall nftables pada Router Terbuka",
+    "category": "riset",
+    "summary": "Menguji apakah kombinasi VLAN dan aturan nftables pada router berbasis OpenWrt dapat membatasi pergerakan lateral perangkat IoT dengan tetap menjaga latensi layanan.",
+    "content": "## Latar belakang\nSatu jaringan datar untuk laptop, server, dan perangkat IoT memudahkan penyebaran malware dari lampu atau kamera yang rentan. Segmentasi jaringan adalah mitigasi yang lazim, tetapi konfigurasi pada perangkat jaringan terjangkau perlu diukur dampaknya agar tidak mengganggu layanan.\n\n## Pertanyaan riset\nBagaimana dampak segmentasi VLAN dan kebijakan nftables terhadap latensi, konsumsi CPU, dan jumlah koneksi yang diizinkan? Aturan minimum apa yang sudah cukup untuk memutus akses lateral?\n\n## Rencana metode\nTestbed dibangun dengan router OpenWrt, sakelar terkelola, beberapa segmen VLAN, dan node simulasi layanan IoT. Skrip uji mengirim trafik sah dan tidak sah, lalu mencatat keberhasilan koneksi, latensi, serta beban CPU. Kebijakan dibandingkan dalam tiga tingkat keketatan: terbuka, terbatas, dan tolak secara bawaan.\n\n## Luaran\nBerkas konfigurasi yang dapat diaudit, matriks pengujian kebijakan, dan rekomendasi arsitektur segmentasi untuk laboratorium atau gedung kampus berskala kecil.",
+    "tags": [
+      "vlan",
+      "nftables",
+      "openwrt",
+      "iot-security",
+      "jaringan-kampus"
+    ],
+    "metadata": {
+      "area": "Jaringan Komputer",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "eksperimen",
+        "uji-kinerja"
+      ]
+    }
+  },
+  {
+    "slug": "riset-kendali-iklim-rumah-kaca-fuzzy-pid",
+    "title": "Perbandingan Kendali Fuzzy dan PID untuk Suhu serta Kelembapan Rumah Kaca Mini Berbasis Mikrokontroler",
+    "category": "riset",
+    "summary": "Menguji respons kendali fuzzy dibandingkan PID pada proses iklim yang lambat dan terganggu radiasi matahari, dengan aktuator kipas, pemanas, dan pompa kabut sederhana.",
+    "content": "## Latar belakang\nRumah kaca mini untuk pembibitan membutuhkan suhu dan kelembapan yang relatif stabil, padahal aktuaturnya memiliki sifat tidak linear seperti kipas berkecepatan rendah dan pompa kabut yang tersendat. Kendali PID mudah diterapkan, sedangkan logika fuzzy menawarkan transisi halus tanpa model tepat.\n\n## Pertanyaan riset\nApakah fuzzy mampu mengurangi lonjakan suhu dan osilasi kelembapan dibandingkan PID yang disetel pada kondisi nominal saat gangguan radiasi berubah?\n\n## Rencana metode\nRumah kaca mini diinstrumentasi dengan sensor suhu-kelembapan terlindung radiasi, mikrokontroler, dan pencatat data. Kedua kendali diuji dengan jadwal gangguan lampu yang mewakili pagi, siang, dan mendung. Indikator meliputi galat kuadrat rata-rata, waktu pemulihan, lonjakan berlebih, serta energi aktuator.\n\n## Luaran\nPerbandingan kuantitatif kedua kendali, aturan tuning yang terdokumentasi, dan panduan pemilihan kendali untuk petani atau laboratorium dengan anggaran terbatas.",
+    "tags": [
+      "kendali-fuzzy",
+      "pid",
+      "rumah-kaca",
+      "mikrokontroler",
+      "otomasi"
+    ],
+    "metadata": {
+      "area": "Otomasi Industri",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "prototipe",
+        "studi-komparatif"
+      ]
+    }
+  },
+  {
+    "slug": "riset-estimasi-soc-baterai-regresi-ringan",
+    "title": "Estimasi State of Charge Baterai Lithium-Ion dari Pengukuran Tegangan dan Arus dengan Model Regresi Ringan",
+    "category": "riset",
+    "summary": "Membangun dan menguji model estimasi kapasitas tersisa baterai yang dapat berjalan di pengendali baterai prototipe, dengan memperhitungkan suhu dan laju pengosongan.",
+    "content": "## Latar belakang\nPenghitungan muatan Coulomb mudah tergeser oleh arus bocor dan perubahan kapasitas, sedangkan pengukuran tegangan sirkuit terbuka memerlukan istirahat panjang. Untuk paket baterai pada kendaraan listrik kecil atau penyimpan surya, perlu estimator yang cukup akurat namun murah secara komputasi.\n\n## Pertanyaan riset\nSeberapa akurat model regresi dengan fitur tegangan, arus, suhu, dan riwayat singkat dibandingkan penghitungan Coulomb saja? Bagaimana model menghadapi penuaan sel setelah siklus berulang?\n\n## Rencana metode\nPengujian siklus pengisian dan pengosongan pada beberapa laju dan suhu mencatat tegangan, arus, suhu, serta kapasitas referensi. Data dibagi berdasarkan sesi siklus agar pengujian tidak bocor. Model regresi ringan dilatih, dikuantisasi bila perlu, lalu ditanam pada papan mikrokontroler untuk mengukur waktu eksekusi dan memori.\n\n## Luaran\nKumpulan data siklus, model estimator yang dapat direproduksi, dan analisis galat pada kondisi suhu serta penuaan yang berbeda.",
+    "tags": [
+      "baterai",
+      "state-of-charge",
+      "regresi",
+      "sistem-tertanam",
+      "energi"
+    ],
+    "metadata": {
+      "area": "Sistem Tertanam",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "eksperimen",
+        "pemodelan-regresi"
+      ]
+    }
+  },
+  {
+    "slug": "riset-deteksi-kerusakan-bantalan-akselerometer-mems",
+    "title": "Deteksi Dini Kerusakan Bantalan Motor Menggunakan Akselerometer MEMS dan Fitur Domain Frekuensi",
+    "category": "riset",
+    "summary": "Mengevaluasi apakah sensor getaran murah dan ekstraksi fitur sederhana dapat memberi peringatan awal kerusakan bantalan sebelum muncul gejala yang terdengar.",
+    "content": "## Latar belakang\nAkselerometer MEMS tersedia luas pada papan pengembangan dan modul murah, tetapi kebisingannya lebih tinggi daripada sensor piezoelektrik industri. Klaim kelayakannya untuk pemantauan kondisi bantalan perlu diuji secara jujur pada kondisi laboratorium.\n\n## Pertanyaan riset\nFitur domain waktu dan frekuensi apa yang tetap sensitif terhadap kerusakan bantalan saat kerusakan bertambah bertahap? Pada posisi pemasangan mana sensor MEMS memberikan sinyal paling informatif?\n\n## Rencana metode\nMotor uji dipasang pada rangka kokoh dengan bantalan sehat dan bantalan yang diberi cacat terkendali. Getaran direkam pada beberapa sumbu dan posisi rumah bantalan dengan variasi putaran. Sinyal disaring lalu dianalisis dengan FFT, envelope, dan fitur statistik. Ambang peringatan ditetapkan memakai data sehat dan diuji pada kondisi cacat.\n\n## Luaran\nPeta pengaruh posisi sensor, penerapan antarmuka ekstraksi fitur pada mikrokontroler, dan rekomendasi keterbatasan metode untuk pemeliharaan berbasis kondisi.",
+    "tags": [
+      "getaran",
+      "mems",
+      "bantalan",
+      "pemeliharaan-prediktif",
+      "fft"
+    ],
+    "metadata": {
+      "area": "Teknik Komputer",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "eksperimen",
+        "analisis-spektrum"
+      ]
+    }
+  },
+  {
+    "slug": "riset-mppt-naungan-sebagian-panel-surya",
+    "title": "Perbandingan Algoritma MPPT Perturb and Observe dan Incremental Conductance pada Naungan Sebagian",
+    "category": "riset",
+    "summary": "Menguji perilaku dua algoritma pelacakan titik daya maksimum pada panel surya laboratorium ketika sebagian sel tertutup bayangan, termasuk kecepatan konvergensi dan osilasi.",
+    "content": "## Latar belakang\nNaungan sebagian menciptakan lebih dari satu puncak daya pada kurva karakteristik panel, sehingga pelacakan titik daya maksimum dapat terjebak di puncak lokal. Algoritma sederhana banyak dipakai pada konverter murah, tetapi perbandingan sistematisnya pada kondisi naungan masih menarik untuk skala laboratorium.\n\n## Pertanyaan riset\nBagaimana perubahan ukuran langkah memengaruhi kecepatan konvergensi dan osilasi daya pada tiap algoritma? Apakah penambahan pemindaian berkala meningkatkan peluang menemukan puncak global?\n\n## Rencana metode\nPanel surya kecil dihubungkan ke konverter DC-DC yang dikendalikan mikrokontroler. Radiasi diatur dengan lampu dan naungan sebagian pada beberapa pola. Tegangan dan arus diukur untuk menghitung daya, sementara kedua algoritma dijalankan dengan beberapa ukuran langkah dan periode pembaruan. Kinerja dibandingkan melalui simulasi dan pengukuran.\n\n## Luaran\nPerbandingan terukur efisiensi pelacakan, waktu konvergensi, dan riak daya, serta saran praktis pemilihan algoritma untuk sistem fotovoltaik mandiri berskala kecil.",
+    "tags": [
+      "mppt",
+      "panel-surya",
+      "algoritma-kendali",
+      "naungan-sebagian",
+      "energi-terbarukan"
+    ],
+    "metadata": {
+      "area": "Elektro Industri",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "simulasi",
+        "prototipe"
+      ]
+    }
+  },
+  {
+    "slug": "riset-node-parkir-lora-jangkauan-kampus",
+    "title": "Rancang Bangun Node Sensor Parkir Berbasis LoRa dan Evaluasi Jangkauan di Lingkungan Kampus",
+    "category": "riset",
+    "summary": "Mengembangkan node deteksi keterisian ruang parkir dengan sensor ultrasonik dan radio LoRa, lalu memetakan kualitas tautan di berbagai penghalang kampus.",
+    "content": "## Latar belakang\nSistem pemantauan parkir berbasis kamera atau Wi-Fi membutuhkan daya dan jaringan internet yang tidak selalu tersedia di area terbuka. LoRa menawarkan jangkauan jauh dengan daya rendah, tetapi karakteristik propagasinya sangat bergantung pada penghalang dan penempatan antena.\n\n## Pertanyaan riset\nBagaimana hubungan jarak, penghalang bangunan, dan ketinggian antena dengan rasio penerimaan paket serta kekuatan sinyal? Berapa interval kirim yang paling hemat energi untuk status parkir?\n\n## Rencana metode\nNode berisi sensor ultrasonik, mikrokontroler, dan modul LoRa dipasang di beberapa titik dengan gateway di atap atau lantai atas. Data status ruang dan indikator tautan dikirim berkala. Pengukuran berjalan dengan variasi posisi, sudut, dan daya pancar untuk memetakan cakupan. Konsumsi arus diukur pada siklus bangun, kirim, dan tidur.\n\n## Luaran\nPrototipe node parkir, peta jangkauan empiris, dan rekomendasi penempatan gateway untuk kebutuhan pemantauan berkala.",
+    "tags": [
+      "lora",
+      "parkir",
+      "sensor-ultrasonik",
+      "jaringan-sensor",
+      "iot"
+    ],
+    "metadata": {
+      "area": "Teknologi Rekayasa Internet",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "prototipe",
+        "pengukuran-lapangan"
+      ]
+    }
+  },
+  {
+    "slug": "riset-basis-data-deret-waktu-multi-node-sensor",
+    "title": "Perbandingan Basis Data Deret Waktu untuk Penyimpanan Data Sensor Multi-Node: Ukuran Data, Kecepatan Kueri, dan Kompresi",
+    "category": "riset",
+    "summary": "Membandingkan basis data relasional ringan dan basis data deret waktu pada beban kerja data sensor banyak node untuk memberi panduan pilihan bagi sistem pemantauan kampus.",
+    "content": "## Latar belakang\nSistem pemantauan sensor menulis data secara berkala dari banyak node dan sering perlu kueri agregat jangka panjang. Basis data relasional biasa mudah dikelola, sedangkan basis data deret waktu menawarkan kompresi dan indeks waktu khusus. Pilihan tersebut perlu dievaluasi dengan pola beban kerja yang mendekati nyata.\n\n## Pertanyaan riset\nPada volume dan jumlah node berapa perbedaan ukuran penyimpanan serta waktu kueri menjadi berarti? Bagaimana pengaruh indeks, retensi, dan kompresi terhadap hasil?\n\n## Rencana metode\nData sintetis realistis dibangkitkan dengan pola suhu, tegangan, dan kelembapan beberapa node. Beban kerja meliputi penulisan berkelanjutan, kueri rentang waktu, dan agregasi rata-rata. Setiap basis data dijalankan pada mesin yang sama dengan sumber daya terkendali. Parameter ukur meliputi ukuran disk, latensi tulis, latensi kueri, dan kemudahan operasional.\n\n## Luaran\nPanduan pemilihan basis data berdasarkan skala dan pola akses, skrip pembanding yang terbuka untuk direproduksi, serta catatan kompromi operasional.",
+    "tags": [
+      "basis-data",
+      "time-series",
+      "sqlite",
+      "sensor",
+      "benchmark"
+    ],
+    "metadata": {
+      "area": "Basis Data Terapan",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "benchmark",
+        "studi-komparatif"
+      ]
+    }
+  },
+  {
+    "slug": "riset-klasifikasi-tingkat-sangrai-kopi-kamera-tepi",
+    "title": "Klasifikasi Tingkat Sangrai Biji Kopi Berbasis Citra Kamera dan Fitur Warna-Tekstur pada Perangkat Tepi",
+    "category": "riset",
+    "summary": "Menguji kombinasi fitur warna sederhana dan pengklasifikasi ringan untuk membedakan tingkat sangrai biji kopi pada pengolahan skala kecil dengan kamera ponsel.",
+    "content": "## Latar belakang\nPenentuan tingkat sangrai secara tradisional bergantung pada warna visual dan pengalaman operator, sehingga konsistensi antarbatch sulit dijaga. Kamera dan pengolahan citra dapat membantu menyediakan ukuran objektif yang murah untuk usaha sangrai skala kecil.\n\n## Pertanyaan riset\nApakah fitur ruang warna dan tekstur permukaan sudah cukup membedakan tingkat sangrai sebelum dan sesudah sangrai gelap? Bagaimana ketahanan model terhadap perbedaan pencahayaan dan kamera?\n\n## Rencana metode\nSampel biji kopi pada beberapa tingkat sangrai difoto dengan latar seragam dan sumber cahaya terkendali. Wilayah biji disegmentasi, lalu fitur warna dan kekasaran dihitung. Model klasifikasi ringan dilatih dan diuji dengan pembagian berdasarkan sesi pengambilan citra, dilanjutkan uji pada citra dari kondisi pencahayaan berbeda.\n\n## Luaran\nPrototipe aplikasi pemeriksaan cepat, kumpulan fitur pembeda, dan analisis kesalahan klasifikasi pada batas antartingkat yang mirip.",
+    "tags": [
+      "pengolahan-citra",
+      "kopi",
+      "klasifikasi",
+      "edge-computing",
+      "agroindustri"
+    ],
+    "metadata": {
+      "area": "Kecerdasan Artifisial Terapan",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "eksperimen",
+        "pengolahan-citra"
+      ]
+    }
+  },
+  {
+    "slug": "riset-deteksi-arus-bocor-tanah-logika-fuzzy",
+    "title": "Deteksi Gangguan Arus Bocor ke Tanah pada Instalasi Listrik Gedung dengan Sensor Arus Diferensial dan Logika Fuzzy",
+    "category": "riset",
+    "summary": "Merancang purwarupa pendeteksi kebocoran arus yang menggabungkan besaran arus diferensial dan pola waktu untuk mengurangi alarm palsu akibat gangguan sesaat.",
+    "content": "## Latar belakang\nProteksi arus sisa dasar bekerja dengan ambang tetap sehingga rentan alarm palsu ketika banyak beban sakelar bekerja bersamaan, atau justru lambat terhadap kebocoran yang tumbuh perlahan. Logika fuzzy dapat menggabungkan besaran kebocoran dan durasinya tanpa memerlukan model rangkaian yang rumit.\n\n## Pertanyaan riset\nApakah penambahan fitur durasi dan laju perubahan arus diferensial mengurangi alarm palsu tanpa memperlambat deteksi kebocoran nyata? Bagaimana pengaruh arus bocor kapasitif dari beban elektronik?\n\n## Rencana metode\nInstalasi uji satu fasa dan tiga fasa dilengkapi sensor arus diferensial serta beban yang dapat menghasilkan gangguan normal seperti sakelar dan adaptor. Kebocoran terkendali dibuat melalui jalur resistif ke tanah. Sinyal dicuplik oleh mikrokontroler, lalu aturan fuzzy diuji pada beberapa skenario. Kinerja dibandingkan dengan relai ambang tetap.\n\n## Luaran\nPrototipe detektor, tabel perbandingan alarm palsu dan waktu trip, serta catatan batasan pengujian untuk pengembangan lanjutan.",
+    "tags": [
+      "arus-bocor",
+      "logika-fuzzy",
+      "proteksi-listrik",
+      "sensor-arus",
+      "instalasi-gedung"
+    ],
+    "metadata": {
+      "area": "Elektro Industri",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "prototipe",
+        "pengujian"
+      ]
+    }
+  },
+  {
+    "slug": "riset-mqtt-coap-energi-jaringan-sensor",
+    "title": "Evaluasi Konsumsi Energi dan Latensi MQTT versus CoAP pada Jaringan Sensor Nirkabel Bertingkat",
+    "category": "riset",
+    "summary": "Membandingkan dua protokol aplikasi IoT pada topologi bertingkat melalui emulasi jaringan untuk melihat kompromi daya, latensi, dan keandalan pengiriman data.",
+    "content": "## Latar belakang\nMQTT populer karena model publikasi-berlangganan melalui broker, sedangkan CoAP dirancang untuk perangkat dan jaringan terbatas dengan pola permintaan-tanggapan. Pilihan sering dibuat berdasarkan kebiasaan, padahal kondisi tautan nirkabel dan jumlah hop dapat mengubah biaya keduanya secara berarti.\n\n## Pertanyaan riset\nBagaimana perbandingan konsumsi energi radio, latensi ujung ke ujung, dan rasio kehilangan pesan saat jumlah hop, laju galat, dan interval kirim divariasikan?\n\n## Rencana metode\nTopologi sensor bertingkat dimodelkan dalam simulator jaringan atau emulator dengan antarmuka radio virtual. Setiap node menjalankan klien protokol dan menghasilkan beban berkala serupa. Parameter energi per transmisi dan penerimaan diambil dari datasheet modul radio yang jelas. Skenario dijalankan berulang dengan beberapa tingkat galat tautan, lalu dianalisis secara statistik.\n\n## Luaran\nMatriks perbandingan protokol pada berbagai kondisi, model biaya energi sederhana, dan panduan pemilihan protokol untuk sistem pemantauan kampus.",
+    "tags": [
+      "mqtt",
+      "coap",
+      "jaringan-sensor",
+      "energi",
+      "emulasi-jaringan"
+    ],
+    "metadata": {
+      "area": "Jaringan Komputer",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "simulasi",
+        "analisis-kuantitatif"
+      ]
+    }
+  },
+  {
+    "slug": "riset-autentikasi-ringan-iot-chacha-token",
+    "title": "Autentikasi Ringan Perangkat IoT dengan Token Sekali Pakai dan ChaCha20 pada Mikrokontroler Berdaya Rendah",
+    "category": "riset",
+    "summary": "Mengukur biaya komputasi dan energi autentikasi sesi berbasis token sekali pakai pada mikrokontroler, dibandingkan dengan skema sandi statis yang umum dipakai.",
+    "content": "## Latar belakang\nBanyak perangkat IoT lapangan masih mengirim sandi atau kunci statis pada setiap koneksi, sehingga penyadapan satu sesi dapat membuka akses berulang. Skema tantangan-tanggapan dengan token sekali pakai dan sandi alir ChaCha20 relatif ringan, tetapi biayanya perlu diukur pada kelas mikrokontroler yang benar-benar dipakai.\n\n## Pertanyaan riset\nBerapa waktu proses dan energi per siklus autentikasi pada papan mikrokontroler tanpa akselerator kriptografi? Pada panjang token berapa keamanan dan biaya mencapai kompromi yang wajar?\n\n## Rencana metode\nGateway dan node prototipe mengimplementasikan protokol tantangan-tanggapan dengan penghitung token, penyimpanan kunci aman sederhana, dan enkripsi ChaCha20. Pengujian mengukur waktu, memori, konsumsi arus rata-rata, dan ketahanan terhadap pengiriman ulang pesan yang direkam. Skema dibandingkan dengan sandi statis dan autentikasi berlapis yang lebih berat.\n\n## Luaran\nPrototipe pasangan perangkat, laporan biaya sumber daya, serta daftar batasan keamanan dan rekomendasi penerapan.",
+    "tags": [
+      "iot-security",
+      "autentikasi",
+      "chacha20",
+      "mikrokontroler",
+      "kriptografi-ringan"
+    ],
+    "metadata": {
+      "area": "Keamanan Siber Terapan",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "prototipe",
+        "pengukuran-kinerja"
+      ]
+    }
+  },
+  {
+    "slug": "riset-pengenalan-perintah-suara-tinyml-lingkungan-bising",
+    "title": "Pengenalan Perintah Suara Terbatas Berbasis TinyML untuk Kendali Mesin di Lingkungan Bising",
+    "category": "riset",
+    "summary": "Menguji kelayakan model pengenalan kata kunci berukuran kecil pada mikrokontroler untuk mengendalikan purwarupa mesin di tengah kebisingan kipas dan motor.",
+    "content": "## Latar belakang\nKendali suara dapat membebaskan tangan operator saat mengatur mesin, tetapi solusi awan bergantung internet dan menimbulkan kekhawatiran privasi. Model TinyML memungkinkan pengenalan beberapa perintah langsung di mikrokontroler dengan biaya rendah, meski akurasi di lingkungan bising perlu diuji.\n\n## Pertanyaan riset\nBagaimana penurunan akurasi model saat latar bising kipas dan motor meningkat? Apakah penyetelan awal, jumlah contoh perintah, dan ukuran jendela dapat mengimbanginya dengan tetap memenuhi anggaran memori?\n\n## Rencana metode\nSampel audio perintah pendek dan kelas latar direkam dari beberapa penutur dengan mikrofon yang sama. Fitur spektrogram ringkas dihitung lalu digunakan untuk melatih model kecil. Model dipindahkan ke mikrokontroler, lalu diuji pada kebisingan rekaman dan kebisingan langsung dengan level berbeda, sambil mengukur akurasi, laju salah picu, latensi, dan pemakaian memori.\n\n## Luaran\nPrototipe kendali suara tertanam, laporan karakterisasi pada kondisi bising, dan panduan pengumpulan data yang bertanggung jawab untuk skenario serupa.",
+    "tags": [
+      "tinyml",
+      "keyword-spotting",
+      "mikrokontroler",
+      "audio",
+      "sistem-tertanam"
+    ],
+    "metadata": {
+      "area": "Sistem Tertanam",
+      "jenjang": "S1 Terapan",
+      "metode": [
+        "prototipe",
+        "eksperimen"
+      ]
+    }
+  }
+]
