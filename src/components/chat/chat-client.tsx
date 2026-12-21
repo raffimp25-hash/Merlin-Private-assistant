@@ -833,10 +833,10 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
               </div>
             ) : messages.length === 0 ? (
               <div className="mx-auto flex min-h-full w-full max-w-[640px] flex-col items-center justify-center py-3 text-center md:py-8">
-                <span className="grid size-12 -rotate-3 place-items-center rounded-2xl border-[1.5px] border-bold bg-accent text-accent-on shadow-pop md:size-14">
+                <span className="brand-tile grid size-12 -rotate-3 place-items-center rounded-2xl border-[1.5px] border-bold shadow-pop md:size-14">
                   <CompassMark className="size-6 md:size-7" />
                 </span>
-                <p className="eyebrow mt-3.5 md:mt-5">Pandu // Asisten Pribadi</p>
+                <p className="eyebrow mt-3.5 md:mt-5">{`${APP_NAME} // Asisten Pribadi`}</p>
                 <h1 className="mt-2 text-balance text-[30px] font-extrabold leading-[1.0] tracking-[-0.035em] md:mt-2.5 md:text-[46px]">
                   Mulai belajar dari Pustaka atau catatanmu
                 </h1>
@@ -1168,7 +1168,7 @@ function AssistantMessage({
 
   return (
     <div className="flex gap-2.5 sm:gap-3">
-      <span className="mt-0.5 grid size-7 shrink-0 place-items-center rounded-[10px] border-[1.5px] border-bold bg-accent text-accent-on shadow-pop-sm">
+      <span className="brand-tile mt-0.5 grid size-7 shrink-0 place-items-center rounded-[10px] border-[1.5px] border-bold shadow-pop-sm">
         <CompassMark className="size-4" />
       </span>
       <div className="min-w-0 flex-1 pt-0.5">

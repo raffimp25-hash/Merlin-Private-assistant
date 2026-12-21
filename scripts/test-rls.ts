@@ -7,7 +7,9 @@
  * Requires NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY and SUPABASE_SERVICE_ROLE_KEY.
  * Usage: npm run test:rls
  */
-import "dotenv/config";
+import { config as loadEnv } from "dotenv";
+loadEnv({ path: ".env.local", quiet: true });
+loadEnv({ quiet: true });
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 
 const results: { name: string; pass: boolean; detail: string }[] = [];

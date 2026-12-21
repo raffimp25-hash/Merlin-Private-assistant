@@ -200,7 +200,7 @@ export function SettingsClient({
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `pandu-export-${stamp}.zip`;
+      a.download = `merlin-export-${stamp}.zip`;
       document.body.appendChild(a);
       a.click();
       a.remove();

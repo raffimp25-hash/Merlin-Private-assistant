@@ -8,7 +8,9 @@
  *   npm run seed:library -- --force-embed
  *   npm run reembed                      # only (re)compute embeddings for seeded items
  */
-import "dotenv/config";
+import { config as loadEnv } from "dotenv";
+loadEnv({ path: ".env.local", quiet: true });
+loadEnv({ quiet: true });
 import { createClient } from "@supabase/supabase-js";
 import { contentHash, embeddingText, formatIssue, loadContent, validateContent, type ContentItem } from "./lib/pustaka";
 
@@ -39,7 +41,19 @@ function vectorLiteral(vec: number[]): string {
 
 interface EmbedResponse {
   embeddings?: { values?: number[] }[];
-  error?: { message?: string; status?: string };
+  error?: {
+    message?: string;
+    status?: string;
+    details?: Array<{ retryDelay?: string; "@type"?: string }>;
+  };
+}
+
+/** Extracts the server-suggested retry delay (seconds) from a Gemini 429 payload. */
+function retryDelaySeconds(json: EmbedResponse): number | null {
+  const fromDetails = json.error?.details?.find((d) => typeof d?.retryDelay === "string")?.retryDelay;
+  const raw = fromDetails ?? json.error?.message?.match(/retry in ([\d.]+)s/i)?.[1];
+  const n = raw ? Number.parseFloat(raw) : Number.NaN;
+  return Number.isFinite(n) ? n : null;
 }
 
 async function requestEmbeddings(texts: string[], apiKey: string, model: string): Promise<number[][]> {
@@ -54,7 +68,8 @@ async function requestEmbeddings(texts: string[], apiKey: string, model: string)
   };
 
   let lastError = "";
-  for (let attempt = 1; attempt <= 4; attempt++) {
+  let hintedWaitMs = 0;
+  for (let attempt = 1; attempt <= 12; attempt++) {
     try {
       const res = await fetch(url, {
         method: "POST",
@@ -75,10 +90,17 @@ async function requestEmbeddings(texts: string[], apiKey: string, model: string)
       }
       lastError = json.error?.message || `HTTP ${res.status}`;
       if (res.status !== 429 && res.status < 500) break;
+      hintedWaitMs = res.status === 429 ? (retryDelaySeconds(json) ?? 0) * 1000 : 0;
     } catch (e) {
       lastError = e instanceof Error ? e.message : String(e);
+      hintedWaitMs = 0;
     }
-    if (attempt < 4) await new Promise((r) => setTimeout(r, 1500 * 2 ** (attempt - 1)));
+    if (attempt < 12) {
+      // Respect the server's retryDelay on 429 (free tier enforces tokens/requests per minute).
+      const backoffMs = Math.min(1500 * 2 ** (attempt - 1), 20000);
+      const waitMs = Math.max(backoffMs, hintedWaitMs + 1500);
+      await new Promise((r) => setTimeout(r, waitMs));
+    }
   }
   throw new Error(lastError || "Permintaan embedding gagal.");
 }

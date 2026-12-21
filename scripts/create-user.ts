@@ -6,7 +6,9 @@
  *   npm run create:user -- --email kamu@contoh.id --password "rahasia-panjang"
  * or set NEW_USER_EMAIL / NEW_USER_PASSWORD in .env.local.
  */
-import "dotenv/config";
+import { config as loadEnv } from "dotenv";
+loadEnv({ path: ".env.local", quiet: true });
+loadEnv({ quiet: true });
 import { createClient } from "@supabase/supabase-js";
 
 function arg(prefix: string) {

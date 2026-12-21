@@ -36,6 +36,10 @@
   --pandu-accent-soft: rgba(56, 189, 248, 0.2);
   --pandu-focus-ring: #1d4ed8;
 
+  /* Merlin brand (app icon violet) */
+  --pandu-brand: #6d28d9;
+  --pandu-brand-tile: linear-gradient(140deg, #8238f0 0%, #6a24d4 52%, #4c1aa6 100%);
+
   --pandu-nav-active-bg: #38bdf8;
   --pandu-nav-active-fg: #06121c;
 
@@ -133,6 +137,8 @@
   --pandu-accent-soft: rgba(56, 189, 248, 0.14);
   --pandu-focus-ring: #38bdf8;
 
+  --pandu-brand: #a78bfa;
+
   --pandu-nav-active-bg: #38bdf8;
   --pandu-nav-active-fg: #06121c;
 
@@ -208,6 +214,7 @@
   --color-accent-link: var(--pandu-accent-link);
   --color-accent-soft: var(--pandu-accent-soft);
   --color-focus-ring: var(--pandu-focus-ring);
+  --color-brand: var(--pandu-brand);
   --color-nav-active-bg: var(--pandu-nav-active-bg);
   --color-nav-active-fg: var(--pandu-nav-active-fg);
 
@@ -405,6 +412,13 @@
   background: var(--pandu-glass-bg);
   -webkit-backdrop-filter: blur(12px) saturate(140%);
   backdrop-filter: blur(12px) saturate(140%);
+}
+
+/* Brand icon tile (Merlin violet app icon gradient) with white ink. */
+@utility brand-tile {
+  background-color: #6a24d4;
+  background-image: var(--pandu-brand-tile);
+  color: #ffffff;
 }
 
 /* Mono uppercase section marker, e.g. "PUSTAKA // BELAJAR MANDIRI". */

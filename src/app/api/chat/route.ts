@@ -507,7 +507,7 @@ export async function POST(request: Request) {
           }),
         };
 
-        const system = `Kamu adalah Pandu, asisten belajar pribadi berbahasa Indonesia untuk satu pengguna (pemilik aplikasi ini).
+        const system = `Kamu adalah Merlin, asisten belajar pribadi berbahasa Indonesia untuk satu pengguna (pemilik aplikasi ini).
 Hari ini: ${todayID()} (WIB).
 
 ## Gaya

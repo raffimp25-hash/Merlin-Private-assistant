@@ -2,7 +2,9 @@
  * Verifies that every external source_url in content/pustaka is reachable.
  * Usage: npm run verify:sources [-- --only-fail] [-- --type=thesis_ref] [-- --timeout=20]
  */
-import "dotenv/config";
+import { config as loadEnv } from "dotenv";
+loadEnv({ path: ".env.local", quiet: true });
+loadEnv({ quiet: true });
 import { loadContent, type ContentItem } from "./lib/pustaka";
 
 interface CheckResult {

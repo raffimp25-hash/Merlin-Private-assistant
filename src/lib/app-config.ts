@@ -1,4 +1,4 @@
-export const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME?.trim() || "Pandu";
+export const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME?.trim() || "Merlin";
 export const APP_DESCRIPTION =
   "Asisten pribadimu untuk belajar dan mencatat: catatan, jurnal, bookmark, pustaka teknik, bank rumus, bank soal, dan kuis.";
 export const APP_TAGLINE = "Asisten pribadimu untuk belajar & mencatat";

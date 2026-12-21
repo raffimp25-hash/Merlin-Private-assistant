@@ -174,12 +174,12 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
       {/* Desktop sidebar ≥1024px — frosted chrome bar, the single owner of the right hairline border */}
       <aside className="glass-bar fixed inset-y-0 left-0 z-30 hidden w-[248px] flex-col border-r border-hairline lg:flex">
         <Link href="/" className="flex h-14 items-center gap-2.5 px-5 outline-none focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring">
-          <span className="grid size-8 place-items-center rounded-xl border-[1.5px] border-bold bg-accent text-accent-on shadow-pop-sm">
+          <span className="brand-tile grid size-8 place-items-center rounded-xl border-[1.5px] border-bold shadow-pop-sm">
             <CompassMark className="size-[18px]" />
           </span>
           <span className="font-display text-[19px] font-extrabold uppercase leading-none tracking-[-0.03em]">
             {APP_NAME}
-            <span className="text-accent-link">_</span>
+            <span className="text-brand">_</span>
           </span>
         </Link>
         <nav aria-label="Navigasi utama" className="flex-1 px-3 py-2">
@@ -239,7 +239,7 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
                   <Menu className="size-5" aria-hidden />
                 </button>
                 <Link href="/" className="flex items-center gap-2 lg:hidden">
-                  <span className="grid size-8 place-items-center rounded-xl border-[1.5px] border-bold bg-accent text-accent-on shadow-pop-sm">
+                  <span className="brand-tile grid size-8 place-items-center rounded-xl border-[1.5px] border-bold shadow-pop-sm">
                     <CompassMark className="size-4" />
                   </span>
                   <span className="truncate font-display text-[17px] font-extrabold tracking-[-0.02em]">{title}</span>
@@ -323,12 +323,12 @@ export function AppShell({ userEmail, children }: { userEmail: string; children:
       <SideDrawer open={drawerOpen} onOpenChange={setDrawerOpen} title="Navigasi">
         <div className="flex h-14 items-center justify-between border-b border-hairline px-4">
           <Link href="/" className="flex items-center gap-2.5">
-            <span className="grid size-8 place-items-center rounded-xl border-[1.5px] border-bold bg-accent text-accent-on shadow-pop-sm">
+            <span className="brand-tile grid size-8 place-items-center rounded-xl border-[1.5px] border-bold shadow-pop-sm">
               <CompassMark className="size-4" />
             </span>
             <span className="font-display text-[18px] font-extrabold uppercase leading-none tracking-[-0.03em]">
               {APP_NAME}
-              <span className="text-accent-link">_</span>
+              <span className="text-brand">_</span>
             </span>
           </Link>
           <button
@@ -464,10 +464,24 @@ function SidebarLink({
 
 export function CompassMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden>
-      <path d="M12 2.5 15.2 12 12 21.5 8.8 12 12 2.5Z" fill="currentColor" />
-      <path d="M21.5 12 12 15.2 2.5 12 12 8.8 21.5 12Z" fill="currentColor" opacity="0.55" />
-      <circle cx="12" cy="12" r="2" fill="var(--pandu-bg-canvas)" />
+    <svg viewBox="0 0 512 512" fill="none" className={className} aria-hidden>
+      <path
+        d="M256 98 C260 124 269 132 299 140 C269 148 260 160 256 188 C252 160 243 148 213 140 C243 132 252 124 256 98 Z"
+        fill="currentColor"
+      />
+      <g
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="30"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <path d="M107 192 V360 Q107 372 121 375 L185 391 Q228 402 256 407 Q284 402 327 391 L391 375 Q405 372 405 360 V192" />
+        <path d="M256 201 L138 166 V350 Q138 372 160 378 Q210 390 256 402" />
+        <path d="M256 201 L374 166 V350 Q374 372 352 378 Q302 390 256 402" />
+        <path d="M181 220 V322 M181 220 L256 282 L331 220 V322" />
+        <path d="M256 282 V402" />
+      </g>
     </svg>
   );
 }

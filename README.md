@@ -1,6 +1,6 @@
-# Pandu — asisten pribadi untuk belajar & mencatat
+# Merlin — asisten pribadi untuk belajar & mencatat
 
-Pandu adalah aplikasi web pribadi (PWA, mobile-first) untuk menyimpan catatan, jurnal, dan bookmark; mencari dengan pencarian hibrida; berdiskusi dengan asisten AI yang mengutip sumber; serta belajar dari Pustaka STEM terkurasi (materi, bank rumus, bank soal, kuis dan try-out berskor).
+Merlin adalah aplikasi web pribadi (PWA, mobile-first) untuk menyimpan catatan, jurnal, dan bookmark; mencari dengan pencarian hibrida; berdiskusi dengan asisten AI yang mengutip sumber; serta belajar dari Pustaka STEM terkurasi (materi, bank rumus, bank soal, kuis dan try-out berskor).
 
 Nama aplikasi diatur lewat `NEXT_PUBLIC_APP_NAME` dan dibaca dari `src/lib/app-config.ts`.
 
@@ -27,7 +27,7 @@ Buka `http://localhost:3000`.
 
 | Variabel | Wajib | Keterangan |
 | --- | --- | --- |
-| `NEXT_PUBLIC_APP_NAME` | ya | Nama aplikasi, mis. `Pandu` |
+| `NEXT_PUBLIC_APP_NAME` | ya | Nama aplikasi, mis. `Merlin` |
 | `NEXT_PUBLIC_BUILD_ID` | tidak | Penanda versi cache service worker (diisi otomatis di Vercel) |
 | `NEXT_PUBLIC_SUPABASE_URL` | ya | URL project Supabase |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | ya | Publishable/anon key Supabase |

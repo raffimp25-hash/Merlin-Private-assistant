@@ -157,7 +157,7 @@ function requestOnce(target: ParsedTarget, redirectsLeft: number): Promise<SafeF
         method: "GET",
         headers: {
           Host: url.host,
-          "User-Agent": "PanduBot/1.0 (personal link preview)",
+          "User-Agent": "MerlinBot/1.0 (personal link preview)",
           Accept: "text/html,application/xhtml+xml;q=0.9,*/*;q=0.1",
           "Accept-Encoding": "identity",
           Connection: "close",

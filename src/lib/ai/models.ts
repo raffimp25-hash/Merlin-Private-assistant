@@ -3,7 +3,7 @@
 export const EMBEDDING_DIMENSIONS = 768;
 
 export function chatModelId() {
-  return process.env.GEMINI_CHAT_MODEL?.trim() || "gemini-2.5-flash";
+  return process.env.GEMINI_CHAT_MODEL?.trim() || "gemini-3.5-flash-lite";
 }
 
 export function embeddingModelId() {

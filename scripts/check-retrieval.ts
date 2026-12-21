@@ -7,7 +7,9 @@
  *
  * Usage: npm run check:retrieval
  */
-import "dotenv/config";
+import { config as loadEnv } from "dotenv";
+loadEnv({ path: ".env.local", quiet: true });
+loadEnv({ quiet: true });
 import { createClient } from "@supabase/supabase-js";
 import { loadContent, type ContentItem } from "./lib/pustaka";
 
