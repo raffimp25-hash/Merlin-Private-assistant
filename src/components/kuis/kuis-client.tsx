@@ -6,6 +6,8 @@ import { useRouter } from "next/navigation";
 import {
   AlertTriangle,
   CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
   ClipboardList,
   Clock,
   Contrast,
@@ -38,6 +40,7 @@ export interface AttemptListRow {
   duration_seconds?: number;
 }
 
+const HISTORY_PAGE_SIZE = 5;
 const COUNT_OPTIONS = [10, 20, 30, 50];
 const DURATION_OPTIONS = [
   { value: 300, label: "5 menit" },
@@ -114,6 +117,7 @@ export function KuisClient({
   const [startError, setStartError] = React.useState<string | null>(null);
   const [repeatError, setRepeatError] = React.useState<string | null>(null);
   const [repeatingId, setRepeatingId] = React.useState<string | null>(null);
+  const [historyPage, setHistoryPage] = React.useState(0);
   const [isPending, startTransition] = React.useTransition();
 
   const categoryOptions = React.useMemo(
@@ -153,6 +157,12 @@ export function KuisClient({
         .filter((a) => !isLiveInProgress(a))
         .sort((a, b) => (b.submitted_at ?? b.started_at).localeCompare(a.submitted_at ?? a.started_at)),
     [initialAttempts],
+  );
+  const historyTotalPages = Math.max(1, Math.ceil(historyAttempts.length / HISTORY_PAGE_SIZE));
+  const safeHistoryPage = Math.min(historyPage, historyTotalPages - 1);
+  const pagedHistory = historyAttempts.slice(
+    safeHistoryPage * HISTORY_PAGE_SIZE,
+    safeHistoryPage * HISTORY_PAGE_SIZE + HISTORY_PAGE_SIZE,
   );
 
   const stats = React.useMemo(() => {
@@ -436,7 +446,7 @@ export function KuisClient({
                 </div>
               ) : (
                 <ul className="divide-y divide-hairline">
-                  {historyAttempts.map((a) => {
+                  {pagedHistory.map((a) => {
                     const status = normalizedStatus(a.status);
                     const band = scoreBandOf(a.score);
                     const tone = band ? SCORE_BADGE[band] : null;
@@ -501,7 +511,46 @@ export function KuisClient({
                       </li>
                     );
                   })}
-                </ul>
+                  </ul>
+              )}
+              {historyAttempts.length > HISTORY_PAGE_SIZE && (
+                <nav
+                  aria-label="Halaman riwayat kuis"
+                  className="flex items-center justify-between gap-2 border-t border-hairline px-4 py-2.5"
+                >
+                  <p className="text-[12px] tabular-nums text-fg-muted" aria-live="polite">
+                    {safeHistoryPage * HISTORY_PAGE_SIZE + 1}–
+                    {Math.min((safeHistoryPage + 1) * HISTORY_PAGE_SIZE, historyAttempts.length)} dari{" "}
+                    {historyAttempts.length}
+                  </p>
+                  <div className="flex items-center gap-0.5">
+                    <Button
+                      type="button"
+                      variant="ghost"
+                      size="icon"
+                      aria-label="Halaman sebelumnya"
+                      title="Halaman sebelumnya"
+                      disabled={safeHistoryPage === 0}
+                      onClick={() => setHistoryPage((p) => Math.max(0, Math.min(p, historyTotalPages - 1) - 1))}
+                    >
+                      <ChevronLeft aria-hidden />
+                    </Button>
+                    <span className="min-w-10 text-center text-[12px] font-medium tabular-nums text-fg-secondary">
+                      {safeHistoryPage + 1} / {historyTotalPages}
+                    </span>
+                    <Button
+                      type="button"
+                      variant="ghost"
+                      size="icon"
+                      aria-label="Halaman berikutnya"
+                      title="Halaman berikutnya"
+                      disabled={safeHistoryPage >= historyTotalPages - 1}
+                      onClick={() => setHistoryPage((p) => Math.min(historyTotalPages - 1, Math.min(p, historyTotalPages - 1) + 1))}
+                    >
+                      <ChevronRight aria-hidden />
+                    </Button>
+                  </div>
+                </nav>
               )}
             </section>
 
