@@ -54,7 +54,7 @@ export function FilterRail({ options, value, onChange, ariaLabel, className }: F
         role="region"
         aria-label={ariaLabel}
         tabIndex={-1}
-        className="no-scrollbar mask-fade-x flex items-center gap-1.5 overflow-x-auto px-5 py-0.5 [scroll-padding-inline:24px] scroll-px-6"
+        className="no-scrollbar mask-fade-x flex items-center gap-1.5 overflow-x-auto py-0.5 [scroll-padding-inline:24px] scroll-px-6"
       >
         {options.map((opt) => {
           const active = opt.value === value;
@@ -65,10 +65,10 @@ export function FilterRail({ options, value, onChange, ariaLabel, className }: F
               aria-pressed={active}
               onClick={() => onChange(opt.value)}
               className={cn(
-                "inline-flex h-8 shrink-0 items-center whitespace-nowrap rounded-full border-[1.5px] px-3 text-[13px] font-medium outline-none transition-[background-color,border-color,color,box-shadow,transform] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
+                "inline-flex h-11 shrink-0 items-center whitespace-nowrap rounded-lg border px-3 text-[13px] font-medium outline-none transition-[background-color,border-color,color] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
                 active
-                  ? "border-bold bg-accent font-semibold text-accent-on shadow-pop-sm"
-                  : "border-hairline bg-surface text-fg-secondary backdrop-blur-sm hover:border-bold hover:text-fg-primary",
+                  ? "border-brand bg-brand-btn font-semibold text-brand-btn-on"
+                  : "border-hairline bg-surface text-fg-secondary hover:border-border-control hover:text-fg-primary",
               )}
             >
               {opt.label}
@@ -81,7 +81,7 @@ export function FilterRail({ options, value, onChange, ariaLabel, className }: F
         aria-label="Geser kategori ke kiri"
         onClick={() => scrollBy(-240)}
         disabled={!canLeft}
-        className="absolute inset-y-0 left-0 hidden items-center bg-gradient-to-r from-canvas via-canvas/90 to-transparent pl-1 pr-4 text-fg-muted transition-opacity duration-150 hover:text-fg-primary disabled:pointer-events-none disabled:opacity-0 lg:flex"
+        className="absolute inset-y-0 left-0 hidden min-w-11 items-center justify-center bg-gradient-to-r from-canvas via-canvas/90 to-transparent text-fg-muted transition-opacity duration-150 hover:text-fg-primary disabled:pointer-events-none disabled:opacity-0 md:flex"
       >
         <ChevronLeft className="size-4" aria-hidden />
       </button>
@@ -90,7 +90,7 @@ export function FilterRail({ options, value, onChange, ariaLabel, className }: F
         aria-label="Geser kategori ke kanan"
         onClick={() => scrollBy(240)}
         disabled={!canRight}
-        className="absolute inset-y-0 right-0 hidden items-center bg-gradient-to-l from-canvas via-canvas/90 to-transparent pl-4 pr-1 text-fg-muted transition-opacity duration-150 hover:text-fg-primary disabled:pointer-events-none disabled:opacity-0 lg:flex"
+        className="absolute inset-y-0 right-0 hidden min-w-11 items-center justify-center bg-gradient-to-l from-canvas via-canvas/90 to-transparent text-fg-muted transition-opacity duration-150 hover:text-fg-primary disabled:pointer-events-none disabled:opacity-0 md:flex"
       >
         <ChevronRight className="size-4" aria-hidden />
       </button>

@@ -13,7 +13,7 @@ const OPTIONS: { value: ThemePref; label: string; icon: typeof Sun }[] = [
 ];
 
 export function ThemeSegmented({ className, compact = false }: { className?: string; compact?: boolean }) {
-  const [theme, setTheme] = React.useState<ThemePref>("system");
+  const [theme, setTheme] = React.useState<ThemePref>("light");
   React.useEffect(() => {
     // Hydration-safe: localStorage is only readable after mount.
     // eslint-disable-next-line react-hooks/set-state-in-effect
@@ -32,21 +32,21 @@ export function ThemeSegmented({ className, compact = false }: { className?: str
       onChange={choose}
       options={OPTIONS}
       size="sm"
-      className={cn("rounded-full", className)}
-      optionClassName={compact ? "min-h-9 px-1.5 text-[12px] [&_svg]:mr-1 [&_svg]:size-3.5" : "min-h-9"}
+      className={cn(className)}
+      optionClassName={compact ? "min-h-11 px-1 text-[12px] [&_svg]:mr-1 [&_svg]:size-3.5" : "min-h-11"}
     />
   );
 }
 
 /** Compact cycling button for the topbar. */
 export function ThemeCycleButton() {
-  const [theme, setTheme] = React.useState<ThemePref>("system");
+  const [theme, setTheme] = React.useState<ThemePref>("light");
   React.useEffect(() => {
     // Hydration-safe: localStorage is only readable after mount.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setTheme(getStoredTheme());
   }, []);
-  const current = OPTIONS.find((o) => o.value === theme) ?? OPTIONS[2];
+  const current = OPTIONS.find((o) => o.value === theme) ?? OPTIONS[0];
   const Icon = current.icon;
   function cycle() {
     const next: ThemePref = theme === "light" ? "dark" : theme === "dark" ? "system" : "light";
@@ -59,7 +59,7 @@ export function ThemeCycleButton() {
       onClick={cycle}
       title={`Tema: ${current.label} (klik untuk ganti)`}
       aria-label={`Tema ${current.label}. Klik untuk mengganti tema.`}
-      className="inline-flex h-9 items-center gap-2 rounded-full border-[1.5px] border-transparent px-2.5 text-[13px] font-semibold text-fg-muted outline-none transition-colors duration-150 ease-out hover:border-hairline hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+      className="inline-flex h-11 min-w-11 items-center justify-center gap-2 rounded-lg px-2.5 text-[13px] font-medium text-fg-muted outline-none transition-colors duration-150 ease-out hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
     >
       <Icon className="size-[18px]" aria-hidden />
       <span className="hidden xl:inline">{current.label}</span>

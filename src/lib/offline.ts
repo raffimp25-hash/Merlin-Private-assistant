@@ -1,7 +1,9 @@
 "use client";
 
-export const LS_PREFIX = "pandu:";
-export const THEME_KEY = "pandu:theme";
+export const LS_PREFIX = "merlin:";
+export const THEME_KEY = "merlin:theme";
+export const LEGACY_THEME_KEY = "pandu:theme";
+const LEGACY_LS_PREFIX = "pandu:";
 
 export function lsGet<T>(key: string, fallback: T): T {
   if (typeof window === "undefined") return fallback;
@@ -31,14 +33,16 @@ export function lsRemove(key: string) {
   }
 }
 
-/** Removes every `pandu:*` key except the theme preference. */
+/** Removes every `merlin:*` (and legacy `pandu:*`) key except the theme preference. */
 export function clearPrivateLocalStorage() {
   if (typeof window === "undefined") return;
   try {
     const keys: string[] = [];
     for (let i = 0; i < window.localStorage.length; i++) {
       const k = window.localStorage.key(i);
-      if (k && k.startsWith(LS_PREFIX) && k !== THEME_KEY) keys.push(k);
+      if (!k) continue;
+      const owned = k.startsWith(LS_PREFIX) || k.startsWith(LEGACY_LS_PREFIX);
+      if (owned && k !== THEME_KEY && k !== LEGACY_THEME_KEY) keys.push(k);
     }
     keys.forEach((k) => window.localStorage.removeItem(k));
   } catch {
@@ -49,7 +53,9 @@ export function clearPrivateLocalStorage() {
 // ---------------------------------------------------------------------------
 // Offline materials (IndexedDB)
 // ---------------------------------------------------------------------------
-const DB_NAME = "pandu-offline";
+const DB_NAME = "merlin-offline";
+const LEGACY_DB_NAME = "pandu-offline";
+const LEGACY_MIGRATED_FLAG = "merlin:offline-migrated";
 const STORE = "materials";
 
 export interface OfflineMaterial {
@@ -77,18 +83,61 @@ function openDb(): Promise<IDBDatabase> {
       const db = req.result;
       if (!db.objectStoreNames.contains(STORE)) db.createObjectStore(STORE, { keyPath: "slug" });
     };
-    req.onsuccess = () => {
+    req.onsuccess = async () => {
       const db = req.result;
       // Another tab wants to delete the DB: close our connection so it isn't blocked.
       db.onversionchange = () => {
         db.close();
         dbPromise = null;
       };
+      await migrateLegacyOffline(db);
       resolve(db);
     };
     req.onerror = () => reject(req.error);
   });
   return dbPromise;
+}
+
+/** Copies saved offline materials from the legacy `pandu-offline` DB once, then removes it. */
+async function migrateLegacyOffline(db: IDBDatabase) {
+  try {
+    if (window.localStorage.getItem(LEGACY_MIGRATED_FLAG) === "1") return;
+    const dbs = typeof indexedDB.databases === "function" ? await indexedDB.databases() : [];
+    if (dbs.some((d) => d.name === LEGACY_DB_NAME)) {
+      const legacy = await new Promise<IDBDatabase | null>((resolve) => {
+        const req = indexedDB.open(LEGACY_DB_NAME);
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => resolve(null);
+        req.onblocked = () => resolve(null);
+      });
+      if (legacy && legacy.objectStoreNames.contains(STORE)) {
+        const rows = await new Promise<OfflineMaterial[]>((resolve) => {
+          try {
+            const r = legacy.transaction(STORE, "readonly").objectStore(STORE).getAll();
+            r.onsuccess = () => resolve(r.result as OfflineMaterial[]);
+            r.onerror = () => resolve([]);
+          } catch {
+            resolve([]);
+          }
+        });
+        if (rows.length) {
+          await new Promise<void>((resolve) => {
+            const t = db.transaction(STORE, "readwrite");
+            const store = t.objectStore(STORE);
+            rows.forEach((row) => store.put(row));
+            t.oncomplete = () => resolve();
+            t.onerror = () => resolve();
+            t.onabort = () => resolve();
+          });
+        }
+        legacy.close();
+        indexedDB.deleteDatabase(LEGACY_DB_NAME);
+      }
+    }
+    window.localStorage.setItem(LEGACY_MIGRATED_FLAG, "1");
+  } catch {
+    // ignore migration failures
+  }
 }
 
 function tx<T>(mode: IDBTransactionMode, fn: (store: IDBObjectStore) => IDBRequest<T>): Promise<T> {
@@ -153,7 +202,7 @@ export async function deleteOfflineDb(): Promise<void> {
 // ---------------------------------------------------------------------------
 // Multi-tab auth signal
 // ---------------------------------------------------------------------------
-export const AUTH_CHANNEL = "pandu:auth";
+export const AUTH_CHANNEL = "merlin:auth";
 
 export function broadcastLogout() {
   if (typeof BroadcastChannel === "undefined") return;

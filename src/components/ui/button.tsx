@@ -4,25 +4,26 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap rounded-full border-[1.5px] border-transparent font-semibold tracking-[-0.005em] outline-none transition-[background-color,border-color,color,transform,box-shadow] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring active:scale-[0.98] motion-reduce:transition-none motion-reduce:active:scale-100 disabled:pointer-events-none disabled:opacity-55 [&_svg]:size-[18px] [&_svg]:shrink-0",
+  "inline-flex shrink-0 select-none items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-transparent font-semibold tracking-[-0.005em] outline-none transition-[background-color,border-color,color,box-shadow] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none disabled:pointer-events-none disabled:opacity-55 [&_svg]:size-[18px] [&_svg]:shrink-0",
   {
     variants: {
       variant: {
-        primary: "border-bold bg-accent text-accent-on shadow-pop-sm hover:bg-accent-hover",
-        secondary: "border-bold bg-surface-raised text-fg-primary hover:bg-surface-overlay",
-        outline: "border-bold bg-transparent text-fg-primary hover:bg-surface-raised",
-        ghost: "text-fg-primary hover:bg-surface-raised",
-        soft: "bg-accent-soft text-accent-link hover:bg-accent-soft/70",
-        danger: "border-bold bg-danger-solid text-danger-on shadow-pop-sm hover:brightness-105",
+        primary: "bg-brand-btn text-brand-btn-on hover:bg-brand-btn-hover",
+        cta: "bg-cta text-cta-on hover:bg-cta-hover",
+        secondary: "border-border-control bg-surface text-fg-primary hover:bg-surface-raised",
+        outline: "border-border-control bg-transparent text-fg-primary hover:bg-surface-raised",
+        ghost: "text-fg-secondary hover:bg-surface-raised hover:text-fg-primary",
+        soft: "bg-accent-soft text-accent-link hover:bg-accent-soft/80",
+        danger: "bg-danger-solid text-danger-on hover:brightness-110",
         "danger-ghost": "text-danger-fg hover:bg-danger-bg",
         link: "h-auto rounded-none border-0 px-0 text-accent-link underline-offset-4 hover:underline",
       },
       size: {
-        sm: "h-8 px-3 text-[13px]",
-        default: "h-10 px-4 text-sm",
-        lg: "h-11 px-5 text-[15px]",
-        icon: "size-10",
-        "icon-sm": "size-9",
+        sm: "h-11 px-3 text-[13px]",
+        default: "h-11 px-4 text-sm",
+        lg: "h-12 px-5 text-[15px]",
+        icon: "size-11",
+        "icon-sm": "size-11",
       },
     },
     defaultVariants: { variant: "primary", size: "default" },

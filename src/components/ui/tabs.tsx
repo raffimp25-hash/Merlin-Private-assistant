@@ -38,12 +38,12 @@ export function Switch({ className, ...props }: React.ComponentProps<typeof Swit
   return (
     <SwitchPrimitive.Root
       className={cn(
-        "peer inline-flex h-7 w-12 shrink-0 cursor-pointer items-center rounded-full border-2 border-control bg-surface-raised p-0.5 transition-colors data-[state=checked]:border-accent data-[state=checked]:bg-accent disabled:cursor-not-allowed disabled:opacity-50",
+        "peer inline-flex h-7 w-12 shrink-0 cursor-pointer items-center rounded-full border-2 border-border-control bg-surface-raised p-0.5 transition-colors data-[state=checked]:border-brand-btn data-[state=checked]:bg-brand-btn disabled:cursor-not-allowed disabled:opacity-50",
         className,
       )}
       {...props}
     >
-      <SwitchPrimitive.Thumb className="pointer-events-none block size-5 rounded-full bg-ink shadow-sm transition-transform data-[state=checked]:translate-x-5 data-[state=checked]:bg-accent-foreground data-[state=unchecked]:translate-x-0" />
+      <SwitchPrimitive.Thumb className="pointer-events-none block size-5 rounded-full bg-surface shadow-card-sm transition-transform data-[state=checked]:translate-x-5 data-[state=checked]:bg-brand-btn-on data-[state=unchecked]:translate-x-0" />
     </SwitchPrimitive.Root>
   );
 }

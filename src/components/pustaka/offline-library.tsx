@@ -73,7 +73,7 @@ export function OfflineLibrary({ fallback = false }: { fallback?: boolean }) {
   }
 
   return (
-    <ul className="divide-y divide-hairline overflow-hidden glass-panel rounded-2xl">
+    <ul className="divide-y divide-hairline overflow-hidden border border-hairline bg-surface shadow-card-sm rounded-xl">
       {items.map((m) => {
         const open = openSlug === m.slug;
         return (

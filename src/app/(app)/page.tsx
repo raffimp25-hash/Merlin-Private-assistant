@@ -23,11 +23,36 @@ export default async function AsistenPage({
     .order("updated_at", { ascending: false })
     .limit(80);
 
+  const threadIds = (threadRows ?? []).map((t) => String(t.id));
+  const withSources = new Set<string>();
+  if (threadIds.length > 0) {
+    const { data: sourceRows } = await supabase
+      .from("chat_messages")
+      .select("thread_id, sources")
+      .in("thread_id", threadIds)
+      .limit(2000);
+    for (const r of sourceRows ?? []) {
+      if (Array.isArray(r.sources) && r.sources.length > 0) withSources.add(String(r.thread_id));
+    }
+  }
+
   const threads: ChatThreadRow[] = (threadRows ?? []).map((t) => ({
     id: String(t.id),
     title: typeof t.title === "string" && t.title.trim() ? t.title : "Percakapan baru",
     updated_at: String(t.updated_at),
+    has_sources: withSources.has(String(t.id)),
   }));
+
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  const meta = (user?.user_metadata ?? {}) as Record<string, unknown>;
+  const rawName =
+    (typeof meta.full_name === "string" && meta.full_name) ||
+    (typeof meta.name === "string" && meta.name) ||
+    (typeof meta.display_name === "string" && meta.display_name) ||
+    "";
+  const displayName = rawName.trim() ? rawName.trim().split(/\s+/)[0] : null;
 
   const initialThreadId: string | null = rawT && UUID_RE.test(rawT) ? rawT : null;
   let initialMessages: ChatUiMessage[] = [];
@@ -56,6 +81,7 @@ export default async function AsistenPage({
       initialThreadId={initialThreadId}
       initialMessages={initialMessages}
       hasKey={hasGeminiKey()}
+      displayName={displayName}
     />
   );
 }

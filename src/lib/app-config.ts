@@ -1,7 +1,7 @@
 export const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME?.trim() || "Merlin";
 export const APP_DESCRIPTION =
-  "Asisten pribadimu untuk belajar dan mencatat: catatan, jurnal, bookmark, pustaka teknik, bank rumus, bank soal, dan kuis.";
-export const APP_TAGLINE = "Asisten pribadimu untuk belajar & mencatat";
+  "Asisten dan Pustaka belajar: catatan, jurnal, bookmark, pustaka teknik, bank rumus, bank soal, dan kuis dalam satu ruang belajar.";
+export const APP_TAGLINE = "Asisten & Pustaka Belajar";
 
 /** Category keys used in the library and their Indonesian labels. */
 export const CATEGORIES = [

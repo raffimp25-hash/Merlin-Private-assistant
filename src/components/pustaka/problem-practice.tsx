@@ -23,7 +23,7 @@ export function ProblemPractice({
 
   return (
     <div>
-      <div className="glass-panel rounded-2xl p-4 sm:p-5">
+      <div className="border border-hairline bg-surface shadow-card-sm rounded-xl p-4 sm:p-5">
         <p className="mb-2 text-[12px] font-semibold uppercase tracking-wider text-fg-muted">Soal</p>
         <Markdown content={question} />
       </div>
@@ -60,7 +60,7 @@ export function ProblemPractice({
             >
               <span
                 className={cn(
-                  "mt-0.5 grid size-7 shrink-0 place-items-center rounded-full border text-[13px] font-semibold",
+                  "mt-0.5 grid size-7 shrink-0 place-items-center rounded-lg border text-[13px] font-semibold",
                   revealed && isAnswer
                     ? "border-ok-fg bg-ok-fg text-surface"
                     : revealed && isSelected

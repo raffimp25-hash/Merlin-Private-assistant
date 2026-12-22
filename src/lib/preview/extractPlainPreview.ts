@@ -1,3 +1,13 @@
+const HTML_TAG_NAMES =
+  "a|abbr|address|area|article|aside|audio|b|base|bdi|bdo|blockquote|body|br|button|canvas|caption|cite|code|col|colgroup|data|datalist|dd|del|details|dfn|dialog|div|dl|dt|em|embed|fieldset|figcaption|figure|footer|form|h[1-6]|head|header|hgroup|hr|html|i|iframe|img|input|ins|kbd|label|legend|li|link|main|map|mark|menu|meta|meter|nav|noscript|object|ol|optgroup|option|output|p|param|picture|pre|progress|q|rp|rt|ruby|s|samp|script|section|select|slot|small|source|span|strong|style|sub|summary|sup|svg|table|tbody|td|template|textarea|tfoot|th|thead|time|title|tr|track|u|ul|var|video|wbr";
+
+const HTML_TAG_RE = new RegExp(`</?(?:${HTML_TAG_NAMES})(?:\\s[^<>]*)?/?>`, "gi");
+
+// Balanced one-level parentheses inside markdown link/image URLs.
+const MD_URL_BODY = String.raw`(?:[^()\n]|\([^()\n]*\))*`;
+const MD_IMAGE_RE = new RegExp(String.raw`!\[([^\]]*)\]\(${MD_URL_BODY}\)`, "g");
+const MD_LINK_RE = new RegExp(String.raw`\[([^\]]+)\]\(${MD_URL_BODY}\)`, "g");
+
 const TEX_WORD_SYMBOLS: Record<string, string> = {
   sum: "∑",
   int: "∫",
@@ -62,6 +72,8 @@ function cleanTexFragment(tex: string): string {
   t = t.replace(/[_^]\s*\{\s*\}/g, "");
   t = t.replace(/\^\{([0-9n+-])\}/g, (_, ch: string) => SUPERSCRIPT_MAP[ch] ?? `^${ch}`);
   t = t.replace(/\^([0-9n+-])(?![0-9a-zA-Z])/g, (_, ch: string) => SUPERSCRIPT_MAP[ch] ?? `^${ch}`);
+  // 5b. Braced subscripts become readable parentheticals: a_{i=1} -> a(i=1)
+  t = t.replace(/_\{([^{}]*)\}/g, "($1)");
   // 6. Drop braces & dangling operators
   t = t.replace(/[{}]/g, "");
   t = t.replace(/[_^](?=\s|$)/g, "");
@@ -88,6 +100,10 @@ export function extractPlainPreview(raw: string | null | undefined, maxLen = 160
   // 1. Strip YAML frontmatter & HTML comments
   s = s.replace(/^---\s*[\s\S]*?\s*---\s*/, "");
   s = s.replace(/<!--[\s\S]*?-->/g, " ");
+  // 1b. Drop executable/style blocks and raw HTML tags. Only known HTML tag
+  // names are matched so comparisons like "x<y dan a>b" survive untouched.
+  s = s.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1\s*>/gi, " ");
+  s = s.replace(HTML_TAG_RE, " ");
 
   // 2. Protect fenced/inline code before touching Markdown/LaTeX
   const codePlaceholders: string[] = [];
@@ -99,9 +115,12 @@ export function extractPlainPreview(raw: string | null | undefined, maxLen = 160
   s = s.replace(/```([\s\S]*)$/, (_, body: string) => ` ${stashCode(body)} `);
   s = s.replace(/`([^`]+)`/g, (_, body: string) => stashCode(body));
 
-  // 3. Markdown images & links -> keep label text only
-  s = s.replace(/!\[([^\]]*)\]\([^)]*\)/g, "$1");
-  s = s.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1");
+  // 3. Markdown images & links -> keep label text only. URLs may contain
+  // balanced nested parentheses, e.g. [klik](javascript:alert(1)) or wiki links.
+  s = s.replace(MD_IMAGE_RE, "$1");
+  s = s.replace(MD_LINK_RE, "$1");
+  // Second pass handles a nested link inside a link label / one deeper paren level.
+  s = s.replace(MD_LINK_RE, "$1");
 
   // 4. Block/inline LaTeX delimiters (currency-safe) and unfinished trailing math
   s = s.replace(/\$\$([\s\S]*?)\$\$/g, (_, m: string) => ` ${cleanTexFragment(m)} `);

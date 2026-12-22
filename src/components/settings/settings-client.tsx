@@ -1,18 +1,16 @@
 "use client";
 
 import * as React from "react";
+import Link from "next/link";
 import { strToU8, zipSync } from "fflate";
 import {
   AlertTriangle,
-  BookMarked,
-  Check,
   CloudDownload,
+  HardDriveDownload,
   Info,
   KeyRound,
   Loader2,
   LogOut,
-  ShieldCheck,
-  Smartphone,
   Trash2,
 } from "lucide-react";
 import { toast } from "sonner";
@@ -21,19 +19,37 @@ import { formatNumberId } from "@/lib/format";
 import { createClient } from "@/lib/supabase/client";
 import { performLogout } from "@/lib/logout";
 import { listOfflineMaterials, purgeLocalPersonalData } from "@/lib/offline";
+import { applyReading, getStoredReading, type ReadingPref } from "@/lib/theme";
 import { formatDateID } from "@/lib/utils";
 import { ThemeSegmented } from "@/components/theme-toggle";
 import { Button } from "@/components/ui/button";
 import { ConfirmDialog } from "@/components/ui/dialog";
 import { Input, Label } from "@/components/ui/input";
+import { SegmentedControl } from "@/components/ui/segmented-control";
+
+const SECTIONS = [
+  { id: "grp-tampilan", label: "Tampilan" },
+  { id: "grp-akun", label: "Akun" },
+  { id: "grp-data", label: "Data & privasi" },
+] as const;
+
+const READING_OPTIONS: { value: ReadingPref; label: string; description: string }[] = [
+  { value: "serif", label: "Literata", description: "Huruf serif untuk bacaan panjang" },
+  { value: "sans", label: "Inter", description: "Huruf sans-serif yang lebih ringkas" },
+];
 
 function safeFilenamePart(s: string) {
   return s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 48) || "catatan";
 }
 
-function GroupLabel({ children }: { children: React.ReactNode }) {
+function GroupLabel({ id, children }: { id: string; children: React.ReactNode }) {
   return (
-    <h2 className="mb-2 px-1 text-[12px] font-semibold uppercase tracking-wider text-fg-muted">{children}</h2>
+    <h2
+      id={id}
+      className="mb-2 scroll-mt-24 px-1 text-[12px] font-semibold uppercase tracking-[0.08em] text-fg-subtle"
+    >
+      {children}
+    </h2>
   );
 }
 
@@ -51,13 +67,14 @@ function SettingsRow({
   return (
     <div
       className={
-        className ??
-        "flex flex-col gap-4 px-5 py-4 sm:flex-row sm:items-center sm:justify-between"
+        className ?? "flex flex-col gap-4 px-5 py-4 sm:flex-row sm:items-center sm:justify-between"
       }
     >
       <div className="min-w-0">
         <p className="text-sm font-medium text-fg-primary">{title}</p>
-        {description && <p className="mt-0.5 max-w-[52ch] text-[13px] leading-relaxed text-fg-muted">{description}</p>}
+        {description && (
+          <p className="mt-0.5 max-w-[52ch] text-[13px] leading-relaxed text-fg-muted">{description}</p>
+        )}
       </div>
       {children && <div className="shrink-0 self-start sm:self-auto">{children}</div>}
     </div>
@@ -78,6 +95,7 @@ export function SettingsClient({
   const [confirmClear, setConfirmClear] = React.useState(false);
   const [clearing, setClearing] = React.useState(false);
   const [localDraftCount, setLocalDraftCount] = React.useState(0);
+  const [reading, setReading] = React.useState<ReadingPref>("serif");
   const [currentPassword, setCurrentPassword] = React.useState("");
   const [newPassword, setNewPassword] = React.useState("");
   const [confirmPassword, setConfirmPassword] = React.useState("");
@@ -93,11 +111,12 @@ export function SettingsClient({
       let drafts = 0;
       for (let i = 0; i < window.localStorage.length; i++) {
         const k = window.localStorage.key(i);
-        if (k && k.startsWith("pandu:draft:")) drafts += 1;
+        if (k && (k.startsWith("merlin:draft:") || k.startsWith("pandu:draft:"))) drafts += 1;
       }
       // Count local drafts once on mount (localStorage is browser-only).
       // eslint-disable-next-line react-hooks/set-state-in-effect
       setLocalDraftCount(drafts);
+      setReading(getStoredReading());
     } catch {
       // ignore
     }
@@ -105,6 +124,11 @@ export function SettingsClient({
       alive = false;
     };
   }, []);
+
+  function chooseReading(value: ReadingPref) {
+    setReading(value);
+    applyReading(value);
+  }
 
   async function logout() {
     const supabase = createClient();
@@ -200,7 +224,7 @@ export function SettingsClient({
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `merlin-export-${stamp}.zip`;
+      a.download = `merlin-ekspor-${stamp}.zip`;
       document.body.appendChild(a);
       a.click();
       a.remove();
@@ -280,273 +304,273 @@ export function SettingsClient({
   }
 
   return (
-    <div className="mx-auto flex w-full max-w-[760px] flex-1 flex-col px-4 py-6 sm:px-6 lg:px-8">
-      <div className="mb-6">
-        <p className="eyebrow mb-2">Pengaturan // Akun &amp; Tampilan</p>
-        <h1 className="font-display text-[32px] font-extrabold uppercase leading-[1.0] tracking-[-0.035em] md:text-[36px]">Pengaturan</h1>
-        <p className="mt-1 text-sm text-fg-muted">Tampilan, akun, dan kendali atas datamu.</p>
-      </div>
-
-      <div className="space-y-6">
-        {/* Tampilan */}
-        <section aria-labelledby="grp-tampilan">
-          <div id="grp-tampilan">
-            <GroupLabel>Tampilan</GroupLabel>
-          </div>
-          <div className="glass-panel rounded-2xl">
-            <SettingsRow
-              title="Tema antarmuka"
-              description="Pilih tema terang, gelap, atau ikuti pengaturan perangkat. Preferensi tersimpan di perangkat ini."
-            >
-              <ThemeSegmented />
-            </SettingsRow>
-          </div>
-        </section>
-
-        {/* Akun */}
-        <section aria-labelledby="grp-akun">
-          <div id="grp-akun">
-            <GroupLabel>Akun</GroupLabel>
-          </div>
-          <div className="divide-y divide-hairline glass-panel rounded-2xl">
-            <div className="px-5 py-4">
-              <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-                <div className="min-w-0">
-                  <p className="text-sm font-medium text-fg-primary">Sesi aktif</p>
-                  <p className="mt-0.5 truncate text-sm text-fg-secondary" title={userEmail}>
-                    {userEmail || "—"}
-                  </p>
-                  <p className="mt-0.5 text-[12px] text-fg-muted">Akun pribadi tunggal</p>
-                </div>
-                <Button
-                  type="button"
-                  variant="outline"
-                  onClick={() => setConfirmLogout(true)}
-                  className="self-start sm:self-auto"
+    <div className="flex min-h-0 flex-1">
+      <nav aria-label="Bagian pengaturan" className="hidden w-48 shrink-0 lg:block">
+        <div className="sticky top-20 px-4 pt-7 md:pl-8">
+          <p className="mb-2 px-2 text-[11px] font-semibold uppercase tracking-[0.1em] text-fg-subtle">
+            Di halaman ini
+          </p>
+          <ul className="space-y-0.5">
+            {SECTIONS.map((s) => (
+              <li key={s.id}>
+                <a
+                  href={`#${s.id}`}
+                  className="flex h-11 items-center rounded-lg px-2.5 text-[13.5px] font-medium text-fg-muted outline-none transition-colors duration-150 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring"
                 >
-                  <LogOut aria-hidden />
-                  Keluar
-                </Button>
-              </div>
-              <p className="mt-3 flex items-start gap-2 text-[12px] leading-relaxed text-fg-muted">
-                <Info className="mt-0.5 size-3.5 shrink-0" aria-hidden />
-                <span>
-                  Draf lokal dan materi luring di perangkat ini akan dibersihkan saat keluar. Catatan dan riwayat kuis
-                  tetap tersimpan di akunmu.
-                </span>
-              </p>
-            </div>
+                  {s.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </nav>
 
-            <div className="px-5 py-4">
-              <div className="flex items-start gap-3">
-                <span className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-lg bg-surface-raised text-fg-muted">
-                  <KeyRound className="size-4" aria-hidden />
-                </span>
-                <div className="min-w-0">
-                  <p className="text-sm font-medium text-fg-primary">Kata sandi</p>
-                  <p className="mt-0.5 text-[13px] leading-relaxed text-fg-muted">
-                    Ganti kata sandi akunmu. Disarankan memakai kata sandi yang panjang dan tidak dipakai di layanan lain.
-                  </p>
-                </div>
-              </div>
+      <div className="min-w-0 flex-1 px-4 pb-16 pt-5 md:px-8 md:pt-6">
+        <div className="mx-auto w-full max-w-[740px]">
+          <div className="mb-6">
+            <h1 className="font-display text-[30px] font-semibold leading-tight tracking-[-0.015em] md:text-[34px]">
+              Pengaturan
+            </h1>
+            <p className="mt-1 text-sm text-fg-muted">Tampilan, akun, dan kendali atas datamu.</p>
+          </div>
 
-              <form onSubmit={changePassword} className="mt-4 space-y-3 sm:pl-11" noValidate>
-                <div className="space-y-1.5">
-                  <Label htmlFor="pw-current">Kata sandi saat ini</Label>
-                  <Input
-                    id="pw-current"
-                    type="password"
-                    autoComplete="current-password"
-                    value={currentPassword}
-                    onChange={(e) => setCurrentPassword(e.target.value)}
-                    placeholder="Masukkan kata sandi saat ini"
-                    disabled={savingPassword}
-                    required
+          <div className="space-y-7">
+            {/* Tampilan */}
+            <section aria-labelledby="grp-tampilan">
+              <GroupLabel id="grp-tampilan">Tampilan</GroupLabel>
+              <div className="divide-y divide-hairline rounded-xl border border-hairline bg-surface shadow-card-sm">
+                <SettingsRow
+                  title="Tema antarmuka"
+                  description="Pilih tema terang, gelap, atau ikuti pengaturan perangkat. Preferensi tersimpan di perangkat ini."
+                >
+                  <ThemeSegmented />
+                </SettingsRow>
+                <SettingsRow
+                  title="Font bacaan panjang"
+                  description="Huruf untuk materi Pustaka dan bacaan panjang. Literata lebih nyaman untuk teks panjang; Inter lebih ringkas."
+                >
+                  <SegmentedControl
+                    ariaLabel="Font bacaan panjang"
+                    value={reading}
+                    onChange={chooseReading}
+                    options={READING_OPTIONS}
+                    size="sm"
+                    className="min-w-[200px]"
                   />
-                </div>
-                <div className="grid gap-3 sm:grid-cols-2">
-                  <div className="space-y-1.5">
-                    <Label htmlFor="pw-new">Kata sandi baru</Label>
-                    <Input
-                      id="pw-new"
-                      type="password"
-                      autoComplete="new-password"
-                      value={newPassword}
-                      onChange={(e) => setNewPassword(e.target.value)}
-                      placeholder="Minimal 8 karakter"
-                      disabled={savingPassword}
-                      required
-                    />
-                  </div>
-                  <div className="space-y-1.5">
-                    <Label htmlFor="pw-confirm">Ulangi kata sandi baru</Label>
-                    <Input
-                      id="pw-confirm"
-                      type="password"
-                      autoComplete="new-password"
-                      value={confirmPassword}
-                      onChange={(e) => setConfirmPassword(e.target.value)}
-                      placeholder="Ketik ulang kata sandi baru"
-                      disabled={savingPassword}
-                      required
-                    />
-                  </div>
-                </div>
-                {passwordError && (
-                  <p
-                    role="alert"
-                    className="flex items-start gap-2 rounded-lg border border-danger-border bg-danger-bg px-3 py-2.5 text-[13px] text-danger-fg"
-                  >
-                    <AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden />
-                    <span>{passwordError}</span>
-                  </p>
-                )}
-                <Button type="submit" disabled={savingPassword}>
-                  {savingPassword ? (
-                    <Loader2 className="animate-spin motion-reduce:animate-none" aria-hidden />
-                  ) : (
-                    <KeyRound aria-hidden />
-                  )}
-                  {savingPassword ? "Menyimpan…" : "Ganti kata sandi"}
-                </Button>
-              </form>
-            </div>
-          </div>
-        </section>
-
-        {/* Data & privasi */}
-        <section aria-labelledby="grp-data">
-          <div id="grp-data">
-            <GroupLabel>Data &amp; privasi</GroupLabel>
-          </div>
-          <div className="divide-y divide-hairline glass-panel rounded-2xl">
-            <div className="flex flex-col gap-4 px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
-              <div className="min-w-0">
-                <p className="flex items-center gap-2 text-sm font-medium text-fg-primary">
-                  <ShieldCheck className="size-4 text-fg-muted" aria-hidden />
-                  Ekspor semua data
-                </p>
-                <p className="mt-0.5 max-w-[52ch] text-[13px] leading-relaxed text-fg-muted">
-                  Unduh arsip ZIP berisi catatan (JSON + Markdown), percakapan, riwayat kuis, dan materi luring. Dibuat
-                  langsung di perangkatmu — catatan, percakapan, dan hasil kuismu disimpan aman dan hanya dapat diakses
-                  oleh akunmu.
-                </p>
+                </SettingsRow>
               </div>
-              <Button
-                type="button"
-                variant="outline"
-                onClick={() => void exportData()}
-                disabled={exporting}
-                className="self-start sm:self-auto"
-              >
-                {exporting ? <Loader2 className="animate-spin motion-reduce:animate-none" aria-hidden /> : <CloudDownload aria-hidden />}
-                {exporting ? "Menyiapkan…" : "Ekspor ZIP"}
-              </Button>
-            </div>
+            </section>
 
-            {exportError && (
-              <div className="px-5 py-4">
-                <p
-                  role="alert"
-                  className="flex items-start gap-2 rounded-lg border border-danger-border bg-danger-bg px-3 py-2.5 text-[13px] text-danger-fg"
+            {/* Akun */}
+            <section aria-labelledby="grp-akun">
+              <GroupLabel id="grp-akun">Akun</GroupLabel>
+              <div className="divide-y divide-hairline rounded-xl border border-hairline bg-surface shadow-card-sm">
+                <SettingsRow
+                  title="Sesi aktif"
+                  description={
+                    <>
+                      <span className="block truncate text-fg-secondary" title={userEmail}>
+                        {userEmail || "—"}
+                      </span>
+                      <span className="mt-0.5 block text-[12px] text-fg-muted">
+                        Sesi privat · hanya akun ini yang dapat mengakses datamu.
+                      </span>
+                    </>
+                  }
                 >
-                  <AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden />
-                  <span>{exportError}</span>
-                </p>
-              </div>
-            )}
+                  <Button type="button" variant="outline" onClick={() => setConfirmLogout(true)}>
+                    <LogOut aria-hidden />
+                    Keluar
+                  </Button>
+                </SettingsRow>
 
-            <SettingsRow
-              title="Data di perangkat ini"
-              description={
-                offlineCount == null ? (
-                  "Menghitung materi luring…"
-                ) : (
-                  <>
-                    {formatNumberId(offlineCount)} materi luring
-                    {localDraftCount > 0 ? ` · ${formatNumberId(localDraftCount)} draf editor` : ""}. Membersihkan data
-                    lokal tidak menghapus data di akun.
-                  </>
-                )
-              }
-            >
-              <Button
-                type="button"
-                variant="outline"
-                onClick={() => setConfirmClear(true)}
-                disabled={clearing || offlineCount == null}
-              >
-                {clearing ? (
-                  <Loader2 className="animate-spin motion-reduce:animate-none" aria-hidden />
-                ) : (
-                  <Trash2 aria-hidden />
+                <div className="px-5 py-4">
+                  <div className="flex items-start gap-3">
+                    <span className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-lg bg-surface-raised text-fg-muted">
+                      <KeyRound className="size-4" aria-hidden />
+                    </span>
+                    <div className="min-w-0">
+                      <p className="text-sm font-medium text-fg-primary">Kata sandi</p>
+                      <p className="mt-0.5 text-[13px] leading-relaxed text-fg-muted">
+                        Ganti kata sandi akunmu. Disarankan memakai kata sandi yang panjang dan tidak dipakai di layanan
+                        lain.
+                      </p>
+                    </div>
+                  </div>
+
+                  <form onSubmit={changePassword} className="mt-4 space-y-3 sm:pl-11" noValidate>
+                    <div className="space-y-1.5">
+                      <Label htmlFor="pw-current">Kata sandi saat ini</Label>
+                      <Input
+                        id="pw-current"
+                        type="password"
+                        autoComplete="current-password"
+                        value={currentPassword}
+                        onChange={(e) => setCurrentPassword(e.target.value)}
+                        placeholder="Masukkan kata sandi saat ini"
+                        disabled={savingPassword}
+                        required
+                      />
+                    </div>
+                    <div className="grid gap-3 sm:grid-cols-2">
+                      <div className="space-y-1.5">
+                        <Label htmlFor="pw-new">Kata sandi baru</Label>
+                        <Input
+                          id="pw-new"
+                          type="password"
+                          autoComplete="new-password"
+                          value={newPassword}
+                          onChange={(e) => setNewPassword(e.target.value)}
+                          placeholder="Minimal 8 karakter"
+                          disabled={savingPassword}
+                          required
+                        />
+                      </div>
+                      <div className="space-y-1.5">
+                        <Label htmlFor="pw-confirm">Ulangi kata sandi baru</Label>
+                        <Input
+                          id="pw-confirm"
+                          type="password"
+                          autoComplete="new-password"
+                          value={confirmPassword}
+                          onChange={(e) => setConfirmPassword(e.target.value)}
+                          placeholder="Ketik ulang kata sandi baru"
+                          disabled={savingPassword}
+                          required
+                        />
+                      </div>
+                    </div>
+                    {passwordError && (
+                      <p
+                        role="alert"
+                        className="flex items-start gap-2 rounded-lg border border-danger-border bg-danger-bg px-3 py-2.5 text-[13px] text-danger-fg"
+                      >
+                        <AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden />
+                        <span>{passwordError}</span>
+                      </p>
+                    )}
+                    <Button type="submit" disabled={savingPassword}>
+                      {savingPassword ? (
+                        <Loader2 className="animate-spin motion-reduce:animate-none" aria-hidden />
+                      ) : (
+                        <KeyRound aria-hidden />
+                      )}
+                      {savingPassword ? "Menyimpan…" : "Ganti kata sandi"}
+                    </Button>
+                  </form>
+                </div>
+              </div>
+            </section>
+
+            {/* Data & privasi */}
+            <section aria-labelledby="grp-data">
+              <GroupLabel id="grp-data">Data &amp; privasi</GroupLabel>
+              <div className="divide-y divide-hairline rounded-xl border border-hairline bg-surface shadow-card-sm">
+                <SettingsRow
+                  title="Ekspor ZIP"
+                  description="Unduh arsip ZIP berisi catatan (JSON + Markdown), percakapan, riwayat kuis, dan materi luring. Dibuat langsung di perangkatmu — data hanya dapat diakses oleh akunmu."
+                >
+                  <Button
+                    type="button"
+                    variant="outline"
+                    onClick={() => void exportData()}
+                    disabled={exporting}
+                  >
+                    {exporting ? (
+                      <Loader2 className="animate-spin motion-reduce:animate-none" aria-hidden />
+                    ) : (
+                      <CloudDownload aria-hidden />
+                    )}
+                    {exporting ? "Menyiapkan…" : "Ekspor ZIP"}
+                  </Button>
+                </SettingsRow>
+
+                {exportError && (
+                  <div className="px-5 py-4">
+                    <p
+                      role="alert"
+                      className="flex items-start gap-2 rounded-lg border border-danger-border bg-danger-bg px-3 py-2.5 text-[13px] text-danger-fg"
+                    >
+                      <AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden />
+                      <span>{exportError}</span>
+                    </p>
+                  </div>
                 )}
-                Bersihkan cache
-              </Button>
-            </SettingsRow>
-          </div>
-        </section>
 
-        {/* Aplikasi */}
-        <section aria-labelledby="grp-aplikasi">
-          <div id="grp-aplikasi">
-            <GroupLabel>Aplikasi</GroupLabel>
-          </div>
-          <div className="divide-y divide-hairline glass-panel rounded-2xl">
-            <SettingsRow
-              title={
-                <span className="inline-flex items-center gap-2">
-                  <Smartphone className="size-4 text-fg-muted" aria-hidden />
-                  Pasang di perangkat
-                </span>
-              }
-              description="Bisa dipasang seperti aplikasi biasa (PWA) dan tetap ringan dipakai di HP."
-            />
-            <div className="px-5 py-4">
-              <ul className="space-y-2 text-[13px] leading-relaxed text-fg-muted">
-                <li className="flex items-start gap-2">
-                  <Check className="mt-0.5 size-4 shrink-0 text-ok-fg" aria-hidden />
-                  <span>
-                    <span className="font-medium text-fg-primary">Android (Chrome):</span> buka menu tiga titik →{" "}
-                    <span className="font-medium text-fg-primary">Instal aplikasi</span> /{" "}
-                    <span className="font-medium text-fg-primary">Tambahkan ke layar utama</span>.
-                  </span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <Check className="mt-0.5 size-4 shrink-0 text-ok-fg" aria-hidden />
-                  <span>
-                    <span className="font-medium text-fg-primary">iPhone/iPad (Safari):</span> tombol Bagikan →{" "}
-                    <span className="font-medium text-fg-primary">Tambah ke Layar Utama</span>.
-                  </span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <BookMarked className="mt-0.5 size-4 shrink-0 text-fg-muted" aria-hidden />
-                  <span>
-                    Materi Pustaka yang kamu simpan luring dapat dibaca lewat menu Pustaka → Luring, termasuk saat tidak
-                    ada koneksi.
-                  </span>
-                </li>
-              </ul>
-            </div>
-            <div className="px-5 py-4">
-              <p className="flex items-center gap-2 text-sm font-medium text-fg-primary">
-                <Info className="size-4 text-fg-muted" aria-hidden />
-                Tentang {APP_NAME}
-              </p>
-              <div className="mt-1.5 space-y-1.5 text-[13px] leading-relaxed text-fg-muted">
-                <p className="text-sm text-fg-secondary">{APP_TAGLINE}</p>
-                <p>{APP_DESCRIPTION}</p>
-                <p>
-                  Status asisten AI:{" "}
-                  <span className={hasKey ? "font-medium text-ok-fg" : "font-medium text-warn-fg"}>
-                    {hasKey ? "aktif" : "belum aktif"}
-                  </span>
-                  .
-                </p>
+                <SettingsRow
+                  title="Penyimpanan luring"
+                  description={
+                    offlineCount == null
+                      ? "Menghitung materi luring…"
+                      : offlineCount > 0
+                        ? `${formatNumberId(offlineCount)} materi tersimpan di perangkat ini dan bisa dibaca tanpa internet.`
+                        : "Belum ada materi Pustaka yang disimpan luring di perangkat ini."
+                  }
+                >
+                  <Button asChild variant="outline">
+                    <Link href="/pustaka/offline">
+                      <HardDriveDownload aria-hidden />
+                      Kelola
+                    </Link>
+                  </Button>
+                </SettingsRow>
+
+                <SettingsRow
+                  title="Bersihkan cache"
+                  description={
+                    offlineCount == null ? (
+                      "Menghitung data lokal…"
+                    ) : (
+                      <>
+                        {formatNumberId(offlineCount)} materi luring
+                        {localDraftCount > 0 ? ` · ${formatNumberId(localDraftCount)} draf editor` : ""}. Membersihkan
+                        data lokal tidak menghapus data di akunmu.
+                      </>
+                    )
+                  }
+                >
+                  <Button
+                    type="button"
+                    variant="outline"
+                    onClick={() => setConfirmClear(true)}
+                    disabled={clearing || offlineCount == null}
+                  >
+                    {clearing ? (
+                      <Loader2 className="animate-spin motion-reduce:animate-none" aria-hidden />
+                    ) : (
+                      <Trash2 aria-hidden />
+                    )}
+                    Bersihkan cache
+                  </Button>
+                </SettingsRow>
               </div>
-            </div>
+            </section>
           </div>
-        </section>
+
+          <footer className="mt-8 rounded-xl border border-hairline bg-surface-raised/60 px-5 py-4">
+            <p className="flex items-center gap-2 text-[13px] font-semibold text-fg-primary">
+              <Info className="size-4 text-fg-muted" aria-hidden />
+              Tentang {APP_NAME}
+            </p>
+            <div className="mt-1.5 space-y-1 text-[12.5px] leading-relaxed text-fg-muted">
+              <p>
+                {APP_TAGLINE} — {APP_DESCRIPTION}
+              </p>
+              <p>
+                Status asisten AI:{" "}
+                <span className={hasKey ? "font-medium text-ok-fg" : "font-medium text-warn-fg"}>
+                  {hasKey ? "aktif" : "belum aktif"}
+                </span>
+                . Pustaka, catatan, dan Kuis tetap bisa dipakai tanpa asisten AI.
+              </p>
+              <p>
+                Bisa dipasang sebagai aplikasi (PWA) lewat menu browser: Chrome Android →{" "}
+                <span className="font-medium text-fg-secondary">Instal aplikasi</span>; Safari iPhone/iPad → Bagikan →{" "}
+                <span className="font-medium text-fg-secondary">Tambah ke Layar Utama</span>.
+              </p>
+            </div>
+          </footer>
+        </div>
       </div>
 
       <ConfirmDialog

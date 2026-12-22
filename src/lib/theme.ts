@@ -1,23 +1,47 @@
 "use client";
 
-import { THEME_KEY } from "./offline";
+import { THEME_KEY, LEGACY_THEME_KEY } from "./offline";
 
 export type ThemePref = "light" | "dark" | "system";
+export type ReadingPref = "serif" | "sans";
 
-export const THEME_COLOR = { light: "#F7F8FA", dark: "#090A0D" } as const;
+export const READING_KEY = "merlin:reading";
 
-export function getStoredTheme(): ThemePref {
-  if (typeof window === "undefined") return "system";
+export const THEME_COLOR = { light: "#FAF8F5", dark: "#141210" } as const;
+
+function parseTheme(raw: string | null): ThemePref | null {
+  if (raw === "light" || raw === "dark" || raw === "system") return raw;
+  if (!raw) return null;
   try {
-    const raw = window.localStorage.getItem(THEME_KEY);
-    if (raw === "light" || raw === "dark" || raw === "system") return raw;
-    // The bootstrap script stores the value unquoted; tolerate JSON quotes too.
-    const parsed = raw ? (JSON.parse(raw) as string) : null;
+    const parsed = JSON.parse(raw) as string;
     if (parsed === "light" || parsed === "dark" || parsed === "system") return parsed;
+  } catch {
+    // ignore malformed values
+  }
+  return null;
+}
+
+/** Reads `merlin:theme`, falling back to the legacy `pandu:theme`, then the light default. */
+export function getStoredTheme(): ThemePref {
+  if (typeof window === "undefined") return "light";
+  try {
+    const current = parseTheme(window.localStorage.getItem(THEME_KEY));
+    if (current) return current;
+    const legacy = parseTheme(window.localStorage.getItem(LEGACY_THEME_KEY));
+    if (legacy) {
+      // One-time migration: keep the preference, drop the legacy key.
+      try {
+        window.localStorage.setItem(THEME_KEY, legacy);
+        window.localStorage.removeItem(LEGACY_THEME_KEY);
+      } catch {
+        // ignore storage failures
+      }
+      return legacy;
+    }
   } catch {
     // ignore
   }
-  return "system";
+  return "light";
 }
 
 export function systemPrefersDark() {
@@ -62,9 +86,32 @@ export function applyTheme(theme: ThemePref, persist = true) {
   if (persist) {
     try {
       window.localStorage.setItem(THEME_KEY, theme);
+      window.localStorage.removeItem(LEGACY_THEME_KEY);
     } catch {
       // ignore
     }
   }
   applyThemeColor(theme);
+}
+
+export function getStoredReading(): ReadingPref {
+  if (typeof window === "undefined") return "serif";
+  try {
+    return window.localStorage.getItem(READING_KEY) === "sans" ? "sans" : "serif";
+  } catch {
+    return "serif";
+  }
+}
+
+/** Long-form reading font preference: Literata (serif, default) or Inter (sans). */
+export function applyReading(pref: ReadingPref, persist = true) {
+  if (typeof document === "undefined") return;
+  document.documentElement.dataset.reading = pref;
+  if (persist) {
+    try {
+      window.localStorage.setItem(READING_KEY, pref);
+    } catch {
+      // ignore
+    }
+  }
 }

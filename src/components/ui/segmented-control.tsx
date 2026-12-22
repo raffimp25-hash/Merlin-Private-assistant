@@ -58,7 +58,7 @@ export function SegmentedControl<T extends string>({
     <div
       role="radiogroup"
       aria-label={ariaLabel}
-      className={cn("grid gap-1 rounded-full border-[1.5px] border-bold bg-inset p-1 backdrop-blur-md", className)}
+      className={cn("grid gap-0.5 rounded-lg border border-hairline bg-surface-raised p-1", className)}
       style={{ gridTemplateColumns: `repeat(${options.length}, minmax(0, 1fr))` }}
     >
       {options.map((opt, i) => {
@@ -77,9 +77,9 @@ export function SegmentedControl<T extends string>({
             onClick={() => onChange(opt.value)}
             onKeyDown={(e) => onKeyDown(e, i)}
             className={cn(
-              "inline-flex items-center justify-center rounded-full border-[1.5px] border-transparent font-medium text-fg-muted outline-none transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:bg-surface-raised/60 hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
-              size === "sm" ? "min-h-8 px-2.5 text-[13px]" : "min-h-10 px-3 text-sm",
-              active && "border-bold bg-accent font-semibold text-accent-on shadow-pop-sm hover:bg-accent hover:text-accent-on",
+              "inline-flex items-center justify-center rounded-md border border-transparent font-medium text-fg-muted outline-none transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
+              size === "sm" ? "min-h-11 px-2.5 text-[13px]" : "min-h-11 px-3 text-sm",
+              active && "border-hairline bg-surface font-semibold text-fg-primary shadow-card-sm hover:text-fg-primary [&_svg]:text-accent-link",
               optionClassName,
             )}
           >

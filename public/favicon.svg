@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <style>
+    .merlin-tile { fill: #6D28D9; }
+    @media (prefers-color-scheme: dark) { .merlin-tile { fill: #7C3AED; } }
+  </style>
+  <rect class="merlin-tile" width="512" height="512" rx="112" fill="#6D28D9"/>
+  <g transform="translate(256 252) scale(0.86) translate(-256 -252)">
+    <path d="M256 98 C260 124 269 132 299 140 C269 148 260 160 256 188 C252 160 243 148 213 140 C243 132 252 124 256 98 Z" fill="#FFFFFF"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M107 192 V360 Q107 372 121 375 L185 391 Q228 402 256 407 Q284 402 327 391 L391 375 Q405 372 405 360 V192"/><path d="M256 201 L138 166 V350 Q138 372 160 378 Q210 390 256 402"/><path d="M256 201 L374 166 V350 Q374 372 352 378 Q302 390 256 402"/><path d="M181 220 V322 M181 220 L256 282 L331 220 V322"/><path d="M256 282 V402"/>
+    </g>
+  </g>
+</svg>

@@ -1,5 +1,5 @@
 /**
- * Creates the single Pandu auth user via the Supabase Admin API.
+ * Creates the single Merlin auth user via the Supabase Admin API.
  * Never prints the password. Requires SUPABASE_SERVICE_ROLE_KEY in .env.local.
  *
  * Usage:

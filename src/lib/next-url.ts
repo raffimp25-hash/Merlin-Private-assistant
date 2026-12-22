@@ -9,7 +9,7 @@ export function safeNextPath(input: string | null | undefined, fallback = "/"): 
   if (!value.startsWith("/") || value.startsWith("//")) return fallback;
   if (value.includes("\\") || /[\u0000-\u001f\u007f]/.test(value)) return fallback;
   try {
-    const base = "http://pandu.local";
+    const base = "http://merlin.local";
     const url = new URL(value, base);
     if (url.origin !== base) return fallback;
     const result = url.pathname + url.search + url.hash;

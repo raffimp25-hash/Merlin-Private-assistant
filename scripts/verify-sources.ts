@@ -28,7 +28,7 @@ async function checkUrlOnce(url: string, timeoutMs: number): Promise<Omit<CheckR
       redirect: "follow",
       signal: controller.signal,
       headers: {
-        "user-agent": "Mozilla/5.0 (compatible; PanduSourceCheck/1.0; +https://github.com/)",
+        "user-agent": "Mozilla/5.0 (compatible; MerlinSourceCheck/1.0; +https://github.com/)",
         accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "accept-language": "id-ID,id;q=0.9,en;q=0.8",
       },
@@ -42,7 +42,7 @@ async function checkUrlOnce(url: string, timeoutMs: number): Promise<Omit<CheckR
           method: "HEAD",
           redirect: "follow",
           signal: headController.signal,
-          headers: { "user-agent": "Mozilla/5.0 (compatible; PanduSourceCheck/1.0)" },
+          headers: { "user-agent": "Mozilla/5.0 (compatible; MerlinSourceCheck/1.0)" },
         });
       } finally {
         clearTimeout(headTimer);

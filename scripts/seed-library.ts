@@ -75,6 +75,7 @@ async function requestEmbeddings(texts: string[], apiKey: string, model: string)
         method: "POST",
         headers: { "content-type": "application/json", "x-goog-api-key": apiKey },
         body: JSON.stringify(body),
+        signal: AbortSignal.timeout(120_000),
       });
       const json = (await res.json().catch(() => ({}))) as EmbedResponse;
       if (res.ok && Array.isArray(json.embeddings) && json.embeddings.length === texts.length) {
@@ -99,6 +100,9 @@ async function requestEmbeddings(texts: string[], apiKey: string, model: string)
       // Respect the server's retryDelay on 429 (free tier enforces tokens/requests per minute).
       const backoffMs = Math.min(1500 * 2 ** (attempt - 1), 20000);
       const waitMs = Math.max(backoffMs, hintedWaitMs + 1500);
+      if (attempt < 12) {
+        console.log(`    menunggu ${Math.round(Math.max(Math.min(1500 * 2 ** (attempt - 1), 20000), hintedWaitMs + 1500) / 1000)} dtk lalu coba lagi (${lastError.slice(0, 60)})`);
+      }
       await new Promise((r) => setTimeout(r, waitMs));
     }
   }

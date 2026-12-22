@@ -64,7 +64,7 @@ function FormulaView({ item }: { item: LibraryItem }) {
   return (
     <div className="space-y-5">
       {latex && (
-        <div className="overflow-hidden glass-panel rounded-2xl">
+        <div className="overflow-hidden border border-hairline bg-surface shadow-card-sm rounded-xl">
           <div className="border-b border-hairline bg-surface-raised/60 px-4 py-2 text-[12px] font-semibold uppercase tracking-wider text-fg-muted">
             Rumus
           </div>
@@ -79,7 +79,7 @@ function FormulaView({ item }: { item: LibraryItem }) {
       {vars.length > 0 && (
         <div>
           <h2 className="mb-2 text-[15px] font-semibold tracking-[-0.01em]">Keterangan variabel</h2>
-          <div className="overflow-x-auto glass-panel rounded-2xl">
+          <div className="overflow-x-auto border border-hairline bg-surface shadow-card-sm rounded-xl">
             <table className="w-full min-w-[460px] text-left text-sm">
               <thead>
                 <tr className="border-b border-hairline bg-surface-raised/60 text-[12px] uppercase tracking-wider text-fg-muted">
@@ -107,7 +107,7 @@ function FormulaView({ item }: { item: LibraryItem }) {
       {example && (
         <div>
           <h2 className="mb-2 text-[15px] font-semibold tracking-[-0.01em]">Contoh penggunaan</h2>
-          <div className="glass-panel rounded-2xl px-4 py-3.5">
+          <div className="border border-hairline bg-surface shadow-card-sm rounded-xl px-4 py-3.5">
             <Markdown content={example} />
           </div>
         </div>
@@ -150,12 +150,12 @@ export default async function PustakaDetailPage({ params }: { params: Promise<{ 
 
       <header>
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[12px]">
-          <span className={cn("rounded-full px-2.5 py-0.5 font-medium", tone)}>{TYPE_LABEL[item.type] ?? "Pustaka"}</span>
+          <span className={cn("rounded-md px-2.5 py-0.5 font-medium", tone)}>{TYPE_LABEL[item.type] ?? "Pustaka"}</span>
           {item.category && (
             <span className="font-medium text-fg-muted">{CATEGORY_LABEL[item.category] ?? item.category}</span>
           )}
           {pm && item.type === "problem" && pm.difficulty && (
-            <span className={cn("rounded-full px-2 py-0.5 font-medium", difficultyClass(pm.difficulty))}>
+            <span className={cn("rounded-md px-2 py-0.5 font-medium", difficultyClass(pm.difficulty))}>
               {difficultyLabel(pm.difficulty)}
             </span>
           )}
@@ -169,7 +169,7 @@ export default async function PustakaDetailPage({ params }: { params: Promise<{ 
           )}
         </div>
 
-        <h1 className="mt-2.5 font-display text-[26px] font-extrabold leading-[1.05] tracking-[-0.03em] text-fg-primary md:text-[32px]">
+        <h1 className="mt-2.5 font-display text-[26px] font-semibold leading-[1.05] tracking-[-0.03em] text-fg-primary md:text-[32px]">
           {item.title}
         </h1>
         {item.summary && <p className="mt-2 text-[15px] leading-relaxed text-fg-muted md:text-base">{item.summary}</p>}
@@ -181,7 +181,7 @@ export default async function PustakaDetailPage({ params }: { params: Promise<{ 
         {item.tags.length > 0 && (
           <div className="mt-3 flex flex-wrap gap-1.5">
             {item.tags.map((t) => (
-              <span key={t} className="rounded-full bg-surface-raised px-2.5 py-0.5 text-[12px] font-medium text-fg-muted">
+              <span key={t} className="rounded-md bg-surface-raised px-2.5 py-0.5 text-[12px] font-medium text-fg-muted">
                 #{t}
               </span>
             ))}
@@ -190,7 +190,7 @@ export default async function PustakaDetailPage({ params }: { params: Promise<{ 
       </header>
 
       {isCampus && (
-        <div className="mt-4 flex items-start gap-2.5 glass-panel rounded-2xl px-3.5 py-3 text-[13px] leading-relaxed text-fg-muted">
+        <div className="mt-4 flex items-start gap-2.5 border border-hairline bg-surface shadow-card-sm rounded-xl px-3.5 py-3 text-[13px] leading-relaxed text-fg-muted">
           <ShieldCheck className="mt-0.5 size-4 shrink-0 text-ok-fg" aria-hidden />
           <p>
             Diverifikasi{item.verified_at ? ` ${formatDateID(item.verified_at)}` : ""}

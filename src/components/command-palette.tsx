@@ -33,7 +33,7 @@ interface PaletteItem {
   keywords?: string;
 }
 
-const FREQ_KEY = "pandu:palette-frecency";
+const FREQ_KEY = "merlin:palette-frecency";
 
 function readFreq(): Record<string, { count: number; last: number }> {
   try {
@@ -127,11 +127,11 @@ export function CommandTriggerButton({ onClick }: { onClick: () => void }) {
     <button
       type="button"
       onClick={onClick}
-      className="glass-chip inline-flex h-9 w-full max-w-[360px] items-center gap-2 rounded-full border-[1.5px] border-hairline px-3.5 text-[13px] text-fg-placeholder outline-none transition-colors duration-150 ease-out hover:border-bold hover:text-fg-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+      className="inline-flex h-11 w-full max-w-[400px] items-center gap-2 rounded-lg border border-hairline bg-surface px-3.5 text-[13px] text-fg-placeholder outline-none transition-colors duration-150 ease-out hover:border-border-control hover:text-fg-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
     >
       <Search className="size-4 shrink-0" aria-hidden />
       <span className="flex-1 truncate text-left">Cari catatan, Pustaka, atau perintah...</span>
-      <kbd className="inline-flex h-5 shrink-0 items-center rounded-full border border-hairline-strong bg-surface px-2 font-mono text-[10.5px] font-semibold leading-none text-fg-muted">
+      <kbd className="inline-flex h-5 shrink-0 items-center rounded-md border border-hairline-strong bg-surface-raised px-2 font-mono text-[10.5px] font-semibold leading-none text-fg-muted">
         {isMac ? "⌘K" : "Ctrl K"}
       </kbd>
     </button>
@@ -315,7 +315,7 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
         title="Command palette"
         hideTitle
         hideClose
-        className="glass-strong top-[15vh] max-w-[600px] translate-y-0 gap-0 overflow-hidden rounded-3xl p-0"
+        className="border border-hairline bg-surface-overlay shadow-overlay top-[15vh] max-w-[600px] translate-y-0 gap-0 overflow-hidden rounded-xl p-0"
       >
         <div className="flex items-center gap-2.5 border-b border-hairline px-4">
           <Search className="size-4 shrink-0 text-fg-muted" aria-hidden />
@@ -373,7 +373,7 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
                   onMouseEnter={() => setActive(idx)}
                   onClick={() => execute(item)}
                   className={cn(
-                    "flex h-10 w-full items-center gap-3 rounded-lg px-3 text-left text-sm outline-none transition-colors duration-120",
+                    "flex min-h-10 w-full items-center gap-3 rounded-md px-3 py-1.5 text-left text-sm outline-none transition-colors duration-120",
                     isActive ? "bg-accent-soft text-nav-active-fg" : "text-fg-primary hover:bg-surface-raised",
                   )}
                 >

@@ -97,7 +97,7 @@ export function LoginForm({ next, linkError }: { next: string; linkError: boolea
                 type="button"
                 onClick={() => setShow((s) => !s)}
                 aria-label={show ? "Sembunyikan kata sandi" : "Tampilkan kata sandi"}
-                className="absolute right-0.5 top-0.5 inline-flex size-10 items-center justify-center rounded-full text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+                className="absolute right-0.5 top-0.5 inline-flex size-11 items-center justify-center rounded-lg text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
               >
                 {show ? <EyeOff className="size-[18px]" aria-hidden /> : <Eye className="size-[18px]" aria-hidden />}
               </button>

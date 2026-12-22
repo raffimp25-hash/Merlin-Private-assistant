@@ -17,7 +17,7 @@ interface UnderlineTabsProps<T extends string> {
   className?: string;
 }
 
-/** Geist-style underline tabs with a 2px indigo active bar and horizontal scroll on narrow screens. */
+/** Editorial underline tabs with a 2px brand active bar and horizontal scroll on narrow screens. */
 export function UnderlineTabs<T extends string>({
   value,
   onChange,
@@ -41,17 +41,22 @@ export function UnderlineTabs<T extends string>({
             aria-selected={active}
             onClick={() => onChange(opt.value)}
             className={cn(
-              "relative inline-flex h-10 shrink-0 items-center gap-1.5 whitespace-nowrap px-3 text-sm font-semibold outline-none transition-colors duration-150 ease-out hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring motion-reduce:transition-none",
-              active ? "text-fg-primary" : "text-fg-muted",
+              "relative inline-flex h-11 shrink-0 items-center gap-1.5 whitespace-nowrap px-3 text-sm font-medium outline-none transition-colors duration-150 ease-out hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring motion-reduce:transition-none",
+              active ? "font-semibold text-fg-primary" : "text-fg-muted",
             )}
           >
             {opt.label}
             {opt.count != null ? (
-              <span className={cn("rounded-full px-1.5 text-[11px] font-semibold tabular-nums", active ? "bg-accent-soft text-accent-link" : "text-fg-subtle")}>{opt.count}</span>
+              <span
+                className={cn(
+                  "rounded px-1.5 py-px text-[11px] font-semibold tabular-nums",
+                  active ? "bg-accent-soft text-accent-link" : "text-fg-subtle",
+                )}
+              >
+                {opt.count}
+              </span>
             ) : null}
-            {active ? (
-              <span aria-hidden className="absolute inset-x-2 -bottom-px h-[3px] rounded-full bg-accent" />
-            ) : null}
+            {active ? <span aria-hidden className="absolute inset-x-2 -bottom-px h-0.5 bg-brand" /> : null}
           </button>
         );
       })}

@@ -35,6 +35,6 @@ export const config = {
   // Auth gate excludes PWA assets, offline shell, health probe and API routes
   // (each API route verifies the session itself and answers 401 JSON).
   matcher: [
-    "/((?!api/|_next/static|_next/image|offline|sw\\.js|manifest\\.webmanifest|icons/|katex/|icon\\.svg|favicon\\.ico).*)",
+    "/((?!api/|_next/static|_next/image|offline|sw\\.js|manifest\\.webmanifest|fonts/|katex/|favicon\\.svg|favicon\\.ico|apple-touch-icon\\.png|icon-192\\.png|icon-512\\.png|icon-512-maskable\\.png|og-image\\.png).*)",
   ],
 };

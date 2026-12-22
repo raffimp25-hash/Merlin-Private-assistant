@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CompassMark } from "@/components/app-shell";
+import { MerlinMark } from "@/components/merlin-mark";
 import { APP_NAME, APP_TAGLINE } from "@/lib/app-config";
 
 export default function AuthLayout({ children }: { children: React.ReactNode }) {
@@ -8,15 +8,12 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
       <div className="mb-6 flex flex-col items-center text-center">
         <Link
           href="/login"
-          className="brand-tile mb-4 grid size-14 -rotate-3 place-items-center rounded-2xl border-[1.5px] border-bold shadow-pop outline-none transition-transform duration-150 hover:rotate-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+          className="mb-4 rounded-[14px] outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
           aria-label={APP_NAME}
         >
-          <CompassMark className="size-7" />
+          <MerlinMark className="size-14" />
         </Link>
-        <p className="font-display text-[22px] font-extrabold uppercase leading-none tracking-[-0.03em]">
-          {APP_NAME}
-          <span className="text-brand">_</span>
-        </p>
+        <p className="font-display text-[28px] font-semibold leading-none tracking-[-0.015em]">{APP_NAME}</p>
         <p className="mt-1.5 text-sm text-fg-muted">{APP_TAGLINE}</p>
       </div>
       {children}

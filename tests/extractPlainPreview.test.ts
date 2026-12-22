@@ -16,6 +16,7 @@ describe("extractPlainPreview", () => {
   it("cleans display math into readable unicode", () => {
     const out = extractPlainPreview("$$\\sum_{i=1}^{n} x_i = \\frac{n(n+1)}{2}$$");
     expect(out).toContain("∑");
+    expect(out).toContain("(i=1)");
     expect(out).toContain("ⁿ");
     expect(out).toContain("(n(n+1)/2)");
     expect(out).not.toContain("$");
@@ -63,9 +64,37 @@ describe("extractPlainPreview", () => {
     expect(out.endsWith("…")).toBe(true);
   });
 
-  it("never leaves an XSS-relevant raw tag unescaped as markup (plain string only)", () => {
-    const out = extractPlainPreview("<script>alert(1)</script> halo");
-    expect(typeof out).toBe("string");
-    expect(out).toBe("<script>alert(1)</script> halo");
+  it("strips <script>/<style> blocks and their content", () => {
+    expect(extractPlainPreview("<script>alert(1)</script> halo")).toBe("halo");
+    expect(extractPlainPreview("<style>.x{color:red}</style>Teks bersih")).toBe("Teks bersih");
+    expect(extractPlainPreview("<SCRIPT type='text/javascript'>evil()</SCRIPT>aman")).toBe("aman");
+  });
+
+  it("strips raw HTML tags but keeps plain comparisons", () => {
+    expect(extractPlainPreview("x<y dan a>b")).toBe("x<y dan a>b");
+    expect(extractPlainPreview("Halo <b>dunia</b> <a href=\"https://x.test\">tautan</a>")).toBe(
+      "Halo dunia tautan",
+    );
+    expect(extractPlainPreview('<img src=x onerror="alert(1)">aman')).toBe("aman");
+    expect(extractPlainPreview("Nilai x<10 dan y>5 tetap utuh")).toBe("Nilai x<10 dan y>5 tetap utuh");
+  });
+
+  it("drops markdown links with nested parentheses cleanly (no leftover ')')", () => {
+    expect(extractPlainPreview("[klik](javascript:alert(1)) aman")).toBe("klik aman");
+    expect(extractPlainPreview("[Wiki](https://en.wikipedia.org/wiki/Foo_(bar))")).toBe("Wiki");
+    expect(extractPlainPreview("Baca [berkas](https://example.com/a_(b).pdf) sekarang")).toBe(
+      "Baca berkas sekarang",
+    );
+  });
+
+  it("turns braced subscripts into parentheticals", () => {
+    expect(extractPlainPreview("$x_{i=1}$")).toBe("x(i=1)");
+    expect(extractPlainPreview("$a_{n+1} = a_n + d$")).toBe("a(n+1) = a_n + d");
+  });
+
+  it("removes HTML comments and stays plain text", () => {
+    expect(extractPlainPreview("Halo <!-- rahasia --> dunia")).toBe("Halo dunia");
+    expect(typeof extractPlainPreview("<script>alert(1)</script>")).toBe("string");
+    expect(extractPlainPreview("<script>alert(1)</script>")).toBe("");
   });
 });

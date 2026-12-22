@@ -14,7 +14,7 @@ function main() {
   const errors = issues.filter((i) => i.level === "error");
   const warnings = [...issues.filter((i) => i.level === "warning"), ...targets];
 
-  console.log("Pandu — pemeriksaan konten Pustaka\n");
+  console.log("Merlin — pemeriksaan konten Pustaka\n");
   console.log(`Total item: ${counts.total}`);
   console.log(`  Materi          : ${counts.materials}  (target 65–80)`);
   console.log(`  Rumus           : ${counts.formulas}  (target 400–600)`);

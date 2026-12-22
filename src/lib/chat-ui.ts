@@ -18,6 +18,8 @@ export interface ChatThreadRow {
   id: string;
   title: string;
   updated_at: string;
+  /** True when at least one persisted message in this thread carries citation sources. */
+  has_sources?: boolean;
 }
 
 /** Defensive normalizer for the `sources` jsonb column. */

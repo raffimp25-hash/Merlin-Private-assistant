@@ -55,9 +55,31 @@ function hostOf(url: string) {
 
 function friendlyAIError(e: unknown): string {
   const msg = e instanceof Error ? e.message : String(e);
-  if (/api key|api_key|permission|unauthenticated|401|403/i.test(msg)) return "Kunci Gemini tidak valid atau tidak punya akses. Periksa GOOGLE_GENERATIVE_AI_API_KEY.";
-  if (/quota|rate.?limit|429|resource.?exhausted/i.test(msg)) return "Kuota atau batas permintaan Gemini tercapai. Coba lagi beberapa saat lagi.";
-  if (/overload|unavailable|503|500/i.test(msg)) return "Layanan AI sedang sibuk. Coba lagi sebentar lagi.";
+  const status = Number(
+    (e as { statusCode?: number; status?: number; response?: { status?: number } } | null)?.statusCode ??
+      (e as { status?: number } | null)?.status ??
+      (e as { response?: { status?: number } } | null)?.response?.status ??
+      0,
+  );
+  const model = chatModelId();
+  if (/model.{0,80}not found|not found.{0,80}model|is not supported for generateContent/i.test(msg) || status === 404) {
+    return `Model AI "${model}" tidak tersedia untuk kunci API ini. Periksa GEMINI_CHAT_MODEL di server.`;
+  }
+  if (/api key not valid|api_key_invalid|api key expired|invalid api key/i.test(msg)) {
+    return "Kunci Gemini tidak valid. Perbarui GOOGLE_GENERATIVE_AI_API_KEY di server, lalu deploy ulang.";
+  }
+  if (/permission|unauthenticated|service_disabled|has not been used|is disabled|api_key_service_blocked|401|403/i.test(msg) || status === 401 || status === 403) {
+    return "Kunci Gemini ditolak: Generative Language API belum aktif atau kunci dibatasi. Aktifkan API di Google AI Studio, lalu coba lagi.";
+  }
+  if (/api key|api_key/i.test(msg)) {
+    return "Kunci Gemini tidak valid atau tidak punya akses. Periksa GOOGLE_GENERATIVE_AI_API_KEY di server.";
+  }
+  if (/quota|rate.?limit|429|resource.?exhausted|too many requests/i.test(msg) || status === 429) {
+    return "Kuota atau batas permintaan Gemini tercapai. Coba lagi beberapa saat lagi.";
+  }
+  if (/overload|unavailable|503|500/i.test(msg) || status >= 500) {
+    return "Layanan AI sedang sibuk. Coba lagi sebentar lagi.";
+  }
   if (/timeout|abort/i.test(msg)) return "Waktu permintaan habis. Coba lagi.";
   return "Terjadi gangguan saat menghubungi AI. Coba lagi.";
 }

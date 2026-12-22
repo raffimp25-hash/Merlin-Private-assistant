@@ -9,14 +9,13 @@ import {
   Check,
   Copy,
   ExternalLink,
-  History,
   Library,
   ListChecks,
   Loader2,
   MessageCircle,
   NotebookPen,
-  PanelLeft,
   Pencil,
+  Pin,
   Plus,
   RotateCcw,
   Sparkles,
@@ -43,15 +42,27 @@ import { createClient } from "@/lib/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Input, Label } from "@/components/ui/input";
 import { NoticeBar } from "@/components/ui/notice-bar";
-import { ConfirmDialog, Dialog, DialogContent, Sheet } from "@/components/ui/dialog";
+import { ConfirmDialog, Dialog, DialogContent } from "@/components/ui/dialog";
+import { SegmentedControl } from "@/components/ui/segmented-control";
 import { Markdown } from "@/components/markdown";
-import { CompassMark } from "@/components/app-shell";
+import { MerlinMark } from "@/components/merlin-mark";
+import { PageWorkspace, PanelToggleButton } from "@/components/workspace-panel";
 
 const SUGGESTIONS = [
   "Jelaskan hukum Ohm beserta contoh soalnya.",
   "Buat rangkuman rumus integral lengkap dengan cara pakainya.",
   "Cari catatan saya tentang osilasi.",
   "Buat 5 soal latihan subnetting beserta pembahasannya.",
+];
+
+const PINNED_KEY = "merlin:pinned-threads";
+
+type HistoryFilter = "all" | "pinned" | "sources";
+
+const HISTORY_FILTERS: { value: HistoryFilter; label: string }[] = [
+  { value: "all", label: "Semua" },
+  { value: "pinned", label: "Disematkan" },
+  { value: "sources", label: "Sumber" },
 ];
 
 function isCoarsePointer() {
@@ -80,14 +91,28 @@ interface ChatEvent {
   persisted?: boolean;
 }
 
+interface PendingDelete {
+  timer: ReturnType<typeof setTimeout>;
+  thread: ChatThreadRow;
+  wasActive: boolean;
+  prevMessages: ChatUiMessage[];
+}
+
 export interface ChatClientProps {
   initialThreads: ChatThreadRow[];
   initialThreadId: string | null;
   initialMessages: ChatUiMessage[];
   hasKey: boolean;
+  displayName?: string | null;
 }
 
-export function ChatClient({ initialThreads, initialThreadId, initialMessages, hasKey }: ChatClientProps) {
+export function ChatClient({
+  initialThreads,
+  initialThreadId,
+  initialMessages,
+  hasKey,
+  displayName = null,
+}: ChatClientProps) {
   const [threads, setThreads] = React.useState<ChatThreadRow[]>(initialThreads);
   const [threadId, setThreadId] = React.useState<string | null>(initialThreadId);
   const threadIdRef = React.useRef<string | null>(initialThreadId);
@@ -99,8 +124,9 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
   const abortRef = React.useRef<AbortController | null>(null);
   const [loadingThread, setLoadingThread] = React.useState(false);
   const [threadError, setThreadError] = React.useState<string | null>(null);
-  const [sheetOpen, setSheetOpen] = React.useState(false);
-  const [historyOpen, setHistoryOpen] = React.useState(true);
+  const [panelOpen, setPanelOpen] = React.useState(false);
+  const [historyFilter, setHistoryFilter] = React.useState<HistoryFilter>("all");
+  const [pinnedIds, setPinnedIds] = React.useState<Set<string>>(new Set());
   const [renameTarget, setRenameTarget] = React.useState<ChatThreadRow | null>(null);
   const [renameValue, setRenameValue] = React.useState("");
   const [renaming, setRenaming] = React.useState(false);
@@ -108,10 +134,12 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
   const [copiedId, setCopiedId] = React.useState<string | null>(null);
   const [announcement, setAnnouncement] = React.useState("");
   const [atBottom, setAtBottom] = React.useState(true);
+  const [greeting, setGreeting] = React.useState("Halo");
   const autoScrollRef = React.useRef(true);
   const scrollRef = React.useRef<HTMLDivElement>(null);
   const taRef = React.useRef<HTMLTextAreaElement>(null);
   const copyTimer = React.useRef<ReturnType<typeof setTimeout> | null>(null);
+  const pendingDeletes = React.useRef<Map<string, PendingDelete>>(new Map());
 
   const updateMessages = React.useCallback((updater: (prev: ChatUiMessage[]) => ChatUiMessage[]) => {
     setMessagesState((prev) => {
@@ -123,6 +151,43 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
 
   const activeThread = threadId ? threads.find((t) => t.id === threadId) ?? null : null;
   const activeTitle = activeThread?.title || (threadId ? "Percakapan" : "Percakapan baru");
+
+  // Hydration-safe time-based greeting.
+  React.useEffect(() => {
+    const h = new Date().getHours();
+    const g = h < 11 ? "Selamat pagi" : h < 15 ? "Selamat siang" : h < 18 ? "Selamat sore" : "Selamat malam";
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setGreeting(displayName ? `${g}, ${displayName}` : g);
+  }, [displayName]);
+
+  // Load locally pinned conversations.
+  React.useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem(PINNED_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw) as unknown;
+      if (Array.isArray(parsed)) {
+        // eslint-disable-next-line react-hooks/set-state-in-effect
+        setPinnedIds(new Set(parsed.filter((x): x is string => typeof x === "string")));
+      }
+    } catch {
+      // ignore malformed storage
+    }
+  }, []);
+
+  function togglePin(id: string) {
+    setPinnedIds((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      try {
+        window.localStorage.setItem(PINNED_KEY, JSON.stringify([...next]));
+      } catch {
+        // ignore storage failures
+      }
+      return next;
+    });
+  }
 
   // Initial scroll to the latest message of a restored thread.
   React.useEffect(() => {
@@ -470,7 +535,7 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
     updateMessages(() => []);
     setThreadError(null);
     setLoadingThread(false);
-    setSheetOpen(false);
+    setPanelOpen(false);
     window.history.replaceState(null, "", "/");
     autoScrollRef.current = true;
     setAtBottom(true);
@@ -478,10 +543,10 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
   }
 
   async function openThread(id: string) {
-    setSheetOpen(false);
+    setPanelOpen(false);
     setThreadError(null);
     if (id === threadIdRef.current && !loadingThread) {
-      // Already viewing this thread: just close the sheet.
+      // Already viewing this thread.
       return;
     }
     stopStream();
@@ -534,21 +599,11 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
 
   function openRename(t: ChatThreadRow) {
     setRenameValue(t.title);
-    if (sheetOpen) {
-      setSheetOpen(false);
-      setTimeout(() => setRenameTarget(t), 180);
-    } else {
-      setRenameTarget(t);
-    }
+    setRenameTarget(t);
   }
 
   function askDelete(t: ChatThreadRow) {
-    if (sheetOpen) {
-      setSheetOpen(false);
-      setTimeout(() => setDeleteTarget(t), 180);
-    } else {
-      setDeleteTarget(t);
-    }
+    setDeleteTarget(t);
   }
 
   async function submitRename(e: React.FormEvent) {
@@ -571,25 +626,53 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
     }
   }
 
-  async function confirmDeleteThread() {
+  /** Deletes optimistically with a 7-second Undo window before hitting the database. */
+  function confirmDeleteThread() {
     const target = deleteTarget;
     if (!target) return;
-    try {
-      const supabase = createClient();
-      const { error } = await supabase.from("chat_threads").delete().eq("id", target.id);
-      if (error) throw error;
-      setThreads((prev) => prev.filter((t) => t.id !== target.id));
-      if (threadIdRef.current === target.id) {
-        stopStream();
-        threadIdRef.current = null;
-        setThreadId(null);
-        updateMessages(() => []);
-        window.history.replaceState(null, "", "/");
-      }
-      toast.success("Percakapan dihapus.");
-    } catch {
-      toast.error("Gagal menghapus percakapan. Coba lagi.");
+    setDeleteTarget(null);
+    const wasActive = threadIdRef.current === target.id;
+    const prevMessages = messagesRef.current;
+    setThreads((prev) => prev.filter((t) => t.id !== target.id));
+    if (wasActive) {
+      stopStream();
+      threadIdRef.current = null;
+      setThreadId(null);
+      updateMessages(() => []);
+      window.history.replaceState(null, "", "/");
     }
+    const timer = setTimeout(async () => {
+      pendingDeletes.current.delete(target.id);
+      try {
+        const supabase = createClient();
+        const { error } = await supabase.from("chat_threads").delete().eq("id", target.id);
+        if (error) throw error;
+      } catch {
+        setThreads((prev) => (prev.some((t) => t.id === target.id) ? prev : [target, ...prev]));
+        toast.error("Gagal menghapus percakapan. Coba lagi.");
+      }
+    }, 7000);
+    pendingDeletes.current.set(target.id, { timer, thread: target, wasActive, prevMessages });
+    const title = target.title || "Percakapan baru";
+    toast(`Percakapan “${title}” dihapus.`, {
+      duration: 7000,
+      action: {
+        label: "Urungkan",
+        onClick: () => {
+          const entry = pendingDeletes.current.get(target.id);
+          if (!entry) return;
+          clearTimeout(entry.timer);
+          pendingDeletes.current.delete(target.id);
+          setThreads((prev) => (prev.some((t) => t.id === target.id) ? prev : [entry.thread, ...prev]));
+          if (entry.wasActive && threadIdRef.current === null) {
+            threadIdRef.current = entry.thread.id;
+            setThreadId(entry.thread.id);
+            updateMessages(() => entry.prevMessages);
+            window.history.replaceState(null, "", `/?t=${entry.thread.id}`);
+          }
+        },
+      },
+    });
   }
 
   async function copyMessage(msg: ChatUiMessage) {
@@ -612,199 +695,168 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
     }
   }
 
-  function renderThreadRow(t: ChatThreadRow, variant: "sidebar" | "sheet") {
-    const active = t.id === threadId;
-    if (variant === "sidebar") {
-      return (
-        <li
-          key={t.id}
-          className={cn(
-            "flex items-center gap-0.5 rounded-2xl border-[1.5px] pr-1.5 transition-colors duration-120 motion-reduce:transition-none",
-            active ? "border-bold bg-accent shadow-pop-sm" : "border-transparent hover:bg-surface-raised",
-          )}
-        >
+  const filteredThreads = React.useMemo(
+    () =>
+      threads.filter((t) => {
+        if (historyFilter === "pinned") return pinnedIds.has(t.id);
+        if (historyFilter === "sources") return Boolean(t.has_sources);
+        return true;
+      }),
+    [threads, historyFilter, pinnedIds],
+  );
+
+  const panel = (
+    <div className="flex min-h-0 flex-1 flex-col">
+      <div className="shrink-0 border-b border-hairline px-4 pb-3 pt-4">
+        <div className="mb-3 flex items-center justify-between gap-2">
+          <h2 className="text-[12px] font-semibold uppercase tracking-[0.08em] text-fg-subtle">Riwayat obrolan</h2>
           <button
             type="button"
-            onClick={() => openThread(t.id)}
-            aria-current={active ? "true" : undefined}
-            className="min-w-0 flex-1 rounded-2xl px-2.5 py-2 text-left outline-none focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring"
+            onClick={newChat}
+            aria-label="Mulai percakapan baru"
+            className="inline-flex h-11 shrink-0 items-center gap-1.5 rounded-lg border border-border-control bg-surface px-3 text-[12.5px] font-medium text-fg-primary outline-none transition-colors duration-150 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
           >
-            <span
-              className={cn(
-                "block truncate text-[13px]",
-                active ? "font-bold text-accent-on" : "font-medium text-fg-primary",
-              )}
-            >
-              {t.title || "Percakapan baru"}
-            </span>
-            <span className={cn("block truncate text-[11px]", active ? "text-accent-on/75" : "text-fg-muted")}>
-              {formatRelativeID(t.updated_at)}
-            </span>
+            <Plus className="size-3.5" aria-hidden />
+            Baru
           </button>
-          <button
-            type="button"
-            onClick={() => openRename(t)}
-            aria-label={`Ubah judul: ${t.title}`}
-            title="Ubah judul"
-            className={cn(
-              "inline-flex size-8 shrink-0 items-center justify-center rounded-full outline-none transition-colors duration-120 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
-              active ? "text-accent-on/80 hover:bg-accent-on/15 hover:text-accent-on" : "text-fg-muted hover:bg-surface hover:text-fg-primary",
-            )}
-          >
-            <Pencil className="size-3.5" aria-hidden />
-          </button>
-          <button
-            type="button"
-            onClick={() => askDelete(t)}
-            aria-label={`Hapus: ${t.title}`}
-            title="Hapus percakapan"
-            className={cn(
-              "inline-flex size-8 shrink-0 items-center justify-center rounded-full outline-none transition-colors duration-120 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
-              active ? "text-accent-on/80 hover:bg-accent-on/15 hover:text-accent-on" : "text-fg-muted hover:bg-danger-bg hover:text-danger-fg",
-            )}
-          >
-            <Trash2 className="size-3.5" aria-hidden />
-          </button>
-        </li>
-      );
-    }
-    return (
-      <li
-        key={t.id}
-        className={cn(
-          "flex items-center gap-0.5 rounded-2xl border-[1.5px] pr-1 transition-colors",
-          active ? "border-bold bg-accent shadow-pop-sm" : "border-hairline bg-surface",
-        )}
-      >
-        <button type="button" onClick={() => openThread(t.id)} className="min-w-0 flex-1 rounded-2xl px-3 py-2.5 text-left">
-          <span
-            className={cn(
-              "block truncate text-sm",
-              active ? "font-bold text-accent-on" : "font-medium text-fg-primary",
-            )}
-          >
-            {t.title || "Percakapan baru"}
-          </span>
-          <span className={cn("block text-[12px]", active ? "text-accent-on/75" : "text-fg-muted")}>
-            {formatRelativeID(t.updated_at)}
-          </span>
-        </button>
-        <button
-          type="button"
-          onClick={() => openRename(t)}
-          aria-label={`Ubah judul: ${t.title}`}
-          className={cn(
-            "inline-flex size-10 shrink-0 items-center justify-center rounded-full",
-            active ? "text-accent-on/80 hover:bg-accent-on/15 hover:text-accent-on" : "text-fg-muted hover:bg-surface-raised hover:text-fg-primary",
-          )}
-        >
-          <Pencil className="size-4" aria-hidden />
-        </button>
-        <button
-          type="button"
-          onClick={() => askDelete(t)}
-          aria-label={`Hapus: ${t.title}`}
-          className={cn(
-            "inline-flex size-10 shrink-0 items-center justify-center rounded-full",
-            active ? "text-accent-on/80 hover:bg-accent-on/15 hover:text-accent-on" : "text-fg-muted hover:bg-danger-bg hover:text-danger-fg",
-          )}
-        >
-          <Trash2 className="size-4" aria-hidden />
-        </button>
-      </li>
-    );
-  }
+        </div>
+        <SegmentedControl
+          ariaLabel="Saring riwayat obrolan"
+          value={historyFilter}
+          onChange={setHistoryFilter}
+          options={HISTORY_FILTERS}
+          size="sm"
+          optionClassName="px-1 text-[12px] md:px-1"
+        />
+      </div>
+
+      {threads.length === 0 ? (
+        <p className="px-4 py-8 text-center text-[13px] leading-relaxed text-fg-muted">
+          Belum ada riwayat. Percakapan pertamamu akan muncul di sini.
+        </p>
+      ) : filteredThreads.length === 0 ? (
+        <p className="px-4 py-8 text-center text-[13px] leading-relaxed text-fg-muted">
+          {historyFilter === "pinned"
+            ? "Belum ada percakapan yang disematkan. Sematkan lewat ikon pin di samping percakapan."
+            : "Belum ada percakapan yang memakai sumber Pustaka atau catatanmu."}
+        </p>
+      ) : (
+        <ul aria-label="Riwayat obrolan" className="min-h-0 flex-1 divide-y divide-hairline overflow-y-auto">
+          {filteredThreads.map((t) => {
+            const active = t.id === threadId;
+            const pinned = pinnedIds.has(t.id);
+            const title = t.title || "Percakapan baru";
+            return (
+              <li
+                key={t.id}
+                className={cn(
+                  "list-row-cv group flex h-14 items-center pr-1 transition-colors duration-150",
+                  active ? "bg-accent-soft" : "hover:bg-surface-raised/60",
+                )}
+              >
+                <button
+                  type="button"
+                  onClick={() => void openThread(t.id)}
+                  aria-current={active ? "true" : undefined}
+                  className="flex h-14 min-w-0 flex-1 flex-col justify-center px-4 text-left outline-none focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring"
+                >
+                  <span className="flex min-w-0 items-center gap-1.5">
+                    {pinned && <Pin className="size-3 shrink-0 fill-current text-accent-link" aria-hidden />}
+                    <span
+                      className={cn(
+                        "truncate text-[13px] leading-tight",
+                        active ? "font-semibold text-accent-link" : "font-medium text-fg-primary",
+                      )}
+                    >
+                      {title}
+                    </span>
+                  </span>
+                  <span className="mt-1 flex items-center gap-1.5 truncate text-[11.5px] leading-none text-fg-muted">
+                    <span>{formatRelativeID(t.updated_at)}</span>
+                    {t.has_sources && (
+                      <>
+                        <span aria-hidden>·</span>
+                        <span>Bersumber</span>
+                      </>
+                    )}
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => togglePin(t.id)}
+                  aria-label={pinned ? `Lepas sematan percakapan ${title}` : `Sematkan percakapan ${title}`}
+                  aria-pressed={pinned}
+                  title={pinned ? "Lepas sematan" : "Sematkan"}
+                  className={cn(
+                    "inline-flex size-11 shrink-0 items-center justify-center rounded-lg outline-none transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring",
+                    pinned
+                      ? "text-accent-link hover:bg-surface/70"
+                      : "text-fg-subtle hover:bg-surface hover:text-fg-primary",
+                  )}
+                >
+                  <Pin className={cn("size-4", pinned && "fill-current")} aria-hidden />
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </div>
+  );
 
   return (
-    <div className="chat-viewport flex w-full overflow-hidden bg-canvas">
-      {/* Thread sidebar (desktop ≥1024px, collapsible) */}
-      {historyOpen && (
-        <aside className="glass-bar hidden w-[260px] shrink-0 flex-col border-r border-hairline lg:flex">
-          <div className="flex h-12 shrink-0 items-center justify-between gap-2 border-b border-hairline px-3.5">
-            <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-fg-muted">Percakapan</span>
+    <PageWorkspace
+      className="chat-viewport w-full overflow-hidden bg-canvas"
+      panel={panel}
+      panelLabel="Riwayat obrolan"
+      panelOpen={panelOpen}
+      onPanelOpenChange={setPanelOpen}
+    >
+      <section className="relative flex min-h-0 min-w-0 flex-1 flex-col" aria-label="Asisten">
+        {/* Conversation bar */}
+        <header className="flex h-12 shrink-0 items-center justify-between gap-2 border-b border-hairline px-2 md:px-4">
+          <div className="flex min-w-0 items-center gap-1.5">
+            <PanelToggleButton
+              open={panelOpen}
+              onToggle={() => setPanelOpen((v) => !v)}
+              label="Riwayat"
+              className="h-11 min-w-11 justify-center border-transparent bg-transparent px-2 hover:bg-surface-raised xl:hidden"
+            />
+            <h2 className="min-w-0 truncate text-[14px] font-semibold tracking-[-0.01em]">{activeTitle}</h2>
+          </div>
+          <div className="flex shrink-0 items-center gap-0.5">
+            {activeThread && (
+              <>
+                <button
+                  type="button"
+                  onClick={() => openRename(activeThread)}
+                  aria-label="Ubah judul percakapan"
+                  title="Ubah judul"
+                  className="inline-flex size-11 items-center justify-center rounded-lg text-fg-muted outline-none transition-colors duration-150 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
+                >
+                  <Pencil className="size-4" aria-hidden />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => askDelete(activeThread)}
+                  aria-label="Hapus percakapan"
+                  title="Hapus percakapan"
+                  className="inline-flex size-11 items-center justify-center rounded-lg text-fg-muted outline-none transition-colors duration-150 hover:bg-danger-bg hover:text-danger-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
+                >
+                  <Trash2 className="size-4" aria-hidden />
+                </button>
+              </>
+            )}
             <button
               type="button"
               onClick={newChat}
               aria-label="Percakapan baru"
               title="Percakapan baru"
-              className="inline-flex size-9 items-center justify-center rounded-full text-fg-primary outline-none transition-colors duration-120 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+              className="inline-flex size-11 items-center justify-center rounded-lg text-fg-primary outline-none transition-colors duration-150 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
             >
               <Plus className="size-[18px]" aria-hidden />
             </button>
           </div>
-          <div className="min-h-0 flex-1 overflow-y-auto p-2">
-            {threads.length === 0 ? (
-              <p className="px-3 py-8 text-center text-[13px] leading-relaxed text-fg-muted">
-                Belum ada riwayat. Percakapan pertamamu akan muncul di sini.
-              </p>
-            ) : (
-              <ul className="space-y-0.5">{threads.map((t) => renderThreadRow(t, "sidebar"))}</ul>
-            )}
-          </div>
-        </aside>
-      )}
-
-      {/* Chat column */}
-      <section className="relative flex min-w-0 flex-1 flex-col" aria-label="Asisten">
-        {/* Mobile bar */}
-        <header className="flex h-12 shrink-0 items-center justify-between gap-1 border-b border-hairline px-2 lg:hidden">
-          <button
-            type="button"
-            onClick={() => setSheetOpen(true)}
-            className="inline-flex h-10 items-center gap-1.5 rounded-full px-2.5 text-sm font-semibold text-fg-primary outline-none transition-colors duration-120 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
-          >
-            <History className="size-[18px]" aria-hidden />
-            Riwayat
-          </button>
-          <h2 className="min-w-0 flex-1 truncate text-center text-sm font-semibold tracking-[-0.01em]">
-            {activeTitle}
-          </h2>
-          <button
-            type="button"
-            onClick={newChat}
-            aria-label="Percakapan baru"
-            title="Percakapan baru"
-            className="inline-flex size-10 items-center justify-center rounded-full text-fg-primary outline-none transition-colors duration-120 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
-          >
-            <Plus className="size-5" aria-hidden />
-          </button>
-        </header>
-
-        {/* Desktop bar */}
-        <header className="hidden h-12 shrink-0 items-center justify-between gap-2 border-b border-hairline px-3 lg:flex">
-          <button
-            type="button"
-            onClick={() => setHistoryOpen((v) => !v)}
-            aria-label={historyOpen ? "Sembunyikan riwayat" : "Tampilkan riwayat"}
-            aria-pressed={historyOpen}
-            title={historyOpen ? "Sembunyikan riwayat" : "Tampilkan riwayat"}
-            className="inline-flex size-9 shrink-0 items-center justify-center rounded-full text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
-          >
-            <PanelLeft className="size-4" aria-hidden />
-          </button>
-          <h2 className="min-w-0 flex-1 truncate text-sm font-semibold tracking-[-0.01em]">{activeTitle}</h2>
-          {activeThread && (
-            <div className="flex shrink-0 items-center gap-0.5">
-              <button
-                type="button"
-                onClick={() => openRename(activeThread)}
-                aria-label="Ubah judul percakapan"
-                title="Ubah judul"
-                className="inline-flex size-9 items-center justify-center rounded-full text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
-              >
-                <Pencil className="size-4" aria-hidden />
-              </button>
-              <button
-                type="button"
-                onClick={() => askDelete(activeThread)}
-                aria-label="Hapus percakapan"
-                title="Hapus percakapan"
-                className="inline-flex size-9 items-center justify-center rounded-full text-fg-muted outline-none transition-colors duration-120 hover:bg-danger-bg hover:text-danger-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
-              >
-                <Trash2 className="size-4" aria-hidden />
-              </button>
-            </div>
-          )}
         </header>
 
         <div className="relative flex min-h-0 flex-1 flex-col">
@@ -827,50 +879,47 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
                 <p role="alert" className="text-sm text-fg-primary">
                   {threadError}
                 </p>
-                <Button variant="outline" size="sm" onClick={() => threadId && openThread(threadId)}>
+                <Button variant="outline" size="sm" onClick={() => threadId && void openThread(threadId)}>
                   Coba lagi
                 </Button>
               </div>
             ) : messages.length === 0 ? (
-              <div className="mx-auto flex min-h-full w-full max-w-[640px] flex-col items-center justify-center py-3 text-center md:py-8">
-                <span className="brand-tile grid size-12 -rotate-3 place-items-center rounded-2xl border-[1.5px] border-bold shadow-pop md:size-14">
-                  <CompassMark className="size-6 md:size-7" />
-                </span>
-                <p className="eyebrow mt-3.5 md:mt-5">{`${APP_NAME} // Asisten Pribadi`}</p>
-                <h1 className="mt-2 text-balance text-[30px] font-extrabold leading-[1.0] tracking-[-0.035em] md:mt-2.5 md:text-[46px]">
-                  Mulai belajar dari Pustaka atau catatanmu
+              <div className="mx-auto flex min-h-full w-full max-w-[700px] flex-col items-center justify-center py-3 text-center md:py-8">
+                <MerlinMark className="size-10" />
+                <h1 className="mt-4 text-balance font-display text-[28px] font-semibold leading-[1.12] tracking-[-0.015em] md:text-[36px]">
+                  {greeting}. Mau belajar apa hari ini?
                 </h1>
-                <p className="mt-2.5 max-w-[48ch] text-[14px] leading-relaxed text-fg-muted md:mt-3.5 md:text-[15px]">
+                <p className="mt-2.5 max-w-[48ch] text-[14px] leading-relaxed text-fg-muted md:text-[15px]">
                   Tanya konsep, minta rangkuman rumus, cari catatanmu, atau minta {APP_NAME} menyimpan catatan baru.
                   Jawaban dari Pustaka dan catatanmu akan disertai sumber.
                 </p>
 
-                <div className="mt-4 grid w-full gap-2 md:mt-6 md:gap-2.5 sm:grid-cols-2">
+                <div className="mt-6 grid w-full grid-cols-1 gap-2.5 text-left sm:grid-cols-2">
                   <Link
                     href="/pustaka"
-                    className="group flex items-start gap-3 glass-panel rounded-2xl px-4 py-3 text-left outline-none transition-[transform,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:shadow-float focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none motion-reduce:hover:translate-y-0 md:py-3.5"
+                    className="group flex items-start gap-3 rounded-xl border border-hairline bg-surface p-4 shadow-card-sm outline-none transition-[border-color,background-color] duration-150 ease-out hover:border-border-control hover:bg-surface-raised/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
                   >
-                    <span className="mt-0.5 grid size-9 shrink-0 place-items-center rounded-xl bg-info-bg text-info-fg ring-1 ring-black/10 dark:ring-white/10">
+                    <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-info-bg text-info-fg">
                       <Library className="size-[18px]" aria-hidden />
                     </span>
                     <span className="min-w-0">
-                      <span className="block text-sm font-bold text-fg-primary">Jelajahi Pustaka</span>
-                      <span className="mt-0.5 block text-[12px] leading-snug text-fg-muted">
+                      <span className="block text-sm font-semibold text-fg-primary">Jelajahi Pustaka</span>
+                      <span className="mt-0.5 block text-[12.5px] leading-snug text-fg-muted">
                         Materi, rumus, dan bank soal terkurasi.
                       </span>
                     </span>
                   </Link>
 
                   <Link
-                    href="/data/notes/new"
-                    className="group flex items-start gap-3 glass-panel rounded-2xl px-4 py-3 text-left outline-none transition-[transform,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:shadow-float focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none motion-reduce:hover:translate-y-0 md:py-3.5"
+                    href="/data?baru=1"
+                    className="group flex items-start gap-3 rounded-xl border border-hairline bg-surface p-4 shadow-card-sm outline-none transition-[border-color,background-color] duration-150 ease-out hover:border-border-control hover:bg-surface-raised/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
                   >
-                    <span className="mt-0.5 grid size-9 shrink-0 place-items-center rounded-xl bg-accent text-accent-on ring-1 ring-black/10 dark:ring-white/10">
+                    <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-accent-soft text-accent-link">
                       <NotebookPen className="size-[18px]" aria-hidden />
                     </span>
                     <span className="min-w-0">
-                      <span className="block text-sm font-bold text-fg-primary">Buat Catatan Cepat</span>
-                      <span className="mt-0.5 block text-[12px] leading-snug text-fg-muted">
+                      <span className="block text-sm font-semibold text-fg-primary">Buat catatan cepat</span>
+                      <span className="mt-0.5 block text-[12.5px] leading-snug text-fg-muted">
                         Tulis dan simpan catatan Markdown.
                       </span>
                     </span>
@@ -878,14 +927,14 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
 
                   <Link
                     href="/kuis"
-                    className="group flex items-start gap-3 glass-panel rounded-2xl px-4 py-3 text-left outline-none transition-[transform,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:shadow-float focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none motion-reduce:hover:translate-y-0 md:py-3.5"
+                    className="group flex items-start gap-3 rounded-xl border border-hairline bg-surface p-4 shadow-card-sm outline-none transition-[border-color,background-color] duration-150 ease-out hover:border-border-control hover:bg-surface-raised/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
                   >
-                    <span className="mt-0.5 grid size-9 shrink-0 place-items-center rounded-xl bg-warn-bg text-warn-fg ring-1 ring-black/10 dark:ring-white/10">
+                    <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-warn-bg text-warn-fg">
                       <ListChecks className="size-[18px]" aria-hidden />
                     </span>
                     <span className="min-w-0">
-                      <span className="block text-sm font-bold text-fg-primary">Uji Pemahaman</span>
-                      <span className="mt-0.5 block text-[12px] leading-snug text-fg-muted">
+                      <span className="block text-sm font-semibold text-fg-primary">Mulai sesi kuis</span>
+                      <span className="mt-0.5 block text-[12.5px] leading-snug text-fg-muted">
                         Latihan dan try-out berskor.
                       </span>
                     </span>
@@ -896,25 +945,25 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
                     onClick={() => sendMessage(SUGGESTIONS[0])}
                     disabled={!hasKey || streaming}
                     className={cn(
-                      "group flex items-start gap-3 glass-panel rounded-2xl px-4 py-3 text-left outline-none transition-[transform,box-shadow] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none md:py-3.5",
+                      "group flex items-start gap-3 rounded-xl border border-hairline bg-surface p-4 text-left shadow-card-sm outline-none transition-[border-color,background-color] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
                       hasKey
-                        ? "hover:-translate-y-0.5 hover:shadow-float motion-reduce:hover:translate-y-0"
+                        ? "hover:border-border-control hover:bg-surface-raised/50"
                         : "cursor-not-allowed opacity-70",
                     )}
                   >
-                    <span className="mt-0.5 grid size-9 shrink-0 place-items-center rounded-xl bg-ok-bg text-ok-fg ring-1 ring-black/10 dark:ring-white/10">
+                    <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-ok-bg text-ok-fg">
                       <Sparkles className="size-[18px]" aria-hidden />
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="flex items-center gap-2">
-                        <span className="text-sm font-bold text-fg-primary">Contoh prompt AI</span>
+                      <span className="flex flex-wrap items-center gap-2">
+                        <span className="text-sm font-semibold text-fg-primary">Contoh prompt AI</span>
                         {!hasKey && (
-                          <span className="rounded-full bg-surface-raised px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-fg-subtle">
+                          <span className="inline-flex items-center rounded-md bg-surface-raised px-1.5 py-0.5 text-[10.5px] font-semibold uppercase tracking-[0.06em] text-fg-subtle">
                             Nonaktif
                           </span>
                         )}
                       </span>
-                      <span className="mt-0.5 block text-[12px] leading-snug text-fg-muted">
+                      <span className="mt-0.5 line-clamp-2 block text-[12.5px] leading-snug text-fg-muted">
                         &ldquo;{SUGGESTIONS[0]}&rdquo;
                       </span>
                     </span>
@@ -922,14 +971,14 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
                 </div>
 
                 {hasKey && (
-                  <div className="mt-3 flex w-full flex-wrap justify-center gap-1.5 md:mt-3.5">
+                  <div className="mt-3 flex w-full flex-wrap justify-center gap-1.5">
                     {SUGGESTIONS.slice(1).map((s) => (
                       <button
                         key={s}
                         type="button"
                         onClick={() => sendMessage(s)}
                         disabled={streaming}
-                        className="glass-chip inline-flex items-center gap-1.5 rounded-full border border-hairline px-3 py-1.5 text-left text-[12px] leading-snug text-fg-secondary outline-none transition-colors duration-150 hover:border-bold hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring disabled:opacity-60 motion-reduce:transition-none"
+                        className="inline-flex min-h-11 items-center gap-1.5 rounded-lg border border-hairline bg-surface px-3 py-2 text-left text-[12.5px] leading-snug text-fg-secondary outline-none transition-colors duration-150 hover:border-border-control hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring disabled:opacity-60"
                       >
                         <MessageCircle className="size-3.5 shrink-0 text-fg-muted" aria-hidden />
                         <span>{s}</span>
@@ -944,7 +993,7 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
                   if (m.role === "user") {
                     return (
                       <div key={m.id} className="flex justify-end">
-                        <div className="max-w-[88%] whitespace-pre-wrap break-words rounded-2xl rounded-br-md border-[1.5px] border-bold bg-accent px-3.5 py-2.5 text-[15px] font-medium leading-relaxed text-accent-on shadow-pop-sm">
+                        <div className="max-w-[88%] whitespace-pre-wrap break-words rounded-2xl rounded-br-md border border-hairline bg-accent-soft px-3.5 py-2.5 text-[15px] font-medium leading-relaxed text-fg-primary">
                           {m.content}
                         </div>
                       </div>
@@ -974,7 +1023,7 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
             <button
               type="button"
               onClick={() => scrollToBottom(true)}
-              className="glass-strong absolute bottom-3 left-1/2 z-10 inline-flex h-9 -translate-x-1/2 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-semibold text-fg-primary outline-none transition-colors duration-120 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+              className="absolute bottom-3 left-1/2 z-10 inline-flex h-11 -translate-x-1/2 items-center gap-1.5 rounded-lg border border-hairline bg-surface-overlay px-3.5 text-[13px] font-semibold text-fg-primary shadow-overlay outline-none transition-colors duration-150 hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
             >
               <ArrowDown className="size-4" aria-hidden />
               Pesan terbaru
@@ -983,25 +1032,20 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
         </div>
 
         {/* Composer */}
-        <div className="glass-bar shrink-0 border-t border-hairline px-3 pb-2.5 pt-2.5 md:px-6">
-          <div className="mx-auto w-full max-w-[768px] space-y-2">
+        <div className="shrink-0 border-t border-hairline bg-canvas px-3 pb-2.5 pt-2.5 md:px-6">
+          <div className="mx-auto w-full max-w-[700px] space-y-2">
             {!hasKey && (
               <NoticeBar
                 tone="notice"
-                detail={
-                  <>
-                    Untuk pengelola: atur variabel <code className="font-mono">GOOGLE_GENERATIVE_AI_API_KEY</code> pada
-                    environment server lalu muat ulang layanan.
-                  </>
-                }
+                detail={<>Asisten AI belum dikonfigurasi di lingkungan server. Hubungi pengelola untuk mengaktifkannya.</>}
               >
                 Mode AI belum aktif. Pustaka, catatan, dan Kuis tetap bisa dipakai.
               </NoticeBar>
             )}
             <div
               className={cn(
-                "glass-panel flex items-end gap-2 rounded-3xl p-2 transition-[border-color,box-shadow] duration-150 ease-out motion-reduce:transition-none",
-                hasKey && "focus-within:border-accent focus-within:ring-2 focus-within:ring-accent/25",
+                "flex items-end gap-2 rounded-2xl border border-border-control bg-surface p-2 shadow-card-sm transition-[border-color,box-shadow] duration-150 ease-out motion-reduce:transition-none",
+                hasKey && "focus-within:border-brand focus-within:ring-2 focus-within:ring-focus-ring/25",
               )}
             >
               <Label htmlFor="chat-composer" className="sr-only">
@@ -1054,28 +1098,6 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
         </div>
       </section>
 
-      {/* Mobile / tablet thread history sheet */}
-      <Sheet
-        open={sheetOpen}
-        onOpenChange={setSheetOpen}
-        title="Riwayat percakapan"
-        description="Pilih percakapan untuk melanjutkan atau mulai yang baru."
-      >
-        <div className="space-y-3 pb-2">
-          <Button type="button" className="w-full" onClick={newChat}>
-            <Plus aria-hidden />
-            Percakapan baru
-          </Button>
-          {threads.length === 0 ? (
-            <p className="rounded-xl border border-dashed border-border-control px-4 py-6 text-center text-sm text-fg-muted">
-              Belum ada riwayat. Percakapan pertamamu akan muncul di sini.
-            </p>
-          ) : (
-            <ul className="max-h-[52dvh] space-y-1 overflow-y-auto">{threads.map((t) => renderThreadRow(t, "sheet"))}</ul>
-          )}
-        </div>
-      </Sheet>
-
       {/* Rename dialog */}
       <Dialog
         open={Boolean(renameTarget)}
@@ -1118,12 +1140,12 @@ export function ChatClient({ initialThreads, initialThreadId, initialMessages, h
           if (!open) setDeleteTarget(null);
         }}
         title="Hapus percakapan?"
-        description={`Percakapan “${deleteTarget?.title ?? ""}” beserta seluruh pesannya akan dihapus permanen. Catatan yang sempat dibuat lewat asisten tidak ikut terhapus.`}
+        description={`Percakapan “${deleteTarget?.title ?? ""}” beserta seluruh pesannya akan dihapus. Catatan yang sempat dibuat lewat asisten tidak ikut terhapus. Kamu punya 7 detik untuk mengurungkannya.`}
         confirmLabel="Hapus"
         danger
         onConfirm={confirmDeleteThread}
       />
-    </div>
+    </PageWorkspace>
   );
 }
 
@@ -1168,9 +1190,7 @@ function AssistantMessage({
 
   return (
     <div className="flex gap-2.5 sm:gap-3">
-      <span className="brand-tile mt-0.5 grid size-7 shrink-0 place-items-center rounded-[10px] border-[1.5px] border-bold shadow-pop-sm">
-        <CompassMark className="size-4" />
-      </span>
+      <MerlinMark className="mt-0.5 size-7 shrink-0" />
       <div className="min-w-0 flex-1 pt-0.5">
         <p className="sr-only">{APP_NAME}</p>
 
@@ -1222,15 +1242,15 @@ function AssistantMessage({
 
         {ordered.length > 0 && hasContent && (
           <div className="mt-3">
-            <p className="eyebrow mb-1.5">Sumber</p>
+            <p className="mb-1.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-fg-subtle">Sumber</p>
             <ol className="flex flex-wrap gap-1.5">
               {ordered.map(({ source, n }) => {
                 const external = source.t === "w" && typeof source.href === "string" && /^https?:\/\//i.test(source.href);
                 const chipClass =
-                  "glass-chip inline-flex max-w-full items-center gap-1.5 rounded-full border border-hairline px-2.5 py-1 text-[12px] font-medium text-fg-primary transition-colors duration-120 hover:border-bold hover:bg-surface-raised motion-reduce:transition-none";
+                  "inline-flex max-w-full items-center gap-1.5 rounded-lg border border-hairline bg-surface px-2.5 py-1 text-[12px] font-medium text-fg-primary outline-none transition-colors duration-150 hover:border-border-control hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none";
                 const inner = (
                   <>
-                    <span className="grid size-4 shrink-0 place-items-center rounded-full bg-accent-soft text-[10px] font-bold leading-none text-accent-link">
+                    <span className="grid size-4 shrink-0 place-items-center rounded bg-accent-soft text-[10px] font-bold leading-none text-accent-link">
                       {n}
                     </span>
                     <span className="max-w-[200px] truncate">{source.title}</span>
@@ -1263,7 +1283,7 @@ function AssistantMessage({
               type="button"
               onClick={onCopy}
               aria-label={copied ? "Jawaban tersalin" : "Salin jawaban"}
-              className="inline-flex h-8 items-center gap-1.5 rounded-full px-2.5 text-[12px] font-semibold text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+              className="inline-flex h-11 items-center gap-1.5 rounded-lg px-2.5 text-[12px] font-semibold text-fg-muted outline-none transition-colors duration-150 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none md:h-8"
             >
               {copied ? <Check className="size-3.5" aria-hidden /> : <Copy className="size-3.5" aria-hidden />}
               {copied ? "Tersalin" : "Salin"}
@@ -1273,7 +1293,7 @@ function AssistantMessage({
                 type="button"
                 onClick={onRegenerate}
                 disabled={busy}
-                className="inline-flex h-8 items-center gap-1.5 rounded-full px-2.5 text-[12px] font-semibold text-fg-muted outline-none transition-colors duration-120 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring disabled:opacity-50 motion-reduce:transition-none"
+                className="inline-flex h-11 items-center gap-1.5 rounded-lg px-2.5 text-[12px] font-semibold text-fg-muted outline-none transition-colors duration-150 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring disabled:opacity-50 motion-reduce:transition-none md:h-8"
               >
                 <RotateCcw className="size-3.5" aria-hidden />
                 Ulangi jawaban

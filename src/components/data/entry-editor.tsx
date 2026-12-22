@@ -29,8 +29,23 @@ import { Card } from "@/components/ui/card";
 import { ConfirmDialog } from "@/components/ui/dialog";
 import { Markdown } from "@/components/markdown";
 
-const DRAFT_NEW_KEY = "pandu:draft:new";
-const draftEditKey = (id: string) => `pandu:draft:edit:${id}`;
+const DRAFT_NEW_KEY = "merlin:draft:new";
+const draftEditKey = (id: string) => `merlin:draft:edit:${id}`;
+const LEGACY_DRAFT_NEW_KEY = "pandu:draft:new";
+const legacyDraftEditKey = (id: string) => `pandu:draft:edit:${id}`;
+
+/** Reads the current draft key, migrating an unsaved legacy `pandu:draft:*` draft once. */
+function readDraft(key: string, legacyKey: string): Draft | null {
+  const current = lsGet<Draft | null>(key, null);
+  if (current) return current;
+  const legacy = lsGet<Draft | null>(legacyKey, null);
+  if (legacy) {
+    lsSet(key, legacy);
+    lsRemove(legacyKey);
+    return legacy;
+  }
+  return null;
+}
 
 type SaveStatus = "idle" | "saved" | "dirty" | "saving" | "error" | "auth" | "conflict";
 
@@ -100,7 +115,7 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
   React.useEffect(() => {
     mountedRef.current = true;
     if (mode === "create") {
-      const draft = lsGet<Draft | null>(DRAFT_NEW_KEY, null);
+      const draft = readDraft(DRAFT_NEW_KEY, LEGACY_DRAFT_NEW_KEY);
       const initialKind: EntryKind =
         group === "bookmarks" ? "bookmark" : searchParams.get("kind") === "journal" ? "journal" : "note";
       if (draft && typeof draft === "object" && draft.id && UUID_RE.test(draft.id) && typeof draft.content === "string") {
@@ -159,7 +174,7 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
         setStatus("saved");
         setLoaded(true);
 
-        const draft = lsGet<Draft | null>(draftEditKey(e.id), null);
+        const draft = readDraft(draftEditKey(e.id), legacyDraftEditKey(e.id));
         if (draft && typeof draft === "object" && typeof draft.content === "string") {
           const differs =
             draft.title !== base.title || draft.content !== base.content || draft.url !== base.url || draft.tags !== base.tags || draft.kind !== base.kind;
@@ -285,6 +300,7 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
         const data = (await res.json()) as { entry: Entry };
         applyServerEntry(data.entry);
         lsRemove(DRAFT_NEW_KEY);
+        lsRemove(LEGACY_DRAFT_NEW_KEY);
         if (mode === "create") {
           // Turn the "new" route into the canonical edit route without remounting.
           window.history.replaceState(null, "", `/data/${group}/${data.entry.id}`);
@@ -582,7 +598,7 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
 
   return (
     <div className="flex min-h-dvh flex-1 flex-col bg-canvas">
-      <header className="sticky top-0 z-20 border-b border-hairline bg-canvas/95 pt-safe backdrop-blur">
+      <header className="sticky top-0 z-20 border-b border-hairline bg-canvas pt-safe">
         <div className="flex h-14 items-center gap-2 px-2 md:px-4">
           <Link
             href="/data"
@@ -655,7 +671,7 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
         )}
 
         {pendingDraft && (
-          <div role="status" className="flex flex-col gap-2 rounded-2xl border border-hairline bg-surface-raised backdrop-blur-md px-3.5 py-3 text-sm sm:flex-row sm:items-center sm:justify-between">
+          <div role="status" className="flex flex-col gap-2 rounded-xl border border-hairline bg-surface-raised px-3.5 py-3 text-sm sm:flex-row sm:items-center sm:justify-between">
             <p>Ada perubahan yang belum terkirim dari perangkat ini (draf lokal).</p>
             <div className="flex shrink-0 gap-2">
               <Button size="sm" variant="outline" onClick={discardPendingDraft}>
@@ -683,7 +699,7 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
                   <div
                     role="radiogroup"
                     aria-label="Jenis catatan"
-                    className="flex w-full max-w-xs gap-1 rounded-full border-[1.5px] border-bold bg-inset p-1 backdrop-blur-md"
+                    className="flex w-full max-w-xs gap-1 rounded-lg border border-hairline bg-surface-raised p-1"
                   >
                     {(["note", "journal"] as const).map((k) => (
                       <button
@@ -693,9 +709,9 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
                         aria-checked={doc.kind === k}
                         onClick={() => markChanged({ kind: k })}
                         className={cn(
-                          "h-9 flex-1 rounded-full border-[1.5px] text-sm transition-[background-color,border-color,color,box-shadow]",
+                          "h-9 flex-1 rounded-md border text-sm transition-[background-color,border-color,color,box-shadow]",
                           doc.kind === k
-                            ? "border-bold bg-accent font-semibold text-accent-on shadow-pop-sm"
+                            ? "border-hairline bg-surface font-semibold text-fg-primary shadow-card-sm"
                             : "border-transparent font-medium text-fg-muted hover:text-fg-primary",
                         )}
                       >
@@ -770,7 +786,7 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
                   {tags.length > 0 && (
                     <div className="mt-2 flex flex-wrap gap-1.5">
                       {tags.map((t) => (
-                        <span key={t} className="rounded-full bg-surface-raised px-2 py-0.5 text-[12px] font-medium text-fg-muted">
+                        <span key={t} className="rounded-md bg-surface-raised px-2 py-0.5 text-[12px] font-medium text-fg-muted">
                           #{t}
                         </span>
                       ))}
@@ -784,7 +800,7 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
             <div className="flex min-h-0 flex-1 flex-col">
               <div className="mb-2 flex items-center justify-between gap-2">
                 <div
-                  className="inline-flex gap-1 rounded-full border-[1.5px] border-bold bg-inset p-1 backdrop-blur-md lg:hidden"
+                  className="inline-flex gap-1 rounded-lg border border-hairline bg-surface-raised p-1 lg:hidden"
                   role="tablist"
                   aria-label="Mode editor"
                 >
@@ -794,9 +810,9 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
                     aria-selected={mobileView === "write"}
                     onClick={() => setMobileView("write")}
                     className={cn(
-                      "inline-flex h-9 items-center gap-1.5 rounded-full border-[1.5px] px-3 text-sm transition-[background-color,border-color,color,box-shadow]",
+                      "inline-flex h-9 items-center gap-1.5 rounded-md border px-3 text-sm transition-[background-color,border-color,color,box-shadow]",
                       mobileView === "write"
-                        ? "border-bold bg-accent font-semibold text-accent-on shadow-pop-sm"
+                        ? "border-hairline bg-surface font-semibold text-fg-primary shadow-card-sm"
                         : "border-transparent font-medium text-fg-muted",
                     )}
                   >
@@ -809,9 +825,9 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
                     aria-selected={mobileView === "preview"}
                     onClick={() => setMobileView("preview")}
                     className={cn(
-                      "inline-flex h-9 items-center gap-1.5 rounded-full border-[1.5px] px-3 text-sm transition-[background-color,border-color,color,box-shadow]",
+                      "inline-flex h-9 items-center gap-1.5 rounded-md border px-3 text-sm transition-[background-color,border-color,color,box-shadow]",
                       mobileView === "preview"
-                        ? "border-bold bg-accent font-semibold text-accent-on shadow-pop-sm"
+                        ? "border-hairline bg-surface font-semibold text-fg-primary shadow-card-sm"
                         : "border-transparent font-medium text-fg-muted",
                     )}
                   >
@@ -865,7 +881,7 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
 
                 {/* Preview pane */}
                 <div className={cn("min-w-0", mobileView === "preview" ? "block" : "hidden lg:block")}>
-                  <div className="min-h-[46dvh] glass-panel rounded-2xl px-4 py-3.5 lg:min-h-[58dvh] lg:max-h-[70dvh] lg:overflow-y-auto">
+                  <div className="min-h-[46dvh] border border-hairline bg-surface shadow-card-sm rounded-xl px-4 py-3.5 lg:min-h-[58dvh] lg:max-h-[70dvh] lg:overflow-y-auto">
                     {doc.title.trim() && (
                       <h2 className="mb-2 text-[20px] font-semibold tracking-[-0.02em] text-fg-primary">{doc.title.trim()}</h2>
                     )}

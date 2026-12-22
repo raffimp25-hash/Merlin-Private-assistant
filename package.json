@@ -17,7 +17,8 @@
     "verify:sources": "tsx scripts/verify-sources.ts",
     "check:retrieval": "tsx scripts/check-retrieval.ts",
     "generate:content": "tsx scripts/generate-content.ts",
-    "create:user": "tsx scripts/create-user.ts"
+    "create:user": "tsx scripts/create-user.ts",
+    "set:password": "tsx scripts/set-password.ts"
   },
   "dependencies": {
     "@ai-sdk/google": "^4.0.146",
@@ -55,6 +56,9 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/literata": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
     "@tailwindcss/turbopack": "4.3.3",
     "@tailwindcss/typography": "^0.5.20",
     "@types/node": "^24.19.5",

@@ -6,10 +6,12 @@ export function GET() {
   const version = (process.env.VERCEL_GIT_COMMIT_SHA || process.env.NEXT_PUBLIC_BUILD_ID || "v1").slice(0, 12);
   const script = `
 const VERSION = ${JSON.stringify(version)};
-const CACHE = 'pandu-static-' + VERSION;
+const CACHE = 'merlin-shell-v1';
+const VERSION = ${JSON.stringify(version)};
+void VERSION;
 const OFFLINE_URL = '/offline';
 const KATEX_MANIFEST = '/katex/manifest.json';
-const PRECACHE_CORE = [OFFLINE_URL, '/katex/katex.min.css', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/icon-maskable-512.png', '/icons/apple-touch-icon-180.png'];
+const PRECACHE_CORE = [OFFLINE_URL, '/katex/katex.min.css', '/icon-192.png', '/icon-512.png', '/icon-512-maskable.png', '/apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
@@ -37,7 +39,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter((k) => k.startsWith('pandu-static-') && k !== CACHE).map((k) => caches.delete(k)));
+    await Promise.all(keys.filter((k) => (k.startsWith('merlin-shell') || k.startsWith('pandu-')) && k !== CACHE).map((k) => caches.delete(k)));
     await self.clients.claim();
   })());
 });
@@ -47,7 +49,8 @@ self.addEventListener('message', (event) => {
 });
 
 function isStaticAsset(url) {
-  return url.pathname.startsWith('/_next/static/') || url.pathname.startsWith('/katex/') || url.pathname.startsWith('/icons/');
+  if (url.pathname.startsWith('/fonts/') || url.pathname.startsWith('/_next/static/media/')) return true;
+  return url.pathname.startsWith('/_next/static/') || url.pathname.startsWith('/katex/') || ['/favicon.svg', '/favicon.ico', '/icon-192.png', '/icon-512.png', '/icon-512-maskable.png', '/apple-touch-icon.png', '/og-image.png'].includes(url.pathname);
 }
 
 self.addEventListener('fetch', (event) => {

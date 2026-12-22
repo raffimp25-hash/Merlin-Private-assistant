@@ -6,6 +6,8 @@ import remarkGfm from "remark-gfm";
 import remarkMath from "remark-math";
 import rehypeSanitize from "rehype-sanitize";
 import { cn } from "@/lib/utils";
+import { createRehypeMerlinMath, syncMathScrollRegions } from "@/lib/math/merlin-math";
+import { ensureKatexCss, loadKatex } from "@/components/merlin-math";
 
 /** Converts `\(...\)` and `\[...\]` (common Gemini/LaTeX output) to `$$...$$` outside code. */
 export function normalizeMathDelimiters(md: string): string {
@@ -20,26 +22,9 @@ export function normalizeMathDelimiters(md: string): string {
     .join("");
 }
 
-const KATEX_CSS_HREF = "/katex/katex.min.css";
-let katexLoader: Promise<typeof import("rehype-katex").default> | null = null;
-
-/** Lazily loads rehype-katex (JS chunk) and its stylesheet only when a Markdown view mounts. */
-function loadKatex() {
-  if (!katexLoader) {
-    if (typeof document !== "undefined" && !document.querySelector(`link[href="${KATEX_CSS_HREF}"]`)) {
-      const link = document.createElement("link");
-      link.rel = "stylesheet";
-      link.href = KATEX_CSS_HREF;
-      document.head.appendChild(link);
-    }
-    katexLoader = import("rehype-katex").then((m) => m.default);
-  }
-  return katexLoader;
-}
-
 // Contract: single `$...$` renders inline math (Pustaka/soal content stores it that way),
 // while remark-math's own currency guard keeps prices like "$5 and $10" as plain text.
-const remarkPlugins = [[remarkMath, { singleDollarTextMath: true }]] as never;
+const remarkPlugins = [[remarkMath, { singleDollarTextMath: true }], remarkGfm] as never;
 const sanitizePlugin = [[rehypeSanitize]] as never;
 
 export interface MarkdownProps {
@@ -48,20 +33,23 @@ export interface MarkdownProps {
 }
 
 /**
- * Sanitized markdown renderer with KaTeX. Supports `$...$` inline math, `$$...$$`
- * display math, and `\(...\)`/`\[...\]` (normalized above).
- * Wide blocks (math, code, tables) scroll locally so pages never overflow at 360px.
+ * Sanitized markdown renderer with lazy KaTeX. Supports `$...$` inline math,
+ * `$$...$$` display math, and `\(...\)`/`\[...\]` (normalized above).
+ * KaTeX JS/CSS is only fetched when a Markdown view mounts; invalid TeX renders
+ * as `<code class="tex-error">`. Wide blocks scroll locally so pages never overflow.
  */
 export function Markdown({ content, className }: MarkdownProps) {
   const normalized = React.useMemo(() => normalizeMathDelimiters(content), [content]);
-  const [katex, setKatex] = React.useState<typeof import("rehype-katex").default | null>(null);
+  const [katex, setKatex] = React.useState<typeof import("katex").default | null>(null);
+  const rootRef = React.useRef<HTMLDivElement>(null);
 
   React.useEffect(() => {
     if (katex) return;
     let cancelled = false;
+    ensureKatexCss();
     loadKatex()
-      .then((plugin) => {
-        if (!cancelled) setKatex(() => plugin);
+      .then((mod) => {
+        if (!cancelled) setKatex(() => mod);
       })
       .catch(() => {
         // If KaTeX fails to load, the raw TeX still renders as sanitized text.
@@ -73,17 +61,26 @@ export function Markdown({ content, className }: MarkdownProps) {
 
   const rehypePlugins = React.useMemo(
     () =>
-      (katex
-        ? [
-            [rehypeSanitize],
-            [katex, { trust: false, maxExpand: 1000, throwOnError: false, output: "htmlAndMathml", strict: "ignore" }],
-          ]
-        : sanitizePlugin) as never,
+      (katex ? [[rehypeSanitize], createRehypeMerlinMath(katex)] : sanitizePlugin) as never,
     [katex],
   );
 
+  // Mark overflowing formula wrappers as keyboard-scrollable regions.
+  React.useEffect(() => {
+    const el = rootRef.current;
+    if (!el) return;
+    const update = () => syncMathScrollRegions(el);
+    update();
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [katex, normalized]);
+
   return (
-    <div className={cn("prose prose-pandu min-w-0 max-w-none break-words text-[15px] leading-relaxed", className)}>
+    <div
+      ref={rootRef}
+      className={cn("prose prose-merlin min-w-0 max-w-none break-words text-[15px] leading-relaxed", className)}
+    >
       <ReactMarkdown
         remarkPlugins={remarkPlugins}
         rehypePlugins={rehypePlugins}

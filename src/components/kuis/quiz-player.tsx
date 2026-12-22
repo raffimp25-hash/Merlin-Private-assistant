@@ -355,7 +355,7 @@ export function QuizPlayer({
   return (
     <div className="flex flex-1 flex-col">
       {/* Player header */}
-      <header className="sticky top-0 z-10 border-b border-hairline bg-canvas/95 pt-safe backdrop-blur md:top-14">
+      <header className="sticky top-0 z-10 border-b border-hairline bg-canvas pt-safe md:top-14">
         <div className="mx-auto flex h-14 w-full max-w-5xl items-center gap-2 px-2 sm:px-4">
           <Link
             href="/kuis"
@@ -381,7 +381,7 @@ export function QuizPlayer({
               role="timer"
               aria-label={`Sisa waktu ${formatTime(remaining)}`}
               className={cn(
-                "inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border px-3 text-sm font-semibold tabular-nums",
+                "inline-flex h-9 shrink-0 items-center gap-1.5 rounded-lg border px-3 text-sm font-semibold tabular-nums",
                 remaining <= 60_000
                   ? "border-danger-border bg-danger-bg text-danger-fg"
                   : "border-hairline bg-surface text-fg-primary",
@@ -392,7 +392,7 @@ export function QuizPlayer({
             </div>
           )}
           {inProgress && isPractice && (
-            <span className="hidden h-9 shrink-0 items-center gap-1.5 rounded-full border border-hairline bg-surface px-3 text-[13px] font-medium text-fg-muted sm:inline-flex">
+            <span className="hidden h-9 shrink-0 items-center gap-1.5 rounded-lg border border-hairline bg-surface px-3 text-[13px] font-medium text-fg-muted sm:inline-flex">
               <Clock className="size-4" aria-hidden />
               Tanpa batas waktu
             </span>
@@ -534,7 +534,7 @@ function ActiveAttempt({
         {/* Progress */}
         <div className="flex items-center justify-between gap-3">
           <div className="flex items-center gap-2 text-[13px] font-medium text-fg-muted">
-            <span className="rounded-full bg-surface-raised px-2.5 py-1 text-fg-primary">
+            <span className="rounded-md bg-surface-raised px-2.5 py-1 text-fg-primary">
               Soal {index + 1} / {total}
             </span>
             {current.difficulty && (
@@ -582,7 +582,7 @@ function ActiveAttempt({
                 >
                   <span
                     className={cn(
-                      "mt-0.5 grid size-7 shrink-0 place-items-center rounded-full border text-[13px] font-semibold",
+                      "mt-0.5 grid size-7 shrink-0 place-items-center rounded-lg border text-[13px] font-semibold",
                       active
                         ? "border-accent bg-accent text-accent-foreground"
                         : "border-control bg-surface text-fg-muted",
@@ -599,7 +599,7 @@ function ActiveAttempt({
             })}
           </div>
           {optionCount === 0 && (
-            <p className="mt-4 rounded-2xl border border-hairline bg-surface-raised backdrop-blur-md px-3 py-2 text-[13px] text-fg-muted">
+            <p className="mt-4 rounded-xl border border-hairline bg-surface-raised px-3 py-2 text-[13px] text-fg-muted">
               Soal ini tidak memiliki pilihan jawaban. Lewati dan lanjut ke soal berikutnya.
             </p>
           )}
@@ -673,7 +673,7 @@ function ActiveAttempt({
       </aside>
 
       {/* Mobile / tablet bottom bar */}
-      <div className="fixed inset-x-0 bottom-0 z-20 border-t border-hairline bg-surface/95 pb-safe backdrop-blur md:left-[72px] lg:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-20 border-t border-hairline bg-surface pb-safe md:left-[72px] lg:hidden">
         <div className="mx-auto flex h-16 max-w-3xl items-center gap-2 px-3 sm:px-4">
           <Button
             type="button"
@@ -842,7 +842,7 @@ function ResultsView({
         <div className="flex flex-col gap-5 p-5 sm:flex-row sm:items-center sm:p-6">
           <div
             className={cn(
-              "flex size-28 shrink-0 flex-col place-items-center justify-center gap-0.5 rounded-2xl text-center",
+              "flex size-28 shrink-0 flex-col place-items-center justify-center gap-0.5 rounded-xl text-center",
               scoreBandClass(band),
             )}
             aria-label={`Skor ${score} dari 100`}
@@ -856,7 +856,7 @@ function ResultsView({
               {isPractice ? "Latihan" : "Try-out"} ·{" "}
               {attempt.category ? CATEGORY_LABEL[attempt.category] ?? attempt.category : "Semua kategori"}
             </p>
-            <h1 className="mt-1 font-display text-[26px] font-extrabold leading-[1.08] tracking-[-0.025em] md:text-[32px]">
+            <h1 className="mt-1 font-display text-[26px] font-semibold leading-[1.08] tracking-[-0.025em] md:text-[32px]">
               {scoreVerdictText}
             </h1>
             <dl className="mt-3 grid grid-cols-3 gap-3 text-sm">
@@ -978,7 +978,7 @@ function ReviewItem({
           </span>
           <span className="min-w-0 flex-1">
             <span className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
-              <span className={cn("rounded-full px-2 py-0.5 text-[11px] font-semibold", statusTone)}>
+              <span className={cn("rounded-md px-2 py-0.5 text-[11px] font-semibold", statusTone)}>
                 {statusText}
               </span>
               <span className="text-[12px] text-fg-muted">Soal {index + 1}</span>
@@ -1016,7 +1016,7 @@ function ReviewItem({
                   >
                     <span
                       className={cn(
-                        "mt-0.5 grid size-6 shrink-0 place-items-center rounded-full border text-[12px] font-semibold",
+                        "mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg border text-[12px] font-semibold",
                         isKey
                           ? "border-success bg-success text-white dark:text-[#0b1a10]"
                           : isGiven
@@ -1052,7 +1052,7 @@ function ReviewItem({
             </div>
 
             {question.explanation && question.explanation.trim() && (
-              <div className="mt-4 rounded-2xl border border-hairline bg-surface-raised backdrop-blur-md/50 p-3.5">
+              <div className="mt-4 rounded-xl border border-hairline bg-surface-raised/50 p-3.5">
                 <p className="mb-1.5 text-[12px] font-semibold uppercase tracking-wider text-fg-muted">Pembahasan</p>
                 <Markdown content={question.explanation} />
               </div>
