@@ -27,5 +27,5 @@ export function Separator({ className, ...props }: React.HTMLAttributes<HTMLDivE
 }
 
 export function Skeleton({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
-  return <div className={cn("animate-pulse rounded-md bg-surface-raised motion-reduce:animate-none", className)} {...props} />;
+  return <div aria-hidden className={cn("merlin-skeleton rounded-md", className)} {...props} />;
 }

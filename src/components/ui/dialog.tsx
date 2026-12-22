@@ -17,6 +17,7 @@ export function DialogContent({
   description,
   hideClose = false,
   hideTitle = false,
+  glass = false,
 }: {
   className?: string;
   children: React.ReactNode;
@@ -25,13 +26,16 @@ export function DialogContent({
   hideClose?: boolean;
   /** For command palette style dialogs where a visible heading is not wanted. */
   hideTitle?: boolean;
+  /** Floating glass surface (CommandPalette). */
+  glass?: boolean;
 }) {
   return (
     <DialogPrimitive.Portal>
       <DialogPrimitive.Overlay className="fixed inset-0 z-50 bg-[var(--scrim)] data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0" />
       <DialogPrimitive.Content
         className={cn(
-          "border border-hairline bg-surface-overlay shadow-overlay fixed left-1/2 top-1/2 z-50 grid w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 gap-3 rounded-xl p-5 text-fg-primary outline-none data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95",
+          "fixed left-1/2 top-1/2 z-50 grid w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-1/2 gap-3 rounded-xl p-5 text-fg-primary outline-none data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95",
+          glass ? "merlin-glass" : "border border-hairline bg-surface-overlay shadow-overlay",
           className,
         )}
       >
@@ -108,6 +112,59 @@ export function Sheet({
             </DialogPrimitive.Close>
           </div>
           {children}
+        </DialogPrimitive.Content>
+      </DialogPrimitive.Portal>
+    </DialogPrimitive.Root>
+  );
+}
+
+/** Right-side drawer on ≥640px, bottom sheet on mobile (e.g. chat source preview). */
+export function SourceDrawer({
+  open,
+  onOpenChange,
+  title,
+  description,
+  children,
+}: {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  title: string;
+  description?: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <DialogPrimitive.Root open={open} onOpenChange={onOpenChange}>
+      <DialogPrimitive.Portal>
+        <DialogPrimitive.Overlay className="fixed inset-0 z-50 bg-[var(--scrim)] data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0" />
+        <DialogPrimitive.Content
+          className={cn(
+            "border border-hairline bg-surface-overlay shadow-overlay fixed inset-x-0 bottom-0 z-50 flex max-h-[86dvh] flex-col overflow-hidden rounded-t-2xl text-fg-primary outline-none data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:slide-out-to-bottom data-[state=open]:slide-in-from-bottom data-[state=closed]:duration-200 data-[state=open]:duration-200 sm:inset-x-auto sm:inset-y-0 sm:right-0 sm:max-h-none sm:w-[420px] sm:max-w-[92vw] sm:rounded-l-2xl sm:rounded-tr-none sm:border-y-0 sm:border-r-0 sm:data-[state=closed]:slide-out-to-right sm:data-[state=open]:slide-in-from-right",
+          )}
+        >
+          <div className="mx-auto mt-2.5 h-1 w-9 shrink-0 rounded-full bg-hairline-strong sm:hidden" aria-hidden />
+          <div className="flex items-start justify-between gap-3 border-b border-hairline px-4 pb-3 pt-2 sm:pt-4">
+            <div className="min-w-0">
+              <DialogPrimitive.Title className="truncate text-[15px] font-semibold tracking-[-0.01em]">
+                {title}
+              </DialogPrimitive.Title>
+              {description ? (
+                <DialogPrimitive.Description className="mt-0.5 text-[12.5px] text-fg-muted">
+                  {description}
+                </DialogPrimitive.Description>
+              ) : (
+                <DialogPrimitive.Description className="sr-only">{title}</DialogPrimitive.Description>
+              )}
+            </div>
+            <DialogPrimitive.Close
+              aria-label="Tutup"
+              className="-mr-1 inline-flex size-11 shrink-0 items-center justify-center rounded-lg text-fg-muted outline-none hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
+            >
+              <X className="size-5" aria-hidden />
+            </DialogPrimitive.Close>
+          </div>
+          <div className="min-h-0 flex-1 overflow-y-auto px-4 pb-[calc(1rem+env(safe-area-inset-bottom))] pt-4 sm:pb-5">
+            {children}
+          </div>
         </DialogPrimitive.Content>
       </DialogPrimitive.Portal>
     </DialogPrimitive.Root>

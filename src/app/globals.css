@@ -46,6 +46,24 @@
 :root {
   color-scheme: light;
 
+  /* Liquid Glass aliases (Audit v4 §3) */
+  --merlin-bg-canvas: #f8f7f6;
+  --merlin-bg-surface: #ffffff;
+
+  /* Ambient halo tipis di balik area scroll agar kaca punya konteks */
+  --merlin-ambient:
+    radial-gradient(640px circle at 15% 0%, rgb(109 40 217 / 0.05), transparent 60%),
+    radial-gradient(520px circle at 90% 10%, rgb(214 203 189 / 0.14), transparent 65%);
+
+  /* Regular Glass (72%) — aman untuk teks */
+  --merlin-glass-bg: rgb(255 255 255 / 0.72);
+  --merlin-glass-border: rgb(255 255 255 / 0.78);
+  --merlin-glass-outer-stroke: rgb(28 25 23 / 0.07);
+  --merlin-glass-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.92),
+    0 8px 28px rgb(28 25 23 / 0.08);
+  --merlin-glass-blur: blur(12px) saturate(160%);
+
   /* Brand */
   --merlin-brand: #6d28d9;
   --merlin-brand-on: #ffffff;
@@ -61,7 +79,7 @@
   --merlin-logo: #6d28d9;
 
   /* Warm neutrals */
-  --merlin-canvas: #faf8f5;
+  --merlin-canvas: #f8f7f6;
   --merlin-chrome: #f4f1ec;
   --merlin-panel-right: #f7f4ef;
   --merlin-surface: #ffffff;
@@ -165,7 +183,7 @@
   --merlin-canvas: #141210;
   --merlin-chrome: #1a1816;
   --merlin-panel-right: #171513;
-  --merlin-surface: #1f1c19;
+  --merlin-surface: #1f1c18;
   --merlin-surface-raised: #2a2622;
   --merlin-surface-overlay: #24201c;
   --merlin-inset: #181614;
@@ -218,6 +236,32 @@
   --cat-jaringan-soft: #26330f;
 
   --scrim: rgba(0, 0, 0, 0.58);
+
+  /* Liquid Glass — dark companion */
+  --merlin-bg-canvas: #141210;
+  --merlin-bg-surface: #1f1c18;
+  --merlin-ambient:
+    radial-gradient(640px circle at 15% 0%, rgb(139 92 246 / 0.09), transparent 60%),
+    radial-gradient(520px circle at 90% 10%, rgb(255 245 230 / 0.04), transparent 65%);
+  --merlin-glass-bg: rgb(25 23 20 / 0.72);
+  --merlin-glass-border: rgb(255 255 255 / 0.12);
+  --merlin-glass-outer-stroke: rgb(255 255 255 / 0.06);
+  --merlin-glass-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.09),
+    0 10px 32px rgb(0 0 0 / 0.42);
+}
+
+/* Toggle manual Mode Kaca (mengatasi Safari/Firefox yang belum mendukung media query) */
+[data-glass-mode="tinted"] {
+  --merlin-glass-bg: rgb(255 255 255 / 0.88);
+}
+[data-theme="dark"][data-glass-mode="tinted"],
+.dark[data-glass-mode="tinted"] {
+  --merlin-glass-bg: rgb(25 23 20 / 0.88);
+}
+[data-glass-mode="solid"] {
+  --merlin-glass-bg: var(--merlin-bg-surface);
+  --merlin-glass-blur: none;
 }
 
 @theme inline {
@@ -365,10 +409,15 @@ html[data-reading="sans"] {
     -webkit-tap-highlight-color: transparent;
     scrollbar-gutter: stable;
     scroll-padding-top: 76px;
+    overflow-x: clip;
   }
   body {
     background-color: var(--merlin-canvas);
+    background-image: var(--merlin-ambient);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
     color: var(--merlin-fg-primary);
+    overflow-x: clip;
     font-family: var(--font-inter), "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
     font-size: 16px;
     line-height: 1.55;
@@ -547,6 +596,116 @@ html[data-reading="sans"] {
   .pb-safe {
     padding-bottom: env(safe-area-inset-bottom);
   }
+  /* Liquid Glass — single utility for floating control layers (Audit v4 §3) */
+  .merlin-glass {
+    background: var(--merlin-glass-bg);
+    -webkit-backdrop-filter: var(--merlin-glass-blur);
+    backdrop-filter: var(--merlin-glass-blur);
+    border: 1px solid var(--merlin-glass-border);
+    box-shadow:
+      0 0 0 1px var(--merlin-glass-outer-stroke),
+      var(--merlin-glass-shadow);
+    /* Cegah kebocoran blur di sudut membulat pada Safari */
+    clip-path: inset(0 round inherit);
+  }
+  .merlin-glass-solid-fallback {
+    background: var(--merlin-glass-bg);
+  }
+  @media (prefers-reduced-transparency: reduce) {
+    .merlin-glass {
+      background: var(--merlin-bg-surface);
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+  @media (prefers-contrast: more) {
+    .merlin-glass {
+      background: var(--merlin-bg-surface);
+      border-color: var(--merlin-fg-primary);
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .merlin-glass {
+      background: var(--merlin-bg-surface);
+    }
+  }
+  /* Mobile GPU budget: at most 2 active blur layers (tab bar + composer). */
+  @media (max-width: 767px) {
+    .merlin-topbar {
+      background: var(--merlin-bg-surface);
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+
+  /* GPU shimmer skeleton (transform-only, delayed 250ms) */
+  .merlin-skeleton {
+    position: relative;
+    overflow: hidden;
+    contain: paint;
+    border-radius: 10px;
+    background: rgb(28 25 23 / 0.08);
+    opacity: 0;
+    animation: merlin-skel-in 0s linear 250ms forwards;
+  }
+  [data-theme="dark"] .merlin-skeleton {
+    background: rgb(244 240 234 / 0.08);
+  }
+  .merlin-skeleton::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.45), transparent);
+    animation: merlin-shimmer 1.35s ease-in-out infinite;
+  }
+  [data-theme="dark"] .merlin-skeleton::after {
+    background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.12), transparent);
+  }
+  @keyframes merlin-skel-in {
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes merlin-shimmer {
+    to {
+      transform: translateX(100%);
+    }
+  }
+
+  /* Row actions: muted on desktop hover devices, always visible on touch */
+  .row-action {
+    opacity: 1;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .row-action {
+      opacity: 0.6;
+    }
+    .group:hover .row-action,
+    .group:focus-within .row-action,
+    .row-action:hover,
+    .row-action:focus-visible {
+      opacity: 1;
+    }
+  }
+
+  /* Pin reveal: hidden until hover on hover-capable devices, always visible on touch */
+  .pin-reveal {
+    opacity: 1;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .pin-reveal {
+      opacity: 0;
+    }
+    .group:hover .pin-reveal,
+    .group:focus-within .pin-reveal,
+    .pin-reveal:focus-visible,
+    .pin-reveal[aria-pressed="true"] {
+      opacity: 1;
+    }
+  }
   .pt-safe {
     padding-top: env(safe-area-inset-top);
   }
@@ -674,7 +833,7 @@ html[data-reading="sans"] {
 }
 @media (max-width: 767.98px) {
   .chat-viewport {
-    height: calc(100dvh - 3.5rem - 1px - 4rem - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+    height: calc(100dvh - 3.5rem - 1px - 4.25rem - 10px - env(safe-area-inset-bottom, 0px));
   }
   .kb-open .chat-viewport {
     height: calc(100dvh - 3.5rem - 1px - env(safe-area-inset-top, 0px) - var(--kb-offset, 0px));
@@ -711,5 +870,12 @@ html[data-reading="sans"] {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+  .merlin-skeleton {
+    opacity: 1 !important;
+    animation: none !important;
+  }
+  .merlin-skeleton::after {
+    display: none !important;
   }
 }

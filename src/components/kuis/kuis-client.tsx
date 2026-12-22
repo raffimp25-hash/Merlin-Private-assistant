@@ -5,7 +5,6 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
   AlertTriangle,
-  ArrowRight,
   CheckCircle2,
   ClipboardList,
   Clock,
@@ -13,6 +12,7 @@ import {
   ListChecks,
   Loader2,
   Play,
+  RotateCcw,
   Timer,
 } from "lucide-react";
 import { formatDateID, formatRelativeID } from "@/lib/utils";
@@ -23,7 +23,6 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { SegmentedControl } from "@/components/ui/segmented-control";
 import { Label, Select } from "@/components/ui/input";
-import { PageWorkspace, PanelToggleButton } from "@/components/workspace-panel";
 
 export interface AttemptListRow {
   id: string;
@@ -48,13 +47,50 @@ const DURATION_OPTIONS = [
   { value: 1800, label: "30 menit" },
 ];
 
-function statusLabel(row: AttemptListRow) {
-  if (row.status === "in_progress") return "Sedang dikerjakan";
-  if (row.status === "expired") return "Waktu habis";
-  return "Selesai";
+/** Normalises the RPC status vocabulary (`submitted` = `completed`, `expired` = `abandoned`). */
+function normalizedStatus(status: string): "in_progress" | "completed" | "abandoned" {
+  if (status === "in_progress") return "in_progress";
+  if (status === "submitted" || status === "completed") return "completed";
+  return "abandoned";
 }
 
-const SCORE_BADGE: Record<string, { variant: "warn" | "mid" | "ok"; icon: React.ComponentType<{ className?: string }>; label: string }> = {
+function isLiveInProgress(a: AttemptListRow) {
+  if (a.status !== "in_progress") return false;
+  if (a.mode === "practice") return true;
+  const deadline = new Date(a.deadline_at).getTime();
+  return Number.isFinite(deadline) ? deadline > Date.now() : true;
+}
+
+/** Completed = explicit submit with a score; abandoned/expired sessions never pollute averages. */
+function isCompleted(a: AttemptListRow) {
+  return normalizedStatus(a.status) === "completed" && a.score != null;
+}
+
+function durationSeconds(a: AttemptListRow): number | null {
+  if (typeof a.duration_seconds === "number" && Number.isFinite(a.duration_seconds) && a.duration_seconds >= 0) {
+    return Math.round(a.duration_seconds);
+  }
+  if (!a.submitted_at) return null;
+  const ms = new Date(a.submitted_at).getTime() - new Date(a.started_at).getTime();
+  if (!Number.isFinite(ms) || ms < 0) return null;
+  return Math.round(ms / 1000);
+}
+
+function formatMmSs(totalSec: number) {
+  const m = Math.floor(totalSec / 60);
+  const s = totalSec % 60;
+  return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+}
+
+function scoreBandOf(score: number | null) {
+  if (score == null) return null;
+  return scoreBand(score);
+}
+
+const SCORE_BADGE: Record<
+  string,
+  { variant: "warn" | "mid" | "ok"; icon: React.ComponentType<{ className?: string }>; label: string }
+> = {
   low: { variant: "warn", icon: AlertTriangle, label: "Perlu belajar lagi" },
   mid: { variant: "mid", icon: Contrast, label: "Cukup baik" },
   high: { variant: "ok", icon: CheckCircle2, label: "Mantap" },
@@ -76,7 +112,9 @@ export function KuisClient({
   const [duration, setDuration] = React.useState(600);
   const [starting, setStarting] = React.useState(false);
   const [startError, setStartError] = React.useState<string | null>(null);
-  const [panelOpen, setPanelOpen] = React.useState(false);
+  const [repeatError, setRepeatError] = React.useState<string | null>(null);
+  const [repeatingId, setRepeatingId] = React.useState<string | null>(null);
+  const [isPending, startTransition] = React.useTransition();
 
   const categoryOptions = React.useMemo(
     () =>
@@ -102,18 +140,46 @@ export function KuisClient({
     }
   }, [countOptions, count]);
 
-  async function start() {
-    if (starting || available === 0) return;
+  const liveAttempts = React.useMemo(
+    () => initialAttempts.filter(isLiveInProgress).sort((a, b) => b.started_at.localeCompare(a.started_at)),
+    [initialAttempts],
+  );
+
+  const completedAttempts = React.useMemo(() => initialAttempts.filter(isCompleted), [initialAttempts]);
+
+  const historyAttempts = React.useMemo(
+    () =>
+      initialAttempts
+        .filter((a) => !isLiveInProgress(a))
+        .sort((a, b) => (b.submitted_at ?? b.started_at).localeCompare(a.submitted_at ?? a.started_at)),
+    [initialAttempts],
+  );
+
+  const stats = React.useMemo(() => {
+    const total = completedAttempts.length;
+    const sum = completedAttempts.reduce((acc, a) => acc + (a.score ?? 0), 0);
+    const avg = total ? Math.round((sum / total) * 10) / 10 : null;
+    const best = total ? Math.max(...completedAttempts.map((a) => a.score ?? 0)) : null;
+    return { total, avg, best };
+  }, [completedAttempts]);
+
+  async function startAttempt(opts: {
+    mode: "tryout" | "practice";
+    category: string;
+    count: number;
+    duration: number;
+  }) {
+    if (starting || isPending) return;
     setStarting(true);
     setStartError(null);
     try {
       const supabase = createClient();
       const { data, error } = await supabase.rpc("start_quiz_attempt", {
-        p_mode: mode,
-        p_category: category || null,
+        p_mode: opts.mode,
+        p_category: opts.category || null,
         p_topic: null,
-        p_count: count,
-        p_duration_seconds: mode === "tryout" ? duration : 0,
+        p_count: opts.count,
+        p_duration_seconds: opts.mode === "tryout" ? opts.duration : 0,
       });
       if (error) throw error;
       const payload = data as { attempt?: { id?: string }; error?: string } | null;
@@ -123,7 +189,9 @@ export function KuisClient({
       }
       const id = payload?.attempt?.id;
       if (!id) throw new Error("attempt");
-      router.push(`/kuis/${id}`);
+      startTransition(() => {
+        router.push(`/kuis/${id}`);
+      });
     } catch {
       setStartError("Tidak dapat memulai sesi kuis. Periksa koneksi internetmu lalu coba lagi.");
     } finally {
@@ -131,284 +199,330 @@ export function KuisClient({
     }
   }
 
-  const sortedAttempts = React.useMemo(
-    () =>
-      [...initialAttempts].sort(
-        (a, b) => Number(b.status === "in_progress") - Number(a.status === "in_progress"),
-      ),
-    [initialAttempts],
-  );
+  function start() {
+    void startAttempt({ mode, category, count, duration });
+  }
 
-  const stats = React.useMemo(() => {
-    const total = initialAttempts.length;
-    const completed = initialAttempts.filter((a) => a.status !== "in_progress" && a.score != null);
-    const avg = completed.length
-      ? Math.round(completed.reduce((sum, a) => sum + (a.score ?? 0), 0) / completed.length)
-      : null;
-    const best = completed.length ? Math.max(...completed.map((a) => a.score ?? 0)) : null;
-    return { total, avg, best };
-  }, [initialAttempts]);
+  async function repeatAttempt(row: AttemptListRow) {
+    if (repeatingId) return;
+    setRepeatError(null);
+    setRepeatingId(row.id);
+    try {
+      const supabase = createClient();
+      const repeatCount = Math.min(Math.max(row.total_count, 1), 50);
+      const { data, error } = await supabase.rpc("start_quiz_attempt", {
+        p_mode: row.mode === "practice" ? "practice" : "tryout",
+        p_category: row.category || null,
+        p_topic: null,
+        p_count: repeatCount,
+        p_duration_seconds: row.mode === "practice" ? 0 : 600,
+      });
+      if (error) throw error;
+      const payload = data as { attempt?: { id?: string }; error?: string } | null;
+      if (payload?.error === "NO_PROBLEMS") {
+        setRepeatError("Belum ada cukup soal untuk mengulang sesi ini.");
+        return;
+      }
+      const id = payload?.attempt?.id;
+      if (!id) throw new Error("attempt");
+      startTransition(() => {
+        router.push(`/kuis/${id}`);
+      });
+    } catch {
+      setRepeatError("Tidak dapat mengulang sesi. Periksa koneksi internetmu lalu coba lagi.");
+    } finally {
+      setRepeatingId(null);
+    }
+  }
 
   const noBank = totalProblems === 0;
-
-  const panel = (
-    <div className="pb-6">
-      <section aria-label="Statistik sesi kuis" className="border-b border-hairline">
-        <div className="grid grid-cols-3 divide-x divide-hairline">
-          <StatCell label="Total sesi" value={formatNumberId(stats.total)} />
-          <StatCell label="Rata-rata" value={stats.avg == null ? "—" : formatNumberId(stats.avg)} />
-          <StatCell label="Terbaik" value={stats.best == null ? "—" : formatNumberId(stats.best)} />
-        </div>
-      </section>
-
-      <section aria-labelledby="riwayat-kuis" className="pt-4">
-        <h2
-          id="riwayat-kuis"
-          className="mb-2 px-4 text-[12px] font-semibold uppercase tracking-[0.08em] text-fg-subtle"
-        >
-          Riwayat kuis
-        </h2>
-
-        {sortedAttempts.length === 0 ? (
-          <div className="mx-4 rounded-xl border border-dashed border-hairline-strong px-4 py-8 text-center">
-            <div className="mx-auto mb-3 grid size-10 place-items-center rounded-lg bg-surface-raised text-fg-muted">
-              <ClipboardList className="size-5" aria-hidden />
-            </div>
-            <p className="text-[14px] font-medium text-fg-primary">Belum ada riwayat sesi kuis</p>
-            <p className="mx-auto mt-1 max-w-[30ch] text-[13px] leading-relaxed text-fg-muted">
-              Hasil latihan dan try-out kamu akan tercatat di sini.
-            </p>
-          </div>
-        ) : (
-          <ul className="divide-y divide-hairline border-y border-hairline bg-surface">
-            {sortedAttempts.map((a) => {
-              const inProgress = a.status === "in_progress";
-              const band = scoreBand(a.score);
-              const tone = band ? SCORE_BADGE[band] : null;
-              const title = `${a.mode === "practice" ? "Latihan" : "Try-out"} · ${
-                a.category ? CATEGORY_LABEL[a.category] ?? a.category : "Semua kategori"
-              }`;
-              return (
-                <li key={a.id}>
-                  <Link
-                    href={`/kuis/${a.id}`}
-                    className="group flex min-h-14 items-center gap-2.5 px-4 py-2.5 outline-none transition-colors duration-150 ease-out hover:bg-surface-raised/60 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-focus-ring motion-reduce:transition-none"
-                  >
-                    {inProgress ? (
-                      <span
-                        aria-label="Sedang dikerjakan"
-                        className="inline-flex h-7 min-w-[64px] shrink-0 items-center justify-center gap-1 rounded-md bg-accent-soft px-2 text-[12px] font-medium tabular-nums text-accent-link"
-                      >
-                        <Loader2 className="size-3.5 animate-spin motion-reduce:animate-none" aria-hidden />
-                        …
-                      </span>
-                    ) : tone ? (
-                      <Badge
-                        variant={tone.variant}
-                        icon={tone.icon}
-                        aria-label={`Skor ${a.score ?? 0} dari 100, ${tone.label}`}
-                        className="h-7 min-w-[64px] shrink-0 justify-center px-2 text-[12px]"
-                      >
-                        {a.score ?? 0}/100
-                      </Badge>
-                    ) : (
-                      <Badge className="h-7 min-w-[64px] shrink-0 justify-center px-2">—</Badge>
-                    )}
-                    <span className="min-w-0 flex-1">
-                      <span className="block truncate text-[13.5px] font-medium tracking-[-0.01em] text-fg-primary group-hover:text-accent-link">
-                        {title}
-                      </span>
-                      <span className="mt-0.5 block truncate text-[12px] text-fg-muted">
-                        {inProgress
-                          ? `${statusLabel(a)} · ${formatRelativeID(a.started_at)}`
-                          : `${a.correct_count ?? 0}/${a.total_count} benar · ${formatDateID(a.submitted_at ?? a.started_at)}`}
-                      </span>
-                    </span>
-                    <ArrowRight
-                      className="size-4 shrink-0 text-fg-subtle transition-transform duration-150 ease-out group-hover:translate-x-0.5 group-hover:text-accent-link motion-reduce:transition-none"
-                      aria-hidden
-                    />
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-      </section>
-    </div>
-  );
+  const busy = starting || isPending;
 
   return (
-    <PageWorkspace
-      panel={panel}
-      panelLabel="Riwayat & statistik kuis"
-      panelOpen={panelOpen}
-      onPanelOpenChange={setPanelOpen}
-    >
-      <div className="border-b border-hairline px-4 pb-5 pt-5 md:px-8 md:pt-6">
-        <div className="flex items-start justify-between gap-3">
-          <div className="min-w-0">
-            <h1 className="font-display text-[30px] font-semibold leading-tight tracking-[-0.015em] md:text-[34px]">
-              Kuis
-            </h1>
-            <p className="mt-1 max-w-2xl text-sm text-fg-muted">
-              Latihan dan try-out berskor dari bank soal Pustaka. Jawaban tersimpan otomatis, waktu dihitung di server.
-            </p>
-          </div>
-          <PanelToggleButton
-            open={panelOpen}
-            onToggle={() => setPanelOpen((v) => !v)}
-            label="Riwayat"
-            className="mt-1"
-          />
-        </div>
+    <div className="mx-auto w-full max-w-5xl px-4 pb-10 pt-5 md:px-8 md:pt-6">
+      <div className="border-b border-hairline pb-5">
+        <h1 className="font-display text-[30px] font-semibold leading-tight tracking-[-0.015em] md:text-[34px]">
+          Kuis
+        </h1>
+        <p className="mt-1 max-w-2xl text-sm text-fg-muted">
+          Latihan dan try-out berskor dari bank soal Pustaka. Jawaban tersimpan otomatis, waktu dihitung di server.
+        </p>
       </div>
 
-      <div className="px-4 py-5 md:px-8 md:py-6">
-        {noBank ? (
-          <div className="rounded-xl border border-hairline bg-surface px-5 py-12 text-center shadow-card-sm">
-            <div className="mx-auto mb-3 grid size-11 place-items-center rounded-xl bg-surface-raised text-fg-muted">
-              <ListChecks className="size-5" aria-hidden />
-            </div>
-            <h2 className="text-[16px] font-semibold tracking-[-0.01em]">Bank soal belum tersedia</h2>
-            <p className="mx-auto mt-1.5 max-w-sm text-sm leading-relaxed text-fg-muted">
-              Soal pilihan ganda dari Pustaka akan tampil di sini begitu koleksinya tersedia.
-            </p>
-            <Button asChild variant="outline" size="sm" className="mt-4">
-              <Link href="/pustaka">Buka Pustaka</Link>
-            </Button>
-          </div>
-        ) : (
-          <div className="max-w-[640px]">
-            <section className="rounded-xl border border-hairline bg-surface p-5 shadow-card-sm sm:p-6">
-              <h2 className="font-display text-[22px] font-semibold leading-tight tracking-[-0.01em]">
-                Mulai kuis baru
-              </h2>
-              <p className="mt-1 text-sm text-fg-muted">
-                Tersedia <span className="tabular-nums">{formatNumberId(totalProblems)}</span> soal di bank soal.
-                Setiap sesi kuis mengambil soal acak sesuai pilihanmu.
-              </p>
-
-              <div className="mt-5 space-y-5">
-                <div>
-                  <p id="quiz-mode-label" className="mb-1.5 text-[13px] font-medium text-fg-secondary">
-                    Mode
-                  </p>
-                  <SegmentedControl
-                    ariaLabel="Mode kuis"
-                    value={mode}
-                    onChange={(v) => setMode(v)}
-                    showIconWhen="active"
-                    options={[
-                      { value: "tryout", label: "Try-out", icon: CheckCircle2 },
-                      { value: "practice", label: "Latihan", icon: CheckCircle2 },
-                    ]}
-                  />
-                  <p className="mt-1.5 text-[12px] text-fg-muted">
-                    {mode === "tryout"
-                      ? "Try-out: berskor, ada batas waktu."
-                      : "Latihan: berskor, tanpa batas waktu dan pembahasan langsung tersedia."}
+      {/* Lanjutkan sesi — in_progress sessions stay out of score history */}
+      {liveAttempts.length > 0 && (
+        <section aria-label="Lanjutkan sesi" className="mt-5 space-y-2">
+          {liveAttempts.map((a) => (
+            <div
+              key={a.id}
+              className="flex flex-col gap-3 rounded-xl border border-accent/25 bg-accent-soft/60 px-4 py-3.5 sm:flex-row sm:items-center"
+            >
+              <div className="flex min-w-0 flex-1 items-start gap-3">
+                <span className="mt-0.5 grid size-9 shrink-0 place-items-center rounded-lg bg-surface text-accent-link">
+                  <Clock className="size-4" aria-hidden />
+                </span>
+                <div className="min-w-0">
+                  <p className="text-[14px] font-semibold tracking-[-0.01em] text-fg-primary">Lanjutkan sesi</p>
+                  <p className="mt-0.5 truncate text-[12.5px] text-fg-muted">
+                    {a.mode === "practice" ? "Latihan" : "Try-out"} ·{" "}
+                    {a.category ? CATEGORY_LABEL[a.category] ?? a.category : "Semua kategori"} · {a.total_count} soal ·{" "}
+                    {formatRelativeID(a.started_at)}
                   </p>
                 </div>
+              </div>
+              <Button asChild size="sm" className="self-start sm:self-auto">
+                <Link href={`/kuis/${a.id}`}>Lanjutkan</Link>
+              </Button>
+            </div>
+          ))}
+        </section>
+      )}
 
+      {noBank ? (
+        <div className="mt-6 rounded-xl border border-hairline bg-surface px-5 py-12 text-center shadow-card-sm">
+          <div className="mx-auto mb-3 grid size-11 place-items-center rounded-xl bg-surface-raised text-fg-muted">
+            <ListChecks className="size-5" aria-hidden />
+          </div>
+          <h2 className="text-[16px] font-semibold tracking-[-0.01em]">Bank soal belum tersedia</h2>
+          <p className="mx-auto mt-1.5 max-w-sm text-sm leading-relaxed text-fg-muted">
+            Soal pilihan ganda dari Pustaka akan tampil di sini begitu koleksinya tersedia.
+          </p>
+          <Button asChild variant="outline" size="sm" className="mt-4">
+            <Link href="/pustaka">Buka Pustaka</Link>
+          </Button>
+        </div>
+      ) : (
+        <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_300px]">
+          {/* Configure */}
+          <section aria-labelledby="mulai-kuis" className="rounded-xl border border-hairline bg-surface p-5 shadow-card-sm sm:p-6">
+            <h2 id="mulai-kuis" className="font-display text-[22px] font-semibold leading-tight tracking-[-0.01em]">
+              Mulai kuis baru
+            </h2>
+            <p className="mt-1 text-sm text-fg-muted">
+              Tersedia <span className="tabular-nums">{formatNumberId(totalProblems)}</span> soal di bank soal. Setiap
+              sesi kuis mengambil soal acak sesuai pilihanmu.
+            </p>
+
+            <div className="mt-5 space-y-5">
+              <div>
+                <p id="quiz-mode-label" className="mb-1.5 text-[13px] font-medium text-fg-secondary">
+                  Mode
+                </p>
+                <SegmentedControl
+                  ariaLabel="Mode kuis"
+                  value={mode}
+                  onChange={(v) => setMode(v)}
+                  showIconWhen="active"
+                  options={[
+                    { value: "tryout", label: "Try-out", icon: CheckCircle2 },
+                    { value: "practice", label: "Latihan", icon: CheckCircle2 },
+                  ]}
+                />
+                <p className="mt-1.5 text-[12px] text-fg-muted">
+                  {mode === "tryout"
+                    ? "Try-out: berskor, ada batas waktu."
+                    : "Latihan: berskor, tanpa batas waktu dan pembahasan langsung tersedia."}
+                </p>
+              </div>
+
+              <div>
+                <Label htmlFor="quiz-category">Kategori</Label>
+                <Select id="quiz-category" value={category} onChange={(e) => setCategory(e.target.value)} disabled={busy}>
+                  <option value="">Semua kategori ({formatNumberId(totalProblems)} soal)</option>
+                  {categoryOptions.map((c) => (
+                    <option key={c.key} value={c.key}>
+                      {c.label} ({formatNumberId(c.n)} soal)
+                    </option>
+                  ))}
+                </Select>
+              </div>
+
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div>
-                  <Label htmlFor="quiz-category">Kategori</Label>
-                  <Select id="quiz-category" value={category} onChange={(e) => setCategory(e.target.value)}>
-                    <option value="">Semua kategori ({formatNumberId(totalProblems)} soal)</option>
-                    {categoryOptions.map((c) => (
-                      <option key={c.key} value={c.key}>
-                        {c.label} ({formatNumberId(c.n)} soal)
+                  <Label htmlFor="quiz-count">Jumlah soal</Label>
+                  <Select
+                    id="quiz-count"
+                    value={String(count)}
+                    onChange={(e) => setCount(Number(e.target.value))}
+                    disabled={countOptions.length === 0 || busy}
+                  >
+                    {countOptions.map((n) => (
+                      <option key={n} value={n}>
+                        {formatNumberId(n)} soal
                       </option>
                     ))}
                   </Select>
                 </div>
-
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                  <div>
-                    <Label htmlFor="quiz-count">Jumlah soal</Label>
-                    <Select
-                      id="quiz-count"
-                      value={String(count)}
-                      onChange={(e) => setCount(Number(e.target.value))}
-                      disabled={countOptions.length === 0}
-                    >
-                      {countOptions.map((n) => (
-                        <option key={n} value={n}>
-                          {formatNumberId(n)} soal
-                        </option>
-                      ))}
-                    </Select>
-                  </div>
-                  <div>
-                    <Label htmlFor="quiz-duration">Batas waktu</Label>
-                    <Select
-                      id="quiz-duration"
-                      value={mode === "practice" ? "0" : String(duration)}
-                      onChange={(e) => setDuration(Number(e.target.value))}
-                      disabled={mode === "practice"}
-                    >
-                      {mode === "practice" ? (
-                        <option value="0">Tanpa batas</option>
-                      ) : (
-                        DURATION_OPTIONS.map((d) => (
-                          <option key={d.value} value={d.value}>
-                            {d.label}
-                          </option>
-                        ))
-                      )}
-                    </Select>
-                  </div>
-                </div>
-
-                {startError && (
-                  <p
-                    role="alert"
-                    className="flex items-start gap-2 rounded-lg border border-danger-fg/25 bg-danger-bg px-3 py-2.5 text-[13px] text-danger-fg"
+                <div>
+                  <Label htmlFor="quiz-duration">Batas waktu</Label>
+                  <Select
+                    id="quiz-duration"
+                    value={mode === "practice" ? "0" : String(duration)}
+                    onChange={(e) => setDuration(Number(e.target.value))}
+                    disabled={mode === "practice" || busy}
                   >
-                    <AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden />
-                    <span>{startError}</span>
-                  </p>
-                )}
+                    {mode === "practice" ? (
+                      <option value="0">Tanpa batas</option>
+                    ) : (
+                      DURATION_OPTIONS.map((d) => (
+                        <option key={d.value} value={d.value}>
+                          {d.label}
+                        </option>
+                      ))
+                    )}
+                  </Select>
+                </div>
+              </div>
 
-                <Button
-                  type="button"
-                  variant="cta"
-                  size="lg"
-                  className="w-full sm:w-auto"
-                  onClick={() => void start()}
-                  disabled={starting || available === 0}
+              {startError && (
+                <p
+                  role="alert"
+                  className="flex items-start gap-2 rounded-lg border border-danger-fg/25 bg-danger-bg px-3 py-2.5 text-[13px] text-danger-fg"
                 >
-                  {starting ? (
-                    <Loader2 className="animate-spin motion-reduce:animate-none" aria-hidden />
-                  ) : (
-                    <Play aria-hidden />
-                  )}
-                  {starting ? "Menyiapkan sesi kuis..." : "Mulai kuis"}
-                </Button>
+                  <AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden />
+                  <span>{startError}</span>
+                </p>
+              )}
 
-                <ul className="space-y-2 border-t border-hairline pt-4 text-[13px] leading-relaxed text-fg-muted">
-                  <li className="flex items-start gap-2">
-                    <Timer className="mt-0.5 size-4 shrink-0" aria-hidden />
-                    <span>
-                      {mode === "tryout"
-                        ? "Timer berjalan di server. Jika waktu habis, jawaban yang sudah tersimpan dinilai otomatis."
-                        : "Mode latihan tidak punya batas waktu. Pembahasan tampil setelah kamu mengirim jawaban."}
-                    </span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <Clock className="mt-0.5 size-4 shrink-0" aria-hidden />
-                    <span>
-                      Kamu boleh menutup halaman ini; sesi kuis berstatus &ldquo;Sedang dikerjakan&rdquo; bisa dilanjutkan
-                      dari daftar riwayat.
-                    </span>
-                  </li>
-                </ul>
+              <Button
+                type="button"
+                variant="cta"
+                size="lg"
+                className="min-w-[184px]"
+                onClick={start}
+                disabled={busy || available === 0}
+                aria-busy={busy}
+              >
+                {busy ? (
+                  <Loader2 className="animate-spin motion-reduce:animate-none" aria-hidden />
+                ) : (
+                  <Play aria-hidden />
+                )}
+                {busy ? "Menyiapkan sesi…" : "Mulai kuis"}
+              </Button>
+            </div>
+          </section>
+
+          {/* Stats + history */}
+          <div className="min-w-0 space-y-5">
+            <section aria-label="Statistik sesi kuis" className="rounded-xl border border-hairline bg-surface">
+              <div className="grid grid-cols-3 divide-x divide-hairline">
+                <StatCell label="Sesi selesai" value={formatNumberId(stats.total)} />
+                <StatCell label="Rata-rata" value={stats.avg == null ? "—" : stats.avg.toFixed(1)} />
+                <StatCell label="Terbaik" value={stats.best == null ? "—" : formatNumberId(stats.best)} />
               </div>
             </section>
+
+            <section aria-labelledby="riwayat-kuis" className="overflow-hidden rounded-xl border border-hairline bg-surface">
+              <h2 id="riwayat-kuis" className="border-b border-hairline px-4 py-3 text-[13px] font-semibold tracking-[-0.005em] text-fg-primary">
+                Riwayat kuis
+              </h2>
+
+              {repeatError && (
+                <p role="alert" className="border-b border-hairline bg-danger-bg px-4 py-2 text-[12.5px] text-danger-fg">
+                  {repeatError}
+                </p>
+              )}
+
+              {historyAttempts.length === 0 ? (
+                <div className="px-4 py-8 text-center">
+                  <div className="mx-auto mb-3 grid size-10 place-items-center rounded-lg bg-surface-raised text-fg-muted">
+                    <ClipboardList className="size-5" aria-hidden />
+                  </div>
+                  <p className="text-[14px] font-medium text-fg-primary">Belum ada riwayat sesi kuis</p>
+                  <p className="mx-auto mt-1 max-w-[30ch] text-[13px] leading-relaxed text-fg-muted">
+                    Hasil latihan dan try-out kamu akan tercatat di sini.
+                  </p>
+                </div>
+              ) : (
+                <ul className="divide-y divide-hairline">
+                  {historyAttempts.map((a) => {
+                    const status = normalizedStatus(a.status);
+                    const band = scoreBandOf(a.score);
+                    const tone = band ? SCORE_BADGE[band] : null;
+                    const categoryLabel = a.category ? CATEGORY_LABEL[a.category] ?? a.category : "Semua kategori";
+                    const dur = durationSeconds(a);
+                    const isAbandoned = status === "abandoned";
+                    const meta = [
+                      categoryLabel,
+                      `${a.total_count} soal`,
+                      dur != null && !isAbandoned ? formatMmSs(dur) : null,
+                      !isAbandoned && a.score != null ? Number(a.score).toFixed(1) : null,
+                    ]
+                      .filter(Boolean)
+                      .join(" · ");
+                    return (
+                      <li key={a.id} className="flex flex-wrap items-center gap-x-2 gap-y-1.5 px-4 py-3">
+                        <Link
+                          href={`/kuis/${a.id}`}
+                          className="group min-w-0 flex-1 basis-48 rounded-md py-1 outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
+                        >
+                          <span className="block truncate text-[13.5px] font-medium tracking-[-0.01em] text-fg-primary group-hover:text-accent-link">
+                            {a.mode === "practice" ? "Latihan" : "Try-out"} · {categoryLabel}
+                          </span>
+                          <span className="mt-0.5 block truncate text-[12px] tabular-nums text-fg-muted">
+                            {meta || `${a.total_count} soal`}
+                            <span className="text-fg-subtle"> · {formatDateID(a.submitted_at ?? a.started_at)}</span>
+                          </span>
+                        </Link>
+                        <div className="flex shrink-0 items-center gap-1.5">
+                          {isAbandoned ? (
+                            <Badge variant="neutral">{a.status === "expired" ? "Waktu habis" : "Ditinggalkan"}</Badge>
+                          ) : tone ? (
+                            <Badge
+                              variant={tone.variant}
+                              aria-label={`Skor ${a.score ?? 0} dari 100, ${tone.label}`}
+                            >
+                              {Number(a.score ?? 0).toFixed(1)}
+                            </Badge>
+                          ) : null}
+                          <button
+                            type="button"
+                            onClick={() => void repeatAttempt(a)}
+                            disabled={Boolean(repeatingId)}
+                            aria-label={`Ulangi ${a.mode === "practice" ? "latihan" : "try-out"} ${categoryLabel}`}
+                            className="inline-flex h-11 items-center gap-1 rounded-lg px-2 text-[12.5px] font-semibold text-fg-secondary outline-none transition-[background-color,scale] duration-100 hover:bg-surface-raised hover:text-fg-primary active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring disabled:opacity-50"
+                          >
+                            {repeatingId === a.id ? (
+                              <Loader2 className="size-3.5 animate-spin motion-reduce:animate-none" aria-hidden />
+                            ) : (
+                              <RotateCcw className="size-3.5" aria-hidden />
+                            )}
+                            Ulangi
+                          </button>
+                          <Link
+                            href={`/kuis/${a.id}`}
+                            aria-label={`Ulas ${a.mode === "practice" ? "latihan" : "try-out"} ${categoryLabel}`}
+                            className="inline-flex h-11 min-w-11 items-center justify-center rounded-lg px-2 text-[12.5px] font-semibold text-accent-link outline-none transition-[background-color,scale] duration-100 hover:bg-accent-soft active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
+                          >
+                            Ulas
+                          </Link>
+                        </div>
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+            </section>
+
+            <ul className="space-y-2 px-1 text-[12.5px] leading-relaxed text-fg-muted">
+              <li className="flex items-start gap-2">
+                <Timer className="mt-0.5 size-4 shrink-0" aria-hidden />
+                <span>
+                  {mode === "tryout"
+                    ? "Timer berjalan di server. Jika waktu habis, jawaban yang sudah tersimpan dinilai otomatis."
+                    : "Mode latihan tidak punya batas waktu. Pembahasan tampil setelah kamu mengirim jawaban."}
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <Clock className="mt-0.5 size-4 shrink-0" aria-hidden />
+                <span>Sesi yang belum selesai muncul sebagai “Lanjutkan sesi” dan tidak dihitung dalam rata-rata.</span>
+              </li>
+            </ul>
           </div>
-        )}
-      </div>
-    </PageWorkspace>
+        </div>
+      )}
+    </div>
   );
 }
 

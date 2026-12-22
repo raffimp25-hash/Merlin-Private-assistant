@@ -3,13 +3,14 @@
 import * as React from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { AUTH_CHANNEL } from "@/lib/offline";
-import { applyTheme, getStoredTheme } from "@/lib/theme";
+import { applyGlass, applyTheme, getStoredGlass, getStoredTheme } from "@/lib/theme";
 
 /** Re-applies the manual theme-color override after every App Router navigation. */
 function ThemeRouteSync() {
   const pathname = usePathname();
   React.useEffect(() => {
     applyTheme(getStoredTheme(), false);
+    applyGlass(getStoredGlass(), false);
   }, [pathname]);
 
   React.useEffect(() => {

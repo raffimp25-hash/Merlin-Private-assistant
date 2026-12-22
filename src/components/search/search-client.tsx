@@ -3,13 +3,13 @@
 import * as React from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { BookOpen, FileText, Loader2, NotebookPen, Search, X } from "lucide-react";
-import { cn, formatRelativeID } from "@/lib/utils";
-import { CATEGORY_LABEL, TYPE_LABEL, categoryTone } from "@/lib/app-config";
+import { BookOpen, FileText, NotebookPen, Search, X } from "lucide-react";
+import { formatRelativeID } from "@/lib/utils";
+import { CATEGORY_LABEL, TYPE_LABEL } from "@/lib/app-config";
 import type { SearchResult } from "@/lib/db-types";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Skeleton } from "@/components/ui/card";
+import { Skeleton } from "@/components/ui/skeleton";
 import { SegmentedControl } from "@/components/ui/segmented-control";
 
 const SCOPE_OPTIONS = [
@@ -21,14 +21,6 @@ const SCOPE_OPTIONS = [
 const SUGGESTIONS = ["hukum ohm", "integral parsial", "osilasi harmonik", "gerbang logika", "subnetting"];
 
 type Scope = (typeof SCOPE_OPTIONS)[number]["value"];
-
-const toneClass: Record<string, string> = {
-  mtk: "bg-cat-mtk-soft text-cat-mtk",
-  fisika: "bg-cat-fisika-soft text-cat-fisika",
-  elektronika: "bg-cat-elektronika-soft text-cat-elektronika",
-  komputer: "bg-cat-komputer-soft text-cat-komputer",
-  jaringan: "bg-cat-jaringan-soft text-cat-jaringan",
-};
 
 function highlightSnippet(snippet: string, q: string) {
   const terms = Array.from(new Set(q.toLowerCase().split(/\s+/).filter((t) => t.length >= 3))).slice(0, 6);
@@ -126,16 +118,10 @@ export function SearchClient() {
 
   function renderItem(r: SearchResult) {
     const isLib = r.source === "library";
-    const tone = isLib && r.category ? categoryTone(r.category) : null;
     const Icon = isLib ? BookOpen : r.kind === "bookmark" ? BookOpen : r.kind === "journal" ? NotebookPen : FileText;
     return (
       <li key={`${r.source}-${r.id}`} className="group relative flex items-start gap-3 px-4 py-3.5 transition-colors duration-150 ease-out hover:bg-surface-raised/70 focus-within:bg-surface-raised/40 motion-reduce:transition-none sm:gap-3.5 sm:px-5">
-        <span
-          className={cn(
-            "mt-0.5 grid size-8 shrink-0 place-items-center rounded-lg",
-            tone ? toneClass[tone] : "bg-surface-raised text-fg-secondary",
-          )}
-        >
+        <span className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-lg border border-hairline bg-surface-raised text-fg-secondary">
           <Icon className="size-4" aria-hidden />
         </span>
         <div className="min-w-0 flex-1">
@@ -147,7 +133,7 @@ export function SearchClient() {
               {r.title}
             </Link>
             {isLib ? (
-              <span className={cn("shrink-0 rounded-sm px-1.5 py-0.5 text-[11px] font-medium", tone ? toneClass[tone] : "bg-surface-raised text-fg-muted")}>
+              <span className="shrink-0 rounded-sm bg-surface-raised px-1.5 py-0.5 text-[11px] font-medium text-fg-muted">
                 {TYPE_LABEL[r.type ?? ""] ?? "Pustaka"}
                 {r.category && r.category !== "umum" ? ` · ${CATEGORY_LABEL[r.category] ?? r.category}` : ""}
               </span>
@@ -225,8 +211,7 @@ export function SearchClient() {
             size="sm"
           />
           {loading && (
-            <span className="inline-flex items-center gap-1.5 text-[13px] text-fg-muted" role="status">
-              <Loader2 className="size-3.5 animate-spin motion-reduce:animate-none" aria-hidden />
+            <span className="inline-flex items-center gap-1.5 text-[13px] text-fg-muted" role="status" aria-live="polite">
               Mencari…
             </span>
           )}
@@ -262,11 +247,12 @@ export function SearchClient() {
       )}
 
       {hasQuery && !error && results === null && loading && (
-        <div className="overflow-hidden border border-hairline bg-surface shadow-card-sm rounded-xl" aria-busy="true">
+        <div className="overflow-hidden border border-hairline bg-surface shadow-card-sm rounded-xl" role="status" aria-busy="true" aria-label="Mencari">
+          <span className="sr-only">Mencari…</span>
           {[0, 1, 2].map((i) => (
             <div key={i} className="border-b border-hairline px-5 py-4 last:border-b-0">
-              <Skeleton className="mb-2 h-4 w-2/5" />
-              <Skeleton className="h-3.5 w-11/12" />
+              <Skeleton className="mb-2 h-4 w-2/5 rounded" />
+              <Skeleton className="h-3.5 w-11/12 rounded" />
             </div>
           ))}
         </div>
@@ -294,20 +280,20 @@ export function SearchClient() {
         <div className="space-y-5">
           {personal.length > 0 && (
             <section aria-label="Hasil dari data pribadi">
-              <h2 className="mb-2 flex items-center gap-2 px-1 text-[12px] font-semibold uppercase tracking-wider text-fg-muted">
-                <NotebookPen className="size-3.5" aria-hidden />
+              <h2 className="mb-2 flex items-center gap-2 px-1 text-[12.5px] font-semibold text-fg-secondary">
+                <NotebookPen className="size-3.5 text-fg-muted" aria-hidden />
                 Data pribadi
-                <span className="font-normal normal-case tracking-normal tabular-nums">({personal.length})</span>
+                <span className="font-normal tabular-nums text-fg-subtle">({personal.length})</span>
               </h2>
               <ul className="divide-y divide-hairline overflow-hidden border border-hairline bg-surface shadow-card-sm rounded-xl">{personal.map(renderItem)}</ul>
             </section>
           )}
           {library.length > 0 && (
             <section aria-label="Hasil dari Pustaka">
-              <h2 className="mb-2 flex items-center gap-2 px-1 text-[12px] font-semibold uppercase tracking-wider text-fg-muted">
-                <BookOpen className="size-3.5" aria-hidden />
+              <h2 className="mb-2 flex items-center gap-2 px-1 text-[12.5px] font-semibold text-fg-secondary">
+                <BookOpen className="size-3.5 text-fg-muted" aria-hidden />
                 Pustaka
-                <span className="font-normal normal-case tracking-normal tabular-nums">({library.length})</span>
+                <span className="font-normal tabular-nums text-fg-subtle">({library.length})</span>
               </h2>
               <ul className="divide-y divide-hairline overflow-hidden border border-hairline bg-surface shadow-card-sm rounded-xl">{library.map(renderItem)}</ul>
             </section>

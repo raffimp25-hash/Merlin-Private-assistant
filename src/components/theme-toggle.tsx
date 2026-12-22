@@ -3,8 +3,48 @@
 import * as React from "react";
 import { Monitor, Moon, Sun } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { applyTheme, getStoredTheme, type ThemePref } from "@/lib/theme";
+import {
+  applyGlass,
+  applyTheme,
+  getStoredGlass,
+  getStoredTheme,
+  type GlassPref,
+  type ThemePref,
+} from "@/lib/theme";
 import { SegmentedControl } from "@/components/ui/segmented-control";
+
+const GLASS_OPTIONS: { value: GlassPref; label: string }[] = [
+  { value: "auto", label: "Otomatis" },
+  { value: "regular", label: "Regular" },
+  { value: "tinted", label: "Tinted" },
+  { value: "solid", label: "Solid" },
+];
+
+/** Mode Kaca (Audit v4 §3): Otomatis / Regular / Tinted / Solid. */
+export function GlassSegmented({ className, onSaved }: { className?: string; onSaved?: () => void }) {
+  const [glass, setGlass] = React.useState<GlassPref>("auto");
+  React.useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setGlass(getStoredGlass());
+  }, []);
+  function choose(value: GlassPref) {
+    setGlass(value);
+    applyGlass(value);
+    onSaved?.();
+  }
+  return (
+    <SegmentedControl
+      ariaLabel="Mode kaca"
+      value={glass}
+      onChange={choose}
+      options={GLASS_OPTIONS}
+      size="sm"
+      className={cn(className)}
+      optionClassName="px-1.5 text-[12px]"
+    />
+  );
+}
+
 
 const OPTIONS: { value: ThemePref; label: string; icon: typeof Sun }[] = [
   { value: "light", label: "Terang", icon: Sun },
@@ -12,7 +52,15 @@ const OPTIONS: { value: ThemePref; label: string; icon: typeof Sun }[] = [
   { value: "system", label: "Sistem", icon: Monitor },
 ];
 
-export function ThemeSegmented({ className, compact = false }: { className?: string; compact?: boolean }) {
+export function ThemeSegmented({
+  className,
+  compact = false,
+  onSaved,
+}: {
+  className?: string;
+  compact?: boolean;
+  onSaved?: () => void;
+}) {
   const [theme, setTheme] = React.useState<ThemePref>("light");
   React.useEffect(() => {
     // Hydration-safe: localStorage is only readable after mount.
@@ -23,6 +71,7 @@ export function ThemeSegmented({ className, compact = false }: { className?: str
   function choose(value: ThemePref) {
     setTheme(value);
     applyTheme(value);
+    onSaved?.();
   }
 
   return (

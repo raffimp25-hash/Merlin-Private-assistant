@@ -24,7 +24,7 @@ export function ProblemPractice({
   return (
     <div>
       <div className="border border-hairline bg-surface shadow-card-sm rounded-xl p-4 sm:p-5">
-        <p className="mb-2 text-[12px] font-semibold uppercase tracking-wider text-fg-muted">Soal</p>
+        <p className="mb-2 text-[12.5px] font-semibold text-fg-secondary">Soal</p>
         <Markdown content={question} />
       </div>
 
@@ -101,7 +101,7 @@ export function ProblemPractice({
             </p>
             {explanation.trim() && (
               <div className="mt-2">
-                <p className="mb-1 text-[12px] font-semibold uppercase tracking-wider text-fg-muted">Pembahasan</p>
+                <p className="mb-1 text-[12.5px] font-semibold text-fg-secondary">Pembahasan</p>
                 <Markdown content={explanation} />
               </div>
             )}

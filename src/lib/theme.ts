@@ -4,8 +4,10 @@ import { THEME_KEY, LEGACY_THEME_KEY } from "./offline";
 
 export type ThemePref = "light" | "dark" | "system";
 export type ReadingPref = "serif" | "sans";
+export type GlassPref = "auto" | "regular" | "tinted" | "solid";
 
 export const READING_KEY = "merlin:reading";
+export const GLASS_KEY = "merlin:glass";
 
 export const THEME_COLOR = { light: "#FAF8F5", dark: "#141210" } as const;
 
@@ -100,6 +102,32 @@ export function getStoredReading(): ReadingPref {
     return window.localStorage.getItem(READING_KEY) === "sans" ? "sans" : "serif";
   } catch {
     return "serif";
+  }
+}
+
+export function getStoredGlass(): GlassPref {
+  if (typeof window === "undefined") return "auto";
+  try {
+    const raw = window.localStorage.getItem(GLASS_KEY);
+    if (raw === "regular" || raw === "tinted" || raw === "solid" || raw === "auto") return raw;
+  } catch {
+    // ignore
+  }
+  return "auto";
+}
+
+/** Mode Kaca manual: regular (default), tinted (88%), solid (tanpa blur). */
+export function applyGlass(pref: GlassPref, persist = true) {
+  if (typeof document === "undefined") return;
+  const root = document.documentElement;
+  if (pref === "tinted" || pref === "solid") root.dataset.glassMode = pref;
+  else root.dataset.glassMode = "regular";
+  if (persist) {
+    try {
+      window.localStorage.setItem(GLASS_KEY, pref);
+    } catch {
+      // ignore
+    }
   }
 }
 

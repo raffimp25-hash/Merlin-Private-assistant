@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { useRouter } from "next/navigation";
+import { m } from "motion/react";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import {
   Search,
@@ -20,8 +21,8 @@ import { applyTheme, getStoredTheme } from "@/lib/theme";
 import { TYPE_LABEL } from "@/lib/app-config";
 import { cn } from "@/lib/utils";
 
-type GroupName = "Navigasi" | "Catatan Terbaru" | "Pustaka" | "Aksi Cepat" | "Pencarian";
-const GROUP_ORDER: GroupName[] = ["Navigasi", "Catatan Terbaru", "Pustaka", "Aksi Cepat", "Pencarian"];
+type GroupName = "Navigasi" | "Catatan terbaru" | "Pustaka" | "Aksi cepat" | "Pencarian";
+const GROUP_ORDER: GroupName[] = ["Navigasi", "Catatan terbaru", "Pustaka", "Aksi cepat", "Pencarian"];
 
 interface PaletteItem {
   id: string;
@@ -127,7 +128,7 @@ export function CommandTriggerButton({ onClick }: { onClick: () => void }) {
     <button
       type="button"
       onClick={onClick}
-      className="inline-flex h-11 w-full max-w-[400px] items-center gap-2 rounded-lg border border-hairline bg-surface px-3.5 text-[13px] text-fg-placeholder outline-none transition-colors duration-150 ease-out hover:border-border-control hover:text-fg-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
+      className="inline-flex h-11 w-full max-w-[400px] items-center gap-2 rounded-xl border border-hairline bg-surface px-3.5 text-[13px] text-fg-placeholder outline-none transition-[border-color,color,scale] duration-150 ease-out hover:border-border-control hover:text-fg-muted active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none"
     >
       <Search className="size-4 shrink-0" aria-hidden />
       <span className="flex-1 truncate text-left">Cari catatan, Pustaka, atau perintah...</span>
@@ -174,7 +175,7 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
             id: `e-${e.id}`,
             label,
             hint: e.kind === "journal" ? "Jurnal" : e.kind === "bookmark" ? "Bookmark" : "Catatan",
-            group: "Catatan Terbaru",
+            group: "Catatan terbaru",
             icon: e.kind === "journal" ? PenLine : e.kind === "bookmark" ? BookOpen : FileText,
             run: () => router.push(`/data/${e.kind === "bookmark" ? "bookmarks" : "notes"}/${e.id}`),
           });
@@ -184,7 +185,7 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
             id: `t-${t.id}`,
             label: t.title || "Percakapan",
             hint: "Percakapan",
-            group: "Catatan Terbaru",
+            group: "Catatan terbaru",
             icon: MessageCircle,
             run: () => router.push(`/?t=${t.id}`),
           });
@@ -221,12 +222,16 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
       { id: "n-set", label: "Pengaturan", hint: "Tema, privasi, ekspor", group: "Navigasi", icon: Settings, run: () => router.push("/pengaturan") },
     ];
     const actions: PaletteItem[] = [
-      { id: "a-note", label: "Tulis catatan baru", group: "Aksi Cepat", icon: PenLine, run: () => router.push("/data/notes/new") },
-      { id: "a-quiz", label: "Mulai kuis baru", group: "Aksi Cepat", icon: ListChecks, run: () => router.push("/kuis") },
+      { id: "a-new-chat", label: "Percakapan baru", keywords: "chat asisten", group: "Aksi cepat", icon: MessageCircle, run: () => {
+        router.push("/");
+        window.dispatchEvent(new Event("merlin:new-chat"));
+      } },
+      { id: "a-note", label: "Tulis catatan baru", group: "Aksi cepat", icon: PenLine, run: () => router.push("/data/notes/new") },
+      { id: "a-quiz", label: "Mulai kuis baru", group: "Aksi cepat", icon: ListChecks, run: () => router.push("/kuis") },
       {
         id: "a-theme",
         label: "Ganti tema (Terang → Gelap → Sistem)",
-        group: "Aksi Cepat",
+        group: "Aksi cepat",
         icon: SunMoon,
         run: () => {
           const cur = getStoredTheme();
@@ -315,8 +320,15 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
         title="Command palette"
         hideTitle
         hideClose
-        className="border border-hairline bg-surface-overlay shadow-overlay top-[15vh] max-w-[600px] translate-y-0 gap-0 overflow-hidden rounded-xl p-0"
+        glass
+        className="top-[15vh] max-w-[600px] translate-y-0 gap-0 overflow-hidden rounded-xl p-0"
       >
+        <m.div
+          initial={{ opacity: 0, scale: 0.96 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.15, ease: "easeOut" }}
+          className="flex flex-col overflow-hidden"
+        >
         <div className="flex items-center gap-2.5 border-b border-hairline px-4">
           <Search className="size-4 shrink-0 text-fg-muted" aria-hidden />
           <input
@@ -360,7 +372,7 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
             return (
               <React.Fragment key={item.id}>
                 {showGroup && (
-                  <p className="px-3 pb-1 pt-2.5 text-[11px] font-semibold uppercase tracking-wider text-fg-subtle">
+                  <p className="px-3 pb-1 pt-2.5 text-[12px] font-medium text-fg-subtle">
                     {item.group}
                   </p>
                 )}
@@ -401,6 +413,7 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
             tutup
           </span>
         </div>
+        </m.div>
       </DialogContent>
     </Dialog>
   );

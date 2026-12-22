@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import { m } from "motion/react";
 import { cn } from "@/lib/utils";
 
 export interface SegmentedOption<T extends string> {
@@ -21,9 +22,11 @@ interface SegmentedControlProps<T extends string> {
   showIconWhen?: "always" | "active";
 }
 
+const PILL_SPRING = { type: "spring" as const, visualDuration: 0.3, bounce: 0.12 };
+
 /**
  * Accessible radio-group segmented control following the WAI-ARIA radio pattern
- * (roving tabindex + arrow keys).
+ * (roving tabindex + arrow keys) with a single sliding glass pill (layoutId).
  */
 export function SegmentedControl<T extends string>({
   value,
@@ -36,6 +39,7 @@ export function SegmentedControl<T extends string>({
   showIconWhen = "always",
 }: SegmentedControlProps<T>) {
   const refs = React.useRef<Array<HTMLButtonElement | null>>([]);
+  const groupId = React.useId();
 
   function focusIndex(i: number) {
     const next = (i + options.length) % options.length;
@@ -77,17 +81,30 @@ export function SegmentedControl<T extends string>({
             onClick={() => onChange(opt.value)}
             onKeyDown={(e) => onKeyDown(e, i)}
             className={cn(
-              "inline-flex items-center justify-center rounded-md border border-transparent font-medium text-fg-muted outline-none transition-[background-color,border-color,color,box-shadow] duration-150 ease-out hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
+              "relative isolate inline-flex items-center justify-center rounded-md border border-transparent font-medium outline-none transition-[color,scale] duration-150 ease-out active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
               size === "sm" ? "min-h-11 px-2.5 text-[13px]" : "min-h-11 px-3 text-sm",
-              active && "border-hairline bg-surface font-semibold text-fg-primary shadow-card-sm hover:text-fg-primary [&_svg]:text-accent-link",
+              active ? "font-semibold text-fg-primary" : "text-fg-muted hover:text-fg-primary",
               optionClassName,
             )}
           >
-            {Icon && (showIconWhen === "always" || active) ? (
-              <Icon className="mr-1.5 size-4 shrink-0" aria-hidden />
-            ) : null}
-            <span className="truncate">{opt.label}</span>
-            {opt.description ? <span className="sr-only"> — {opt.description}</span> : null}
+            {active && (
+              <m.span
+                layoutId={groupId}
+                transition={PILL_SPRING}
+                aria-hidden
+                className="absolute inset-0 -z-10 rounded-md border border-hairline bg-surface shadow-card-sm"
+              />
+            )}
+            <span className="relative inline-flex min-w-0 items-center justify-center">
+              {Icon && (showIconWhen === "always" || active) ? (
+                <Icon
+                  className={cn("mr-1.5 size-4 shrink-0", active && "text-accent-link")}
+                  aria-hidden
+                />
+              ) : null}
+              <span className="truncate">{opt.label}</span>
+              {opt.description ? <span className="sr-only"> — {opt.description}</span> : null}
+            </span>
           </button>
         );
       })}

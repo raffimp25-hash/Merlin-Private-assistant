@@ -17,7 +17,7 @@ import {
   Trash2,
 } from "lucide-react";
 import { toast } from "sonner";
-import { cn, formatRelativeID, uuid } from "@/lib/utils";
+import { cn, uuid } from "@/lib/utils";
 import type { Entry, EntryKind } from "@/lib/db-types";
 import { parseTagInput, UUID_RE } from "@/lib/entry-input";
 import { LATEX_SNIPPETS, insertSnippet } from "@/lib/snippets";
@@ -566,7 +566,6 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
   }
 
   const isBookmark = group === "bookmarks";
-  const isNewPending = version === null && !dirtyRef.current;
   const heading = isBookmark
     ? version === null && mode === "create" && !lastSavedAt
       ? "Bookmark baru"
@@ -578,21 +577,17 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
         : "Catatan";
 
   const statusText =
-    status === "saving"
+    status === "saving" || status === "dirty"
       ? "Menyimpan…"
-      : status === "dirty"
-        ? "Perubahan belum tersimpan"
-        : status === "error"
-          ? "Gagal menyimpan — mencoba lagi otomatis…"
-          : status === "auth"
-            ? "Sesi berakhir — perubahan tersimpan sebagai draf"
-            : status === "conflict"
-              ? "Versi berbeda dengan yang tersimpan"
-              : status === "saved"
-                ? "Tersimpan"
-                : lastSavedAt
-                  ? `Tersimpan ${formatRelativeID(lastSavedAt)}`
-                  : "";
+      : status === "error"
+        ? "Gagal menyimpan — mencoba lagi otomatis…"
+        : status === "auth"
+          ? "Sesi berakhir — perubahan tersimpan sebagai draf"
+          : status === "conflict"
+            ? "Versi berbeda dengan yang tersimpan"
+            : status === "saved" || lastSavedAt
+              ? "Tersimpan"
+              : "";
 
   const tags = parseTagInput(doc.tags);
 
@@ -685,9 +680,20 @@ export function EntryEditor({ mode, group, entryId }: EntryEditorProps) {
         )}
 
         {!loaded && (
-          <div className="flex items-center gap-2 py-10 text-sm text-fg-muted">
-            <Loader2 className="size-4 animate-spin" aria-hidden />
-            Memuat…
+          <div aria-busy="true" className="flex flex-col gap-4">
+            <span className="sr-only" role="status">
+              Memuat catatan…
+            </span>
+            <Card className="space-y-4 p-4 sm:p-5">
+              <div className="merlin-skeleton h-5 w-28" />
+              <div className="merlin-skeleton h-10 w-2/3" />
+              <div className="merlin-skeleton h-4 w-1/3" />
+              <div className="merlin-skeleton h-4 w-1/2" />
+            </Card>
+            <div className="grid gap-4 lg:grid-cols-2">
+              <div className="merlin-skeleton min-h-[46dvh] rounded-xl lg:min-h-[58dvh]" />
+              <div className="merlin-skeleton hidden min-h-[46dvh] rounded-xl lg:block lg:min-h-[58dvh]" />
+            </div>
           </div>
         )}
 

@@ -45,7 +45,7 @@ export function PageWorkspace({
         <>
           <aside
             aria-label={panelLabel}
-            className="sticky top-14 hidden h-[calc(100dvh-3.5rem)] w-[288px] shrink-0 flex-col overflow-y-auto border-l border-hairline bg-panel-right xl:flex 2xl:w-[304px]"
+            className="sticky top-0 hidden h-[calc(100dvh-3.5rem)] w-[288px] shrink-0 flex-col overflow-y-auto border-l border-hairline bg-panel-right xl:flex 2xl:w-[304px]"
           >
             {panel}
           </aside>
@@ -62,17 +62,18 @@ export function PageWorkspace({
                 role="dialog"
                 aria-modal="true"
                 aria-label={panelLabel}
-                className="absolute inset-y-0 right-0 flex w-[min(320px,88vw)] flex-col overflow-hidden border-l border-hairline bg-panel-right shadow-overlay"
+                className="absolute inset-x-0 bottom-0 flex max-h-[84dvh] flex-col overflow-hidden rounded-t-2xl border-t border-hairline bg-surface-overlay pb-[env(safe-area-inset-bottom)] shadow-overlay data-[state=open]:animate-in data-[state=open]:slide-in-from-bottom data-[state=open]:duration-200"
               >
+                <div className="mx-auto mt-2.5 h-1 w-9 shrink-0 rounded-full bg-hairline-strong" aria-hidden />
                 <div className="flex h-12 shrink-0 items-center justify-between border-b border-hairline pl-4 pr-1.5">
-                  <span className="truncate text-[13px] font-semibold text-fg-secondary">{panelLabel}</span>
+                  <span className="truncate text-[13.5px] font-semibold text-fg-primary">{panelLabel}</span>
                   <button
                     type="button"
                     onClick={() => onPanelOpenChange(false)}
                     aria-label="Tutup panel samping"
                     className="inline-flex size-11 items-center justify-center rounded-lg text-fg-muted outline-none hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
                   >
-                    <X className="size-4" aria-hidden />
+                    <X className="size-5" aria-hidden />
                   </button>
                 </div>
                 <div className="min-h-0 flex-1 overflow-y-auto">{panel}</div>
@@ -130,7 +131,7 @@ export function PanelSection({
   return (
     <section className={cn("px-4 py-4", className)}>
       <div className="mb-2.5 flex items-center justify-between gap-2">
-        <h2 className="text-[12px] font-semibold uppercase tracking-[0.08em] text-fg-subtle">{title}</h2>
+        <h2 className="text-[12.5px] font-semibold tracking-[-0.005em] text-fg-subtle">{title}</h2>
         {action}
       </div>
       {children}

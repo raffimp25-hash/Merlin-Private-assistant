@@ -54,7 +54,7 @@ export function FilterRail({ options, value, onChange, ariaLabel, className }: F
         role="region"
         aria-label={ariaLabel}
         tabIndex={-1}
-        className="no-scrollbar mask-fade-x flex items-center gap-1.5 overflow-x-auto py-0.5 [scroll-padding-inline:24px] scroll-px-6"
+        className="no-scrollbar mask-fade-x flex snap-x snap-proximity items-center gap-1.5 overflow-x-auto py-0.5 [scroll-padding-inline:24px] scroll-px-6"
       >
         {options.map((opt) => {
           const active = opt.value === value;
@@ -65,7 +65,7 @@ export function FilterRail({ options, value, onChange, ariaLabel, className }: F
               aria-pressed={active}
               onClick={() => onChange(opt.value)}
               className={cn(
-                "inline-flex h-11 shrink-0 items-center whitespace-nowrap rounded-lg border px-3 text-[13px] font-medium outline-none transition-[background-color,border-color,color] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
+                "inline-flex h-11 shrink-0 snap-start items-center whitespace-nowrap rounded-lg border px-3 text-[13px] font-medium outline-none transition-[background-color,border-color,color,scale] duration-150 ease-out active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none",
                 active
                   ? "border-brand bg-brand-btn font-semibold text-brand-btn-on"
                   : "border-hairline bg-surface text-fg-secondary hover:border-border-control hover:text-fg-primary",

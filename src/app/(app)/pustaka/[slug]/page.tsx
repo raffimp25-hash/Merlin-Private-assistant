@@ -14,7 +14,6 @@ import {
   readProblemMeta,
   readString,
   readStringArray,
-  toneClassForCategory,
 } from "@/lib/library";
 import { cn, formatDateID } from "@/lib/utils";
 import { InlineMath, Markdown } from "@/components/markdown";
@@ -65,7 +64,7 @@ function FormulaView({ item }: { item: LibraryItem }) {
     <div className="space-y-5">
       {latex && (
         <div className="overflow-hidden border border-hairline bg-surface shadow-card-sm rounded-xl">
-          <div className="border-b border-hairline bg-surface-raised/60 px-4 py-2 text-[12px] font-semibold uppercase tracking-wider text-fg-muted">
+          <div className="border-b border-hairline bg-surface-raised/60 px-4 py-2 text-[12.5px] font-semibold text-fg-secondary">
             Rumus
           </div>
           <div className="px-3 py-5 text-[17px] sm:px-6">
@@ -82,7 +81,7 @@ function FormulaView({ item }: { item: LibraryItem }) {
           <div className="overflow-x-auto border border-hairline bg-surface shadow-card-sm rounded-xl">
             <table className="w-full min-w-[460px] text-left text-sm">
               <thead>
-                <tr className="border-b border-hairline bg-surface-raised/60 text-[12px] uppercase tracking-wider text-fg-muted">
+                <tr className="border-b border-hairline bg-surface-raised/60 text-[12px] font-semibold text-fg-muted">
                   <th scope="col" className="px-3.5 py-2 font-semibold">Simbol</th>
                   <th scope="col" className="px-3.5 py-2 font-semibold">Arti</th>
                   <th scope="col" className="px-3.5 py-2 font-semibold">Satuan</th>
@@ -128,7 +127,6 @@ export default async function PustakaDetailPage({ params }: { params: Promise<{ 
   const item = await getItem(slug);
   if (!item) notFound();
 
-  const tone = toneClassForCategory(item.category);
   const isCampus = item.type === "program" || item.type === "admission";
   const pm = item.type === "problem" ? readProblemMeta(item.metadata) : null;
   const authors = item.type === "thesis_ref" ? readStringArray(item.metadata, "authors") : [];
@@ -150,7 +148,7 @@ export default async function PustakaDetailPage({ params }: { params: Promise<{ 
 
       <header>
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[12px]">
-          <span className={cn("rounded-md px-2.5 py-0.5 font-medium", tone)}>{TYPE_LABEL[item.type] ?? "Pustaka"}</span>
+          <span className="rounded-md bg-surface-raised px-2.5 py-0.5 font-medium text-fg-muted">{TYPE_LABEL[item.type] ?? "Pustaka"}</span>
           {item.category && (
             <span className="font-medium text-fg-muted">{CATEGORY_LABEL[item.category] ?? item.category}</span>
           )}

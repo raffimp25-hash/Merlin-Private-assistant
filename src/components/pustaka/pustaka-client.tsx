@@ -39,12 +39,20 @@ import {
 import type { LibraryType } from "@/lib/db-types";
 import { listOfflineMaterials } from "@/lib/offline";
 import { createClient } from "@/lib/supabase/client";
-import { Badge, type BadgeVariant } from "@/components/ui/badge";
+import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { FilterRail } from "@/components/ui/filter-rail";
+import { SegmentedControl } from "@/components/ui/segmented-control";
 import { UnderlineTabs } from "@/components/ui/underline-tabs";
 import { PageWorkspace, PanelSection, PanelToggleButton } from "@/components/workspace-panel";
+
+type SortKey = "judul" | "terbaru";
+
+const SORT_OPTIONS: { value: SortKey; label: string }[] = [
+  { value: "judul", label: "Judul" },
+  { value: "terbaru", label: "Terbaru" },
+];
 
 const PAGE_SIZE = 50;
 
@@ -80,15 +88,7 @@ function typeIcon(type: string) {
   }
 }
 
-const TYPE_TONE: Record<string, { badge: BadgeVariant; icon: string }> = {
-  material: { badge: "info", icon: "bg-info-bg text-info-fg" },
-  formula: { badge: "accent", icon: "bg-accent-soft text-accent-link" },
-  problem: { badge: "mid", icon: "bg-mid-bg text-mid-fg" },
-  research_idea: { badge: "info", icon: "bg-info-bg text-info-fg" },
-  thesis_ref: { badge: "accent", icon: "bg-info-bg text-info-fg" },
-  program: { badge: "neutral", icon: "bg-surface-raised text-fg-secondary" },
-  admission: { badge: "neutral", icon: "bg-surface-raised text-fg-secondary" },
-};
+const MONO_ICON = "border border-hairline bg-surface-raised text-fg-secondary";
 
 function isGroup(v: string | null): v is LibraryGroup {
   return Boolean(v) && LIBRARY_TABS.some((t) => t.value === v);
@@ -128,20 +128,26 @@ function useOnline() {
 
 export function PustakaClient() {
   const params = useSearchParams();
-  const initialGroup: LibraryGroup = isGroup(params.get("g")) ? (params.get("g") as LibraryGroup) : "all";
-  const initialCatRaw = params.get("cat") ?? "";
+  const initialGroupRaw = params.get("tipe") ?? params.get("g");
+  const initialGroup: LibraryGroup = isGroup(initialGroupRaw) ? initialGroupRaw : "all";
+  const initialCatRaw = params.get("kat") ?? params.get("cat") ?? "";
   const initialCat = categoriesForGroup(initialGroup).some((c) => c.key === initialCatRaw) ? initialCatRaw : "";
+  const initialSort: SortKey = params.get("sort") === "terbaru" ? "terbaru" : "judul";
+  const initialQ = params.get("q") ?? "";
 
   const [group, setGroup] = React.useState<LibraryGroup>(initialGroup);
   const [cat, setCat] = React.useState(initialCat);
-  const [q, setQ] = React.useState(params.get("q") ?? "");
-  const [debouncedQ, setDebouncedQ] = React.useState(params.get("q") ?? "");
+  const [sort, setSort] = React.useState<SortKey>(initialSort);
+  const [q, setQ] = React.useState(initialQ);
+  const deferredQ = React.useDeferredValue(q);
+  const [debouncedQ, setDebouncedQ] = React.useState(initialQ);
   const [items, setItems] = React.useState<LibraryRow[] | null>(null);
   const itemsRef = React.useRef<LibraryRow[]>([]);
   const [total, setTotal] = React.useState<number | null>(null);
   const [hasMore, setHasMore] = React.useState(false);
   const [loading, setLoading] = React.useState(true);
   const [loadingMore, setLoadingMore] = React.useState(false);
+  const [isPending, startTransition] = React.useTransition();
   const [error, setError] = React.useState<string | null>(null);
   const [offlineCount, setOfflineCount] = React.useState<number | null>(null);
   const [activeId, setActiveId] = React.useState<string | null>(null);
@@ -151,9 +157,9 @@ export function PustakaClient() {
   const online = useOnline();
 
   React.useEffect(() => {
-    const t = setTimeout(() => setDebouncedQ(q.trim()), 260);
+    const t = setTimeout(() => setDebouncedQ(deferredQ.trim()), 180);
     return () => clearTimeout(t);
-  }, [q]);
+  }, [deferredQ]);
 
   React.useEffect(() => {
     let alive = true;
@@ -165,15 +171,16 @@ export function PustakaClient() {
     };
   }, []);
 
-  // Keep filters in the URL so back/forward and refreshes preserve the view.
+  // Keep filters in the URL so back/forward, refreshes, and shared links preserve the view.
   React.useEffect(() => {
     const sp = new URLSearchParams();
-    if (group !== "all") sp.set("g", group);
-    if (cat) sp.set("cat", cat);
+    if (group !== "all") sp.set("tipe", group);
+    if (cat) sp.set("kat", cat);
     if (q.trim()) sp.set("q", q.trim());
+    if (sort !== "judul") sp.set("sort", sort);
     const qs = sp.toString();
     window.history.replaceState(null, "", qs ? `/pustaka?${qs}` : "/pustaka");
-  }, [group, cat, q]);
+  }, [group, cat, q, sort]);
 
   const load = React.useCallback(
     async (append = false) => {
@@ -195,7 +202,7 @@ export function PustakaClient() {
         const safe = debouncedQ.replace(/[%,()*\\"]/g, " ").trim();
         if (safe) query = query.or(`title.ilike.%${safe}%,summary.ilike.%${safe}%`);
         const { data, error: qError, count } = await query
-          .order("title", { ascending: true })
+          .order(sort === "terbaru" ? "updated_at" : "title", { ascending: sort !== "terbaru" })
           .range(from, from + PAGE_SIZE - 1);
         if (my !== reqRef.current) return;
         if (qError) throw qError;
@@ -225,7 +232,7 @@ export function PustakaClient() {
         }
       }
     },
-    [group, cat, debouncedQ],
+    [group, cat, debouncedQ, sort],
   );
 
   React.useEffect(() => {
@@ -234,9 +241,19 @@ export function PustakaClient() {
   }, [load]);
 
   function resetFilters() {
-    setQ("");
-    setCat("");
-    setGroup("all");
+    startTransition(() => {
+      setQ("");
+      setCat("");
+      setGroup("all");
+      setSort("judul");
+    });
+  }
+
+  function changeGroup(g: LibraryGroup) {
+    startTransition(() => {
+      setGroup(g);
+      if (cat && !categoriesForGroup(g).some((c) => c.key === cat)) setCat("");
+    });
   }
 
   const cats = categoriesForGroup(group);
@@ -244,6 +261,7 @@ export function PustakaClient() {
   const collectionEmpty =
     !loading && !error && total === 0 && group === "all" && !cat && !debouncedQ && (items?.length ?? 0) === 0;
   const showSkeleton = loading && items === null;
+  const updating = (loading || isPending) && items !== null;
   const shownCount = items?.length ?? 0;
 
   const activeItem = React.useMemo(() => {
@@ -269,9 +287,7 @@ export function PustakaClient() {
         {activeItem ? (
           <div>
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-              <Badge variant={TYPE_TONE[activeItem.type]?.badge ?? "neutral"}>
-                {TYPE_LABEL[activeItem.type] ?? "Pustaka"}
-              </Badge>
+              <Badge variant="neutral">{TYPE_LABEL[activeItem.type] ?? "Pustaka"}</Badge>
               <span className="truncate text-[12px] text-fg-muted">{itemMetaBits(activeItem).join(" · ")}</span>
             </div>
             <h3 className="mt-2 text-[15px] font-semibold leading-snug tracking-[-0.01em] text-fg-primary">
@@ -282,7 +298,7 @@ export function PustakaClient() {
             </p>
             {activeItem.tags?.length > 0 && (
               <p className="mt-2 line-clamp-1 text-[12px] text-fg-subtle">
-                {activeItem.tags.slice(0, 4).map((t) => `#${t}`).join(" · ")}
+                {activeItem.tags.slice(0, 3).map((t) => `#${t}`).join(" · ")}
               </p>
             )}
             <Button asChild variant="outline" size="sm" className="mt-3 w-full">
@@ -332,25 +348,9 @@ export function PustakaClient() {
       <div className="border-b border-hairline px-4 pb-4 pt-5 md:px-8 md:pt-6">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
-            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-              <h1 className="font-display text-[30px] font-semibold leading-tight tracking-[-0.015em] md:text-[34px]">
-                Pustaka
-              </h1>
-              {!showSkeleton && !error && items !== null ? (
-                <span className="text-[13px] tabular-nums text-fg-muted" role="status" aria-live="polite">
-                  {loading ? (
-                    <span className="inline-flex items-center gap-1.5">
-                      <Loader2 className="size-3.5 animate-spin motion-reduce:animate-none" aria-hidden />
-                      Memuat…
-                    </span>
-                  ) : hasFilters && total != null ? (
-                    `${formatNumberId(shownCount)} dari ${formatNumberId(total)} item`
-                  ) : (
-                    `${formatNumberId(total ?? shownCount)} item`
-                  )}
-                </span>
-              ) : null}
-            </div>
+            <h1 className="font-display text-[30px] font-semibold leading-tight tracking-[-0.015em] md:text-[34px]">
+              Pustaka
+            </h1>
             <p className="mt-1 text-sm text-fg-muted">
               Materi, bank rumus, bank soal, dan referensi terkurasi untuk belajar mandiri.
             </p>
@@ -367,7 +367,7 @@ export function PustakaClient() {
           <UnderlineTabs
             ariaLabel="Jenis koleksi"
             value={group}
-            onChange={(g) => setGroup(g)}
+            onChange={changeGroup}
             options={LIBRARY_TABS.map((t) => ({ value: t.value, label: t.label }))}
             className="min-w-0 grow basis-[440px]"
           />
@@ -408,8 +408,58 @@ export function PustakaClient() {
           ariaLabel="Filter kategori Pustaka"
           options={railOptions}
           value={cat}
-          onChange={(v) => setCat(v)}
+          onChange={(v) => startTransition(() => setCat(v))}
         />
+
+        {/* Toolbar: item count, offline cache state, sort, and incremental loading */}
+        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-hairline pb-3 text-[12.5px] text-fg-muted">
+          <p className="tabular-nums" role="status" aria-live="polite">
+            {showSkeleton || total == null
+              ? "Memuat koleksi…"
+              : `Menampilkan ${formatNumberId(shownCount)} dari ${formatNumberId(total)} item`}
+          </p>
+          <span
+            className={cn("inline-flex items-center gap-1.5", offlineState.cls)}
+            title={
+              offlineCount != null && offlineCount > 0
+                ? `${formatNumberId(offlineCount)} materi tersimpan untuk dibaca luring`
+                : undefined
+            }
+          >
+            <OfflineIcon className="size-3.5 shrink-0" aria-hidden />
+            <span>{offlineState.label}</span>
+          </span>
+          {updating && (
+            <span className="inline-flex items-center gap-1.5 text-fg-subtle" role="status" aria-live="polite">
+              <Loader2 className="size-3.5 animate-spin motion-reduce:animate-none" aria-hidden />
+              Memperbarui…
+            </span>
+          )}
+          <div className="ml-auto flex items-center gap-2">
+            <span className="hidden text-[12px] text-fg-subtle sm:inline" id="pustaka-sort-label">
+              Urutkan
+            </span>
+            <SegmentedControl
+              ariaLabel="Urutkan koleksi"
+              value={sort}
+              onChange={(v) => startTransition(() => setSort(v))}
+              options={SORT_OPTIONS}
+              size="sm"
+              className="w-[148px]"
+            />
+            {hasMore && !error && (
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => void load(true)}
+                disabled={loadingMore || loading}
+              >
+                {loadingMore ? <Loader2 className="animate-spin motion-reduce:animate-none" aria-hidden /> : null}
+                {loadingMore ? "Memuat…" : "Muat lagi"}
+              </Button>
+            )}
+          </div>
+        </div>
 
         {error && (
           <div className="mt-5 flex flex-col items-start gap-3 rounded-xl border border-hairline bg-surface p-5 shadow-card-sm">
@@ -431,11 +481,11 @@ export function PustakaClient() {
           >
             {[0, 1, 2, 3, 4, 5].map((i) => (
               <div key={i} className="flex h-[96px] items-center gap-3.5 border-b border-hairline px-4 last:border-b-0 md:px-5">
-                <SkeletonBox className="size-8 shrink-0 rounded-lg" />
+                <div className="merlin-skeleton size-8 shrink-0 rounded-lg" />
                 <div className="min-w-0 flex-1 space-y-2">
-                  <SkeletonBox className="h-3 w-40" />
-                  <SkeletonBox className="h-4 w-2/3" />
-                  <SkeletonBox className="h-3 w-11/12" />
+                  <div className="merlin-skeleton h-3 w-40" />
+                  <div className="merlin-skeleton h-4 w-2/3" />
+                  <div className="merlin-skeleton h-3 w-11/12" />
                 </div>
               </div>
             ))}
@@ -478,12 +528,11 @@ export function PustakaClient() {
               aria-label="Daftar Pustaka"
               className={cn(
                 "mt-3 divide-y divide-hairline overflow-hidden rounded-xl border border-hairline bg-surface shadow-card-sm transition-opacity duration-150",
-                loading && "opacity-60",
+                updating && "opacity-60",
               )}
             >
               {items.map((item) => {
                 const Icon = typeIcon(item.type);
-                const tone = TYPE_TONE[item.type] ?? TYPE_TONE.material;
                 const preview = extractPlainPreview(item.summary, 200);
                 const extraTags = Math.max(0, (item.tags?.length ?? 0) - 3);
                 const metaBits = itemMetaBits(item);
@@ -499,12 +548,12 @@ export function PustakaClient() {
                       isActive && "bg-surface-raised/50",
                     )}
                   >
-                    <span className={cn("grid size-8 shrink-0 place-items-center rounded-lg", tone.icon)}>
+                    <span className={cn("grid size-8 shrink-0 place-items-center rounded-lg", MONO_ICON)}>
                       <Icon className="size-4" aria-hidden />
                     </span>
                     <div className="min-w-0 flex-1">
                       <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[12px] text-fg-muted">
-                        <Badge variant={tone.badge} className="px-1.5 py-0 leading-[18px]">
+                        <Badge variant="neutral" className="px-1.5 py-0 leading-[18px]">
                           {TYPE_LABEL[item.type] ?? "Pustaka"}
                         </Badge>
                         <span className="truncate">{metaBits.join(" · ")}</span>
@@ -531,22 +580,9 @@ export function PustakaClient() {
                 );
               })}
             </ul>
-
-            {hasMore && (
-              <div className="mt-5 flex justify-center">
-                <Button variant="outline" onClick={() => void load(true)} disabled={loadingMore || loading}>
-                  {loadingMore ? <Loader2 className="animate-spin motion-reduce:animate-none" aria-hidden /> : null}
-                  {loadingMore ? "Memuat..." : "Muat lebih banyak"}
-                </Button>
-              </div>
-            )}
           </>
         )}
       </div>
     </PageWorkspace>
   );
-}
-
-function SkeletonBox({ className }: { className?: string }) {
-  return <div className={cn("animate-pulse rounded-md bg-surface-raised motion-reduce:animate-none", className)} />;
 }

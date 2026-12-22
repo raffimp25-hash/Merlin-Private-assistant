@@ -5,6 +5,7 @@ import Link from "next/link";
 import { strToU8, zipSync } from "fflate";
 import {
   AlertTriangle,
+  Check,
   CloudDownload,
   HardDriveDownload,
   Info,
@@ -20,8 +21,8 @@ import { createClient } from "@/lib/supabase/client";
 import { performLogout } from "@/lib/logout";
 import { listOfflineMaterials, purgeLocalPersonalData } from "@/lib/offline";
 import { applyReading, getStoredReading, type ReadingPref } from "@/lib/theme";
-import { formatDateID } from "@/lib/utils";
-import { ThemeSegmented } from "@/components/theme-toggle";
+import { cn, formatDateID } from "@/lib/utils";
+import { GlassSegmented, ThemeSegmented } from "@/components/theme-toggle";
 import { Button } from "@/components/ui/button";
 import { ConfirmDialog } from "@/components/ui/dialog";
 import { Input, Label } from "@/components/ui/input";
@@ -44,12 +45,30 @@ function safeFilenamePart(s: string) {
 
 function GroupLabel({ id, children }: { id: string; children: React.ReactNode }) {
   return (
-    <h2
-      id={id}
-      className="mb-2 scroll-mt-24 px-1 text-[12px] font-semibold uppercase tracking-[0.08em] text-fg-subtle"
-    >
+    <h2 id={id} className="mb-2 scroll-mt-24 px-1 text-[13px] font-semibold text-fg-secondary">
       {children}
     </h2>
+  );
+}
+
+function SavedNote({ show }: { show: boolean }) {
+  return (
+    <span
+      aria-live="polite"
+      className={cn(
+        "inline-flex min-w-[64px] items-center gap-1 text-[12px] font-medium text-ok-fg transition-opacity duration-150 motion-reduce:transition-none",
+        show ? "opacity-100" : "opacity-0",
+      )}
+    >
+      {show ? (
+        <>
+          <Check className="size-3.5" aria-hidden />
+          Tersimpan
+        </>
+      ) : (
+        <span className="sr-only">Belum ada perubahan</span>
+      )}
+    </span>
   );
 }
 
@@ -101,6 +120,21 @@ export function SettingsClient({
   const [confirmPassword, setConfirmPassword] = React.useState("");
   const [passwordError, setPasswordError] = React.useState<string | null>(null);
   const [savingPassword, setSavingPassword] = React.useState(false);
+  const [exportProgress, setExportProgress] = React.useState<{ percent: number; label: string } | null>(null);
+  const [savedFlash, setSavedFlash] = React.useState<"theme" | "glass" | "reading" | null>(null);
+  const savedTimer = React.useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  function markSaved(key: "theme" | "glass" | "reading") {
+    setSavedFlash(key);
+    if (savedTimer.current) clearTimeout(savedTimer.current);
+    savedTimer.current = setTimeout(() => setSavedFlash(null), 1600);
+  }
+
+  React.useEffect(() => {
+    return () => {
+      if (savedTimer.current) clearTimeout(savedTimer.current);
+    };
+  }, []);
 
   React.useEffect(() => {
     let alive = true;
@@ -128,6 +162,7 @@ export function SettingsClient({
   function chooseReading(value: ReadingPref) {
     setReading(value);
     applyReading(value);
+    markSaved("reading");
   }
 
   async function logout() {
@@ -139,6 +174,7 @@ export function SettingsClient({
     if (exporting) return;
     setExporting(true);
     setExportError(null);
+    setExportProgress({ percent: 4, label: "Mengambil data dari akun…" });
     try {
       const supabase = createClient();
       const [entriesRes, threadsRes, messagesRes, quizRes] = await Promise.all([
@@ -154,6 +190,7 @@ export function SettingsClient({
       const entries = (entriesRes.data ?? []) as Record<string, unknown>[];
       const threads = (threadsRes.data ?? []) as Record<string, unknown>[];
       const messages = (messagesRes.data ?? []) as Record<string, unknown>[];
+      setExportProgress({ percent: 18, label: "Memuat materi luring…" });
       const offline = await listOfflineMaterials();
       const now = new Date();
       const stamp = now.toISOString().slice(0, 10);
@@ -194,8 +231,17 @@ export function SettingsClient({
       );
       files["kuis.json"] = strToU8(JSON.stringify(quizRes.error ? [] : quizRes.data ?? [], null, 2));
       files["pustaka-offline.json"] = strToU8(JSON.stringify(offline, null, 2));
+      setExportProgress({ percent: 28, label: `Menyiapkan 0 / ${entries.length} catatan` });
 
-      for (const e of entries) {
+      for (let i = 0; i < entries.length; i++) {
+        const e = entries[i];
+        if ((i + 1) % 5 === 0 || i + 1 === entries.length) {
+          setExportProgress({
+            percent: 28 + Math.round(((i + 1) / Math.max(1, entries.length)) * 52),
+            label: `Menyiapkan ${i + 1} / ${entries.length} catatan`,
+          });
+          if ((i + 1) % 10 === 0) await new Promise<void>((resolve) => setTimeout(resolve, 0));
+        }
         const id = String(e.id ?? "");
         const kind = String(e.kind ?? "note");
         const title = String(e.title ?? "catatan");
@@ -219,8 +265,14 @@ export function SettingsClient({
         );
       }
 
+      setExportProgress({ percent: 88, label: "Mengompres arsip ZIP…" });
+      await new Promise<void>((resolve) => setTimeout(resolve, 0));
       const zipped = zipSync(files, { level: 6 });
       const blob = new Blob([zipped.slice()], { type: "application/zip" });
+      setExportProgress({
+        percent: 100,
+        label: `Mengunduh ${Object.keys(files).length} berkas…`,
+      });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
@@ -234,6 +286,7 @@ export function SettingsClient({
       setExportError("Gagal membuat arsip data. Periksa koneksi internetmu lalu coba lagi.");
     } finally {
       setExporting(false);
+      setExportProgress(null);
     }
   }
 
@@ -307,9 +360,7 @@ export function SettingsClient({
     <div className="flex min-h-0 flex-1">
       <nav aria-label="Bagian pengaturan" className="hidden w-48 shrink-0 lg:block">
         <div className="sticky top-20 px-4 pt-7 md:pl-8">
-          <p className="mb-2 px-2 text-[11px] font-semibold uppercase tracking-[0.1em] text-fg-subtle">
-            Di halaman ini
-          </p>
+          <p className="mb-2 px-2 text-[12px] font-medium text-fg-subtle">Di halaman ini</p>
           <ul className="space-y-0.5">
             {SECTIONS.map((s) => (
               <li key={s.id}>
@@ -338,25 +389,40 @@ export function SettingsClient({
             {/* Tampilan */}
             <section aria-labelledby="grp-tampilan">
               <GroupLabel id="grp-tampilan">Tampilan</GroupLabel>
-              <div className="divide-y divide-hairline rounded-xl border border-hairline bg-surface shadow-card-sm">
+              <div className="divide-y divide-hairline border-y border-hairline">
                 <SettingsRow
                   title="Tema antarmuka"
                   description="Pilih tema terang, gelap, atau ikuti pengaturan perangkat. Preferensi tersimpan di perangkat ini."
                 >
-                  <ThemeSegmented />
+                  <div className="flex items-center gap-3">
+                    <ThemeSegmented onSaved={() => markSaved("theme")} />
+                    <SavedNote show={savedFlash === "theme"} />
+                  </div>
+                </SettingsRow>
+                <SettingsRow
+                  title="Mode kaca"
+                  description="Atur kepekatan lapisan kaca di composer, topbar, dan menu. Solid cocok untuk perangkat dengan GPU terbatas."
+                >
+                  <div className="flex flex-wrap items-center gap-3">
+                    <GlassSegmented onSaved={() => markSaved("glass")} />
+                    <SavedNote show={savedFlash === "glass"} />
+                  </div>
                 </SettingsRow>
                 <SettingsRow
                   title="Font bacaan panjang"
                   description="Huruf untuk materi Pustaka dan bacaan panjang. Literata lebih nyaman untuk teks panjang; Inter lebih ringkas."
                 >
-                  <SegmentedControl
-                    ariaLabel="Font bacaan panjang"
-                    value={reading}
-                    onChange={chooseReading}
-                    options={READING_OPTIONS}
-                    size="sm"
-                    className="min-w-[200px]"
-                  />
+                  <div className="flex items-center gap-3">
+                    <SegmentedControl
+                      ariaLabel="Font bacaan panjang"
+                      value={reading}
+                      onChange={chooseReading}
+                      options={READING_OPTIONS}
+                      size="sm"
+                      className="min-w-[200px]"
+                    />
+                    <SavedNote show={savedFlash === "reading"} />
+                  </div>
                 </SettingsRow>
               </div>
             </section>
@@ -364,7 +430,7 @@ export function SettingsClient({
             {/* Akun */}
             <section aria-labelledby="grp-akun">
               <GroupLabel id="grp-akun">Akun</GroupLabel>
-              <div className="divide-y divide-hairline rounded-xl border border-hairline bg-surface shadow-card-sm">
+              <div className="divide-y divide-hairline border-y border-hairline">
                 <SettingsRow
                   title="Sesi aktif"
                   description={
@@ -465,7 +531,7 @@ export function SettingsClient({
             {/* Data & privasi */}
             <section aria-labelledby="grp-data">
               <GroupLabel id="grp-data">Data &amp; privasi</GroupLabel>
-              <div className="divide-y divide-hairline rounded-xl border border-hairline bg-surface shadow-card-sm">
+              <div className="divide-y divide-hairline border-y border-hairline">
                 <SettingsRow
                   title="Ekspor ZIP"
                   description="Unduh arsip ZIP berisi catatan (JSON + Markdown), percakapan, riwayat kuis, dan materi luring. Dibuat langsung di perangkatmu — data hanya dapat diakses oleh akunmu."
@@ -484,6 +550,30 @@ export function SettingsClient({
                     {exporting ? "Menyiapkan…" : "Ekspor ZIP"}
                   </Button>
                 </SettingsRow>
+
+                {exportProgress && (
+                  <div className="px-5 py-4" role="status" aria-live="polite">
+                    <div className="flex items-center justify-between gap-3 text-[12.5px] text-fg-muted">
+                      <span className="truncate">{exportProgress.label}</span>
+                      <span className="shrink-0 tabular-nums font-medium text-fg-secondary">
+                        {exportProgress.percent}%
+                      </span>
+                    </div>
+                    <div
+                      role="progressbar"
+                      aria-label="Progres ekspor ZIP"
+                      aria-valuemin={0}
+                      aria-valuemax={100}
+                      aria-valuenow={exportProgress.percent}
+                      className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-surface-raised"
+                    >
+                      <div
+                        className="h-full rounded-full bg-brand transition-[width] duration-200 ease-out"
+                        style={{ width: `${exportProgress.percent}%` }}
+                      />
+                    </div>
+                  </div>
+                )}
 
                 {exportError && (
                   <div className="px-5 py-4">

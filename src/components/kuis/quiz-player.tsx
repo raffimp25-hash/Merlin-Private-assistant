@@ -3,10 +3,10 @@
 import * as React from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { m } from "motion/react";
 import {
   AlertTriangle,
   ArrowLeft,
-  ArrowRight,
   Check,
   CheckCircle2,
   ChevronDown,
@@ -16,6 +16,8 @@ import {
   Clock,
   CloudUpload,
   Contrast,
+  Flag,
+  Keyboard,
   LayoutGrid,
   ListChecks,
   Loader2,
@@ -31,7 +33,6 @@ import { CATEGORY_LABEL } from "@/lib/app-config";
 import {
   formatTime,
   normalizeAnswers,
-  remainingMs,
 } from "@/lib/quiz-grade";
 import type { QuizAttemptPayload, QuizQuestion, QuizResultRow } from "@/lib/db-types";
 import { createClient } from "@/lib/supabase/client";
@@ -84,6 +85,7 @@ export function QuizPlayer({
   const autoSubmitRef = React.useRef(false);
   const [submitError, setSubmitError] = React.useState<string | null>(null);
   const [confirmOpen, setConfirmOpen] = React.useState(false);
+  const [exitOpen, setExitOpen] = React.useState(false);
   const [navOpen, setNavOpen] = React.useState(false);
 
   const attempt = payload?.attempt;
@@ -133,8 +135,9 @@ export function QuizPlayer({
   }, [attemptId, applyServerNow]);
 
   // Tick the server clock while a timed attempt is running.
+  const timedAttemptLive = Boolean(attempt && attempt.status === "in_progress" && attempt.mode === "tryout");
   React.useEffect(() => {
-    if (!attempt || attempt.status !== "in_progress" || attempt.mode !== "tryout") return;
+    if (!timedAttemptLive) return;
     const tick = () => setServerNowMs(Date.now() + offsetRef.current);
     tick();
     const id = window.setInterval(tick, 500);
@@ -146,7 +149,7 @@ export function QuizPlayer({
       window.clearInterval(id);
       document.removeEventListener("visibilitychange", onVisible);
     };
-  }, [attempt?.id, attempt?.status, attempt?.mode]);
+  }, [timedAttemptLive]);
 
   // The recursive `doSync()` retry inside `finally` is intentional.
   // eslint-disable-next-line react-hooks/preserve-manual-memoization
@@ -357,14 +360,26 @@ export function QuizPlayer({
       {/* Player header */}
       <header className="sticky top-0 z-10 border-b border-hairline bg-canvas pt-safe md:top-14">
         <div className="mx-auto flex h-14 w-full max-w-5xl items-center gap-2 px-2 sm:px-4">
-          <Link
-            href="/kuis"
-            aria-label="Kembali ke daftar kuis"
-            title={inProgress ? "Kembali ke daftar (kuis tersimpan dan bisa dilanjutkan)" : "Kembali ke daftar kuis"}
-            className="inline-flex size-10 shrink-0 items-center justify-center rounded-xl text-fg-primary hover:bg-surface-raised"
-          >
-            <ArrowLeft className="size-5" aria-hidden />
-          </Link>
+          {inProgress ? (
+            <button
+              type="button"
+              onClick={() => setExitOpen(true)}
+              aria-label="Keluar dari kuis"
+              title="Keluar (progres tersimpan sampai batas waktu)"
+              className="inline-flex size-11 shrink-0 items-center justify-center rounded-xl text-fg-primary outline-none transition-[background-color,scale] duration-100 hover:bg-surface-raised active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
+            >
+              <ArrowLeft className="size-5" aria-hidden />
+            </button>
+          ) : (
+            <Link
+              href="/kuis"
+              aria-label="Kembali ke daftar kuis"
+              title="Kembali ke daftar kuis"
+              className="inline-flex size-11 shrink-0 items-center justify-center rounded-xl text-fg-primary outline-none transition-[background-color,scale] duration-100 hover:bg-surface-raised active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
+            >
+              <ArrowLeft className="size-5" aria-hidden />
+            </Link>
+          )}
           <div className="min-w-0 flex-1">
             <p className="truncate text-sm font-semibold tracking-[-0.01em] text-fg-primary">
               {modeLabel} · {categoryLabel}
@@ -413,6 +428,7 @@ export function QuizPlayer({
           submitting={submitting}
           submitError={submitError}
           onOpenConfirm={() => setConfirmOpen(true)}
+          onRequestExit={() => setExitOpen(true)}
           onRetryLoad={() => void loadAttempt()}
           navOpen={navOpen}
           setNavOpen={setNavOpen}
@@ -444,6 +460,21 @@ export function QuizPlayer({
         cancelLabel="Periksa lagi"
         onConfirm={() => void submit(false)}
       />
+
+      {/* Exit confirmation (Esc) */}
+      <ConfirmDialog
+        open={exitOpen}
+        onOpenChange={setExitOpen}
+        title="Keluar dari kuis?"
+        description={
+          isPractice
+            ? "Progres jawabanmu tersimpan otomatis di server. Kamu bisa melanjutkan sesi ini kapan pun dari daftar “Lanjutkan sesi”."
+            : "Progres jawabanmu tersimpan otomatis di server selama batas waktu belum habis. Kamu bisa melanjutkan sesi ini dari daftar “Lanjutkan sesi”."
+        }
+        confirmLabel="Keluar ke daftar kuis"
+        cancelLabel="Lanjut mengerjakan"
+        onConfirm={() => router.push("/kuis")}
+      />
     </div>
   );
 }
@@ -460,6 +491,7 @@ function ActiveAttempt({
   submitting,
   submitError,
   onOpenConfirm,
+  onRequestExit,
   onRetryLoad,
   navOpen,
   setNavOpen,
@@ -476,16 +508,73 @@ function ActiveAttempt({
   submitting: boolean;
   submitError: string | null;
   onOpenConfirm: () => void;
+  onRequestExit: () => void;
   onRetryLoad: () => void;
   navOpen: boolean;
   setNavOpen: (open: boolean) => void;
   go: (i: number) => void;
 }) {
+  const [flagged, setFlagged] = React.useState<Set<string>>(new Set());
   const current = questions[Math.min(index, questions.length - 1)];
   const total = questions.length;
   const answeredCount = questions.reduce((n, q) => n + (answers[q.id] != null ? 1 : 0), 0);
   const expiredLock = isTryout && remaining != null && remaining <= 0;
   const last = index >= total - 1;
+  const optionCount = current?.options?.length ?? 0;
+
+  const toggleFlag = React.useCallback((qid: string) => {
+    setFlagged((prev) => {
+      const next = new Set(prev);
+      if (next.has(qid)) next.delete(qid);
+      else next.add(qid);
+      return next;
+    });
+  }, []);
+
+  // Keyboard-first quiz controls (Audit v4 §4B): 1–4, F, ←/→, Enter, Esc.
+  React.useEffect(() => {
+    if (!current) return;
+    function onKey(e: KeyboardEvent) {
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.tagName === "SELECT" ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+      if (document.querySelector('[role="dialog"]')) return;
+      if (e.key >= "1" && e.key <= "4") {
+        const i = Number(e.key) - 1;
+        if (i < (current.options?.length ?? 0) && !expiredLock && !submitting) {
+          e.preventDefault();
+          onChoose(current.id, i);
+        }
+      } else if (e.key === "f" || e.key === "F") {
+        e.preventDefault();
+        toggleFlag(current.id);
+      } else if (e.key === "ArrowRight") {
+        e.preventDefault();
+        if (index < total - 1) go(index + 1);
+      } else if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        if (index > 0) go(index - 1);
+      } else if (e.key === "Enter") {
+        if (target && (target.tagName === "BUTTON" || target.tagName === "A" || target.tagName === "SUMMARY")) return;
+        if (target && target.getAttribute("role") === "radio") return;
+        e.preventDefault();
+        if (index < total - 1) go(index + 1);
+      } else if (e.key === "Escape") {
+        e.preventDefault();
+        onRequestExit();
+      }
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [current, index, total, expiredLock, submitting, onChoose, go, toggleFlag, onRequestExit]);
 
   if (!current) {
     return (
@@ -500,7 +589,7 @@ function ActiveAttempt({
   }
 
   const selected = answers[current.id];
-  const optionCount = current.options?.length ?? 0;
+  const isFlagged = flagged.has(current.id);
 
   return (
     <div className="mx-auto flex w-full max-w-5xl flex-1 flex-col px-0 pb-[calc(5.5rem+env(safe-area-inset-bottom))] lg:grid lg:grid-cols-[minmax(0,1fr)_252px] lg:gap-8 lg:px-4 lg:pb-10 lg:pt-6">
@@ -542,7 +631,25 @@ function ActiveAttempt({
             )}
             {current.topic && <span className="hidden truncate sm:inline">· {current.topic}</span>}
           </div>
-          <div className="hidden sm:block">{syncIndicator}</div>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => toggleFlag(current.id)}
+              aria-pressed={isFlagged}
+              aria-label={isFlagged ? "Hapus tanda ragu-ragu (F)" : "Tandai ragu-ragu (F)"}
+              title="Tandai ragu-ragu (F)"
+              className={cn(
+                "inline-flex h-9 items-center gap-1.5 rounded-lg border px-2.5 text-[12.5px] font-medium outline-none transition-[background-color,border-color,color,scale] duration-100 active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring",
+                isFlagged
+                  ? "border-warn-fg/40 bg-warn-bg text-warn-fg"
+                  : "border-hairline bg-surface text-fg-muted hover:text-fg-primary",
+              )}
+            >
+              <Flag className={cn("size-3.5", isFlagged && "fill-current")} aria-hidden />
+              <span className="hidden sm:inline">Ragu-ragu</span>
+            </button>
+            <div className="hidden sm:block">{syncIndicator}</div>
+          </div>
         </div>
         <div className="mt-2.5 h-1.5 w-full overflow-hidden rounded-full bg-surface-raised" aria-hidden>
           <div
@@ -553,7 +660,7 @@ function ActiveAttempt({
 
         {/* Question card */}
         <Card className="mt-4 p-4 sm:p-6">
-          <h1 className="text-[12px] font-semibold uppercase tracking-wider text-fg-muted">Soal {index + 1}</h1>
+          <h1 className="text-[12.5px] font-semibold text-fg-secondary">Soal {index + 1}</h1>
           <div className="mt-1.5">
             <Markdown content={current.question} />
           </div>
@@ -566,15 +673,17 @@ function ActiveAttempt({
             {(current.options ?? []).map((opt, i) => {
               const active = selected === i;
               return (
-                <button
+                <m.button
                   key={i}
                   type="button"
                   role="radio"
                   aria-checked={active}
                   disabled={submitting || expiredLock}
                   onClick={() => onChoose(current.id, i)}
+                  whileTap={submitting || expiredLock ? undefined : { scale: 0.985 }}
+                  transition={{ duration: 0.22 }}
                   className={cn(
-                    "flex w-full items-start gap-3 rounded-xl border px-3.5 py-3 text-left text-[15px] leading-relaxed text-fg-primary transition-colors disabled:cursor-not-allowed disabled:opacity-70",
+                    "flex w-full items-start gap-3 rounded-xl border px-3.5 py-3 text-left text-[15px] leading-relaxed text-fg-primary transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-70",
                     active
                       ? "border-accent bg-accent-soft ring-2 ring-accent/25"
                       : "border-hairline bg-surface hover:border-control hover:bg-surface-raised",
@@ -594,7 +703,18 @@ function ActiveAttempt({
                   <span className="min-w-0 flex-1">
                     <InlineMath>{opt}</InlineMath>
                   </span>
-                </button>
+                  {active && (
+                    <m.span
+                      initial={{ scale: 0.6, opacity: 0 }}
+                      animate={{ scale: 1, opacity: 1 }}
+                      transition={{ duration: 0.22 }}
+                      className="mt-0.5 inline-flex size-5 shrink-0 items-center justify-center rounded-full bg-accent text-accent-foreground"
+                      aria-hidden
+                    >
+                      <Check className="size-3" strokeWidth={3} />
+                    </m.span>
+                  )}
+                </m.button>
               );
             })}
           </div>
@@ -604,6 +724,17 @@ function ActiveAttempt({
             </p>
           )}
         </Card>
+
+        <p className="mt-3 hidden items-center gap-1.5 px-1 text-[12px] text-fg-subtle lg:flex">
+          <Keyboard className="size-3.5" aria-hidden />
+          <span>
+            Pintasan: <kbd className="rounded border border-hairline bg-surface px-1">1–4</kbd> pilih ·{" "}
+            <kbd className="rounded border border-hairline bg-surface px-1">F</kbd> ragu-ragu ·{" "}
+            <kbd className="rounded border border-hairline bg-surface px-1">←</kbd>/
+            <kbd className="rounded border border-hairline bg-surface px-1">→</kbd> pindah ·{" "}
+            <kbd className="rounded border border-hairline bg-surface px-1">Esc</kbd> keluar
+          </span>
+        </p>
 
         <div className="mt-4 flex items-center justify-between gap-2 sm:hidden">{syncIndicator}</div>
 
@@ -644,13 +775,22 @@ function ActiveAttempt({
                 {answeredCount}/{total}
               </span>
             </div>
-            <NavigatorGrid questions={questions} answers={answers} index={index} onPick={go} />
+            <NavigatorGrid
+              questions={questions}
+              answers={answers}
+              flagged={flagged}
+              index={index}
+              onPick={go}
+            />
             <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-fg-muted">
               <span className="inline-flex items-center gap-1.5">
                 <span className="size-2.5 rounded-[3px] bg-accent" aria-hidden /> Terjawab
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <span className="size-2.5 rounded-[3px] border border-control bg-surface" aria-hidden /> Belum
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <Flag className="size-3 text-warn-fg" aria-hidden /> Ragu-ragu
               </span>
             </div>
           </Card>
@@ -717,7 +857,7 @@ function ActiveAttempt({
         title="Daftar soal"
         description={`${answeredCount} dari ${total} soal terjawab. Pilih nomor untuk berpindah.`}
       >
-        <NavigatorGrid questions={questions} answers={answers} index={index} onPick={go} />
+        <NavigatorGrid questions={questions} answers={answers} flagged={flagged} index={index} onPick={go} />
         <div className="mt-4 flex items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-fg-muted">
             <span className="inline-flex items-center gap-1.5">
@@ -725,6 +865,9 @@ function ActiveAttempt({
             </span>
             <span className="inline-flex items-center gap-1.5">
               <span className="size-2.5 rounded-[3px] border border-control bg-surface" aria-hidden /> Belum
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <Flag className="size-3 text-warn-fg" aria-hidden /> Ragu-ragu
             </span>
           </div>
           <Button
@@ -749,11 +892,13 @@ function ActiveAttempt({
 function NavigatorGrid({
   questions,
   answers,
+  flagged,
   index,
   onPick,
 }: {
   questions: QuizQuestion[];
   answers: Record<string, number>;
+  flagged: Set<string>;
   index: number;
   onPick: (i: number) => void;
 }) {
@@ -761,6 +906,7 @@ function NavigatorGrid({
     <div className="mt-3 grid grid-cols-5 gap-2 sm:grid-cols-6 lg:grid-cols-5" role="group" aria-label="Nomor soal">
       {questions.map((q, i) => {
         const answered = answers[q.id] != null;
+        const rag = flagged.has(q.id);
         const current = i === index;
         return (
           <button
@@ -768,9 +914,9 @@ function NavigatorGrid({
             type="button"
             onClick={() => onPick(i)}
             aria-current={current ? "true" : undefined}
-            aria-label={`Soal ${i + 1}${answered ? ", sudah dijawab" : ", belum dijawab"}`}
+            aria-label={`Soal ${i + 1}${answered ? ", sudah dijawab" : ", belum dijawab"}${rag ? ", ditandai ragu-ragu" : ""}`}
             className={cn(
-              "grid h-10 place-items-center rounded-[9px] border text-sm font-semibold tabular-nums transition-colors",
+              "relative grid h-10 place-items-center rounded-[9px] border text-sm font-semibold tabular-nums transition-[background-color,border-color,color,scale] duration-100 active:scale-[0.97]",
               answered
                 ? "border-accent bg-accent text-accent-foreground hover:bg-accent-hover"
                 : "border-hairline bg-surface text-fg-primary hover:border-control hover:bg-surface-raised",
@@ -778,6 +924,15 @@ function NavigatorGrid({
             )}
           >
             {i + 1}
+            {rag && (
+              <Flag
+                className={cn(
+                  "absolute right-1 top-1 size-2.5",
+                  answered ? "fill-current text-accent-foreground" : "fill-current text-warn-fg",
+                )}
+                aria-hidden
+              />
+            )}
           </button>
         );
       })}
@@ -798,11 +953,57 @@ function ResultsView({
   results: QuizResultRow[] | null;
   isPractice: boolean;
 }) {
+  const router = useRouter();
+  const [onlyWrong, setOnlyWrong] = React.useState(false);
+  const [retrying, setRetrying] = React.useState(false);
+  const [retryError, setRetryError] = React.useState<string | null>(null);
   const resultMap = React.useMemo(() => {
     const map = new Map<string, QuizResultRow>();
     (results ?? []).forEach((r) => map.set(r.id, r));
     return map;
   }, [results]);
+
+  const rows = React.useMemo(
+    () =>
+      questions.map((q, i) => {
+        const r = resultMap.get(q.id);
+        const given = r ? r.your_answer : answers[q.id] ?? null;
+        const answer = typeof r?.answer === "number" ? r.answer : typeof q.answer === "number" ? q.answer : null;
+        const isCorrect = r ? r.correct : given != null && answer != null && given === answer;
+        return { q, i, given, answer, isCorrect };
+      }),
+    [questions, resultMap, answers],
+  );
+  const wrongRows = React.useMemo(() => rows.filter((r) => !r.isCorrect), [rows]);
+  const visibleRows = onlyWrong ? wrongRows : rows;
+
+  async function retryWrong() {
+    if (retrying || wrongRows.length === 0) return;
+    setRetrying(true);
+    setRetryError(null);
+    try {
+      const supabase = createClient();
+      const { data, error } = await supabase.rpc("start_quiz_attempt", {
+        p_mode: "practice",
+        p_category: attempt.category || null,
+        p_topic: null,
+        p_count: Math.min(Math.max(wrongRows.length, 1), 50),
+        p_duration_seconds: 0,
+      });
+      if (error) throw error;
+      const res = data as { attempt?: { id?: string }; error?: string } | null;
+      if (res?.error === "NO_PROBLEMS") {
+        setRetryError("Belum ada cukup soal untuk melatih ulang soal yang salah.");
+        return;
+      }
+      if (!res?.attempt?.id) throw new Error("attempt");
+      router.push(`/kuis/${res.attempt.id}`);
+    } catch {
+      setRetryError("Tidak dapat memulai latih ulang. Periksa koneksi internetmu lalu coba lagi.");
+    } finally {
+      setRetrying(false);
+    }
+  }
 
   const total = attempt.total_count || questions.length;
   const correct = attempt.correct_count ?? 0;
@@ -849,10 +1050,10 @@ function ResultsView({
           >
             <ScoreIcon className={cn("size-5", scoreIconTone)} aria-hidden />
             <span className="text-[38px] font-semibold leading-none tracking-[-0.03em] tabular-nums">{score}</span>
-            <span className="text-[11px] font-medium uppercase tracking-wider opacity-80">dari 100</span>
+            <span className="text-[11px] font-medium opacity-80">dari 100</span>
           </div>
           <div className="min-w-0 flex-1">
-            <p className="text-[12px] font-semibold uppercase tracking-wider text-fg-muted">
+            <p className="text-[12.5px] font-semibold text-fg-secondary">
               {isPractice ? "Latihan" : "Try-out"} ·{" "}
               {attempt.category ? CATEGORY_LABEL[attempt.category] ?? attempt.category : "Semua kategori"}
             </p>
@@ -897,21 +1098,53 @@ function ResultsView({
 
       {/* Review */}
       <section aria-labelledby="pembahasan" className="mt-7">
-        <div className="mb-3 flex items-end justify-between gap-2">
+        <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
           <div>
             <h2 id="pembahasan" className="text-[18px] font-semibold tracking-[-0.015em]">
               Pembahasan
             </h2>
             <p className="text-[13px] text-fg-muted">Buka tiap soal untuk melihat jawabanmu, kunci, dan langkahnya.</p>
           </div>
+          <div className="flex flex-wrap items-center gap-2">
+            {wrongRows.length > 0 && (
+              <Button
+                type="button"
+                size="sm"
+                variant={onlyWrong ? "primary" : "outline"}
+                aria-pressed={onlyWrong}
+                onClick={() => setOnlyWrong((v) => !v)}
+              >
+                {onlyWrong ? "Tampilkan semua" : `Lihat yang salah saja (${wrongRows.length})`}
+              </Button>
+            )}
+            {wrongRows.length > 0 && (
+              <Button
+                type="button"
+                size="sm"
+                variant="outline"
+                onClick={() => void retryWrong()}
+                disabled={retrying}
+                aria-busy={retrying}
+              >
+                {retrying ? (
+                  <Loader2 className="animate-spin motion-reduce:animate-none" aria-hidden />
+                ) : (
+                  <RefreshCw aria-hidden />
+                )}
+                Latih ulang {wrongRows.length} soal salah
+              </Button>
+            )}
+          </div>
         </div>
 
+        {retryError && (
+          <p role="alert" className="mb-3 rounded-lg border border-danger-border bg-danger-bg px-3 py-2 text-[13px] text-danger-fg">
+            {retryError}
+          </p>
+        )}
+
         <ol className="space-y-2.5">
-          {questions.map((q, i) => {
-            const r = resultMap.get(q.id);
-            const given = r ? r.your_answer : answers[q.id] ?? null;
-            const answer = typeof r?.answer === "number" ? r.answer : typeof q.answer === "number" ? q.answer : null;
-            const isCorrect = r ? r.correct : given != null && answer != null && given === answer;
+          {visibleRows.map(({ q, i, given, answer, isCorrect }) => {
             const answered = given != null;
             const defaultClosed = true;
             return (
@@ -1053,7 +1286,7 @@ function ReviewItem({
 
             {question.explanation && question.explanation.trim() && (
               <div className="mt-4 rounded-xl border border-hairline bg-surface-raised/50 p-3.5">
-                <p className="mb-1.5 text-[12px] font-semibold uppercase tracking-wider text-fg-muted">Pembahasan</p>
+                <p className="mb-1.5 text-[12.5px] font-semibold text-fg-secondary">Pembahasan</p>
                 <Markdown content={question.explanation} />
               </div>
             )}

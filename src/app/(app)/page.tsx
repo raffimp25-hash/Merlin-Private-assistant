@@ -75,6 +75,23 @@ export default async function AsistenPage({
       }));
   }
 
+  const { data: liveAttemptRow } = await supabase
+    .from("quiz_attempts")
+    .select("id, mode, category, total_count")
+    .eq("status", "in_progress")
+    .gt("deadline_at", new Date().toISOString())
+    .order("started_at", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+  const continueAttempt = liveAttemptRow
+    ? {
+        id: String(liveAttemptRow.id),
+        mode: String(liveAttemptRow.mode ?? "tryout"),
+        category: liveAttemptRow.category == null ? null : String(liveAttemptRow.category),
+        total_count: Number(liveAttemptRow.total_count ?? 0),
+      }
+    : null;
+
   return (
     <ChatClient
       initialThreads={threads}
@@ -82,6 +99,7 @@ export default async function AsistenPage({
       initialMessages={initialMessages}
       hasKey={hasGeminiKey()}
       displayName={displayName}
+      continueAttempt={continueAttempt}
     />
   );
 }

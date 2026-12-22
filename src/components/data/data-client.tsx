@@ -3,6 +3,7 @@
 import * as React from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { AnimatePresence, m } from "motion/react";
 import {
   Archive,
   BookMarked,
@@ -87,10 +88,6 @@ interface CollectionSummary {
   journal: number;
   bookmark: number;
   capped: boolean;
-}
-
-function SkeletonBox({ className }: { className?: string }) {
-  return <div className={cn("animate-pulse rounded-md bg-surface-raised motion-reduce:animate-none", className)} />;
 }
 
 export function DataClient() {
@@ -264,7 +261,7 @@ export function DataClient() {
       setSummaryVersion((v) => v + 1);
       const title = displayTitle(e);
       toast(`${kindNoun(e.kind)} '${title}' dihapus.`, {
-        duration: 7000,
+        duration: 6000,
         action: {
           label: "Urungkan",
           onClick: () => {
@@ -523,14 +520,15 @@ export function DataClient() {
           {/* Loading skeleton */}
           {loading && (
             <div role="status" className="overflow-hidden rounded-xl border border-hairline bg-surface" aria-busy="true" aria-label="Memuat data">
+              <span className="sr-only">Memuat data…</span>
               {[0, 1, 2, 3].map((i) => (
                 <div key={i} className="flex items-start gap-3.5 border-b border-hairline px-4 py-4 last:border-b-0 md:px-5">
-                  <SkeletonBox className="size-8 shrink-0 rounded-lg" />
+                  <div className="merlin-skeleton size-8 shrink-0 rounded-lg" />
                   <div className="min-w-0 flex-1 space-y-2">
-                    <SkeletonBox className="h-4 w-1/2" />
-                    <SkeletonBox className="h-3 w-full" />
-                    <SkeletonBox className="h-3 w-2/3" />
-                    <SkeletonBox className="h-3 w-32" />
+                    <div className="merlin-skeleton h-4 w-1/2" />
+                    <div className="merlin-skeleton h-3 w-full" />
+                    <div className="merlin-skeleton h-3 w-2/3" />
+                    <div className="merlin-skeleton h-3 w-32" />
                   </div>
                 </div>
               ))}
@@ -605,23 +603,27 @@ export function DataClient() {
               <div
                 role="list"
                 aria-label={archived ? "Daftar arsip" : "Daftar data"}
-                className="overflow-visible rounded-xl border border-hairline bg-surface shadow-card-sm"
+                className="divide-y divide-hairline overflow-visible rounded-xl border border-hairline bg-surface shadow-card-sm"
               >
-                {items.map((e, idx) => {
+                <AnimatePresence mode="popLayout" initial={false}>
+                {items.map((e) => {
                   const Icon = kindIcon(e.kind);
                   const host = hostOf(e.url);
                   const preview = extractPlainPreview(e.content, 180);
                   const extraTags = Math.max(0, e.tags.length - 3);
                   const isBusy = busyId === e.id;
                   const menuOpen = menuId === e.id;
-                  const isLast = idx === items.length - 1;
                   return (
-                    <div
+                    <m.div
                       key={e.id}
+                      layout
+                      initial={{ opacity: 0, y: 6 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, height: 0, transition: { duration: 0.18, ease: "easeOut" } }}
+                      transition={{ duration: 0.18, ease: "easeOut" }}
                       role="listitem"
                       className={cn(
-                        "group relative flex items-start gap-3 px-4 py-4 transition-opacity duration-150 sm:gap-3.5 sm:px-5",
-                        !isLast && "border-b border-hairline",
+                        "group relative flex items-start gap-3 px-4 py-4 transition-[background-color,opacity] duration-150 sm:gap-3.5 sm:px-5",
                         "hover:bg-surface-raised/50 focus-within:bg-surface-raised/40",
                         isBusy && "pointer-events-none opacity-50",
                       )}
@@ -698,8 +700,8 @@ export function DataClient() {
                             aria-haspopup="menu"
                             aria-expanded={menuOpen}
                             className={cn(
-                              "inline-flex size-11 items-center justify-center rounded-lg text-fg-muted outline-none transition-colors duration-150 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring",
-                              menuOpen && "bg-surface-raised text-fg-primary",
+                              "inline-flex size-11 items-center justify-center rounded-lg text-fg-muted outline-none transition-[color,background-color,opacity] duration-150 hover:bg-surface-raised hover:text-fg-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring motion-reduce:transition-none md:opacity-60 md:group-hover:opacity-100 md:group-focus-within:opacity-100 md:focus-visible:opacity-100",
+                              menuOpen && "bg-surface-raised text-fg-primary md:opacity-100",
                             )}
                           >
                             <MoreHorizontal className="size-4" aria-hidden />
@@ -781,9 +783,10 @@ export function DataClient() {
                           )}
                         </div>
                       </div>
-                    </div>
+                    </m.div>
                   );
                 })}
+                </AnimatePresence>
               </div>
 
               {nextCursor && (
@@ -794,7 +797,7 @@ export function DataClient() {
                     ) : (
                       <ChevronDown aria-hidden />
                     )}
-                    {loadingMore ? "Memuat..." : "Muat lebih banyak"}
+                    {loadingMore ? "Memuat…" : "Muat lagi"}
                   </Button>
                 </div>
               )}
